@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 290" font-family="Georgia, 'Times New Roman', serif">
+  <defs>
+    <style>.halo { stroke:#fff; stroke-width:4px; paint-order:stroke fill; stroke-linejoin:round; }</style>
+    <marker id="aW" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="8" refY="6" orient="auto"><path d="M0,2 L11,6 L0,10 Z" fill="#dc2626"/></marker>
+    <marker id="aN" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="8" refY="6" orient="auto"><path d="M0,2 L11,6 L0,10 Z" fill="#1d4ed8"/></marker>
+    <marker id="aF" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="8" refY="6" orient="auto"><path d="M0,2 L11,6 L0,10 Z" fill="#059669"/></marker>
+    <marker id="aT" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="8" refY="6" orient="auto"><path d="M0,2 L11,6 L0,10 Z" fill="#b45309"/></marker>
+    <marker id="dim" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="5" refY="5" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 Z" fill="#475569"/></marker>
+  </defs>
+  <rect width="360" height="290" fill="#fff"/>
+  <!-- ground -->
+  <line x1="30" y1="200" x2="320" y2="200" stroke="#334155" stroke-width="2"/>
+  <g stroke="#94a3b8" stroke-width="1.2">
+    <line x1="40" y1="200" x2="30" y2="210"/><line x1="60" y1="200" x2="50" y2="210"/><line x1="80" y1="200" x2="70" y2="210"/><line x1="100" y1="200" x2="90" y2="210"/><line x1="120" y1="200" x2="110" y2="210"/><line x1="140" y1="200" x2="130" y2="210"/><line x1="160" y1="200" x2="150" y2="210"/><line x1="180" y1="200" x2="170" y2="210"/><line x1="200" y1="200" x2="190" y2="210"/><line x1="220" y1="200" x2="210" y2="210"/><line x1="260" y1="200" x2="250" y2="210"/><line x1="280" y1="200" x2="270" y2="210"/><line x1="300" y1="200" x2="290" y2="210"/><line x1="320" y1="200" x2="310" y2="210"/>
+  </g>
+  <!-- prism -->
+  <polygon points="80,200 240,200 160,61.4" fill="#e0f2fe" stroke="#334155" stroke-width="2.5"/>
+  <!-- centroid -->
+  <circle cx="160" cy="153.8" r="3.5" fill="#334155"/>
+  <text x="146" y="150" font-size="13" font-style="italic" class="halo">G</text>
+  <!-- applied force F at apex -->
+  <line x1="88" y1="61.4" x2="152" y2="61.4" stroke="#b45309" stroke-width="3" marker-end="url(#aT)"/>
+  <text x="96" y="53" font-size="15" font-weight="bold" font-style="italic" fill="#b45309">F</text>
+  <!-- weight -->
+  <line x1="160" y1="153.8" x2="160" y2="196" stroke="#dc2626" stroke-width="3" marker-end="url(#aW)"/>
+  <text x="154" y="186" font-size="14" font-weight="bold" font-style="italic" fill="#dc2626" text-anchor="end" class="halo">mg</text>
+  <!-- normal and friction at pivot B -->
+  <line x1="240" y1="200" x2="240" y2="146" stroke="#1d4ed8" stroke-width="3" marker-end="url(#aN)"/>
+  <text x="246" y="158" font-size="14" font-weight="bold" font-style="italic" fill="#1d4ed8">N</text>
+  <line x1="238" y1="193" x2="200" y2="193" stroke="#059669" stroke-width="3" marker-end="url(#aF)"/>
+  <text x="205" y="187" font-size="14" font-weight="bold" font-style="italic" fill="#059669" class="halo">f</text>
+  <circle cx="240" cy="200" r="4.5" fill="#fff" stroke="#334155" stroke-width="2"/>
+  <text x="246" y="216" font-size="13" font-style="italic">B (pivot)</text>
+  <!-- arm of mg: a/2 -->
+  <line x1="160" y1="200" x2="160" y2="232" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3 3"/>
+  <line x1="240" y1="206" x2="240" y2="232" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3 3"/>
+  <line x1="163" y1="228" x2="237" y2="228" stroke="#475569" stroke-width="1.3" marker-start="url(#dim)" marker-end="url(#dim)"/>
+  <text x="190" y="244" font-size="13" font-style="italic">a/2</text>
+  <!-- arm of F: height -->
+  <line x1="160" y1="61.4" x2="300" y2="61.4" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3 3"/>
+  <line x1="246" y1="200" x2="300" y2="200" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3 3"/>
+  <line x1="292" y1="64" x2="292" y2="197" stroke="#475569" stroke-width="1.3" marker-start="url(#dim)" marker-end="url(#dim)"/>
+  <text x="298" y="128" font-size="13" font-style="italic">&#8730;3a/2</text>
+  <!-- caption -->
+  <text x="180" y="270" font-size="13" text-anchor="middle" fill="#0f766e">About B:  F(&#8730;3a/2) = mg(a/2)  &#8658;  F = mg/&#8730;3</text>
+</svg>

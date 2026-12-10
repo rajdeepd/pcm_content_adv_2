@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="25 13 284 208" width="284" height="208">
+<rect x="25" y="13" width="284" height="208" fill="#ffffff"/>
+<line x1="232.0" y1="170.0" x2="200.0" y2="182.0" stroke="#1e293b" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="200.0" y1="182.0" x2="172.0" y2="162.0" stroke="#1e293b" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="172.0" y1="162.0" x2="172.0" y2="112.0" stroke="#1e293b" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="166.5" y1="155.0" x2="166.5" y2="119.0" stroke="#1e293b" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="172.0" y1="112.0" x2="200.0" y2="92.0" stroke="#1e293b" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="200.0" y1="92.0" x2="228.0" y2="104.0" stroke="#1e293b" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="235.0" y1="170.0" x2="235.0" y2="158.0" stroke="#1e293b" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="229.0" y1="170.0" x2="229.0" y2="158.0" stroke="#1e293b" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="232.0" y1="170.0" x2="256.0" y2="176.0" stroke="#1e293b" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="172.0" y1="162.0" x2="148.0" y2="174.0" stroke="#1e293b" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="172.0" y1="112.0" x2="152.0" y2="90.0" stroke="#1e293b" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="200.0" y1="92.0" x2="200.0" y2="76.0" stroke="#1e293b" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="225.0" y1="104.0" x2="225.0" y2="116.0" stroke="#1e293b" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="231.0" y1="104.0" x2="231.0" y2="116.0" stroke="#1e293b" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="228.0" y1="104.0" x2="250.0" y2="94.0" stroke="#1e293b" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="39.0" y1="196.0" x2="85.0" y2="196.0" stroke="#1e293b" stroke-width="1.6" stroke-linecap="round"/>
+<text x="232.0" y="153.0" font-family="Georgia, 'Times New Roman', serif" font-size="15" fill="#1e293b" text-anchor="middle" font-weight="normal">O</text>
+<text x="260.0" y="182.0" font-family="Georgia, 'Times New Roman', serif" font-size="15" fill="#1e293b" text-anchor="start" font-weight="normal">OH</text>
+<text x="145.0" y="182.0" font-family="Georgia, 'Times New Roman', serif" font-size="15" fill="#1e293b" text-anchor="end" font-weight="normal">NH<tspan dy="4.2" font-size="10.8">2</tspan></text>
+<text x="200.0" y="71.0" font-family="Georgia, 'Times New Roman', serif" font-size="15" fill="#1e293b" text-anchor="middle" font-weight="normal">OH</text>
+<text x="228.0" y="132.0" font-family="Georgia, 'Times New Roman', serif" font-size="15" fill="#1e293b" text-anchor="middle" font-weight="normal">O</text>
+<text x="253.0" y="98.0" font-family="Georgia, 'Times New Roman', serif" font-size="15" fill="#1e293b" text-anchor="start" font-weight="normal">CH<tspan dy="4.2" font-size="10.8">3</tspan></text>
+<text x="226.0" y="196.0" font-family="Georgia, 'Times New Roman', serif" font-size="12" fill="#c81e1e" text-anchor="middle" font-weight="normal">1</text>
+<text x="200.0" y="204.0" font-family="Georgia, 'Times New Roman', serif" font-size="12" fill="#c81e1e" text-anchor="middle" font-weight="normal">2</text>
+<text x="184.0" y="166.0" font-family="Georgia, 'Times New Roman', serif" font-size="12" fill="#c81e1e" text-anchor="middle" font-weight="normal">3</text>
+<text x="156.0" y="118.0" font-family="Georgia, 'Times New Roman', serif" font-size="12" fill="#c81e1e" text-anchor="middle" font-weight="normal">4</text>
+<text x="190.0" y="94.0" font-family="Georgia, 'Times New Roman', serif" font-size="12" fill="#c81e1e" text-anchor="middle" font-weight="normal">5</text>
+<text x="224.0" y="92.0" font-family="Georgia, 'Times New Roman', serif" font-size="12" fill="#c81e1e" text-anchor="middle" font-weight="normal">6</text>
+<text x="262.0" y="80.0" font-family="Georgia, 'Times New Roman', serif" font-size="12" fill="#c81e1e" text-anchor="middle" font-weight="normal">7</text>
+<text x="80.0" y="72.0" font-family="Georgia, 'Times New Roman', serif" font-size="16" fill="#1e293b" text-anchor="start" font-weight="normal">methyl</text>
+<text x="230.0" y="40.0" font-family="Georgia, 'Times New Roman', serif" font-size="16" fill="#1e293b" text-anchor="start" font-weight="normal">hydroxy</text>
+<text x="40.0" y="190.0" font-family="Georgia, 'Times New Roman', serif" font-size="16" fill="#1e293b" text-anchor="start" font-weight="normal">amine</text>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 110" role="img">
+  <title>Cyclobutyl carbanions, 1 degree more stable than 2 degree more stable than 3 degree</title>
+  <g font-family="Georgia, 'Times New Roman', serif">
+  <line x1="98.4" y1="86.4" x2="61.6" y2="86.4" stroke="#1e40af" stroke-width="2.2" stroke-linecap="round"/>
+  <line x1="61.6" y1="86.4" x2="61.6" y2="49.6" stroke="#1e40af" stroke-width="2.2" stroke-linecap="round"/>
+  <line x1="61.6" y1="49.6" x2="98.4" y2="49.6" stroke="#1e40af" stroke-width="2.2" stroke-linecap="round"/>
+  <line x1="98.4" y1="49.6" x2="98.4" y2="86.4" stroke="#1e40af" stroke-width="2.2" stroke-linecap="round"/>
+  <line x1="98.38477631085023" y1="49.61522368914976" x2="98.38477631085023" y2="29.615223689149758" stroke="#1e40af" stroke-width="2.2" stroke-linecap="round"/>
+  <text x="114.38477631085023" y="33.61522368914976" font-size="13" text-anchor="start" fill="#1e3a8a">CH2</text>
+  <circle cx="150.3847763108502" cy="21.615223689149758" r="9" fill="#fff" stroke="#b91c1c" stroke-width="1.6"/>
+  <text x="150.3847763108502" y="26.115223689149758" font-size="14" text-anchor="middle" fill="#b91c1c" font-weight="700">−</text>
+  <text x="32" y="72" font-size="13" text-anchor="end" fill="#b91c1c">1°</text>
+  <text x="154" y="70" font-size="22" text-anchor="middle" fill="#b91c1c">&gt;</text>
+  <line x1="248.4" y1="86.4" x2="211.6" y2="86.4" stroke="#1e40af" stroke-width="2.2" stroke-linecap="round"/>
+  <line x1="211.6" y1="86.4" x2="211.6" y2="49.6" stroke="#1e40af" stroke-width="2.2" stroke-linecap="round"/>
+  <line x1="211.6" y1="49.6" x2="248.4" y2="49.6" stroke="#1e40af" stroke-width="2.2" stroke-linecap="round"/>
+  <line x1="248.4" y1="49.6" x2="248.4" y2="86.4" stroke="#1e40af" stroke-width="2.2" stroke-linecap="round"/>
+  <circle cx="248.38477631085024" cy="33.61522368914976" r="9" fill="#fff" stroke="#b91c1c" stroke-width="1.6"/>
+  <text x="248.38477631085024" y="38.11522368914976" font-size="14" text-anchor="middle" fill="#b91c1c" font-weight="700">−</text>
+  <text x="186" y="72" font-size="13" text-anchor="end" fill="#b91c1c">2°</text>
+  <text x="304" y="70" font-size="22" text-anchor="middle" fill="#b91c1c">&gt;</text>
+  <line x1="408.4" y1="86.4" x2="371.6" y2="86.4" stroke="#1e40af" stroke-width="2.2" stroke-linecap="round"/>
+  <line x1="371.6" y1="86.4" x2="371.6" y2="49.6" stroke="#1e40af" stroke-width="2.2" stroke-linecap="round"/>
+  <line x1="371.6" y1="49.6" x2="408.4" y2="49.6" stroke="#1e40af" stroke-width="2.2" stroke-linecap="round"/>
+  <line x1="408.4" y1="49.6" x2="408.4" y2="86.4" stroke="#1e40af" stroke-width="2.2" stroke-linecap="round"/>
+  <line x1="408.3847763108502" y1="49.61522368914976" x2="398.3847763108502" y2="29.615223689149758" stroke="#1e40af" stroke-width="2.2" stroke-linecap="round"/>
+  <text x="398.3847763108502" y="21.615223689149758" font-size="13" text-anchor="middle" fill="#1e3a8a">CH3</text>
+  <circle cx="424.3847763108502" cy="41.61522368914976" r="9" fill="#fff" stroke="#b91c1c" stroke-width="1.6"/>
+  <text x="424.3847763108502" y="46.11522368914976" font-size="14" text-anchor="middle" fill="#b91c1c" font-weight="700">−</text>
+  <text x="436" y="28" font-size="13" text-anchor="start" fill="#b91c1c">3°</text>
+  </g>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160">
+  <defs>
+    <pattern id="h" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="6" stroke="#666" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="160" height="160" fill="#fff"/>
+  <rect x="20" y="130" width="120" height="12" fill="url(#h)" stroke="#111" stroke-width="1"/>
+  <rect x="72" y="30" width="10" height="100" fill="#fff" stroke="#111" stroke-width="1.5"/>
+  <text x="90" y="80" font-family="Georgia, serif" font-size="14">m, l</text>
+  <line x1="77" y1="130" x2="140" y2="130" stroke="#111" stroke-width="1" stroke-dasharray="3 2"/>
+</svg>

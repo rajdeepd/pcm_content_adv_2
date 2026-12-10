@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-8 8 561 242" width="561" height="242">
+<rect x="-8" y="8" width="561" height="242" fill="#ffffff"/>
+<line x1="70.8" y1="54.4" x2="81.8" y2="54.4" stroke="#c81e1e" stroke-width="1.9" stroke-linecap="round"/>
+<line x1="98.0" y1="54.4" x2="109.0" y2="54.4" stroke="#c81e1e" stroke-width="1.9" stroke-linecap="round"/>
+<line x1="89.9" y1="65.0" x2="89.9" y2="79.0" stroke="#c81e1e" stroke-width="1.9" stroke-linecap="round"/>
+<line x1="470.0" y1="128.0" x2="530.0" y2="128.0" stroke="#1e293b" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="63.6" y1="184.4" x2="74.6" y2="184.4" stroke="#c81e1e" stroke-width="1.9" stroke-linecap="round"/>
+<line x1="90.9" y1="184.4" x2="101.9" y2="184.4" stroke="#c81e1e" stroke-width="1.9" stroke-linecap="round"/>
+<line x1="82.7" y1="195.0" x2="82.7" y2="209.0" stroke="#c81e1e" stroke-width="1.9" stroke-linecap="round"/>
+<text x="30.0" y="60.0" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#c81e1e" text-anchor="start" font-weight="normal">C<tspan dy="4.8" font-size="12.2">3</tspan><tspan dy="-4.8">H</tspan><tspan dy="4.8" font-size="12.2">7</tspan></text>
+<text x="83.8" y="60.0" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#c81e1e" text-anchor="start" font-weight="normal">N</text>
+<text x="111.0" y="60.0" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#c81e1e" text-anchor="start" font-weight="normal">C<tspan dy="4.8" font-size="12.2">5</tspan><tspan dy="-4.8">H</tspan><tspan dy="4.8" font-size="12.2">11</tspan></text>
+<text x="89.9" y="95.2" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#c81e1e" text-anchor="middle" font-weight="normal">CH<tspan dy="4.8" font-size="12.2">3</tspan></text>
+<rect x="77.75999999999999" y="38" width="85.13999999999999" height="30" rx="10" fill="none" stroke="#1e293b" stroke-width="1.6"/>
+<text x="49.4" y="34.0" font-family="Georgia, 'Times New Roman', serif" font-size="15" fill="#1e293b" text-anchor="middle" font-weight="normal">Pr</text>
+<text x="133.9" y="34.0" font-family="Georgia, 'Times New Roman', serif" font-size="15" fill="#1e293b" text-anchor="middle" font-weight="normal">Pe</text>
+<text x="89.9" y="122.0" font-family="Georgia, 'Times New Roman', serif" font-size="15" fill="#1e293b" text-anchor="middle" font-weight="normal">m</text>
+<text x="230.0" y="60.0" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#1e293b" text-anchor="start" font-weight="normal">CN: Methyl pentyl propyl amine</text>
+<text x="230.0" y="100.0" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#1e293b" text-anchor="start" font-weight="normal">I:  Methyl propyl pentanamine ✱</text>
+<text x="470.0" y="122.0" font-family="Georgia, 'Times New Roman', serif" font-size="14" fill="#1e293b" text-anchor="start" font-weight="normal">(large C)</text>
+<text x="30.0" y="190.0" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#c81e1e" text-anchor="start" font-weight="normal">CH<tspan dy="4.8" font-size="12.2">3</tspan></text>
+<text x="76.6" y="190.0" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#c81e1e" text-anchor="start" font-weight="normal">N</text>
+<text x="103.9" y="190.0" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#c81e1e" text-anchor="start" font-weight="normal">CH<tspan dy="4.8" font-size="12.2">3</tspan></text>
+<text x="82.7" y="225.2" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#c81e1e" text-anchor="middle" font-weight="normal">C<tspan dy="4.8" font-size="12.2">2</tspan><tspan dy="-4.8">H</tspan><tspan dy="4.8" font-size="12.2">5</tspan></text>
+<text x="6.0" y="178.0" font-family="Georgia, 'Times New Roman', serif" font-size="15" fill="#1e293b" text-anchor="start" font-weight="normal">m</text>
+<text x="143.5" y="176.0" font-family="Georgia, 'Times New Roman', serif" font-size="15" fill="#1e293b" text-anchor="start" font-weight="normal">m</text>
+<text x="36.7" y="232.0" font-family="Georgia, 'Times New Roman', serif" font-size="15" fill="#1e293b" text-anchor="start" font-weight="normal">E</text>
+<text x="230.0" y="190.0" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#1e293b" text-anchor="start" font-weight="normal">CN: Ethyl dimethyl amine</text>
+<text x="230.0" y="230.0" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#1e293b" text-anchor="start" font-weight="normal">I:  N,N-Dimethyl ethanamine</text>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="340" viewBox="0 0 620 340" font-family="Georgia, 'Times New Roman', serif">
+  <defs>
+    <marker id="arrT" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M0,1.5 L11,6 L0,10.5 Z" fill="#1d4ed8"/>
+    </marker>
+    <style>.halo { stroke:#fff; stroke-width:6px; paint-order:stroke fill; stroke-linejoin:round; }</style>
+  </defs>
+  <rect width="620" height="340" fill="#ffffff"/>
+
+  <!-- components of the normal impulse: up and to the left -->
+  <line x1="210" y1="168" x2="210" y2="48" stroke="#1d4ed8" stroke-width="2.6" marker-end="url(#arrT)"/>
+  <text class="halo" x="224" y="100" font-size="26" font-style="italic" fill="#0f172a">J<tspan baseline-shift="sub" font-size="18">N</tspan> cos &#952;</text>
+  <line x1="210" y1="168" x2="70" y2="168" stroke="#1d4ed8" stroke-width="2.6" marker-end="url(#arrT)"/>
+  <text class="halo" x="48" y="214" font-size="26" font-style="italic" fill="#0f172a">J<tspan baseline-shift="sub" font-size="18">N</tspan> sin &#952;</text>
+  <line x1="210" y1="168" x2="138" y2="74" stroke="#1d4ed8" stroke-width="2.6" marker-end="url(#arrT)"/>
+  <text class="halo" x="108" y="70" font-size="26" font-style="italic" fill="#0f172a">J<tspan baseline-shift="sub" font-size="18">N</tspan></text>
+  <path d="M 210,132 A 36,36 0 0,0 188,141" fill="none" stroke="#334155" stroke-width="1.4"/>
+  <text class="halo" x="178" y="128" font-size="26" font-style="italic" fill="#0f172a">&#952;</text>
+
+  <!-- wedge: same normal, and the ground impulse -->
+  <polygon points="360,250 560,250 560,100" fill="#eef4ff" stroke="#334155" stroke-width="2"/>
+  <path d="M 404,250 A 44,44 0 0,0 395,223" fill="none" stroke="#334155" stroke-width="1.5"/>
+  <text class="halo" x="412" y="236" font-size="26" font-style="italic" fill="#0f172a">&#952;</text>
+  <line x1="430" y1="188" x2="386" y2="130" stroke="#1d4ed8" stroke-width="2.6" marker-end="url(#arrT)"/>
+  <text class="halo" x="392" y="118" font-size="26" font-style="italic" fill="#0f172a">J<tspan baseline-shift="sub" font-size="18">N</tspan></text>
+  <line x1="470" y1="312" x2="470" y2="258" stroke="#1d4ed8" stroke-width="2.6" marker-end="url(#arrT)"/>
+  <text class="halo" x="484" y="300" font-size="26" font-style="italic" fill="#0f172a">J<tspan baseline-shift="sub" font-size="18">N</tspan></text>
+</svg>

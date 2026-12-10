@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="220" viewBox="0 0 400 220" font-family="Georgia, serif">
+  <rect width="400" height="220" fill="#fff"/>
+  <style>.halo { stroke:#fff; stroke-width:4px; paint-order:stroke fill; stroke-linejoin:round; }</style>
+  <defs>
+    <marker id="p19_fig01_outgoing_arrV" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="8" refY="6" orient="auto">
+      <path d="M0,2 L11,6 L0,10 Z" fill="#059669"/>
+    </marker>
+    <marker id="p19_fig01_outgoing_arrT" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="8" refY="6" orient="auto">
+      <path d="M0,2 L11,6 L0,10 Z" fill="#1d4ed8"/>
+    </marker>
+    <marker id="p19_fig01_outgoing_arrQ" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="8" refY="6" orient="auto">
+      <path d="M0,2 L11,6 L0,10 Z" fill="#b45309"/>
+    </marker>
+    <marker id="p19_fig01_outgoing_arrS" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="8" refY="6" orient="auto">
+      <path d="M0,2 L11,6 L0,10 Z" fill="#334155"/>
+    </marker>
+    <pattern id="p19_fig01_outgoing_hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="7" stroke="#94a3b8" stroke-width="1.2"/>
+    </pattern>
+    
+  </defs>
+
+  <ellipse cx="180" cy="100" rx="70" ry="40" fill="#eef4ff" stroke="#334155" stroke-width="2.2"/>
+  <text x="180" y="106" text-anchor="middle" font-size="18" fill="#0f172a">m</text>
+  <line x1="210" y1="70" x2="260" y2="36" stroke="#059669" stroke-width="2.2" marker-end="url(#p19_fig01_outgoing_arrV)"/>
+  <text class="halo" x="248" y="32" font-size="15" fill="#059669">v</text>
+  <line x1="254" y1="100" x2="330" y2="100" stroke="#1d4ed8" stroke-width="2.2" marker-end="url(#p19_fig01_outgoing_arrT)"/>
+  <text class="halo" x="292" y="90" font-size="14" fill="#1d4ed8">F<tspan baseline-shift="sub" font-size="10">ext</tspan></text>
+  <line x1="180" y1="142" x2="180" y2="186" stroke="#b45309" stroke-width="2.2" marker-end="url(#p19_fig01_outgoing_arrQ)"/>
+  <text class="halo" x="198" y="176" font-size="13" fill="#b45309">dm</text>
+  <text class="halo" x="198" y="196" font-size="13" fill="#b45309">(u<tspan baseline-shift="sub" font-size="10">rel</tspan>)</text>
+
+</svg>

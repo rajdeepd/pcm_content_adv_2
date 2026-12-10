@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 310" font-family="Georgia, 'Times New Roman', serif">
+  <defs>
+    <style>.halo { stroke:#fff; stroke-width:4px; paint-order:stroke fill; stroke-linejoin:round; }</style>
+    <marker id="aW" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="8" refY="6" orient="auto"><path d="M0,2 L11,6 L0,10 Z" fill="#dc2626"/></marker>
+    <marker id="aN" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="8" refY="6" orient="auto"><path d="M0,2 L11,6 L0,10 Z" fill="#1d4ed8"/></marker>
+  </defs>
+  <rect width="380" height="310" fill="#fff"/>
+  <!-- ground -->
+  <line x1="60" y1="260" x2="320" y2="260" stroke="#334155" stroke-width="2"/>
+  <g stroke="#94a3b8" stroke-width="1.2">
+    <line x1="70" y1="260" x2="60" y2="270"/><line x1="90" y1="260" x2="80" y2="270"/><line x1="110" y1="260" x2="100" y2="270"/><line x1="130" y1="260" x2="120" y2="270"/><line x1="150" y1="260" x2="140" y2="270"/><line x1="170" y1="260" x2="160" y2="270"/><line x1="190" y1="260" x2="180" y2="270"/><line x1="210" y1="260" x2="200" y2="270"/><line x1="230" y1="260" x2="220" y2="270"/><line x1="250" y1="260" x2="240" y2="270"/><line x1="270" y1="260" x2="260" y2="270"/><line x1="290" y1="260" x2="280" y2="270"/><line x1="310" y1="260" x2="300" y2="270"/>
+  </g>
+  <!-- walls -->
+  <rect x="108" y="172" width="14" height="88" fill="#e2e8f0" stroke="#334155" stroke-width="1.5"/>
+  <rect x="258" y="132" width="14" height="128" fill="#e2e8f0" stroke="#334155" stroke-width="1.5"/>
+  <!-- rod -->
+  <line x1="40" y1="190" x2="340" y2="110" stroke="#334155" stroke-width="6" stroke-linecap="round"/>
+  <!-- CM -->
+  <circle cx="190" cy="150" r="4" fill="#fff" stroke="#334155" stroke-width="1.8"/>
+  <text x="183" y="138" font-size="13" font-style="italic" class="halo">G</text>
+  <!-- normals perpendicular to rod -->
+  <line x1="115" y1="170" x2="99.5" y2="112" stroke="#1d4ed8" stroke-width="3" marker-end="url(#aN)"/>
+  <text x="76" y="112" font-size="14" font-weight="bold" font-style="italic" fill="#1d4ed8">N<tspan baseline-shift="sub" font-size="10">1</tspan></text>
+  <line x1="265" y1="130" x2="249.5" y2="72" stroke="#1d4ed8" stroke-width="3" marker-end="url(#aN)"/>
+  <text x="226" y="72" font-size="14" font-weight="bold" font-style="italic" fill="#1d4ed8">N<tspan baseline-shift="sub" font-size="10">2</tspan></text>
+  <!-- weight -->
+  <line x1="190" y1="150" x2="190" y2="212" stroke="#dc2626" stroke-width="3" marker-end="url(#aW)"/>
+  <text x="196" y="206" font-size="14" font-weight="bold" font-style="italic" fill="#dc2626" class="halo">W</text>
+  <!-- equal arms l/4 -->
+  <text x="147" y="182" font-size="13" font-style="italic" class="halo">l/4</text>
+  <text x="222" y="161" font-size="13" font-style="italic" class="halo">l/4</text>
+  <!-- right-angle marks at supports -->
+  <path d="M 112.4 160.3 L 122 157.8 L 124.6 167.4" fill="none" stroke="#475569" stroke-width="1"/>
+  <path d="M 262.4 120.3 L 272 117.8 L 274.6 127.4" fill="none" stroke="#475569" stroke-width="1"/>
+  <!-- caption -->
+  <text x="190" y="290" font-size="13" text-anchor="middle" fill="#0f766e">About G:  N&#8321;(l/4) = N&#8322;(l/4)  &#8658;  N&#8321; = N&#8322;</text>
+</svg>

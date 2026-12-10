@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="230" viewBox="0 0 740 230" font-family="Georgia, 'Times New Roman', serif">
+  <defs>
+    <marker id="arrG" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" refX="9" refY="5.5" orient="auto">
+      <path d="M0,1.4 L10,5.5 L0,9.6 Z" fill="#059669"/>
+    </marker>
+    <marker id="arrR" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" refX="9" refY="5.5" orient="auto">
+      <path d="M0,1.4 L10,5.5 L0,9.6 Z" fill="#334155"/>
+    </marker>
+    <style>.halo { stroke:#fff; stroke-width:6px; paint-order:stroke fill; stroke-linejoin:round; }</style>
+  </defs>
+  <rect width="740" height="230" fill="#ffffff"/>
+
+  <!-- semicircular disc -->
+  <path d="M 40,150 A 70,70 0 0,1 180,150 Z" fill="#eef4ff" stroke="#334155" stroke-width="2"/>
+  <line x1="110" y1="150" x2="159" y2="109" stroke="#334155" stroke-width="1.6" marker-end="url(#arrR)"/>
+  <text class="halo" x="128" y="142" font-size="26" font-style="italic" fill="#0f172a">R</text>
+  <path d="M 124,162 A 16,16 0 1,1 110,166" fill="none" stroke="#059669" stroke-width="2" marker-end="url(#arrG)"/>
+
+  <!-- quarter circle -->
+  <path d="M 300,170 L 300,80 A 90,90 0 0,1 390,170 Z" fill="#eef4ff" stroke="#334155" stroke-width="2"/>
+  <path d="M 336,170 A 36,36 0 0,0 300,134" fill="none" stroke="#334155" stroke-width="1.4"/>
+  <text class="halo" x="348" y="158" font-size="26" font-style="italic" fill="#0f172a">&#952;</text>
+  <path d="M 314,184 A 16,16 0 1,1 300,186" fill="none" stroke="#059669" stroke-width="2" marker-end="url(#arrG)"/>
+
+  <!-- narrow sector -->
+  <path d="M 520,178 L 690,118 A 176,176 0 0,0 640,48 L 520,178 Z" fill="#eef4ff" stroke="#334155" stroke-width="2"/>
+  <path d="M 566,164 A 50,50 0 0,0 554,142" fill="none" stroke="#334155" stroke-width="1.4"/>
+  <text class="halo" x="572" y="150" font-size="26" font-style="italic" fill="#0f172a">&#952;</text>
+  <path d="M 534,192 A 16,16 0 1,1 520,194" fill="none" stroke="#059669" stroke-width="2" marker-end="url(#arrG)"/>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="160" viewBox="0 0 360 160" font-family="Georgia, serif">
+  <rect width="360" height="160" fill="#fff"/>
+  <path d="M40 40 L250 40 L300 110 L90 110 Z" fill="#f8fafc" stroke="#334155" stroke-width="1.6"/>
+  <circle cx="110" cy="70" r="10" fill="#eff6ff" stroke="#334155" stroke-width="1.8"/>
+  <text x="96" y="54" font-size="15" fill="#0f172a">2m</text>
+  <path d="M120 74 Q140 88 160 70 Q180 52 200 74" fill="none" stroke="#334155" stroke-width="1.6"/>
+  <circle cx="214" cy="78" r="10" fill="#fef3c7" stroke="#334155" stroke-width="1.8"/>
+  <text x="206" y="62" font-size="15" fill="#0f172a">m</text>
+  <line x1="228" y1="78" x2="276" y2="78" stroke="#1d4ed8" stroke-width="2" marker-end="url(#u)"/>
+  <text x="280" y="74" font-size="15" fill="#1d4ed8">u</text>
+  <defs>
+    <marker id="u" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#1d4ed8"/></marker>
+  </defs>
+</svg>

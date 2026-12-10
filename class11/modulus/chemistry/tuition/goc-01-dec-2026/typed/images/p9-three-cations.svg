@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 150" role="img">
+  <title>Carbocation stability rises from an EWG neighbor to an EDG neighbor</title>
+  <g font-family="Georgia, 'Times New Roman', serif">
+  <text x="20" y="78" font-size="15" text-anchor="start" fill="#1e3a8a">O2N</text>
+  <line x1="62" y1="72" x2="96" y2="72" stroke="#1e40af" stroke-width="2.2" stroke-linecap="round"/>
+  <text x="112" y="78" font-size="14" text-anchor="middle" fill="#1e3a8a">CH2</text>
+  <line x1="132" y1="72" x2="166" y2="72" stroke="#1e40af" stroke-width="2.2" stroke-linecap="round"/>
+  <text x="176" y="78" font-size="14" text-anchor="middle" fill="#1e3a8a">CH2</text>
+  <circle cx="222" cy="70" r="10" fill="#fff" stroke="#b91c1c" stroke-width="1.6"/>
+  <text x="222" y="74.5" font-size="14" text-anchor="middle" fill="#b91c1c" font-weight="700">+</text>
+  <text x="70" y="108" font-size="14" text-anchor="middle" fill="#1a1a1a">EWG</text>
+  <text x="250" y="78" font-size="22" text-anchor="middle" fill="#b91c1c">&lt;</text>
+  <line x1="300" y1="40" x2="340" y2="72" stroke="#1e40af" stroke-width="2.2" stroke-linecap="round"/>
+  <line x1="300" y1="104" x2="340" y2="72" stroke="#1e40af" stroke-width="2.2" stroke-linecap="round"/>
+  <line x1="340" y1="72" x2="368" y2="72" stroke="#1e40af" stroke-width="2.2" stroke-linecap="round"/>
+  <circle cx="392" cy="70" r="10" fill="#fff" stroke="#b91c1c" stroke-width="1.6"/>
+  <text x="392" y="74.5" font-size="14" text-anchor="middle" fill="#b91c1c" font-weight="700">+</text>
+  <text x="430" y="78" font-size="22" text-anchor="middle" fill="#b91c1c">&lt;</text>
+  <line x1="480" y1="40" x2="520" y2="72" stroke="#1e40af" stroke-width="2.2" stroke-linecap="round"/>
+  <line x1="468" y1="108" x2="520" y2="72" stroke="#1e40af" stroke-width="2.2" stroke-linecap="round"/>
+  <text x="430" y="124" font-size="14" text-anchor="middle" fill="#1e3a8a">OCH3</text>
+  <line x1="520" y1="72" x2="548" y2="72" stroke="#1e40af" stroke-width="2.2" stroke-linecap="round"/>
+  <circle cx="572" cy="70" r="10" fill="#fff" stroke="#b91c1c" stroke-width="1.6"/>
+  <text x="572" y="74.5" font-size="14" text-anchor="middle" fill="#b91c1c" font-weight="700">+</text>
+  <text x="600" y="78" font-size="15" text-anchor="start" fill="#b91c1c">stable</text>
+  <text x="520" y="140" font-size="14" text-anchor="middle" fill="#1a1a1a">EDG</text>
+  </g>
+</svg>

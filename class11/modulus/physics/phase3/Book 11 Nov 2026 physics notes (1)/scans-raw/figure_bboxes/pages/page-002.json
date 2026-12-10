@@ -1,0 +1,47 @@
+{
+  "scan_file": "page-002.png",
+  "scan_num": null,
+  "book_page": "002",
+  "columns": 1,
+  "image": {
+    "width": 1400,
+    "height": 2002
+  },
+  "content_region": {
+    "x": 9,
+    "y": 45,
+    "w": 1382,
+    "h": 1948
+  },
+  "figure_count": 2,
+  "figures": [
+    {
+      "column": "right",
+      "bbox": {
+        "x": 581,
+        "y": 238,
+        "w": 458,
+        "h": 229
+      },
+      "area": 104882,
+      "aspect": 2.0,
+      "method": "manual",
+      "ink_density": 0,
+      "id": 1
+    },
+    {
+      "column": "left",
+      "bbox": {
+        "x": 231,
+        "y": 913,
+        "w": 396,
+        "h": 310
+      },
+      "area": 122760,
+      "aspect": 1.277,
+      "method": "manual",
+      "ink_density": 0,
+      "id": 2
+    }
+  ]
+}

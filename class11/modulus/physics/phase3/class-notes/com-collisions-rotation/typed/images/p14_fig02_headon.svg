@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="170" viewBox="0 0 560 170" font-family="Georgia, serif">
+  <rect width="560" height="170" fill="#fff"/>
+  <style>.halo { stroke:#fff; stroke-width:4px; paint-order:stroke fill; stroke-linejoin:round; }</style>
+  <defs>
+    <marker id="p14_fig02_headon_arrV" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="8" refY="6" orient="auto">
+      <path d="M0,2 L11,6 L0,10 Z" fill="#059669"/>
+    </marker>
+    <marker id="p14_fig02_headon_arrT" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="8" refY="6" orient="auto">
+      <path d="M0,2 L11,6 L0,10 Z" fill="#1d4ed8"/>
+    </marker>
+    <marker id="p14_fig02_headon_arrQ" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="8" refY="6" orient="auto">
+      <path d="M0,2 L11,6 L0,10 Z" fill="#b45309"/>
+    </marker>
+    <marker id="p14_fig02_headon_arrS" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="8" refY="6" orient="auto">
+      <path d="M0,2 L11,6 L0,10 Z" fill="#334155"/>
+    </marker>
+    <pattern id="p14_fig02_headon_hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="7" stroke="#94a3b8" stroke-width="1.2"/>
+    </pattern>
+    
+  </defs>
+
+  <text x="140" y="28" text-anchor="middle" font-size="13" fill="#0f766e">before</text>
+  <rect x="40" y="90" width="50" height="34" rx="4" fill="#eef4ff" stroke="#334155" stroke-width="2"/>
+  <line x1="92" y1="58" x2="148" y2="58" stroke="#059669" stroke-width="2.2" marker-end="url(#p14_fig02_headon_arrV)"/>
+  <text class="halo" x="120" y="48" text-anchor="middle" font-size="14" fill="#059669">u<tspan baseline-shift="sub" font-size="11">1</tspan></text>
+  <rect x="190" y="90" width="40" height="34" rx="4" fill="#eef4ff" stroke="#334155" stroke-width="2"/>
+  <line x1="226" y1="76" x2="174" y2="76" stroke="#059669" stroke-width="2.2" marker-end="url(#p14_fig02_headon_arrV)"/>
+  <text class="halo" x="204" y="70" text-anchor="middle" font-size="14" fill="#059669">u<tspan baseline-shift="sub" font-size="11">2</tspan></text>
+  <text x="410" y="28" text-anchor="middle" font-size="13" fill="#0f766e">after</text>
+  <rect x="330" y="90" width="44" height="34" rx="4" fill="#fffbeb" stroke="#334155" stroke-width="2"/>
+  <line x1="380" y1="70" x2="430" y2="70" stroke="#b45309" stroke-width="2.2" marker-end="url(#p14_fig02_headon_arrQ)"/>
+  <text class="halo" x="404" y="60" text-anchor="middle" font-size="14" fill="#b45309">v<tspan baseline-shift="sub" font-size="11">1</tspan></text>
+  <rect x="460" y="90" width="44" height="34" rx="4" fill="#fffbeb" stroke="#334155" stroke-width="2"/>
+  <line x1="510" y1="70" x2="540" y2="70" stroke="#b45309" stroke-width="2.2" marker-end="url(#p14_fig02_headon_arrQ)"/>
+  <text class="halo" x="524" y="60" text-anchor="middle" font-size="14" fill="#b45309">v<tspan baseline-shift="sub" font-size="11">2</tspan></text>
+
+</svg>

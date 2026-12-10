@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="340" viewBox="0 0 440 340" font-family="Georgia, serif">
+  <rect width="440" height="340" fill="#fff"/>
+  <style>.halo { stroke:#fff; stroke-width:4px; paint-order:stroke fill; stroke-linejoin:round; }</style>
+  <defs>
+    <marker id="arrV5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0,1.6 L9,5 L0,8.4 Z" fill="#059669"/>
+    </marker>
+    <marker id="arrB5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0,1.6 L9,5 L0,8.4 Z" fill="#1d4ed8"/>
+    </marker>
+  </defs>
+  <text x="28" y="36" font-size="15" fill="#334155">Q.</text>
+  <!-- four slabs of length l; bottom left edge at the origin, each upper slab shifted right -->
+  <rect x="172" y="44" width="140" height="28" rx="2" fill="#eef4ff" stroke="#334155" stroke-width="1.8"/>
+  <text class="halo" x="242" y="38" text-anchor="middle" font-size="15" fill="#0f172a">&#8467;</text>
+  <rect x="144" y="72" width="140" height="28" rx="2" fill="#f8fafc" stroke="#334155" stroke-width="1.8"/>
+  <rect x="116" y="100" width="140" height="28" rx="2" fill="#eef4ff" stroke="#334155" stroke-width="1.8"/>
+  <rect x="88" y="128" width="140" height="32" rx="2" fill="#fffbeb" stroke="#334155" stroke-width="1.8"/>
+  <line x1="72" y1="176" x2="400" y2="176" stroke="#334155" stroke-width="1.8"/>
+  <line x1="88" y1="168" x2="88" y2="184" stroke="#334155" stroke-width="1.6"/>
+  <text x="74" y="206" font-size="14" fill="#0f172a">0</text>
+  <line x1="320" y1="176" x2="372" y2="176" stroke="#059669" stroke-width="2" marker-end="url(#arrV5)"/>
+  <text class="halo" x="382" y="172" font-size="15" fill="#059669">x</text>
+  <line x1="48" y1="86" x2="140" y2="86" stroke="#1d4ed8" stroke-width="1.5" marker-end="url(#arrB5)"/>
+  <text class="halo" x="44" y="82" text-anchor="end" font-size="14" fill="#1d4ed8">&#8467;/10</text>
+  <line x1="48" y1="114" x2="112" y2="114" stroke="#1d4ed8" stroke-width="1.5" marker-end="url(#arrB5)"/>
+  <text class="halo" x="44" y="134" text-anchor="end" font-size="14" fill="#1d4ed8">&#8467;/10</text>
+</svg>

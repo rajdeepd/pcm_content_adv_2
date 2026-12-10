@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="340" height="160" viewBox="0 0 340 160">
+  <defs>
+    <marker id="a" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#111"/></marker>
+  </defs>
+  <rect width="340" height="160" fill="#fff"/>
+  <path d="M30,70 C45,40 85,35 110,55 C125,75 115,110 80,120 C45,130 20,100 30,70 Z" fill="#cfcfcf" stroke="#111" stroke-width="1.3"/>
+  <line x1="70" y1="60" x2="100" y2="35" stroke="#111" stroke-width="1.3" marker-end="url(#a)"/>
+  <text x="102" y="34" font-size="12" font-family="Georgia, serif">F<tspan baseline-shift="sub" font-size="9">1</tspan></text>
+  <line x1="90" y1="85" x2="125" y2="85" stroke="#111" stroke-width="1.3" marker-end="url(#a)"/>
+  <text x="128" y="88" font-size="12" font-family="Georgia, serif">F<tspan baseline-shift="sub" font-size="9">i</tspan></text>
+  <line x1="70" y1="100" x2="45" y2="125" stroke="#111" stroke-width="1.3" marker-end="url(#a)"/>
+  <text x="28" y="138" font-size="12" font-family="Georgia, serif">F<tspan baseline-shift="sub" font-size="9">2</tspan></text>
+  <line x1="95" y1="105" x2="120" y2="130" stroke="#111" stroke-width="1.3" marker-end="url(#a)"/>
+  <text x="122" y="138" font-size="12" font-family="Georgia, serif">F<tspan baseline-shift="sub" font-size="9">n</tspan></text>
+  <text x="155" y="85" font-size="22" font-family="Georgia, serif">=</text>
+  <path d="M190,70 C205,40 245,35 270,55 C285,75 275,110 240,120 C205,130 180,100 190,70 Z" fill="#cfcfcf" stroke="#111" stroke-width="1.3"/>
+  <circle cx="230" cy="80" r="2.5" fill="#111"/><text x="236" y="76" font-size="13" font-family="Georgia, serif">C</text>
+  <line x1="230" y1="80" x2="290" y2="80" stroke="#111" stroke-width="1.4" marker-end="url(#a)"/>
+  <text x="248" y="72" font-size="12" font-family="Georgia, serif">Ma<tspan baseline-shift="sub" font-size="9">C</tspan></text>
+  <path d="M245,55 A22,22 0 0 1 255,100" fill="none" stroke="#111" stroke-width="1.3" marker-end="url(#a)"/>
+  <text x="268" y="55" font-size="12" font-family="Georgia, serif">I<tspan baseline-shift="sub" font-size="9">C</tspan>&#945;</text>
+</svg>

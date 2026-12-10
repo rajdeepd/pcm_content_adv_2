@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 240" role="img" aria-labelledby="t">
+  <title id="t">Positional isomers — alcohols and amines</title>
+  <rect width="680" height="240" fill="#fff"/>
+  <text x="40" y="28" font-size="17" fill="#b91c1c" font-family="Georgia, 'Times New Roman', serif">Alcohols</text>
+  <text x="380" y="28" font-size="17" fill="#b91c1c" font-family="Georgia, 'Times New Roman', serif">Amines</text>
+  <polyline points="30,70 55,55 80,70 105,55" fill="none" stroke="#1e3a8a" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="112" y="60" font-size="14" fill="#b91c1c" font-family="Georgia, 'Times New Roman', serif">OH</text>
+  <text x="155" y="68" font-size="14" fill="#0f172a" font-family="Georgia, 'Times New Roman', serif">1-butanol</text>
+  <polyline points="30,130 55,115 80,130 105,115" fill="none" stroke="#1e3a8a" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="80" y1="130" x2="80" y2="152" stroke="#1e3a8a" stroke-width="2.3"/>
+  <text x="72" y="168" font-size="14" fill="#b91c1c" font-family="Georgia, 'Times New Roman', serif">OH</text>
+  <text x="155" y="138" font-size="14" fill="#0f172a" font-family="Georgia, 'Times New Roman', serif">2-butanol</text>
+  <path d="M260,55 C278,55 278,100 278,100 C278,145 278,160 260,160" fill="none" stroke="#0f172a" stroke-width="1.5"/>
+  <text x="290" y="115" font-size="14" fill="#b91c1c" font-family="Georgia, 'Times New Roman', serif">P.I.</text>
+  <polyline points="370,70 395,55 420,70 445,55" fill="none" stroke="#1e3a8a" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="452" y="60" font-size="14" fill="#b91c1c" font-family="Georgia, 'Times New Roman', serif">NH&#8322;</text>
+  <text x="505" y="68" font-size="14" fill="#0f172a" font-family="Georgia, 'Times New Roman', serif">1-butanamine</text>
+  <polyline points="370,130 395,115 420,130 445,115" fill="none" stroke="#1e3a8a" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="420" y1="130" x2="420" y2="152" stroke="#1e3a8a" stroke-width="2.3"/>
+  <text x="405" y="168" font-size="14" fill="#b91c1c" font-family="Georgia, 'Times New Roman', serif">NH&#8322;</text>
+  <text x="505" y="138" font-size="14" fill="#0f172a" font-family="Georgia, 'Times New Roman', serif">2-butanamine</text>
+  <path d="M620,55 C638,55 638,100 638,100 C638,145 638,160 620,160" fill="none" stroke="#0f172a" stroke-width="1.5"/>
+  <text x="648" y="115" font-size="14" fill="#b91c1c" font-family="Georgia, 'Times New Roman', serif">P.I.</text>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 280" font-family="Georgia, 'Times New Roman', serif">
+<defs>
+<marker id="arr" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" refX="9" refY="5.5" orient="auto">
+<path d="M0,1.2 L10,5.5 L0,9.8 Z" fill="#334155"/>
+</marker>
+<style>.h{stroke:#fff;stroke-width:5px;paint-order:stroke fill;}</style>
+</defs>
+<rect width="280" height="280" fill="#ffffff"/>
+<line x1="40" y1="30" x2="160" y2="30" stroke="#334155" stroke-width="2"/>
+<circle cx="100" cy="30" r="3" fill="#0f172a"/>
+<text class="h" x="108" y="26" font-size="15" font-style="italic" fill="#0f172a" text-anchor="start">A</text>
+<line x1="100" y1="30" x2="100" y2="210" stroke="#334155" stroke-width="3"/>
+<circle cx="100" cy="120" r="3.4" fill="#0f172a"/>
+<text class="h" x="112" y="116" font-size="14" font-style="italic" fill="#0f172a" text-anchor="start">CM</text>
+<circle cx="100" cy="210" r="11" fill="#dbeafe" stroke="#334155" stroke-width="1.8"/>
+<text class="h" x="116" y="214" font-size="15" font-style="italic" fill="#0f172a" text-anchor="start">B</text>
+<line x1="70" y1="30" x2="96" y2="30" stroke="#334155" stroke-width="2.1" marker-end="url(#arr)"/>
+<text class="h" x="28" y="26" font-size="15" font-style="italic" fill="#0f172a" text-anchor="start">Jh</text>
+<line x1="116" y1="210" x2="190" y2="210" stroke="#334155" stroke-width="2.1" marker-end="url(#arr)"/>
+<text class="h" x="150" y="202" font-size="16" font-style="italic" fill="#0f172a" text-anchor="start">J</text>
+<text class="h" x="140" y="250" font-size="14" font-style="italic" fill="#0f172a" text-anchor="middle">during the impact</text>
+</svg>

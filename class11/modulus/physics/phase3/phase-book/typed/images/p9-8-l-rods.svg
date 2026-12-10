@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="220" viewBox="0 0 360 220" font-family="Georgia, serif">
+  <rect width="360" height="220" fill="#fff"/>
+  <line x1="70" y1="36" x2="290" y2="36" stroke="#94a3b8" stroke-width="8"/>
+  <line x1="160" y1="36" x2="160" y2="168" stroke="#cbd5e1" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <line x1="160" y1="48" x2="78" y2="96" stroke="#111" stroke-width="6" stroke-linecap="round"/>
+  <line x1="160" y1="48" x2="214" y2="142" stroke="#111" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="160" cy="48" r="5" fill="#0f172a"/>
+  <text x="168" y="32" font-size="15" fill="#0f172a">O</text>
+  <text x="86" y="70" font-size="15" fill="#111">m</text>
+  <text x="176" y="128" font-size="15" fill="#111">M</text>
+  <path d="M160,88 A40,40 0 0 1 140,78" fill="none" stroke="#334155" stroke-width="1.2"/>
+  <text x="128" y="108" font-size="13" fill="#334155">60&#176;</text>
+  <path d="M160,100 A52,52 0 0 0 186,112" fill="none" stroke="#334155" stroke-width="1.2"/>
+  <text x="214" y="92" font-size="13" fill="#111">30&#176;</text>
+</svg>

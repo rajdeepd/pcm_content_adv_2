@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="5 5 583 324" width="583" height="324">
+<rect x="5" y="5" width="583" height="324" fill="#ffffff"/>
+<line x1="20.0" y1="41.0" x2="100.0" y2="41.0" stroke="#c81e1e" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="63.6" y1="124.4" x2="75.6" y2="124.4" stroke="#1e293b" stroke-width="1.9" stroke-linecap="round"/>
+<line x1="30.0" y1="166.0" x2="54.0" y2="180.0" stroke="#1e293b" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="54.0" y1="180.0" x2="78.0" y2="166.0" stroke="#1e293b" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="30.0" y1="217.0" x2="54.0" y2="231.0" stroke="#1e293b" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="30.0" y1="245.0" x2="54.0" y2="231.0" stroke="#1e293b" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="54.0" y1="231.0" x2="78.0" y2="231.0" stroke="#1e293b" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="30.0" y1="281.0" x2="54.0" y2="295.0" stroke="#1e293b" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="54.0" y1="295.0" x2="78.0" y2="281.0" stroke="#1e293b" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="54.0" y1="295.0" x2="42.0" y2="315.0" stroke="#1e293b" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="78.0" y1="281.0" x2="98.0" y2="293.0" stroke="#1e293b" stroke-width="2.2" stroke-linecap="round"/>
+<text x="20.0" y="34.0" font-family="Georgia, 'Times New Roman', serif" font-size="19" fill="#c81e1e" text-anchor="start" font-weight="normal">Alcohols:</text>
+<text x="150.0" y="34.0" font-family="Georgia, 'Times New Roman', serif" font-size="19" fill="#c81e1e" text-anchor="start" font-weight="normal">R–OH</text>
+<text x="270.0" y="34.0" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#1e293b" text-anchor="start" font-weight="normal">CₙH₂ₙ₊₁OH</text>
+<text x="420.0" y="34.0" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#1e293b" text-anchor="start" font-weight="normal">Suffix: ol</text>
+<text x="140.0" y="80.0" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#1e293b" text-anchor="start" font-weight="normal">CN:  Alkyl Alcohol</text>
+<text x="390.0" y="80.0" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#1e293b" text-anchor="start" font-weight="normal">IUPAC:  Alkanol</text>
+<text x="30.0" y="130.0" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#1e293b" text-anchor="start" font-weight="normal">CH<tspan dy="4.8" font-size="12.2">3</tspan></text>
+<text x="77.6" y="130.0" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#1e293b" text-anchor="start" font-weight="normal">OH</text>
+<text x="160.0" y="130.0" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#1e293b" text-anchor="start" font-weight="normal">methyl alcohol</text>
+<text x="400.0" y="130.0" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#1e3a8a" text-anchor="start" font-weight="normal">Methanol</text>
+<text x="80.0" y="168.6" font-family="Georgia, 'Times New Roman', serif" font-size="16" fill="#1e293b" text-anchor="start" font-weight="normal">OH</text>
+<text x="160.0" y="180.0" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#1e293b" text-anchor="start" font-weight="normal">Ethyl alcohol</text>
+<text x="400.0" y="180.0" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#1e3a8a" text-anchor="start" font-weight="normal">Ethanol</text>
+<text x="80.0" y="236.6" font-family="Georgia, 'Times New Roman', serif" font-size="16" fill="#1e293b" text-anchor="start" font-weight="normal">OH</text>
+<text x="24.0" y="215.0" font-family="Georgia, 'Times New Roman', serif" font-size="12" fill="#1e3a8a" text-anchor="middle" font-weight="normal">1</text>
+<text x="56.0" y="223.0" font-family="Georgia, 'Times New Roman', serif" font-size="12" fill="#1e3a8a" text-anchor="middle" font-weight="normal">2</text>
+<text x="22.0" y="253.0" font-family="Georgia, 'Times New Roman', serif" font-size="12" fill="#1e3a8a" text-anchor="middle" font-weight="normal">3</text>
+<text x="160.0" y="235.0" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#1e293b" text-anchor="start" font-weight="normal">Iso propyl alcohol</text>
+<text x="400.0" y="235.0" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#1e3a8a" text-anchor="start" font-weight="normal">2-Propanol</text>
+<text x="100.0" y="301.7" font-family="Georgia, 'Times New Roman', serif" font-size="16" fill="#1e293b" text-anchor="start" font-weight="normal">OH</text>
+<text x="22.0" y="283.0" font-family="Georgia, 'Times New Roman', serif" font-size="12" fill="#1e3a8a" text-anchor="middle" font-weight="normal">3</text>
+<text x="62.0" y="311.0" font-family="Georgia, 'Times New Roman', serif" font-size="12" fill="#1e3a8a" text-anchor="middle" font-weight="normal">2</text>
+<text x="78.0" y="275.0" font-family="Georgia, 'Times New Roman', serif" font-size="12" fill="#1e3a8a" text-anchor="middle" font-weight="normal">1</text>
+<text x="160.0" y="295.0" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#1e293b" text-anchor="start" font-weight="normal">Iso butyl alcohol</text>
+<text x="400.0" y="295.0" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#1e3a8a" text-anchor="start" font-weight="normal">2-Methyl-1-propanol</text>
+</svg>

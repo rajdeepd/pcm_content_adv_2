@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-3 17 496 234" width="496" height="234">
+<rect x="-3" y="17" width="496" height="234" fill="#ffffff"/>
+<line x1="110.0" y1="86.0" x2="130.8" y2="98.0" stroke="#1e293b" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="130.8" y1="98.0" x2="130.8" y2="122.0" stroke="#1e293b" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="130.8" y1="122.0" x2="110.0" y2="134.0" stroke="#1e293b" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="110.0" y1="134.0" x2="89.2" y2="122.0" stroke="#1e293b" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="89.2" y1="122.0" x2="89.2" y2="98.0" stroke="#1e293b" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="89.2" y1="98.0" x2="110.0" y2="86.0" stroke="#1e293b" stroke-width="2.2" stroke-linecap="round"/>
+<circle cx="110.0" cy="110.0" r="9.600000000000001" stroke="#1e293b" stroke-width="1.8" fill="none"/>
+<line x1="110.0" y1="86.0" x2="110.0" y2="68.0" stroke="#1e293b" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="112.0" y1="58.0" x2="130.0" y2="58.0" stroke="#1e293b" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="133.0" y1="58.0" x2="133.0" y2="46.0" stroke="#1e293b" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="127.0" y1="58.0" x2="127.0" y2="46.0" stroke="#1e293b" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="130.0" y1="58.0" x2="146.0" y2="58.0" stroke="#1e293b" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="110.0" y1="134.0" x2="110.0" y2="152.0" stroke="#1e293b" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="380.0" y1="86.0" x2="400.8" y2="98.0" stroke="#1e293b" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="400.8" y1="98.0" x2="400.8" y2="122.0" stroke="#1e293b" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="400.8" y1="122.0" x2="380.0" y2="134.0" stroke="#1e293b" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="380.0" y1="134.0" x2="359.2" y2="122.0" stroke="#1e293b" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="359.2" y1="122.0" x2="359.2" y2="98.0" stroke="#1e293b" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="359.2" y1="98.0" x2="380.0" y2="86.0" stroke="#1e293b" stroke-width="2.2" stroke-linecap="round"/>
+<circle cx="380.0" cy="110.0" r="9.600000000000001" stroke="#1e293b" stroke-width="1.8" fill="none"/>
+<line x1="380.0" y1="86.0" x2="380.0" y2="68.0" stroke="#1e293b" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="382.0" y1="62.0" x2="398.0" y2="62.0" stroke="#1e293b" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="401.0" y1="62.0" x2="401.0" y2="50.0" stroke="#1e293b" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="395.0" y1="62.0" x2="395.0" y2="50.0" stroke="#1e293b" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="398.0" y1="62.0" x2="414.0" y2="62.0" stroke="#1e293b" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="400.8" y1="98.0" x2="416.4" y2="89.0" stroke="#1e293b" stroke-width="2.2" stroke-linecap="round"/>
+<text x="106.0" y="64.0" font-family="Georgia, 'Times New Roman', serif" font-size="15" fill="#1e293b" text-anchor="end" font-weight="normal">NH</text>
+<text x="130.0" y="41.0" font-family="Georgia, 'Times New Roman', serif" font-size="13" fill="#1e293b" text-anchor="middle" font-weight="normal">O</text>
+<text x="149.0" y="63.2" font-family="Georgia, 'Times New Roman', serif" font-size="15" fill="#1e293b" text-anchor="start" font-weight="normal">CH<tspan dy="4.2" font-size="10.8">3</tspan></text>
+<circle cx="130.0" cy="58.0" r="8" stroke="#ffffff" stroke-width="0" fill="#ffffff"/>
+<text x="130.0" y="63.2" font-family="Georgia, 'Times New Roman', serif" font-size="15" fill="#1e293b" text-anchor="middle" font-weight="normal">C</text>
+<text x="110.0" y="169.0" font-family="Georgia, 'Times New Roman', serif" font-size="16" fill="#1e293b" text-anchor="middle" font-weight="normal">OH</text>
+<text x="110.0" y="210.0" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#1e293b" text-anchor="middle" font-weight="normal">p-hydroxy acetanilide</text>
+<text x="110.0" y="231.0" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#1e293b" text-anchor="middle" font-weight="normal">(paracetamol)</text>
+<text x="376.0" y="66.0" font-family="Georgia, 'Times New Roman', serif" font-size="15" fill="#1e293b" text-anchor="end" font-weight="normal">O</text>
+<text x="398.0" y="45.0" font-family="Georgia, 'Times New Roman', serif" font-size="13" fill="#1e293b" text-anchor="middle" font-weight="normal">O</text>
+<text x="417.0" y="67.2" font-family="Georgia, 'Times New Roman', serif" font-size="15" fill="#1e293b" text-anchor="start" font-weight="normal">CH<tspan dy="4.2" font-size="10.8">3</tspan></text>
+<circle cx="398.0" cy="62.0" r="8" stroke="#ffffff" stroke-width="0" fill="#ffffff"/>
+<text x="398.0" y="67.2" font-family="Georgia, 'Times New Roman', serif" font-size="15" fill="#1e293b" text-anchor="middle" font-weight="normal">C</text>
+<text x="419.4" y="90.6" font-family="Georgia, 'Times New Roman', serif" font-size="16" fill="#1e293b" text-anchor="start" font-weight="normal">COOH</text>
+<text x="380.0" y="210.0" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#1e293b" text-anchor="middle" font-weight="normal">Acetyl salicylic acid</text>
+<text x="380.0" y="231.0" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#1e293b" text-anchor="middle" font-weight="normal">(Aspirin)</text>
+</svg>

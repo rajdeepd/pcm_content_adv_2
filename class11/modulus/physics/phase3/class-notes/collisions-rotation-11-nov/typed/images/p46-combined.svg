@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 300" font-family="Georgia, 'Times New Roman', serif">
+<defs>
+<marker id="arr" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" refX="9" refY="5.5" orient="auto">
+<path d="M0,1.2 L10,5.5 L0,9.8 Z" fill="#334155"/>
+</marker>
+<style>.h{stroke:#fff;stroke-width:5px;paint-order:stroke fill;}</style>
+</defs>
+<rect width="360" height="300" fill="#ffffff"/>
+<line x1="40" y1="28" x2="180" y2="28" stroke="#334155" stroke-width="2"/>
+<circle cx="110" cy="28" r="3.2" fill="#0f172a"/>
+<text class="h" x="118" y="24" font-size="16" font-style="italic" fill="#0f172a" text-anchor="start">A</text>
+<line x1="110" y1="28" x2="110" y2="230" stroke="#334155" stroke-width="3"/>
+<circle cx="110" cy="129" r="3.4" fill="#0f172a"/>
+<text class="h" x="124" y="124" font-size="14" font-style="italic" fill="#0f172a" text-anchor="start">rod CM</text>
+<circle cx="110" cy="180" r="4" fill="#b45309"/>
+<text class="h" x="124" y="184" font-size="14" font-style="italic" fill="#0f172a" text-anchor="start">CM, 3l/4</text>
+<circle cx="110" cy="230" r="12" fill="#fef3c7" stroke="#334155" stroke-width="1.8"/>
+<text class="h" x="128" y="234" font-size="14" font-style="italic" fill="#0f172a" text-anchor="start">m stuck</text>
+<line x1="78" y1="28" x2="78" y2="230" stroke="#334155" stroke-width="1.2"/>
+<line x1="72" y1="28" x2="84" y2="28" stroke="#334155" stroke-width="1.2"/>
+<line x1="72" y1="230" x2="84" y2="230" stroke="#334155" stroke-width="1.2"/>
+<text class="h" x="64" y="132" font-size="15" font-style="italic" fill="#0f172a" text-anchor="middle">l</text>
+</svg>

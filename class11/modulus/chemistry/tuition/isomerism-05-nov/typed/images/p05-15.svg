@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 220" role="img" aria-labelledby="t">
+  <title id="t">Functional isomers — ethanol and dimethyl ether</title>
+  <rect width="520" height="220" fill="#fff"/>
+  <text x="24" y="28" font-size="18" fill="#b91c1c" font-family="Georgia, 'Times New Roman', serif">Alcohols – Ethers</text>
+  <text x="24" y="58" font-size="16" fill="#0f172a" font-family="Georgia, 'Times New Roman', serif">C_n H_{2n+2} O · example C&#8322;H&#8326;O</text>
+  <text x="40" y="110" font-size="17" fill="#0f172a" font-family="Georgia, 'Times New Roman', serif">CH&#8323;&#8722;CH&#8322;&#8722;OH</text>
+  <text x="250" y="110" font-size="15" fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">alcohol</text>
+  <text x="40" y="160" font-size="17" fill="#0f172a" font-family="Georgia, 'Times New Roman', serif">CH&#8323;&#8722;O&#8722;CH&#8323;</text>
+  <text x="250" y="160" font-size="15" fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">ether</text>
+  <path d="M330,95 C355,95 355,135 355,135 C355,155 355,165 330,165" fill="none" stroke="#0f172a" stroke-width="1.6"/>
+  <text x="370" y="135" font-size="16" fill="#b91c1c" font-family="Georgia, 'Times New Roman', serif">F.I.</text>
+  <text x="40" y="205" font-size="15" fill="#0f172a" font-family="Georgia, 'Times New Roman', serif">Total isomers = 2</text>
+</svg>

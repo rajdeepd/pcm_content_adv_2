@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="200" viewBox="0 0 420 200">
+  <defs>
+    <marker id="a" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto">
+      <path d="M0,0 L6,3 L0,6 Z" fill="#111"/>
+    </marker>
+  </defs>
+  <rect width="420" height="200" fill="#fff"/>
+
+  <!-- ===== with respect to Q ===== -->
+  <text x="42" y="18" font-family="Georgia, serif" font-size="12">with respect to Q</text>
+  <path d="M36,108 C48,68 88,60 118,78 C136,92 132,132 96,144 C60,154 28,136 36,108 Z" fill="#e8e8e8" stroke="#111" stroke-width="1.3"/>
+  <circle cx="68" cy="112" r="2.5" fill="#111"/>
+  <text x="54" y="136" font-size="13" font-family="Georgia, serif">Q</text>
+  <circle cx="108" cy="90" r="2.5" fill="#111"/>
+  <text x="112" y="78" font-size="13" font-family="Georgia, serif">P</text>
+  <line x1="68" y1="112" x2="108" y2="90" stroke="#111" stroke-width="1.1" stroke-dasharray="3 2"/>
+  <text x="78" y="116" font-size="12" font-family="Georgia, serif">r</text>
+  <path d="M52,90 A20,20 0 0 1 84,84" fill="none" stroke="#111" stroke-width="1.3" marker-end="url(#a)"/>
+  <text x="28" y="82" font-size="14" font-family="Georgia, serif">&#969;</text>
+  <line x1="108" y1="90" x2="150" y2="54" stroke="#111" stroke-width="1.4" marker-end="url(#a)"/>
+  <text x="154" y="52" font-size="13" font-family="Georgia, serif">&#969;r</text>
+
+  <!-- ===== with respect to ground ===== -->
+  <text x="220" y="18" font-family="Georgia, serif" font-size="12">with respect to ground</text>
+  <path d="M214,108 C226,68 266,60 296,78 C314,92 310,132 274,144 C238,154 206,136 214,108 Z" fill="#e8e8e8" stroke="#111" stroke-width="1.3"/>
+  <circle cx="246" cy="112" r="2.5" fill="#111"/>
+  <text x="232" y="136" font-size="13" font-family="Georgia, serif">Q</text>
+  <circle cx="286" cy="90" r="2.5" fill="#111"/>
+  <!-- P outside the body, above-left -->
+  <text x="268" y="58" font-size="13" font-family="Georgia, serif">P</text>
+  <line x1="246" y1="112" x2="286" y2="90" stroke="#111" stroke-width="1.1" stroke-dasharray="3 2"/>
+
+  <!-- V_Q at Q: label outside the body under the free shaft -->
+  <line x1="246" y1="112" x2="348" y2="112" stroke="#111" stroke-width="1.4" marker-end="url(#a)"/>
+  <text x="318" y="130" font-size="12" font-family="Georgia, serif">V<tspan baseline-shift="sub" font-size="9">Q</tspan></text>
+
+  <!-- omega r -->
+  <line x1="286" y1="90" x2="336" y2="40" stroke="#111" stroke-width="1.4" marker-end="url(#a)"/>
+  <text x="340" y="38" font-size="13" font-family="Georgia, serif">&#969;r</text>
+
+  <!-- V_Q at P -->
+  <line x1="286" y1="90" x2="380" y2="90" stroke="#111" stroke-width="1.4" marker-end="url(#a)"/>
+  <text x="352" y="108" font-size="12" font-family="Georgia, serif">V<tspan baseline-shift="sub" font-size="9">Q</tspan></text>
+
+  <!-- theta in the open wedge -->
+  <path d="M312,90 A24,24 0 0 0 304,66" fill="none" stroke="#111" stroke-width="1.1"/>
+  <text x="322" y="76" font-size="14" font-family="Georgia, serif">&#952;</text>
+</svg>

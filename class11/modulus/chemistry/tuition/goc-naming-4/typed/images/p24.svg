@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="1 -4 640 222" width="640" height="222">
+<rect x="1" y="-4" width="640" height="222" fill="#ffffff"/>
+<line x1="110.0" y1="46.0" x2="130.8" y2="58.0" stroke="#c81e1e" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="130.8" y1="58.0" x2="130.8" y2="82.0" stroke="#c81e1e" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="130.8" y1="82.0" x2="110.0" y2="94.0" stroke="#c81e1e" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="110.0" y1="94.0" x2="89.2" y2="82.0" stroke="#c81e1e" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="89.2" y1="82.0" x2="89.2" y2="58.0" stroke="#c81e1e" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="89.2" y1="58.0" x2="110.0" y2="46.0" stroke="#c81e1e" stroke-width="2.2" stroke-linecap="round"/>
+<circle cx="110.0" cy="70.0" r="9.600000000000001" stroke="#c81e1e" stroke-width="1.8" fill="none"/>
+<line x1="110.0" y1="46.0" x2="110.0" y2="28.0" stroke="#c81e1e" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="130.8" y1="58.0" x2="146.4" y2="49.0" stroke="#c81e1e" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="15.0" y1="86.0" x2="45.0" y2="86.0" stroke="#c81e1e" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="110.0" y1="156.0" x2="130.8" y2="168.0" stroke="#c81e1e" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="130.8" y1="168.0" x2="130.8" y2="192.0" stroke="#c81e1e" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="130.8" y1="192.0" x2="110.0" y2="204.0" stroke="#c81e1e" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="110.0" y1="204.0" x2="89.2" y2="192.0" stroke="#c81e1e" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="89.2" y1="192.0" x2="89.2" y2="168.0" stroke="#c81e1e" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="89.2" y1="168.0" x2="110.0" y2="156.0" stroke="#c81e1e" stroke-width="2.2" stroke-linecap="round"/>
+<circle cx="110.0" cy="180.0" r="9.600000000000001" stroke="#c81e1e" stroke-width="1.8" fill="none"/>
+<line x1="110.0" y1="156.0" x2="110.0" y2="138.0" stroke="#c81e1e" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="130.8" y1="168.0" x2="146.4" y2="159.0" stroke="#c81e1e" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="15.0" y1="196.0" x2="45.0" y2="196.0" stroke="#c81e1e" stroke-width="1.6" stroke-linecap="round"/>
+<text x="110.0" y="23.0" font-family="Georgia, 'Times New Roman', serif" font-size="16" fill="#c81e1e" text-anchor="middle" font-weight="normal">COOH</text>
+<text x="149.4" y="50.6" font-family="Georgia, 'Times New Roman', serif" font-size="16" fill="#c81e1e" text-anchor="start" font-weight="normal">OH</text>
+<text x="30.0" y="80.0" font-family="Georgia, 'Times New Roman', serif" font-size="15" fill="#c81e1e" text-anchor="middle" font-weight="normal">Imp</text>
+<text x="230.0" y="76.0" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#1e293b" text-anchor="start" font-weight="normal">Salicylic acid</text>
+<text x="420.0" y="76.0" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#1e293b" text-anchor="start" font-weight="normal">2-hydroxy benzoic acid</text>
+<text x="110.0" y="133.0" font-family="Georgia, 'Times New Roman', serif" font-size="16" fill="#c81e1e" text-anchor="middle" font-weight="normal">CHO</text>
+<text x="149.4" y="160.6" font-family="Georgia, 'Times New Roman', serif" font-size="16" fill="#c81e1e" text-anchor="start" font-weight="normal">OH</text>
+<text x="30.0" y="190.0" font-family="Georgia, 'Times New Roman', serif" font-size="15" fill="#c81e1e" text-anchor="middle" font-weight="normal">Imp</text>
+<text x="230.0" y="186.0" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#1e293b" text-anchor="start" font-weight="normal">Salicylaldehyde</text>
+<text x="420.0" y="186.0" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#1e293b" text-anchor="start" font-weight="normal">2-hydroxy benzaldehyde</text>
+</svg>

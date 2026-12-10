@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="280" viewBox="0 0 220 280" font-family="Georgia, serif">
+  <rect width="220" height="280" fill="#fff"/>
+  <!-- Thick hollow cylinder, slight top-right perspective -->
+  <!-- outer top ellipse -->
+  <ellipse cx="110" cy="48" rx="78" ry="26" fill="none" stroke="#334155" stroke-width="2"/>
+  <!-- inner top ellipse -->
+  <ellipse cx="110" cy="48" rx="42" ry="14" fill="#fff" stroke="#334155" stroke-width="1.8"/>
+  <!-- outer walls -->
+  <line x1="32" y1="48" x2="32" y2="212" stroke="#334155" stroke-width="2"/>
+  <line x1="188" y1="48" x2="188" y2="212" stroke="#334155" stroke-width="2"/>
+  <!-- inner walls -->
+  <line x1="68" y1="48" x2="68" y2="212" stroke="#334155" stroke-width="1.7"/>
+  <line x1="152" y1="48" x2="152" y2="212" stroke="#334155" stroke-width="1.7"/>
+  <!-- outer bottom ellipse (hidden back dashed) -->
+  <path d="M32,212 A78,26 0 0,0 188,212" fill="none" stroke="#334155" stroke-width="2"/>
+  <path d="M32,212 A78,26 0 0,1 188,212" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <!-- inner bottom ellipse -->
+  <ellipse cx="110" cy="212" rx="42" ry="14" fill="none" stroke="#334155" stroke-width="1.7"/>
+</svg>

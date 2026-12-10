@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 190" font-family="Georgia, 'Times New Roman', serif">
+<defs>
+<marker id="arr" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" refX="9" refY="5.5" orient="auto">
+<path d="M0,1.2 L10,5.5 L0,9.8 Z" fill="#334155"/>
+</marker>
+<style>.h{stroke:#fff;stroke-width:5px;paint-order:stroke fill;}</style>
+</defs>
+<rect width="480" height="190" fill="#ffffff"/>
+<ellipse cx="230" cy="100" rx="130" ry="38" fill="#e0f2fe" stroke="#334155" stroke-width="2"/>
+<line x1="230" y1="148" x2="230" y2="36" stroke="#334155" stroke-width="1.6"/>
+<path d="M230,24 A18,18 0 0 1 248,42" fill="none" stroke="#334155" stroke-width="1.7" marker-end="url(#arr)"/>
+<text class="h" x="256" y="32" font-size="14" font-style="italic" fill="#0f172a" text-anchor="start">omega, CCW</text>
+<circle cx="350" cy="84" r="11" fill="#fef3c7" stroke="#334155" stroke-width="1.8"/>
+<text class="h" x="350" y="70" font-size="15" font-style="italic" fill="#0f172a" text-anchor="middle">m</text>
+<path d="M348,100 A18,10 0 0 1 332,112" fill="none" stroke="#b45309" stroke-width="1.8" marker-end="url(#arr)"/>
+<text class="h" x="300" y="128" font-size="14" font-style="italic" fill="#0f172a" text-anchor="middle">boy runs clockwise</text>
+<text class="h" x="230" y="176" font-size="14" font-style="italic" fill="#0f172a" text-anchor="middle">platform at rest at the start</text>
+</svg>

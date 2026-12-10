@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="200" viewBox="0 0 280 200" font-family="Georgia, serif">
+  <rect width="280" height="200" fill="#fff"/>
+  <style>.halo { stroke:#fff; stroke-width:4px; paint-order:stroke fill; stroke-linejoin:round; }</style>
+  <ellipse cx="140" cy="100" rx="88" ry="28" fill="#eef4ff" stroke="#334155" stroke-width="2.2"/>
+  <ellipse cx="140" cy="100" rx="36" ry="11" fill="#f8fafc" stroke="#334155" stroke-width="1.4"/>
+  <line x1="140" y1="28" x2="140" y2="172" stroke="#334155" stroke-width="1.7"/>
+  <line x1="140" y1="100" x2="228" y2="100" stroke="#1d4ed8" stroke-width="1.6"/>
+  <text class="halo" x="176" y="92" font-size="15" fill="#1d4ed8">R</text>
+  <text class="halo" x="108" y="88" font-size="13" fill="#0f172a">M</text>
+  <circle cx="140" cy="100" r="2.4" fill="#334155"/>
+</svg>

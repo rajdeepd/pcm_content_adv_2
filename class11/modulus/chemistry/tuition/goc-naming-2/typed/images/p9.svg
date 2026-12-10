@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="10 1 550 204" width="550" height="204">
+<rect x="10" y="1" width="550" height="204" fill="#ffffff"/>
+<line x1="100.0" y1="70.0" x2="160.0" y2="70.0" stroke="#c81e1e" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="100.0" y1="70.0" x2="100.0" y2="95.0" stroke="#c81e1e" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="160.0" y1="70.0" x2="160.0" y2="95.0" stroke="#c81e1e" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="390.0" y1="70.0" x2="420.0" y2="88.0" stroke="#c81e1e" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="420.0" y1="88.0" x2="450.0" y2="70.0" stroke="#c81e1e" stroke-width="2.2" stroke-linecap="round"/>
+<circle cx="450.0" cy="70.0" r="3" stroke="#c81e1e" stroke-width="1" fill="#c81e1e"/>
+<line x1="450.0" y1="70.0" x2="468.0" y2="58.0" stroke="#c81e1e" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="450.0" y1="70.0" x2="470.0" y2="82.0" stroke="#c81e1e" stroke-width="2.2" stroke-linecap="round"/>
+<text x="130.0" y="30.0" font-family="Georgia, 'Times New Roman', serif" font-size="19" fill="#c81e1e" text-anchor="middle" font-weight="normal">Vicinal Dihalide</text>
+<text x="100.0" y="110.2" font-family="Georgia, 'Times New Roman', serif" font-size="16" fill="#c81e1e" text-anchor="middle" font-weight="normal">X</text>
+<text x="160.0" y="110.2" font-family="Georgia, 'Times New Roman', serif" font-size="16" fill="#c81e1e" text-anchor="middle" font-weight="normal">X</text>
+<text x="100.0" y="64.0" font-family="Georgia, 'Times New Roman', serif" font-size="12" fill="#c81e1e" text-anchor="middle" font-weight="normal">1</text>
+<text x="160.0" y="64.0" font-family="Georgia, 'Times New Roman', serif" font-size="12" fill="#c81e1e" text-anchor="middle" font-weight="normal">2</text>
+<text x="130.0" y="160.0" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#1e293b" text-anchor="middle" font-weight="normal">“2 halogens attached at</text>
+<text x="130.0" y="186.0" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#1e293b" text-anchor="middle" font-weight="normal">adjacent carbons”</text>
+<text x="440.0" y="30.0" font-family="Georgia, 'Times New Roman', serif" font-size="19" fill="#c81e1e" text-anchor="middle" font-weight="normal">Geminal Dihalides</text>
+<text x="470.0" y="60.3" font-family="Georgia, 'Times New Roman', serif" font-size="16" fill="#c81e1e" text-anchor="start" font-weight="normal">X</text>
+<text x="472.0" y="90.7" font-family="Georgia, 'Times New Roman', serif" font-size="16" fill="#c81e1e" text-anchor="start" font-weight="normal">X</text>
+<text x="440.0" y="160.0" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#1e293b" text-anchor="middle" font-weight="normal">“2 halogens attached at</text>
+<text x="440.0" y="186.0" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#1e293b" text-anchor="middle" font-weight="normal">same carbon”</text>
+</svg>

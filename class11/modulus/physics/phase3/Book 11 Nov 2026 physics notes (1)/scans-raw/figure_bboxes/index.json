@@ -1,0 +1,183 @@
+{
+  "source": "/Users/rdua/work/github/rajdeepd/pcm_content_adv_2/class11/modulus/physics/phase3/Book 11 Nov 2026 physics notes (1)/scans-raw",
+  "columns": 1,
+  "total_pages": 29,
+  "total_figures_detected": 37,
+  "pages": {
+    "page-001.png": {
+      "book_page": "001",
+      "scan_num": null,
+      "figure_count": 4,
+      "json": "pages/page-001.json"
+    },
+    "page-002.png": {
+      "book_page": "002",
+      "scan_num": null,
+      "figure_count": 2,
+      "json": "pages/page-002.json"
+    },
+    "page-003.png": {
+      "book_page": "003",
+      "scan_num": null,
+      "figure_count": 5,
+      "json": "pages/page-003.json"
+    },
+    "page-004.png": {
+      "book_page": "004",
+      "scan_num": null,
+      "figure_count": 0,
+      "json": "pages/page-004.json"
+    },
+    "page-005.png": {
+      "book_page": "005",
+      "scan_num": null,
+      "figure_count": 1,
+      "json": "pages/page-005.json"
+    },
+    "page-006.png": {
+      "book_page": "006",
+      "scan_num": null,
+      "figure_count": 2,
+      "json": "pages/page-006.json"
+    },
+    "page-007.png": {
+      "book_page": "007",
+      "scan_num": null,
+      "figure_count": 1,
+      "json": "pages/page-007.json"
+    },
+    "page-008.png": {
+      "book_page": "008",
+      "scan_num": null,
+      "figure_count": 3,
+      "json": "pages/page-008.json"
+    },
+    "page-009.png": {
+      "book_page": "009",
+      "scan_num": null,
+      "figure_count": 1,
+      "json": "pages/page-009.json"
+    },
+    "page-010.png": {
+      "book_page": "010",
+      "scan_num": null,
+      "figure_count": 1,
+      "json": "pages/page-010.json"
+    },
+    "page-011.png": {
+      "book_page": "011",
+      "scan_num": null,
+      "figure_count": 0,
+      "json": "pages/page-011.json"
+    },
+    "page-012.png": {
+      "book_page": "012",
+      "scan_num": null,
+      "figure_count": 2,
+      "json": "pages/page-012.json"
+    },
+    "page-013.png": {
+      "book_page": "013",
+      "scan_num": null,
+      "figure_count": 1,
+      "json": "pages/page-013.json"
+    },
+    "page-014.png": {
+      "book_page": "014",
+      "scan_num": null,
+      "figure_count": 3,
+      "json": "pages/page-014.json"
+    },
+    "page-015.png": {
+      "book_page": "015",
+      "scan_num": null,
+      "figure_count": 0,
+      "json": "pages/page-015.json"
+    },
+    "page-016.png": {
+      "book_page": "016",
+      "scan_num": null,
+      "figure_count": 0,
+      "json": "pages/page-016.json"
+    },
+    "page-017.png": {
+      "book_page": "017",
+      "scan_num": null,
+      "figure_count": 0,
+      "json": "pages/page-017.json"
+    },
+    "page-018.png": {
+      "book_page": "018",
+      "scan_num": null,
+      "figure_count": 0,
+      "json": "pages/page-018.json"
+    },
+    "page-019.png": {
+      "book_page": "019",
+      "scan_num": null,
+      "figure_count": 0,
+      "json": "pages/page-019.json"
+    },
+    "page-020.png": {
+      "book_page": "020",
+      "scan_num": null,
+      "figure_count": 1,
+      "json": "pages/page-020.json"
+    },
+    "page-021.png": {
+      "book_page": "021",
+      "scan_num": null,
+      "figure_count": 1,
+      "json": "pages/page-021.json"
+    },
+    "page-022.png": {
+      "book_page": "022",
+      "scan_num": null,
+      "figure_count": 2,
+      "json": "pages/page-022.json"
+    },
+    "page-023.png": {
+      "book_page": "023",
+      "scan_num": null,
+      "figure_count": 0,
+      "json": "pages/page-023.json"
+    },
+    "page-024.png": {
+      "book_page": "024",
+      "scan_num": null,
+      "figure_count": 1,
+      "json": "pages/page-024.json"
+    },
+    "page-025.png": {
+      "book_page": "025",
+      "scan_num": null,
+      "figure_count": 1,
+      "json": "pages/page-025.json"
+    },
+    "page-026.png": {
+      "book_page": "026",
+      "scan_num": null,
+      "figure_count": 1,
+      "json": "pages/page-026.json"
+    },
+    "page-027.png": {
+      "book_page": "027",
+      "scan_num": null,
+      "figure_count": 2,
+      "json": "pages/page-027.json"
+    },
+    "page-028.png": {
+      "book_page": "028",
+      "scan_num": null,
+      "figure_count": 1,
+      "json": "pages/page-028.json"
+    },
+    "page-029.png": {
+      "book_page": "029",
+      "scan_num": null,
+      "figure_count": 1,
+      "json": "pages/page-029.json"
+    }
+  },
+  "mode": "empty"
+}

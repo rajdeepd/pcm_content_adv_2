@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 320" role="img" aria-labelledby="t">
+  <title id="t">Chain isomers — alkyl halides, alcohols, amines</title>
+  <rect width="780" height="320" fill="#fff"/>
+  <text x="40" y="28" font-size="16" fill="#b91c1c" font-family="Georgia, 'Times New Roman', serif">Alkyl halides</text>
+  <text x="300" y="28" font-size="16" fill="#b91c1c" font-family="Georgia, 'Times New Roman', serif">Alcohols</text>
+  <text x="560" y="28" font-size="16" fill="#b91c1c" font-family="Georgia, 'Times New Roman', serif">Amines</text>
+  <!-- col1 n iso neo Cl -->
+  <polyline points="20,70 45,55 70,70 95,55 120,70" fill="none" stroke="#1e3a8a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="128" y="74" font-size="14" fill="#b91c1c" font-family="Georgia, 'Times New Roman', serif">Cl</text>
+  <text x="165" y="72" font-size="13" fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">n</text>
+  <polyline points="20,130 45,115 70,130 95,115" fill="none" stroke="#1e3a8a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="45" y1="115" x2="45" y2="95" stroke="#1e3a8a" stroke-width="2.2"/>
+  <text x="128" y="134" font-size="14" fill="#b91c1c" font-family="Georgia, 'Times New Roman', serif">Cl</text>
+  <text x="165" y="132" font-size="13" fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">Iso</text>
+  <line x1="45" y1="175" x2="95" y2="175" stroke="#1e3a8a" stroke-width="2.2"/>
+  <line x1="70" y1="150" x2="70" y2="200" stroke="#1e3a8a" stroke-width="2.2"/>
+  <text x="105" y="180" font-size="14" fill="#b91c1c" font-family="Georgia, 'Times New Roman', serif">Cl</text>
+  <text x="145" y="180" font-size="13" fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">Neo</text>
+  <path d="M210,55 C228,55 228,120 228,120 C228,185 228,200 210,200" fill="none" stroke="#0f172a" stroke-width="1.4"/>
+  <text x="238" y="130" font-size="12" fill="#b91c1c" font-family="Georgia, 'Times New Roman', serif">Chain</text>
+  <!-- alcohols -->
+  <polyline points="290,70 315,55 340,70 365,55 390,70" fill="none" stroke="#1e3a8a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="398" y="74" font-size="14" fill="#b91c1c" font-family="Georgia, 'Times New Roman', serif">OH</text>
+  <polyline points="290,130 315,115 340,130 365,115" fill="none" stroke="#1e3a8a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="315" y1="115" x2="315" y2="95" stroke="#1e3a8a" stroke-width="2.2"/>
+  <text x="398" y="134" font-size="14" fill="#b91c1c" font-family="Georgia, 'Times New Roman', serif">OH</text>
+  <line x1="315" y1="175" x2="365" y2="175" stroke="#1e3a8a" stroke-width="2.2"/>
+  <line x1="340" y1="150" x2="340" y2="200" stroke="#1e3a8a" stroke-width="2.2"/>
+  <text x="375" y="180" font-size="14" fill="#b91c1c" font-family="Georgia, 'Times New Roman', serif">OH</text>
+  <path d="M460,55 C478,55 478,120 478,120 C478,185 478,200 460,200" fill="none" stroke="#0f172a" stroke-width="1.4"/>
+  <text x="488" y="130" font-size="12" fill="#b91c1c" font-family="Georgia, 'Times New Roman', serif">Chain</text>
+  <!-- amines -->
+  <polyline points="540,70 565,55 590,70 615,55 640,70" fill="none" stroke="#1e3a8a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="648" y="74" font-size="14" fill="#b91c1c" font-family="Georgia, 'Times New Roman', serif">NH&#8322;</text>
+  <polyline points="540,130 565,115 590,130 615,115" fill="none" stroke="#1e3a8a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="565" y1="115" x2="565" y2="95" stroke="#1e3a8a" stroke-width="2.2"/>
+  <text x="648" y="134" font-size="14" fill="#b91c1c" font-family="Georgia, 'Times New Roman', serif">NH&#8322;</text>
+  <line x1="565" y1="175" x2="615" y2="175" stroke="#1e3a8a" stroke-width="2.2"/>
+  <line x1="590" y1="150" x2="590" y2="200" stroke="#1e3a8a" stroke-width="2.2"/>
+  <text x="625" y="180" font-size="14" fill="#b91c1c" font-family="Georgia, 'Times New Roman', serif">NH&#8322;</text>
+  <path d="M720,55 C738,55 738,120 738,120 C738,185 738,200 720,200" fill="none" stroke="#0f172a" stroke-width="1.4"/>
+  <text x="748" y="130" font-size="12" fill="#b91c1c" font-family="Georgia, 'Times New Roman', serif">Chain</text>
+  <text x="200" y="250" font-size="14" fill="#0f172a" font-family="Georgia, 'Times New Roman', serif">Same n / iso / neo pattern across functional families</text>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="268" viewBox="0 0 440 268" font-family="Georgia, serif">
+  <defs>
+    <pattern id="p36f1h" patternUnits="userSpaceOnUse" width="7" height="7" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="7" stroke="#94a3b8" stroke-width="1"/>
+    </pattern>
+    <marker id="p36f1k" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+      <path d="M0,1 L7,4 L0,7 Z" fill="#334155"/>
+    </marker>
+    <style>.halo { stroke:#fff; stroke-width:4px; paint-order:stroke fill; stroke-linejoin:round; }</style>
+  </defs>
+  <rect width="440" height="268" fill="#fff"/>
+  <rect x="34" y="22" width="24" height="192" fill="url(#p36f1h)" stroke="#334155" stroke-width="1.6"/>
+  <line x1="58" y1="214" x2="412" y2="214" stroke="#334155" stroke-width="2"/>
+  <rect x="34" y="214" width="378" height="10" fill="url(#p36f1h)"/>
+  <polygon points="58.0,52.0 68.7,40.1 248.6,202.1 237.9,214.0" fill="#eef4ff" stroke="#334155" stroke-width="1.8"/>
+  <path d="M 197.9,214 A 40,40 0 0,1 208.2,187.2" fill="none" stroke="#475569" stroke-width="1.3"/>
+  <text class="halo" x="168" y="198" font-size="15" font-style="italic" text-anchor="middle" fill="#0f172a">&#952;</text>
+  <text class="halo" x="176" y="104" font-size="15" font-style="italic" text-anchor="middle" fill="#0f172a">m</text>
+  <line x1="96" y1="30" x2="64" y2="46" stroke="#334155" stroke-width="1.2" marker-end="url(#p36f1k)"/>
+  <text class="halo" x="102" y="26" font-size="13" fill="#334155">no friction</text>
+  <text class="halo" x="286" y="206" font-size="16" font-style="italic" fill="#b45309">&#956;</text>
+  <text x="130" y="252" font-size="13" fill="#334155">(slides down) + friction</text>
+</svg>

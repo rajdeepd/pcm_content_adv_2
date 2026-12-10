@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="240" viewBox="0 0 300 240" font-family="Georgia, serif">
+  <rect width="300" height="240" fill="#fff"/>
+  <style>.halo { stroke:#fff; stroke-width:4px; paint-order:stroke fill; stroke-linejoin:round; }</style>
+  <defs>
+    <marker id="p23_fig01_floor_arrV" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="8" refY="6" orient="auto">
+      <path d="M0,2 L11,6 L0,10 Z" fill="#059669"/>
+    </marker>
+    <marker id="p23_fig01_floor_arrT" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="8" refY="6" orient="auto">
+      <path d="M0,2 L11,6 L0,10 Z" fill="#1d4ed8"/>
+    </marker>
+    <marker id="p23_fig01_floor_arrQ" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="8" refY="6" orient="auto">
+      <path d="M0,2 L11,6 L0,10 Z" fill="#b45309"/>
+    </marker>
+    <marker id="p23_fig01_floor_arrS" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="8" refY="6" orient="auto">
+      <path d="M0,2 L11,6 L0,10 Z" fill="#334155"/>
+    </marker>
+    <pattern id="p23_fig01_floor_hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="7" stroke="#94a3b8" stroke-width="1.2"/>
+    </pattern>
+    
+  </defs>
+
+  <ellipse cx="150" cy="36" rx="5" ry="7" fill="none" stroke="#334155" stroke-width="1.6"/>
+    <ellipse cx="150" cy="52" rx="5" ry="7" fill="none" stroke="#334155" stroke-width="1.6"/>
+    <ellipse cx="150" cy="68" rx="5" ry="7" fill="none" stroke="#334155" stroke-width="1.6"/>
+    <ellipse cx="150" cy="84" rx="5" ry="7" fill="none" stroke="#334155" stroke-width="1.6"/>
+    <ellipse cx="150" cy="100" rx="5" ry="7" fill="none" stroke="#334155" stroke-width="1.6"/>
+    <ellipse cx="150" cy="116" rx="5" ry="7" fill="none" stroke="#334155" stroke-width="1.6"/>
+    <ellipse cx="150" cy="132" rx="5" ry="7" fill="none" stroke="#334155" stroke-width="1.6"/>
+    <ellipse cx="150" cy="148" rx="5" ry="7" fill="none" stroke="#334155" stroke-width="1.6"/>
+    <ellipse cx="150" cy="164" rx="5" ry="7" fill="none" stroke="#334155" stroke-width="1.6"/>
+  <text class="halo" x="178" y="70" font-size="16" fill="#0f172a">&#956;</text>
+  <line x1="150" y1="30" x2="150" y2="16" stroke="#b45309" stroke-width="2" marker-end="url(#p23_fig01_floor_arrQ)"/>
+  <text class="halo" x="168" y="24" font-size="14" fill="#b45309">F(y) = ?</text>
+  <ellipse cx="168" cy="172" rx="26" ry="8" fill="#eef4ff" stroke="#334155" stroke-width="1.4"/>
+  <line x1="40" y1="180" x2="260" y2="180" stroke="#334155" stroke-width="2"/>
+  <rect x="40" y="180" width="220" height="10" fill="url(#p23_fig01_floor_hatch)"/>
+
+</svg>

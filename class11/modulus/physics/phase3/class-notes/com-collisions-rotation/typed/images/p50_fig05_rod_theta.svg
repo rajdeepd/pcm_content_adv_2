@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="300" viewBox="0 0 320 300" font-family="Georgia, serif">
+  <rect width="320" height="300" fill="#fff"/>
+  <defs>
+    <marker id="arr-th" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1.2 L9,5 L0,8.8 Z" fill="#1d4ed8"/>
+    </marker>
+  </defs>
+  <style>.halo{stroke:#fff;stroke-width:3.5px;paint-order:stroke fill;stroke-linejoin:round}</style>
+
+  <!-- vertical COM axis -->
+  <line x1="160" y1="24" x2="160" y2="268" stroke="#1d4ed8" stroke-width="1.7" stroke-dasharray="4 3"/>
+
+  <!-- rotation arrow -->
+  <path d="M138,42 A26,16 0 0,1 182,42" fill="none" stroke="#1d4ed8" stroke-width="1.8" marker-end="url(#arr-th)"/>
+
+  <!-- thin rod at ~40 deg to the vertical (bottom-left to top-right) -->
+  <line x1="58" y1="232" x2="262" y2="68" stroke="#334155" stroke-width="10" stroke-linecap="round"/>
+  <line x1="58" y1="232" x2="262" y2="68" stroke="#f8fafc" stroke-width="6" stroke-linecap="round"/>
+  <line x1="58" y1="232" x2="262" y2="68" stroke="#334155" stroke-width="2.2" stroke-linecap="round"/>
+
+  <!-- CM -->
+  <circle cx="160" cy="150" r="4.2" fill="#0f172a"/>
+  <text class="halo" x="186" y="168" font-size="15" fill="#0f172a">CM</text>
+
+  <!-- theta between upward axis and upper half of rod -->
+  <path d="M160,92 A40,40 0 0,1 188,108" fill="none" stroke="#b45309" stroke-width="1.6"/>
+  <text class="halo" x="200" y="96" font-size="18" fill="#b45309">&#952;</text>
+</svg>

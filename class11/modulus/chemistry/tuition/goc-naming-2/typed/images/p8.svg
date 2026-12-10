@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="1 1 661 395" width="661" height="395">
+<rect x="1" y="1" width="661" height="395" fill="#ffffff"/>
+<line x1="20.0" y1="37.0" x2="120.0" y2="37.0" stroke="#c81e1e" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="63.6" y1="114.4" x2="75.6" y2="114.4" stroke="#1e293b" stroke-width="1.9" stroke-linecap="round"/>
+<line x1="54.0" y1="174.0" x2="78.0" y2="160.0" stroke="#1e293b" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="30.0" y1="160.0" x2="54.0" y2="174.0" stroke="#1e293b" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="30.0" y1="207.0" x2="54.0" y2="221.0" stroke="#1e293b" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="30.0" y1="235.0" x2="54.0" y2="221.0" stroke="#1e293b" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="54.0" y1="221.0" x2="78.0" y2="221.0" stroke="#1e293b" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="30.0" y1="286.0" x2="54.0" y2="286.0" stroke="#1e293b" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="54.0" y1="264.0" x2="54.0" y2="308.0" stroke="#1e293b" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="54.0" y1="286.0" x2="80.0" y2="286.0" stroke="#1e293b" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="26.0" y1="356.0" x2="50.0" y2="356.0" stroke="#1e293b" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="50.0" y1="334.0" x2="50.0" y2="378.0" stroke="#1e293b" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="50.0" y1="356.0" x2="76.0" y2="356.0" stroke="#1e293b" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="76.0" y1="356.0" x2="96.0" y2="368.0" stroke="#1e293b" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="160.0" y1="367.0" x2="230.0" y2="367.0" stroke="#1e3a8a" stroke-width="1.6" stroke-linecap="round"/>
+<text x="20.0" y="30.0" font-family="Georgia, 'Times New Roman', serif" font-size="19" fill="#c81e1e" text-anchor="start" font-weight="normal">Haloalkanes:</text>
+<text x="170.0" y="30.0" font-family="Georgia, 'Times New Roman', serif" font-size="18" fill="#c81e1e" text-anchor="start" font-weight="normal">R–X</text>
+<text x="250.0" y="30.0" font-family="Georgia, 'Times New Roman', serif" font-size="18" fill="#c81e1e" text-anchor="start" font-weight="normal">X = F | Cl | Br | I</text>
+<text x="140.0" y="70.0" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#c81e1e" text-anchor="start" font-weight="normal">CN:  Alkyl Halide</text>
+<text x="380.0" y="70.0" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#c81e1e" text-anchor="start" font-weight="normal">IUPAC:  Halo Alkane</text>
+<text x="30.0" y="120.0" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#1e293b" text-anchor="start" font-weight="normal">CH<tspan dy="4.8" font-size="12.2">3</tspan></text>
+<text x="77.6" y="120.0" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#1e293b" text-anchor="start" font-weight="normal">Cl</text>
+<text x="160.0" y="120.0" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#1e293b" text-anchor="start" font-weight="normal">Methyl chloride</text>
+<text x="390.0" y="120.0" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#1e3a8a" text-anchor="start" font-weight="normal">Chloromethane</text>
+<text x="80.0" y="162.6" font-family="Georgia, 'Times New Roman', serif" font-size="16" fill="#1e293b" text-anchor="start" font-weight="normal">Cl</text>
+<text x="160.0" y="170.0" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#1e293b" text-anchor="start" font-weight="normal">Ethyl chloride</text>
+<text x="390.0" y="170.0" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#1e3a8a" text-anchor="start" font-weight="normal">Chloroethane</text>
+<text x="80.0" y="226.6" font-family="Georgia, 'Times New Roman', serif" font-size="16" fill="#1e293b" text-anchor="start" font-weight="normal">Cl</text>
+<text x="160.0" y="225.0" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#1e293b" text-anchor="start" font-weight="normal">Isopropyl chloride</text>
+<text x="390.0" y="225.0" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#1e3a8a" text-anchor="start" font-weight="normal">2-Chloropropane</text>
+<text x="82.0" y="291.6" font-family="Georgia, 'Times New Roman', serif" font-size="16" fill="#1e293b" text-anchor="start" font-weight="normal">Cl</text>
+<text x="160.0" y="290.0" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#1e293b" text-anchor="start" font-weight="normal">3° Butyl chloride</text>
+<text x="390.0" y="290.0" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#1e3a8a" text-anchor="start" font-weight="normal">2-Chloro-2-methylpropane</text>
+<text x="98.0" y="376.7" font-family="Georgia, 'Times New Roman', serif" font-size="16" fill="#1e293b" text-anchor="start" font-weight="normal">Cl</text>
+<text x="76.0" y="350.0" font-family="Georgia, 'Times New Roman', serif" font-size="12" fill="#c81e1e" text-anchor="middle" font-weight="normal">1</text>
+<text x="60.0" y="370.0" font-family="Georgia, 'Times New Roman', serif" font-size="12" fill="#c81e1e" text-anchor="middle" font-weight="normal">2</text>
+<text x="18.0" y="360.0" font-family="Georgia, 'Times New Roman', serif" font-size="12" fill="#c81e1e" text-anchor="middle" font-weight="normal">3</text>
+<text x="160.0" y="360.0" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#1e293b" text-anchor="start" font-weight="normal">Neo pentyl chloride</text>
+<text x="390.0" y="360.0" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#1e3a8a" text-anchor="start" font-weight="normal">1-Chloro-2,2-dimethylpropane</text>
+</svg>

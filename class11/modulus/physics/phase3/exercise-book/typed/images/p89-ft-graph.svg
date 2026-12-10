@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="210" viewBox="0 0 440 210" font-family="Georgia, serif">
+  <rect width="440" height="210" fill="#fff"/>
+  <path d="M118 162 C158 162 168 48 214 42 C268 34 286 162 328 162 L118 162 Z" fill="#dbeafe" stroke="none"/>
+  <path d="M118 162 C158 162 168 48 214 42 C268 34 286 162 328 162" fill="none" stroke="#1d4ed8" stroke-width="2.2"/>
+  <line x1="56" y1="24" x2="56" y2="168" stroke="#334155" stroke-width="1.6"/>
+  <line x1="56" y1="168" x2="400" y2="168" stroke="#334155" stroke-width="1.6"/>
+  <line x1="118" y1="168" x2="118" y2="174" stroke="#334155" stroke-width="1.4"/>
+  <line x1="328" y1="168" x2="328" y2="174" stroke="#334155" stroke-width="1.4"/>
+  <text x="40" y="20" font-size="16" fill="#0f172a">F</text>
+  <text x="392" y="188" font-size="16" fill="#0f172a">t</text>
+  <text x="104" y="192" font-size="15" fill="#0f172a">t&#8321;</text>
+  <text x="314" y="192" font-size="15" fill="#0f172a">t&#8322;</text>
+  <text x="168" y="118" font-size="15" fill="#1e3a8a">area = p&#8322; &#8722; p&#8321;</text>
+</svg>

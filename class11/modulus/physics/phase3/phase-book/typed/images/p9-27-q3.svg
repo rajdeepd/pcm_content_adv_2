@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="210" viewBox="0 0 200 210" font-family="Georgia, serif">
+  <defs>
+    <marker id="rot" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto">
+      <path d="M0,0 L6,3 L0,6 Z" fill="#111"/>
+    </marker>
+  </defs>
+  <rect width="200" height="210" fill="#fff"/>
+  <!-- three touching rings -->
+  <circle cx="100" cy="58" r="36" fill="#fff" stroke="#111" stroke-width="1.8"/>
+  <circle cx="64" cy="120" r="36" fill="#fff" stroke="#111" stroke-width="1.8"/>
+  <circle cx="136" cy="120" r="36" fill="#fff" stroke="#111" stroke-width="1.8"/>
+  <!-- vertical axis through top centre and contact of bottom two -->
+  <line x1="100" y1="14" x2="100" y2="188" stroke="#111" stroke-width="1.3" stroke-dasharray="4 3"/>
+  <!-- rotation sense -->
+  <path d="M78,178 A28,12 0 0,0 122,178" fill="none" stroke="#111" stroke-width="1.3" marker-end="url(#rot)"/>
+  <path d="M122,178 A28,12 0 0,0 78,178" fill="none" stroke="#111" stroke-width="1.3" marker-end="url(#rot)"/>
+</svg>

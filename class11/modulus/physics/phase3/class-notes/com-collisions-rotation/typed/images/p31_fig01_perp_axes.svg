@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="260" viewBox="0 0 300 260" font-family="Georgia, serif">
+  <rect width="300" height="260" fill="#fff"/>
+  <style>.halo { stroke:#fff; stroke-width:4px; paint-order:stroke fill; stroke-linejoin:round; }</style>
+  <circle cx="150" cy="140" r="70" fill="#eef4ff" stroke="#334155" stroke-width="2.2"/>
+  <line x1="48" y1="196" x2="252" y2="84" stroke="#334155" stroke-width="1.6"/>
+  <line x1="150" y1="140" x2="248" y2="196" stroke="#334155" stroke-width="1.6"/>
+  <line x1="150" y1="36" x2="150" y2="230" stroke="#334155" stroke-width="1.7"/>
+  <text class="halo" x="36" y="208" font-size="15" fill="#0f172a">x</text>
+  <text class="halo" x="258" y="206" font-size="15" fill="#0f172a">y</text>
+  <text class="halo" x="160" y="36" font-size="15" fill="#0f172a">z</text>
+  <text class="halo" x="162" y="168" font-size="14" fill="#0f172a">O</text>
+  <circle cx="150" cy="140" r="2.6" fill="#334155"/>
+</svg>

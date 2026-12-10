@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="220" viewBox="0 0 220 220" font-family="Georgia, serif">
+  <rect width="220" height="220" fill="#fff"/>
+  <!-- square plate side 4R, centred; four holes radius R -->
+  <rect x="30" y="30" width="160" height="160" fill="#fff" stroke="#111" stroke-width="1.8"/>
+  <circle cx="70" cy="70" r="40" fill="#fff" stroke="#111" stroke-width="1.5"/>
+  <circle cx="150" cy="70" r="40" fill="#fff" stroke="#111" stroke-width="1.5"/>
+  <circle cx="70" cy="150" r="40" fill="#fff" stroke="#111" stroke-width="1.5"/>
+  <circle cx="150" cy="150" r="40" fill="#fff" stroke="#111" stroke-width="1.5"/>
+  <!-- axes -->
+  <line x1="110" y1="18" x2="110" y2="202" stroke="#111" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <line x1="18" y1="110" x2="202" y2="110" stroke="#111" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <text x="198" y="104" font-size="14">x</text>
+  <text x="116" y="24" font-size="14">y</text>
+</svg>

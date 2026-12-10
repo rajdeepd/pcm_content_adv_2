@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="260" height="200" viewBox="0 0 260 200" font-family="Georgia, serif">
+  <rect width="260" height="200" fill="#fff"/>
+  <line x1="30" y1="28" x2="180" y2="28" stroke="#334155" stroke-width="4"/>
+  <line x1="100" y1="28" x2="150" y2="150" stroke="#334155" stroke-width="2"/>
+  <circle cx="150" cy="150" r="8" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
+  <path d="M100,58 A30,30 0 0 1 116,48" fill="none" stroke="#334155" stroke-width="1.2"/>
+  <text x="118" y="52" font-size="14" fill="#334155">&#952;</text>
+  <path d="M138,138 A22,22 0 0 1 128,158" fill="none" stroke="#047857" stroke-width="1.6" marker-end="url(#w)"/>
+  <text x="112" y="132" font-size="14" fill="#047857">&#969;</text>
+  <path d="M162,138 A18,18 0 0 0 168,156" fill="none" stroke="#b45309" stroke-width="1.6"/>
+  <text x="174" y="150" font-size="14" fill="#b45309">&#945;</text>
+  <text x="156" y="120" font-size="14" fill="#1d4ed8">&#8467; = 1 m</text>
+  <defs>
+    <marker id="w" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0 L7,3.5 L0,7 Z" fill="#047857"/></marker>
+  </defs>
+</svg>

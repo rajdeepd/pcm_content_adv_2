@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 120" role="img">
+  <title>Carbanion stability from an EDG neighbor to an EWG neighbor</title>
+  <g font-family="Georgia, 'Times New Roman', serif">
+  <text x="30" y="70" font-size="15" text-anchor="start" fill="#1e3a8a">CH3</text>
+  <line x1="72" y1="64" x2="110" y2="64" stroke="#1e40af" stroke-width="2.2" stroke-linecap="round"/>
+  <text x="128" y="70" font-size="15" text-anchor="middle" fill="#1e3a8a">CH</text>
+  <text x="128" y="92" font-size="13" text-anchor="middle" fill="#1e3a8a">OCH3</text>
+  <line x1="148" y1="64" x2="190" y2="64" stroke="#1e40af" stroke-width="2.2" stroke-linecap="round"/>
+  <text x="198" y="70" font-size="15" text-anchor="middle" fill="#1e3a8a">CH2</text>
+  <circle cx="230" cy="62" r="10" fill="#fff" stroke="#b91c1c" stroke-width="1.6"/>
+  <text x="230" y="66.5" font-size="14" text-anchor="middle" fill="#b91c1c" font-weight="700">−</text>
+  <text x="290" y="70" font-size="22" text-anchor="middle" fill="#b91c1c">&lt;</text>
+  <text x="310" y="70" font-size="15" text-anchor="start" fill="#1e3a8a">CH3−CH2−CH2</text>
+  <circle cx="448" cy="62" r="10" fill="#fff" stroke="#b91c1c" stroke-width="1.6"/>
+  <text x="448" y="66.5" font-size="14" text-anchor="middle" fill="#b91c1c" font-weight="700">−</text>
+  <text x="490" y="70" font-size="22" text-anchor="middle" fill="#b91c1c">&lt;</text>
+  <text x="520" y="70" font-size="15" text-anchor="start" fill="#1e3a8a">CH3−CH−CH2</text>
+  <text x="568" y="92" font-size="13" text-anchor="middle" fill="#1e3a8a">NO2</text>
+  <circle cx="660" cy="62" r="10" fill="#fff" stroke="#b91c1c" stroke-width="1.6"/>
+  <text x="660" y="66.5" font-size="14" text-anchor="middle" fill="#b91c1c" font-weight="700">−</text>
+  </g>
+</svg>

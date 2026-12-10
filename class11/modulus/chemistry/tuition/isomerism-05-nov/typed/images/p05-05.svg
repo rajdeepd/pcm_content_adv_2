@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 280" role="img" aria-labelledby="t">
+  <title id="t">Chain isomers of C5H12</title>
+  <rect width="520" height="280" fill="#fff"/>
+  <text x="24" y="32" font-size="18" fill="#b91c1c" font-family="Georgia, 'Times New Roman', serif">Alkane:</text>
+  <text x="110" y="32" font-size="18" fill="#0f172a" font-family="Georgia, 'Times New Roman', serif">C&#8325;H&#8321;&#8322;</text>
+  <!-- n-pentane -->
+  <polyline points="40,80 70,60 100,80 130,60 160,80" fill="none" stroke="#b91c1c" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="200" y="75" font-size="16" fill="#0f172a" font-family="Georgia, 'Times New Roman', serif">n-pentane</text>
+  <!-- isopentane -->
+  <polyline points="40,140 70,120 100,140 130,120" fill="none" stroke="#b91c1c" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="70" y1="120" x2="70" y2="95" stroke="#b91c1c" stroke-width="2.4" stroke-linecap="round"/>
+  <text x="200" y="135" font-size="16" fill="#0f172a" font-family="Georgia, 'Times New Roman', serif">isopentane</text>
+  <!-- neopentane -->
+  <line x1="40" y1="210" x2="100" y2="210" stroke="#b91c1c" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="70" y1="180" x2="70" y2="240" stroke="#b91c1c" stroke-width="2.4" stroke-linecap="round"/>
+  <text x="200" y="215" font-size="16" fill="#0f172a" font-family="Georgia, 'Times New Roman', serif">neopentane</text>
+  <path d="M300,60 C320,60 320,140 320,140 C320,220 320,230 300,230" fill="none" stroke="#0f172a" stroke-width="1.6"/>
+  <text x="340" y="150" font-size="16" fill="#0f172a" font-family="Georgia, 'Times New Roman', serif">Chain Isomers</text>
+</svg>

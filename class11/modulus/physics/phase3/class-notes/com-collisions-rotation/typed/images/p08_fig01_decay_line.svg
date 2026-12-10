@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="150" viewBox="0 0 480 150" font-family="Georgia, serif">
+  <rect width="480" height="150" fill="#fff"/>
+  <style>.halo { stroke:#fff; stroke-width:4px; paint-order:stroke fill; stroke-linejoin:round; }</style>
+  <defs>
+    <marker id="arrG8" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0,1.6 L9,5 L0,8.4 Z" fill="#059669"/>
+    </marker>
+    <marker id="arrA8" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0,1.6 L9,5 L0,8.4 Z" fill="#b45309"/>
+    </marker>
+  </defs>
+  <line x1="118" y1="78" x2="48" y2="78" stroke="#b45309" stroke-width="2" marker-end="url(#arrA8)"/>
+  <circle cx="150" cy="78" r="28" fill="#fffbeb" stroke="#334155" stroke-width="2"/>
+  <text x="150" y="84" text-anchor="middle" font-size="18" font-weight="700" fill="#0f172a">p</text>
+  <circle cx="250" cy="78" r="26" fill="#eef4ff" stroke="#334155" stroke-width="2"/>
+  <text x="250" y="84" text-anchor="middle" font-size="18" font-style="italic" fill="#0f172a">e</text>
+  <line x1="278" y1="78" x2="338" y2="78" stroke="#059669" stroke-width="2" marker-end="url(#arrG8)"/>
+  <ellipse cx="390" cy="78" rx="32" ry="26" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+  <text x="390" y="84" text-anchor="middle" font-size="18" font-style="italic" fill="#0f172a">&#957;</text>
+  <line x1="424" y1="78" x2="462" y2="78" stroke="#059669" stroke-width="2" marker-end="url(#arrG8)"/>
+</svg>

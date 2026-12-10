@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="320" viewBox="0 0 520 320" font-family="Georgia, 'Times New Roman', serif">
+  <defs>
+    <marker id="arrS" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" refX="9" refY="5.5" orient="auto">
+      <path d="M0,1.4 L10,5.5 L0,9.6 Z" fill="#334155"/>
+    </marker>
+    <marker id="arrG" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" refX="9" refY="5.5" orient="auto">
+      <path d="M0,1.4 L10,5.5 L0,9.6 Z" fill="#059669"/>
+    </marker>
+    <pattern id="shade" patternUnits="userSpaceOnUse" width="8" height="8" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#94a3b8" stroke-width="1.2"/>
+    </pattern>
+    <style>.halo { stroke:#fff; stroke-width:6px; paint-order:stroke fill; stroke-linejoin:round; }</style>
+  </defs>
+  <rect width="520" height="320" fill="#ffffff"/>
+
+  <path d="M 90,160 Q 230,160 360,60 L 360,260 Q 230,160 90,160 Z" fill="url(#shade)" stroke="#334155" stroke-width="2"/>
+  <line x1="248" y1="118" x2="248" y2="202" stroke="#059669" stroke-width="6" stroke-linecap="round"/>
+
+  <line x1="90" y1="160" x2="90" y2="28" stroke="#334155" stroke-width="1.8" marker-end="url(#arrS)"/>
+  <line x1="90" y1="160" x2="90" y2="292" stroke="#334155" stroke-width="1.8" marker-end="url(#arrS)"/>
+  <line x1="70" y1="160" x2="470" y2="160" stroke="#334155" stroke-width="1.8" marker-end="url(#arrS)"/>
+  <text class="halo" x="36" y="168" font-size="30" font-style="italic" fill="#0f172a">&#8467;</text>
+  <text class="halo" x="478" y="166" font-size="26" font-style="italic" fill="#0f172a">x</text>
+  <text class="halo" x="168" y="78" font-size="26" font-style="italic" fill="#0f172a">y = x&#178;</text>
+  <text class="halo" x="168" y="250" font-size="26" font-style="italic" fill="#0f172a">y = &#8722;x&#178;</text>
+  <path d="M 400,140 A 22,22 0 1,1 418,160" fill="none" stroke="#059669" stroke-width="2" marker-end="url(#arrG)"/>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="180" viewBox="0 0 520 180" font-family="Georgia, serif">
+  <defs>
+    <style>.halo { stroke:#fff; stroke-width:4px; paint-order:stroke fill; stroke-linejoin:round; }</style>
+  </defs>
+  <rect width="520" height="180" fill="#fff"/>
+  <rect x="40" y="72" width="360" height="14" fill="#eef4ff" stroke="#334155" stroke-width="2"/>
+  <circle cx="48" cy="60" r="12" fill="#f8fafc" stroke="#334155" stroke-width="1.6"/>
+  <text x="48" y="42" text-anchor="middle" font-size="12" fill="#0f172a">12 kg</text>
+  <circle cx="232" cy="60" r="12" fill="#f8fafc" stroke="#334155" stroke-width="1.6"/>
+  <text x="232" y="42" text-anchor="middle" font-size="14" font-style="italic" fill="#0f172a">m</text>
+  <circle cx="392" cy="60" r="12" fill="#f8fafc" stroke="#334155" stroke-width="1.6"/>
+  <text x="392" y="42" text-anchor="middle" font-size="12" fill="#0f172a">3 kg</text>
+  <text xml:space="preserve" x="410" y="96" font-size="12" fill="#334155">massless plank</text>
+  <line x1="40" y1="108" x2="400" y2="108" stroke="#334155" stroke-width="1.2"/>
+  <line x1="40" y1="104" x2="40" y2="112" stroke="#334155" stroke-width="1.4"/>
+  <line x1="160" y1="102" x2="160" y2="118" stroke="#334155" stroke-width="2"/>
+  <line x1="232" y1="102" x2="232" y2="118" stroke="#334155" stroke-width="2"/>
+  <line x1="400" y1="104" x2="400" y2="112" stroke="#334155" stroke-width="1.4"/>
+  <text x="96" y="132" text-anchor="middle" font-size="14" font-style="italic" fill="#0f172a">&#8467;</text>
+  <text x="196" y="132" text-anchor="middle" font-size="14" font-style="italic" fill="#0f172a">&#8467;/2</text>
+  <text x="316" y="132" text-anchor="middle" font-size="14" font-style="italic" fill="#0f172a">&#8467;</text>
+  <polygon points="154,118 160,132 166,118" fill="#334155"/>
+  <polygon points="226,118 232,132 238,118" fill="#334155"/>
+</svg>

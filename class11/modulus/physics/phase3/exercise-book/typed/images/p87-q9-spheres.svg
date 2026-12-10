@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" role="img" aria-labelledby="p87q9">
+  <title id="p87q9">Sphere 2m moves at 5 metres per second up and to the right. Sphere m moves at 10 metres per second down and to the left. Each velocity makes an angle phi with the horizontal line of centres, and sin phi is 4/5.</title>
+  <defs>
+    <marker id="q9a" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" refX="11" refY="7" orient="auto">
+      <path d="M0,1.2 L12,7 L0,12.8 Z" fill="#b45309"/>
+    </marker>
+    <marker id="q9b" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" refX="11" refY="7" orient="auto">
+      <path d="M0,1.2 L12,7 L0,12.8 Z" fill="#1d4ed8"/>
+    </marker>
+  </defs>
+  <rect width="760" height="420" fill="#fff"/>
+  <style>
+    text { font-family: Georgia, "Times New Roman", serif; }
+    .halo { stroke:#fff; stroke-width:6px; paint-order:stroke fill; stroke-linejoin:round; }
+  </style>
+
+  <line x1="40" y1="210" x2="720" y2="210" stroke="#94a3b8" stroke-width="1.8"/>
+  <text x="48" y="196" font-size="20" fill="#64748b">line of centres</text>
+
+  <circle cx="250" cy="210" r="42" fill="#fffbeb" stroke="#334155" stroke-width="2.4"/>
+  <text x="250" y="278" text-anchor="middle" font-size="22" fill="#334155">2m</text>
+
+  <circle cx="360" cy="210" r="28" fill="#eef4ff" stroke="#334155" stroke-width="2.4"/>
+  <text x="360" y="268" text-anchor="middle" font-size="22" fill="#334155">m</text>
+
+  <!-- 2m: 5 m/s up and to the right, sin phi = 4/5, cos phi = 3/5 -->
+  <line x1="168" y1="320" x2="292" y2="154" stroke="#b45309" stroke-width="3.4" marker-end="url(#q9a)"/>
+  <path d="M 196,210 A 46,46 0 0,1 222,248" fill="none" stroke="#b45309" stroke-width="2"/>
+  <text class="halo" x="168" y="248" font-size="22" fill="#b45309">&#966;</text>
+  <text class="halo" x="150" y="348" font-size="22" fill="#b45309">5 m/s</text>
+
+  <!-- m: 10 m/s down and to the left, same angle below the horizontal -->
+  <line x1="470" y1="64" x2="338" y2="240" stroke="#1d4ed8" stroke-width="3.4" marker-end="url(#q9b)"/>
+  <path d="M 430,210 A 70,70 0 0,0 402,154" fill="none" stroke="#1d4ed8" stroke-width="2"/>
+  <text class="halo" x="448" y="178" font-size="22" fill="#1d4ed8">&#966;</text>
+  <text class="halo" x="478" y="58" font-size="22" fill="#1d4ed8">10 m/s</text>
+  <text x="520" y="100" font-size="20" fill="#334155">sin &#966; = 4/5</text>
+</svg>

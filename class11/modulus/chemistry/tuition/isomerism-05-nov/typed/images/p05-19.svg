@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 320" role="img" aria-labelledby="t">
+  <title id="t">Carboxylic acid–ester functional isomers</title>
+  <rect width="680" height="320" fill="#fff"/>
+  <text x="24" y="28" font-size="16" fill="#b91c1c" font-family="Georgia, 'Times New Roman', serif">(3) Carboxylic acid — Esters</text>
+  <rect x="24" y="40" width="120" height="28" fill="none" stroke="#b91c1c" stroke-width="1.5" rx="4"/>
+  <text x="36" y="60" font-size="14" fill="#b91c1c" font-family="Georgia, 'Times New Roman', serif">C&#8345;H&#8322;&#8345;O&#8322;</text>
+  <text x="24" y="110" font-size="15" fill="#0f172a" font-family="Georgia, 'Times New Roman', serif">C&#8322;H&#8324;O&#8322;</text>
+  <text x="140" y="100" font-size="13" fill="#0f172a" font-family="Georgia, 'Times New Roman', serif">CH&#8323;—CO&#8322;H</text>
+  <text x="140" y="120" font-size="12" fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">C.acid</text>
+  <text x="280" y="100" font-size="13" fill="#0f172a" font-family="Georgia, 'Times New Roman', serif">H—CO&#8322;CH&#8323;</text>
+  <text x="280" y="120" font-size="12" fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">ester</text>
+  <path d="M400,85 C420,85 420,110 420,110 C420,135 420,145 400,145" fill="none" stroke="#0f172a" stroke-width="1.4"/>
+  <text x="435" y="120" font-size="14" fill="#b91c1c" font-family="Georgia, 'Times New Roman', serif">F.I.</text>
+  <text x="24" y="190" font-size="15" fill="#0f172a" font-family="Georgia, 'Times New Roman', serif">C&#8323;H&#8326;O&#8322;</text>
+  <text x="140" y="180" font-size="13" fill="#0f172a" font-family="Georgia, 'Times New Roman', serif">CH&#8323;CH&#8322;—CO&#8322;H</text>
+  <text x="140" y="200" font-size="12" fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">C.acid</text>
+  <text x="300" y="180" font-size="13" fill="#0f172a" font-family="Georgia, 'Times New Roman', serif">CH&#8323;—CO&#8322;CH&#8323;</text>
+  <text x="300" y="200" font-size="12" fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">ester</text>
+  <path d="M450,165 C470,165 470,190 470,190 C470,215 470,225 450,225" fill="none" stroke="#0f172a" stroke-width="1.4"/>
+  <text x="485" y="200" font-size="14" fill="#b91c1c" font-family="Georgia, 'Times New Roman', serif">F.I.</text>
+</svg>

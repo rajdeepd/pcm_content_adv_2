@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="250" viewBox="0 0 560 250" font-family="Georgia, serif">
+  <rect width="540" height="250" fill="#fff"/>
+  <style>.halo { stroke:#fff; stroke-width:4px; paint-order:stroke fill; stroke-linejoin:round; }</style>
+  <defs>
+    <marker id="arrG82" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0,1.6 L9,5 L0,8.4 Z" fill="#059669"/>
+    </marker>
+    <marker id="arrB82" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0,1.6 L9,5 L0,8.4 Z" fill="#1d4ed8"/>
+    </marker>
+    <marker id="arrA82" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0,1.6 L9,5 L0,8.4 Z" fill="#b45309"/>
+    </marker>
+  </defs>
+  <circle cx="56" cy="110" r="20" fill="#f8fafc" stroke="#334155" stroke-width="1.8"/>
+  <text x="56" y="116" text-anchor="middle" font-size="16" fill="#0f172a">n</text>
+  <line x1="80" y1="110" x2="128" y2="110" stroke="#059669" stroke-width="2" marker-end="url(#arrG82)"/>
+  <circle cx="168" cy="110" r="20" fill="#eef4ff" stroke="#334155" stroke-width="1.8"/>
+  <text x="168" y="116" text-anchor="middle" font-size="16" font-style="italic" fill="#0f172a">&#957;</text>
+  <circle cx="230" cy="110" r="16" fill="#fffbeb" stroke="#334155" stroke-width="1.8"/>
+  <text x="230" y="116" text-anchor="middle" font-size="15" fill="#0f172a">p</text>
+  <circle cx="268" cy="62" r="16" fill="#eef4ff" stroke="#334155" stroke-width="1.8"/>
+  <text x="268" y="68" text-anchor="middle" font-size="15" font-style="italic" fill="#0f172a">e</text>
+  <line x1="282" y1="56" x2="328" y2="36" stroke="#1d4ed8" stroke-width="2" marker-end="url(#arrB82)"/>
+  <text class="halo" x="318" y="30" font-size="14" fill="#1d4ed8">p</text>
+  <text class="halo" x="330" y="34" font-size="11" fill="#1d4ed8">e</text>
+  <line x1="242" y1="122" x2="300" y2="188" stroke="#b45309" stroke-width="2" marker-end="url(#arrA82)"/>
+  <text class="halo" x="268" y="214" font-size="14" fill="#b45309">p</text>
+  <text class="halo" x="280" y="218" font-size="11" fill="#b45309">&#957;</text>
+  <rect x="340" y="92" width="204" height="50" rx="6" fill="#fffbeb" stroke="#334155" stroke-width="1.4"/>
+  <text x="442" y="122" text-anchor="middle" font-size="13" fill="#0f172a">resultant = &#8730;(p<tspan baseline-shift="sub" font-size="10">e</tspan>&#178; + p<tspan baseline-shift="sub" font-size="10">&#957;</tspan>&#178;)</text>
+</svg>

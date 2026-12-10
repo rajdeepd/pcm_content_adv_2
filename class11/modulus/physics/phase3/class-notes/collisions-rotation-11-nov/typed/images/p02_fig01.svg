@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="270" viewBox="0 0 460 270" font-family="Georgia, 'Times New Roman', serif">
+  <defs>
+    <marker id="arrV" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M0,1.5 L11,6 L0,10.5 Z" fill="#059669"/>
+    </marker>
+    <style>.halo { stroke:#fff; stroke-width:6px; paint-order:stroke fill; stroke-linejoin:round; }</style>
+  </defs>
+  <rect width="460" height="270" fill="#ffffff"/>
+
+  <polygon points="48,228 320,228 320,24" fill="#eef4ff" stroke="#334155" stroke-width="2"/>
+  <text class="halo" x="250" y="196" font-size="32" font-style="italic" fill="#0f172a">M</text>
+
+  <line x1="24" y1="138" x2="126" y2="138" stroke="#059669" stroke-width="2.6" marker-end="url(#arrV)"/>
+  <text class="halo" x="16" y="124" font-size="30" fill="#0f172a">6</text>
+  <line x1="142" y1="36" x2="142" y2="122" stroke="#059669" stroke-width="2.6" marker-end="url(#arrV)"/>
+  <text class="halo" x="156" y="48" font-size="30" fill="#0f172a">8</text>
+  <circle cx="142" cy="138" r="16" fill="#fffbeb" stroke="#334155" stroke-width="2"/>
+  <text class="halo" x="108" y="108" font-size="26" font-style="italic" fill="#0f172a">m</text>
+</svg>

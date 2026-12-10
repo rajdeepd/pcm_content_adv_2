@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="250" viewBox="0 0 360 250" font-family="Georgia, serif">
+  <style>.halo { stroke:#fff; stroke-width:4px; paint-order:stroke fill; }</style>
+  <rect width="360" height="250" fill="#fff"/>
+  <line x1="90" y1="28" x2="90" y2="222" stroke="#334155" stroke-width="2"/>
+  <line x1="210" y1="28" x2="210" y2="222" stroke="#334155" stroke-width="1.6" stroke-dasharray="5 4"/>
+  <path d="M118,150 C130,96 196,92 214,140 C230,186 168,210 124,188 C100,174 104,160 118,150 Z" fill="#eef4ff" stroke="#334155" stroke-width="1.8"/>
+  <circle cx="168" cy="152" r="3" fill="#0f172a"/>
+  <text class="halo" x="176" y="148" font-size="14" fill="#0f172a">CM</text>
+  <text class="halo" x="68" y="168" font-size="14" fill="#0f172a">A</text>
+  <line x1="90" y1="200" x2="210" y2="200" stroke="#b45309" stroke-width="1.4"/>
+  <text class="halo" x="138" y="218" font-size="14" fill="#b45309" text-anchor="middle">D</text>
+  <text x="28" y="36" font-size="13" fill="#334155">axis</text>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 240" role="img" aria-labelledby="t">
+  <title id="t">Cyanide/isocyanide and nitro/nitrite functional isomers</title>
+  <rect width="600" height="240" fill="#fff"/>
+  <line x1="300" y1="20" x2="300" y2="220" stroke="#b91c1c" stroke-width="1.5"/>
+  <text x="24" y="36" font-size="16" fill="#b91c1c" font-family="Georgia, 'Times New Roman', serif">Cyanides – Isocyanides</text>
+  <text x="40" y="80" font-size="16" fill="#0f172a" font-family="Georgia, 'Times New Roman', serif">R&#8722;CN</text>
+  <text x="40" y="115" font-size="16" fill="#0f172a" font-family="Georgia, 'Times New Roman', serif">R&#8722;NC</text>
+  <path d="M120,70 C145,70 145,95 145,95 C145,110 145,120 120,120" fill="none" stroke="#0f172a" stroke-width="1.5"/>
+  <text x="160" y="100" font-size="15" fill="#b91c1c" font-family="Georgia, 'Times New Roman', serif">F.I.</text>
+  <text x="40" y="165" font-size="15" fill="#0f172a" font-family="Georgia, 'Times New Roman', serif">CH&#8323;&#8722;CN / CH&#8323;&#8722;NC</text>
+  <text x="320" y="36" font-size="16" fill="#b91c1c" font-family="Georgia, 'Times New Roman', serif">Nitro – Nitrite</text>
+  <text x="340" y="80" font-size="16" fill="#0f172a" font-family="Georgia, 'Times New Roman', serif">R&#8722;NO&#8322;  (nitro)</text>
+  <text x="340" y="115" font-size="16" fill="#0f172a" font-family="Georgia, 'Times New Roman', serif">R&#8722;ONO  (nitrite)</text>
+  <path d="M500,70 C525,70 525,95 525,95 C525,110 525,120 500,120" fill="none" stroke="#0f172a" stroke-width="1.5"/>
+  <text x="540" y="100" font-size="15" fill="#b91c1c" font-family="Georgia, 'Times New Roman', serif">F.I.</text>
+  <text x="340" y="165" font-size="15" fill="#0f172a" font-family="Georgia, 'Times New Roman', serif">CH&#8323;&#8722;NO&#8322; / CH&#8323;&#8722;ONO</text>
+</svg>

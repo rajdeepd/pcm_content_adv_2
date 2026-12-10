@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 220" role="img" aria-labelledby="t">
+  <title id="t">Positional isomers — 2- and 3-pentanone</title>
+  <rect width="560" height="220" fill="#fff"/>
+  <text x="24" y="30" font-size="17" fill="#b91c1c" font-family="Georgia, 'Times New Roman', serif">Ketones:</text>
+  <polyline points="40,80 70,60 100,80 130,60 160,80" fill="none" stroke="#1e3a8a" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="70" y1="60" x2="70" y2="40" stroke="#1e3a8a" stroke-width="2.3"/>
+  <text x="62" y="32" font-size="14" fill="#b91c1c" font-family="Georgia, 'Times New Roman', serif">O</text>
+  <text x="200" y="75" font-size="15" fill="#0f172a" font-family="Georgia, 'Times New Roman', serif">2-pentanone</text>
+  <polyline points="40,150 70,130 100,150 130,130 160,150" fill="none" stroke="#1e3a8a" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="100" y1="150" x2="100" y2="170" stroke="#1e3a8a" stroke-width="2.3"/>
+  <text x="92" y="188" font-size="14" fill="#b91c1c" font-family="Georgia, 'Times New Roman', serif">O</text>
+  <text x="200" y="155" font-size="15" fill="#0f172a" font-family="Georgia, 'Times New Roman', serif">3-pentanone</text>
+  <path d="M360,60 C382,60 382,110 382,110 C382,160 382,170 360,170" fill="none" stroke="#0f172a" stroke-width="1.5"/>
+  <text x="400" y="120" font-size="15" fill="#b91c1c" font-family="Georgia, 'Times New Roman', serif">P.I.</text>
+</svg>

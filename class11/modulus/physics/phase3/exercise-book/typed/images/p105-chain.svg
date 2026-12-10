@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="280" viewBox="0 0 360 280" font-family="Georgia, serif">
+  <rect width="360" height="280" fill="#fff"/>
+  <line x1="40" y1="36" x2="200" y2="36" stroke="#334155" stroke-width="6"/>
+  <circle cx="150" cy="78" r="24" fill="#fff" stroke="#1d4ed8" stroke-width="2.4"/>
+  <path d="M126,78 C126,120 126,150 110,210" fill="none" stroke="#334155" stroke-width="3"/>
+  <path d="M174,78 C190,110 210,140 220,200" fill="none" stroke="#334155" stroke-width="3"/>
+  <line x1="40" y1="240" x2="300" y2="240" stroke="#334155" stroke-width="3"/>
+  <g fill="#64748b">
+    <circle cx="96" cy="232" r="5"/><circle cx="108" cy="232" r="5"/><circle cx="120" cy="232" r="5"/>
+    <circle cx="102" cy="222" r="5"/><circle cx="114" cy="222" r="5"/>
+  </g>
+  <line x1="70" y1="78" x2="70" y2="240" stroke="#94a3b8" stroke-width="1.2"/>
+  <line x1="62" y1="78" x2="78" y2="78" stroke="#94a3b8" stroke-width="1.2"/>
+  <line x1="62" y1="240" x2="78" y2="240" stroke="#94a3b8" stroke-width="1.2"/>
+  <text x="52" y="164" font-size="16" fill="#334155">h</text>
+  <line x1="250" y1="78" x2="250" y2="200" stroke="#94a3b8" stroke-width="1.2"/>
+  <line x1="242" y1="78" x2="258" y2="78" stroke="#94a3b8" stroke-width="1.2"/>
+  <line x1="242" y1="200" x2="258" y2="200" stroke="#94a3b8" stroke-width="1.2"/>
+  <text x="262" y="146" font-size="16" fill="#334155">y</text>
+  <line x1="220" y1="200" x2="220" y2="236" stroke="#b45309" stroke-width="2.2" marker-end="url(#p)"/>
+  <text x="232" y="230" font-size="16" fill="#b45309">P</text>
+  <defs>
+    <marker id="p" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#b45309"/></marker>
+  </defs>
+</svg>

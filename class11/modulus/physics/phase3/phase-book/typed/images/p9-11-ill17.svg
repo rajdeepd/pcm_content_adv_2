@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="150" viewBox="0 0 220 150">
+  <defs>
+    <marker id="a" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#111"/></marker>
+  </defs>
+  <rect width="220" height="150" fill="#fff"/>
+  <rect x="30" y="28" width="160" height="14" fill="#ddd" stroke="#111" stroke-width="1.2"/>
+  <line x1="140" y1="35" x2="195" y2="35" stroke="#111" stroke-width="1.5" marker-end="url(#a)"/>
+  <text x="170" y="28" font-family="Georgia, serif" font-size="13">2u</text>
+  <circle cx="110" cy="75" r="33" fill="#fff" stroke="#111" stroke-width="1.6"/>
+  <circle cx="110" cy="75" r="2" fill="#111"/>
+  <line x1="110" y1="75" x2="140" y2="90" stroke="#111" stroke-width="1"/>
+  <text x="128" y="100" font-family="Georgia, serif" font-size="12">R</text>
+  <rect x="30" y="108" width="160" height="14" fill="#ddd" stroke="#111" stroke-width="1.2"/>
+  <line x1="80" y1="115" x2="25" y2="115" stroke="#111" stroke-width="1.5" marker-end="url(#a)"/>
+  <text x="30" y="140" font-family="Georgia, serif" font-size="13">u</text>
+</svg>

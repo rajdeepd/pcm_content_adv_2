@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="168" viewBox="0 0 200 168">
+  <defs>
+    <marker id="arr" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+      <path d="M0,0 L7,3.5 L0,7 Z" fill="#111"/>
+    </marker>
+  </defs>
+  <rect width="200" height="168" fill="#fff"/>
+  <path d="M72 18 C118 6 164 34 158 80 C152 126 110 148 76 136 C34 120 16 68 38 34 C48 20 58 18 72 18 Z" fill="#fff" stroke="#111" stroke-width="1.6"/>
+  <circle cx="92" cy="46" r="2.6" fill="#111"/>
+  <text x="100" y="42" font-family="Georgia, serif" font-size="14">P</text>
+  <circle cx="122" cy="104" r="2.6" fill="#111"/>
+  <text x="128" y="112" font-family="Georgia, serif" font-size="14">Q</text>
+  <line x1="92" y1="46" x2="122" y2="104" stroke="#111" stroke-width="1" stroke-dasharray="3 2"/>
+  <text x="96" y="78" font-family="Georgia, serif" font-size="13">r</text>
+  <path d="M128 68 A24 24 0 0 1 142 50" fill="none" stroke="#111" stroke-width="1.2" marker-end="url(#arr)"/>
+  <text x="146" y="52" font-family="Georgia, serif" font-size="14">&#969;</text>
+  <path d="M136 90 A18 18 0 0 1 154 98" fill="none" stroke="#111" stroke-width="1.2" marker-end="url(#arr)"/>
+  <text x="158" y="102" font-family="Georgia, serif" font-size="14">&#945;</text>
+  <line x1="122" y1="104" x2="98" y2="122" stroke="#111" stroke-width="1.2" marker-end="url(#arr)"/>
+  <text x="74" y="136" font-family="Georgia, serif" font-size="13">a<tspan baseline-shift="sub" font-size="10">n</tspan></text>
+  <line x1="122" y1="104" x2="154" y2="118" stroke="#111" stroke-width="1.2" marker-end="url(#arr)"/>
+  <text x="156" y="132" font-family="Georgia, serif" font-size="13">a<tspan baseline-shift="sub" font-size="10">t</tspan></text>
+</svg>

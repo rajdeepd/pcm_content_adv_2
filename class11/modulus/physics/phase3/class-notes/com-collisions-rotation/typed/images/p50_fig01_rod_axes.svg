@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="260" viewBox="0 0 420 260" font-family="Georgia, serif">
+  <rect width="420" height="260" fill="#fff"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1.2 L9,5 L0,8.8 Z" fill="#1d4ed8"/>
+    </marker>
+  </defs>
+  <style>.halo{stroke:#fff;stroke-width:3.5px;paint-order:stroke fill;stroke-linejoin:round}</style>
+
+  <!-- vertical COM axis -->
+  <line x1="210" y1="28" x2="210" y2="220" stroke="#1d4ed8" stroke-width="1.7" stroke-dasharray="4 3"/>
+
+  <!-- rotation sense (counter-clockwise when viewed from above) -->
+  <path d="M186,46 A28,18 0 0,1 234,46" fill="none" stroke="#1d4ed8" stroke-width="1.8" marker-end="url(#arr)"/>
+
+  <!-- horizontal rod as a thin cylinder -->
+  <ellipse cx="58" cy="130" rx="10" ry="14" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+  <rect x="58" y="116" width="304" height="28" fill="#f8fafc" stroke="none"/>
+  <line x1="58" y1="116" x2="362" y2="116" stroke="#334155" stroke-width="2"/>
+  <line x1="58" y1="144" x2="362" y2="144" stroke="#334155" stroke-width="2"/>
+  <ellipse cx="362" cy="130" rx="10" ry="14" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+  <!-- hide left half of right ellipse behind the body -->
+  <rect x="352" y="117" width="10" height="26" fill="#f8fafc"/>
+
+  <!-- COM -->
+  <circle cx="210" cy="130" r="4.2" fill="#0f172a"/>
+  <text class="halo" x="210" y="172" text-anchor="middle" font-size="16" fill="#0f172a">COM</text>
+
+  <!-- length / mass labels -->
+  <text class="halo" x="128" y="108" text-anchor="middle" font-size="18" font-style="italic" fill="#1d4ed8">&#8467;</text>
+  <text class="halo" x="300" y="108" text-anchor="middle" font-size="18" font-style="italic" fill="#1d4ed8">m</text>
+</svg>

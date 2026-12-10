@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 250" role="img">
+  <title>Alcohol acidity falls as the withdrawing group gets weaker or farther in effect</title>
+  <g font-family="Georgia, 'Times New Roman', serif">
+  <line x1="40" y1="56" x2="68" y2="40" stroke="#1e40af" stroke-width="2.2" stroke-linecap="round"/>
+  <line x1="68" y1="40" x2="96" y2="56" stroke="#1e40af" stroke-width="2.2" stroke-linecap="round"/>
+  <line x1="96" y1="56" x2="124" y2="40" stroke="#1e40af" stroke-width="2.2" stroke-linecap="round"/>
+  <text x="138" y="46" font-size="15" text-anchor="start" fill="#1e3a8a">OH</text>
+  <text x="40" y="76" font-size="14" text-anchor="middle" fill="#1e3a8a">NO2</text>
+  <text x="180" y="56" font-size="22" text-anchor="middle" fill="#b91c1c">&gt;</text>
+  <line x1="220" y1="56" x2="248" y2="40" stroke="#1e40af" stroke-width="2.2" stroke-linecap="round"/>
+  <line x1="248" y1="40" x2="276" y2="56" stroke="#1e40af" stroke-width="2.2" stroke-linecap="round"/>
+  <line x1="276" y1="56" x2="304" y2="40" stroke="#1e40af" stroke-width="2.2" stroke-linecap="round"/>
+  <text x="318" y="46" font-size="15" text-anchor="start" fill="#1e3a8a">OH</text>
+  <text x="360" y="56" font-size="22" text-anchor="middle" fill="#b91c1c">&gt;</text>
+  <line x1="400" y1="56" x2="428" y2="40" stroke="#1e40af" stroke-width="2.2" stroke-linecap="round"/>
+  <line x1="428" y1="40" x2="456" y2="56" stroke="#1e40af" stroke-width="2.2" stroke-linecap="round"/>
+  <line x1="456" y1="56" x2="484" y2="40" stroke="#1e40af" stroke-width="2.2" stroke-linecap="round"/>
+  <text x="498" y="46" font-size="15" text-anchor="start" fill="#1e3a8a">OH</text>
+  <text x="400" y="76" font-size="14" text-anchor="middle" fill="#1e3a8a">OCH3</text>
+  <line x1="40" y1="136" x2="68" y2="120" stroke="#1e40af" stroke-width="2.2" stroke-linecap="round"/>
+  <line x1="68" y1="120" x2="96" y2="136" stroke="#1e40af" stroke-width="2.2" stroke-linecap="round"/>
+  <line x1="96" y1="136" x2="124" y2="120" stroke="#1e40af" stroke-width="2.2" stroke-linecap="round"/>
+  <text x="138" y="126" font-size="15" text-anchor="start" fill="#1e3a8a">OH</text>
+  <text x="40" y="156" font-size="14" text-anchor="middle" fill="#1e3a8a">NO2</text>
+  <text x="180" y="136" font-size="22" text-anchor="middle" fill="#b91c1c">&gt;</text>
+  <line x1="220" y1="136" x2="248" y2="120" stroke="#1e40af" stroke-width="2.2" stroke-linecap="round"/>
+  <line x1="248" y1="120" x2="276" y2="136" stroke="#1e40af" stroke-width="2.2" stroke-linecap="round"/>
+  <line x1="276" y1="136" x2="304" y2="120" stroke="#1e40af" stroke-width="2.2" stroke-linecap="round"/>
+  <text x="318" y="126" font-size="15" text-anchor="start" fill="#1e3a8a">OH</text>
+  <text x="220" y="156" font-size="14" text-anchor="middle" fill="#1e3a8a">CN</text>
+  <text x="360" y="136" font-size="22" text-anchor="middle" fill="#b91c1c">&gt;</text>
+  <line x1="400" y1="136" x2="428" y2="120" stroke="#1e40af" stroke-width="2.2" stroke-linecap="round"/>
+  <line x1="428" y1="120" x2="456" y2="136" stroke="#1e40af" stroke-width="2.2" stroke-linecap="round"/>
+  <line x1="456" y1="136" x2="484" y2="120" stroke="#1e40af" stroke-width="2.2" stroke-linecap="round"/>
+  <text x="498" y="126" font-size="15" text-anchor="start" fill="#1e3a8a">OH</text>
+  <text x="400" y="156" font-size="14" text-anchor="middle" fill="#1e3a8a">OH</text>
+  </g>
+</svg>

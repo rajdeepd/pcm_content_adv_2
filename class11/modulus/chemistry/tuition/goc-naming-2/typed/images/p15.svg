@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="15 12 428 88" width="428" height="88">
+<rect x="15" y="12" width="428" height="88" fill="#ffffff"/>
+<line x1="58.0" y1="46.0" x2="58.0" y2="60.0" stroke="#1e293b" stroke-width="1.9" stroke-linecap="round"/>
+<text x="40.0" y="40.0" font-family="Georgia, 'Times New Roman', serif" font-size="18" fill="#1e293b" text-anchor="start" font-weight="normal">CHO</text>
+<text x="40.0" y="80.0" font-family="Georgia, 'Times New Roman', serif" font-size="18" fill="#1e293b" text-anchor="start" font-weight="normal">CHO</text>
+<text x="32.0" y="40.0" font-family="Georgia, 'Times New Roman', serif" font-size="12" fill="#1e293b" text-anchor="middle" font-weight="normal">1</text>
+<text x="32.0" y="80.0" font-family="Georgia, 'Times New Roman', serif" font-size="12" fill="#1e293b" text-anchor="middle" font-weight="normal">2</text>
+<text x="150.0" y="62.0" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#1e293b" text-anchor="start" font-weight="normal">Glyoxal</text>
+<text x="300.0" y="62.0" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#1e293b" text-anchor="start" font-weight="normal">1,2-Ethanedial</text>
+</svg>

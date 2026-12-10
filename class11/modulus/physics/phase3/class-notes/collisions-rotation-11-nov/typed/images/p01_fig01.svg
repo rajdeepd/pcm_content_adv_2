@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="300" viewBox="0 0 720 300" font-family="Georgia, 'Times New Roman', serif">
+  <defs>
+    <marker id="arrS" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" refX="9" refY="5.5" orient="auto">
+      <path d="M0,1.5 L10,5.5 L0,9.5 Z" fill="#334155"/>
+    </marker>
+    <marker id="arrG" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M0,1.5 L11,6 L0,10.5 Z" fill="#059669"/>
+    </marker>
+    <pattern id="shade" patternUnits="userSpaceOnUse" width="5" height="5" patternTransform="rotate(40)">
+      <line x1="0" y1="0" x2="0" y2="5" stroke="#64748b" stroke-width="1.1"/>
+    </pattern>
+    <style>.halo { stroke:#fff; stroke-width:6px; paint-order:stroke fill; stroke-linejoin:round; }</style>
+  </defs>
+  <rect width="720" height="300" fill="#ffffff"/>
+
+  <!-- before: components along and across the line of impact -->
+  <line x1="46" y1="72" x2="268" y2="236" stroke="#64748b" stroke-width="1.6" stroke-dasharray="7 5"/>
+  <circle cx="108" cy="118" r="6" fill="#334155"/>
+  <circle cx="176" cy="168" r="6" fill="#334155"/>
+  <text class="halo" x="78" y="168" font-size="26" font-style="italic" fill="#0f172a">O</text>
+
+  <line x1="108" y1="118" x2="156" y2="72" stroke="#059669" stroke-width="2.4" marker-end="url(#arrG)"/>
+  <text class="halo" x="148" y="58" font-size="26" font-style="italic" fill="#0f172a">v sin &#952;</text>
+
+  <line x1="176" y1="168" x2="232" y2="210" stroke="#059669" stroke-width="2.4" marker-end="url(#arrG)"/>
+  <text class="halo" x="168" y="248" font-size="26" font-style="italic" fill="#0f172a">v cos &#952;</text>
+
+  <line x1="318" y1="150" x2="392" y2="150" stroke="#334155" stroke-width="2.2" marker-end="url(#arrS)"/>
+
+  <!-- after impact, same components -->
+  <line x1="430" y1="72" x2="652" y2="236" stroke="#64748b" stroke-width="1.6" stroke-dasharray="7 5"/>
+  <circle cx="492" cy="118" r="16" fill="url(#shade)" stroke="#334155" stroke-width="1.8"/>
+  <circle cx="560" cy="168" r="16" fill="url(#shade)" stroke="#334155" stroke-width="1.8"/>
+
+  <line x1="504" y1="108" x2="552" y2="62" stroke="#059669" stroke-width="2.4" marker-end="url(#arrG)"/>
+  <text class="halo" x="544" y="50" font-size="26" font-style="italic" fill="#0f172a">v sin &#952;</text>
+
+  <line x1="572" y1="178" x2="628" y2="220" stroke="#059669" stroke-width="2.4" marker-end="url(#arrG)"/>
+  <text class="halo" x="548" y="258" font-size="26" font-style="italic" fill="#0f172a">v cos &#952;</text>
+</svg>

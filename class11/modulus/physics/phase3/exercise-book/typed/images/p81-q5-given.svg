@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 320" role="img" aria-labelledby="p81q5g">
+  <title id="p81q5g">Before impact, mass m moves at speed v toward an identical mass at rest. After impact the first mass moves at v over square root 3, perpendicular to the original direction.</title>
+  <defs>
+    <marker id="gAm" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" refX="11" refY="7" orient="auto">
+      <path d="M0,1.2 L12,7 L0,12.8 Z" fill="#b45309"/>
+    </marker>
+    <marker id="gBl" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" refX="11" refY="7" orient="auto">
+      <path d="M0,1.2 L12,7 L0,12.8 Z" fill="#1d4ed8"/>
+    </marker>
+  </defs>
+  <rect width="760" height="320" fill="#fff"/>
+  <style>
+    text { font-family: Georgia, "Times New Roman", serif; }
+    .halo { stroke:#fff; stroke-width:6px; paint-order:stroke fill; stroke-linejoin:round; }
+  </style>
+
+  <text x="40" y="42" font-size="26" font-weight="700" fill="#0f766e">Before</text>
+  <text x="460" y="42" font-size="26" font-weight="700" fill="#0f766e">After</text>
+  <line x1="380" y1="58" x2="380" y2="270" stroke="#e2e8f0" stroke-width="1.8"/>
+
+  <circle cx="96" cy="168" r="26" fill="#fffbeb" stroke="#334155" stroke-width="2.2"/>
+  <text x="96" y="176" text-anchor="middle" font-size="22" fill="#334155">m</text>
+  <line x1="126" y1="168" x2="210" y2="168" stroke="#b45309" stroke-width="3.4" marker-end="url(#gAm)"/>
+  <text class="halo" x="142" y="148" font-size="26" fill="#b45309">v</text>
+
+  <circle cx="292" cy="168" r="26" fill="#f8fafc" stroke="#334155" stroke-width="2.2"/>
+  <text x="292" y="176" text-anchor="middle" font-size="22" fill="#334155">m</text>
+  <text x="292" y="224" text-anchor="middle" font-size="20" fill="#64748b">at rest</text>
+
+  <circle cx="500" cy="196" r="26" fill="#eef4ff" stroke="#334155" stroke-width="2.2"/>
+  <text x="500" y="204" text-anchor="middle" font-size="22" fill="#334155">m</text>
+  <line x1="500" y1="166" x2="500" y2="78" stroke="#1d4ed8" stroke-width="3.4" marker-end="url(#gBl)"/>
+  <text class="halo" x="518" y="128" font-size="24" fill="#1d4ed8">v/&#8730;3</text>
+  <text x="500" y="256" text-anchor="middle" font-size="20" fill="#64748b">1st mass</text>
+
+  <circle cx="660" cy="196" r="26" fill="#fff" stroke="#b45309" stroke-width="2.2" stroke-dasharray="5 3"/>
+  <text x="660" y="205" text-anchor="middle" font-size="26" fill="#b45309">?</text>
+  <text x="660" y="256" text-anchor="middle" font-size="20" fill="#64748b">2nd mass</text>
+</svg>

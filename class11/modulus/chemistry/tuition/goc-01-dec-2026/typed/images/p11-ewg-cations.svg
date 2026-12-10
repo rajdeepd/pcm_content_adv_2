@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 150" role="img">
+  <title>Carbocation stability as the withdrawing group gets weaker</title>
+  <g font-family="Georgia, 'Times New Roman', serif">
+  <line x1="40" y1="48" x2="70" y2="90" stroke="#1e40af" stroke-width="2.2" stroke-linecap="round"/>
+  <line x1="40" y1="110" x2="70" y2="90" stroke="#1e40af" stroke-width="2.2" stroke-linecap="round"/>
+  <line x1="70" y1="90" x2="98" y2="78" stroke="#1e40af" stroke-width="2.2" stroke-linecap="round"/>
+  <circle cx="118" cy="70" r="11" fill="#fff" stroke="#b91c1c" stroke-width="1.6"/>
+  <text x="118" y="74.5" font-size="14" text-anchor="middle" fill="#b91c1c" font-weight="700">+</text>
+  <text x="62" y="132" font-size="15" text-anchor="middle" fill="#1e3a8a">NO2</text>
+  <text x="180" y="90" font-size="22" text-anchor="middle" fill="#b91c1c">&lt;</text>
+  <line x1="240" y1="48" x2="270" y2="90" stroke="#1e40af" stroke-width="2.2" stroke-linecap="round"/>
+  <line x1="240" y1="110" x2="270" y2="90" stroke="#1e40af" stroke-width="2.2" stroke-linecap="round"/>
+  <line x1="270" y1="90" x2="298" y2="78" stroke="#1e40af" stroke-width="2.2" stroke-linecap="round"/>
+  <circle cx="318" cy="70" r="11" fill="#fff" stroke="#b91c1c" stroke-width="1.6"/>
+  <text x="318" y="74.5" font-size="14" text-anchor="middle" fill="#b91c1c" font-weight="700">+</text>
+  <text x="262" y="132" font-size="15" text-anchor="middle" fill="#1e3a8a">CN</text>
+  <text x="380" y="90" font-size="22" text-anchor="middle" fill="#b91c1c">&lt;</text>
+  <line x1="440" y1="48" x2="470" y2="90" stroke="#1e40af" stroke-width="2.2" stroke-linecap="round"/>
+  <line x1="440" y1="110" x2="470" y2="90" stroke="#1e40af" stroke-width="2.2" stroke-linecap="round"/>
+  <line x1="470" y1="90" x2="498" y2="78" stroke="#1e40af" stroke-width="2.2" stroke-linecap="round"/>
+  <circle cx="518" cy="70" r="11" fill="#fff" stroke="#b91c1c" stroke-width="1.6"/>
+  <text x="518" y="74.5" font-size="14" text-anchor="middle" fill="#b91c1c" font-weight="700">+</text>
+  <text x="462" y="132" font-size="15" text-anchor="middle" fill="#1e3a8a">OH</text>
+  <text x="560" y="90" font-size="14" text-anchor="start" fill="#b91c1c">more stable</text>
+  <text x="430" y="132" font-size="13" text-anchor="start" fill="#1a1a1a">less EWG</text>
+  </g>
+</svg>

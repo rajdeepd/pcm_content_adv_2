@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="320" viewBox="0 0 520 320" font-family="Georgia, serif" role="img">
+  <title>Leaning rod in equilibrium: alpha = 0 so net torque is zero</title>
+  <defs>
+    <pattern id="p36f3h" patternUnits="userSpaceOnUse" width="7" height="7" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="7" stroke="#94a3b8" stroke-width="1"/>
+    </pattern>
+    <marker id="p36f3n" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0,1.4 L9,5 L0,8.6 Z" fill="#1d4ed8"/>
+    </marker>
+    <marker id="p36f3g" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0,1.4 L9,5 L0,8.6 Z" fill="#334155"/>
+    </marker>
+    <marker id="p36f3a" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0,1.4 L9,5 L0,8.6 Z" fill="#b45309"/>
+    </marker>
+    <style>.halo { stroke:#fff; stroke-width:4px; paint-order:stroke fill; stroke-linejoin:round; }</style>
+  </defs>
+  <rect width="520" height="320" fill="#fff"/>
+
+  <!-- wall (left) -->
+  <rect x="68" y="36" width="22" height="184" fill="url(#p36f3h)" stroke="#334155" stroke-width="1.6"/>
+  <text class="halo" x="36" y="118" font-size="12" text-anchor="middle" fill="#334155">smooth</text>
+  <text class="halo" x="36" y="134" font-size="12" text-anchor="middle" fill="#334155">wall</text>
+
+  <!-- floor -->
+  <line x1="90" y1="220" x2="500" y2="220" stroke="#334155" stroke-width="2"/>
+  <rect x="90" y="220" width="410" height="12" fill="url(#p36f3h)"/>
+  <text class="halo" x="430" y="256" font-size="12" text-anchor="middle" fill="#334155">rough floor</text>
+
+  <!-- rod: wall contact ~ (90, 58), floor contact ~ (312, 220) -->
+  <polygon points="90.0,62.0 100.8,50.2 322.8,208.0 312.0,220.0" fill="#eef4ff" stroke="#334155" stroke-width="1.8"/>
+  <text class="halo" x="198" y="86" font-size="14" font-style="italic" text-anchor="middle" fill="#0f172a">rod (m)</text>
+
+  <!-- theta at the floor, in the open wedge -->
+  <path d="M 274,220 A 38,38 0 0,1 285,194" fill="none" stroke="#475569" stroke-width="1.3"/>
+  <text class="halo" x="296" y="214" font-size="15" font-style="italic" fill="#0f172a">&#952;</text>
+
+  <!-- N1: wall normal, rightward from the top contact -->
+  <line x1="102" y1="54" x2="188" y2="54" stroke="#1d4ed8" stroke-width="2.2" marker-end="url(#p36f3n)"/>
+  <text class="halo" x="202" y="50" font-size="15" font-style="italic" font-weight="700" fill="#1d4ed8">N&#8321;</text>
+
+  <!-- N2: floor normal, upward from the base contact -->
+  <line x1="317" y1="208" x2="317" y2="126" stroke="#1d4ed8" stroke-width="2.2" marker-end="url(#p36f3n)"/>
+  <text class="halo" x="334" y="154" font-size="15" font-style="italic" font-weight="700" fill="#1d4ed8">N&#8322;</text>
+
+  <!-- mg from COM, downward into the open space under the rod -->
+  <line x1="201" y1="136" x2="201" y2="196" stroke="#334155" stroke-width="2.1" marker-end="url(#p36f3g)"/>
+  <text class="halo" x="172" y="176" font-size="14" font-style="italic" fill="#0f172a">mg</text>
+
+  <!-- friction at the base, toward the wall, below the hatch -->
+  <line x1="308" y1="248" x2="218" y2="248" stroke="#b45309" stroke-width="2.2" marker-end="url(#p36f3a)"/>
+  <text class="halo" x="252" y="278" font-size="15" font-style="italic" font-weight="700" fill="#b45309">f</text>
+
+  <!-- equilibrium caption in empty paper, top-right -->
+  <text x="340" y="40" font-size="14" font-weight="700" fill="#0f172a">&#945; = 0  &#8594;  &#931;&#964; = 0</text>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 200" font-family="Georgia, 'Times New Roman', serif">
+<defs>
+<marker id="arr" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" refX="9" refY="5.5" orient="auto">
+<path d="M0,1.2 L10,5.5 L0,9.8 Z" fill="#334155"/>
+</marker>
+<style>.h{stroke:#fff;stroke-width:5px;paint-order:stroke fill;}</style>
+</defs>
+<rect width="480" height="200" fill="#ffffff"/>
+<ellipse cx="220" cy="110" rx="120" ry="36" fill="#e0f2fe" stroke="#334155" stroke-width="2"/>
+<line x1="220" y1="150" x2="220" y2="40" stroke="#334155" stroke-width="1.6"/>
+<path d="M220,28 A16,16 0 0 1 236,44" fill="none" stroke="#334155" stroke-width="1.7" marker-end="url(#arr)"/>
+<text class="h" x="242" y="36" font-size="15" font-style="italic" fill="#0f172a" text-anchor="start">omega0</text>
+<circle cx="330" cy="92" r="10" fill="#fef3c7" stroke="#334155" stroke-width="1.8"/>
+<text class="h" x="346" y="88" font-size="15" font-style="italic" fill="#0f172a" text-anchor="start">m</text>
+<line x1="330" y1="92" x2="228" y2="108" stroke="#334155" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#arr)"/>
+<text class="h" x="270" y="84" font-size="14" font-style="italic" fill="#0f172a" text-anchor="middle">walks in</text>
+<text class="h" x="220" y="186" font-size="15" font-style="italic" fill="#0f172a" text-anchor="middle">disk M, radius R</text>
+</svg>

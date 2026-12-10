@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 286" role="img" aria-labelledby="p81q1title">
+  <title id="p81q1title">Four path diagrams. A ball comes in from the left and hits a ball at rest. Amber is the incoming path. Blue and green are the two paths after impact.</title>
+  <defs>
+    <marker id="aIn" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" refX="11" refY="7" orient="auto">
+      <path d="M0,1.2 L12,7 L0,12.8 Z" fill="#b45309"/>
+    </marker>
+    <marker id="aBl" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" refX="11" refY="7" orient="auto">
+      <path d="M0,1.2 L12,7 L0,12.8 Z" fill="#1d4ed8"/>
+    </marker>
+    <marker id="aGr" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" refX="11" refY="7" orient="auto">
+      <path d="M0,1.2 L12,7 L0,12.8 Z" fill="#059669"/>
+    </marker>
+  </defs>
+  <rect width="760" height="286" fill="#fff"/>
+  <style>
+    text { font-family: Georgia, "Times New Roman", serif; }
+    .halo { stroke:#fff; stroke-width:6px; paint-order:stroke fill; stroke-linejoin:round; }
+  </style>
+
+  <rect x="8" y="12" width="180" height="200" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <rect x="196" y="12" width="180" height="200" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <rect x="384" y="12" width="180" height="200" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <rect x="572" y="12" width="180" height="200" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+
+  <text x="22" y="42" font-size="26" font-weight="700" fill="#0f766e">(A)</text>
+  <text x="210" y="42" font-size="26" font-weight="700" fill="#0f766e">(B)</text>
+  <text x="398" y="42" font-size="26" font-weight="700" fill="#0f766e">(C)</text>
+  <text x="586" y="42" font-size="26" font-weight="700" fill="#0f766e">(D)</text>
+
+  <!-- (A) shallow up, steep down -->
+  <line x1="28" y1="118" x2="86" y2="118" stroke="#b45309" stroke-width="3.2" marker-end="url(#aIn)"/>
+  <line x1="86" y1="118" x2="162" y2="98" stroke="#1d4ed8" stroke-width="3.2" marker-end="url(#aBl)"/>
+  <line x1="86" y1="118" x2="122" y2="186" stroke="#059669" stroke-width="3.2" marker-end="url(#aGr)"/>
+  <circle cx="86" cy="118" r="5" fill="#334155"/>
+
+  <!-- (B) symmetric forward V -->
+  <line x1="216" y1="118" x2="274" y2="118" stroke="#b45309" stroke-width="3.2" marker-end="url(#aIn)"/>
+  <line x1="274" y1="118" x2="352" y2="66" stroke="#1d4ed8" stroke-width="3.2" marker-end="url(#aBl)"/>
+  <line x1="274" y1="118" x2="352" y2="170" stroke="#059669" stroke-width="3.2" marker-end="url(#aGr)"/>
+  <circle cx="274" cy="118" r="5" fill="#334155"/>
+
+  <!-- (C) one shallow up, one straight on -->
+  <line x1="404" y1="118" x2="462" y2="118" stroke="#b45309" stroke-width="3.2" marker-end="url(#aIn)"/>
+  <line x1="462" y1="118" x2="546" y2="94" stroke="#1d4ed8" stroke-width="3.2" marker-end="url(#aBl)"/>
+  <line x1="462" y1="118" x2="546" y2="118" stroke="#059669" stroke-width="3.2" marker-end="url(#aGr)"/>
+  <circle cx="462" cy="118" r="5" fill="#334155"/>
+
+  <!-- (D) straight up and down-right -->
+  <line x1="592" y1="118" x2="650" y2="118" stroke="#b45309" stroke-width="3.2" marker-end="url(#aIn)"/>
+  <line x1="650" y1="118" x2="650" y2="48" stroke="#1d4ed8" stroke-width="3.2" marker-end="url(#aBl)"/>
+  <line x1="650" y1="118" x2="732" y2="184" stroke="#059669" stroke-width="3.2" marker-end="url(#aGr)"/>
+  <circle cx="650" cy="118" r="5" fill="#334155"/>
+
+  <text class="halo" x="380" y="248" text-anchor="middle" font-size="20" fill="#64748b">Amber: incoming path. Blue and green: the two paths after impact.</text>
+</svg>

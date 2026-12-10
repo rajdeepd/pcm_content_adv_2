@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="210" viewBox="0 0 560 210" font-family="Georgia, serif">
+  <rect width="520" height="200" fill="#fff"/>
+  <line x1="36" y1="118" x2="168" y2="118" stroke="#334155" stroke-width="2"/>
+  <line x1="168" y1="118" x2="210" y2="118" stroke="#334155" stroke-width="1.4" stroke-dasharray="4 3"/>
+  <circle cx="36" cy="118" r="4" fill="#0f172a"/>
+  <circle cx="168" cy="118" r="4" fill="#0f172a"/>
+  <text x="28" y="140" font-size="15" fill="#0f172a">A</text>
+  <text x="160" y="140" font-size="15" fill="#0f172a">B</text>
+  <line x1="36" y1="118" x2="96" y2="58" stroke="#1d4ed8" stroke-width="2.2" marker-end="url(#v)"/>
+  <path d="M68 118 A32 32 0 0 0 58 100" fill="none" stroke="#64748b" stroke-width="1.2"/>
+  <text x="70" y="110" font-size="13" fill="#64748b">&#952;&#8321;</text>
+  <text x="78" y="52" font-size="14" fill="#1d4ed8">v&#8321;</text>
+  <line x1="168" y1="118" x2="214" y2="168" stroke="#1d4ed8" stroke-width="2.2" marker-end="url(#v)"/>
+  <path d="M196 118 A28 28 0 0 1 188 136" fill="none" stroke="#64748b" stroke-width="1.2"/>
+  <text x="186" y="132" font-size="13" fill="#64748b">&#952;&#8322;</text>
+  <text x="206" y="186" font-size="14" fill="#1d4ed8">v&#8322;</text>
+  <circle cx="286" cy="130" r="4" fill="#0f172a"/>
+  <text x="274" y="152" font-size="15" fill="#0f172a">A</text>
+  <line x1="286" y1="130" x2="286" y2="62" stroke="#b45309" stroke-width="2" marker-end="url(#p)"/>
+  <line x1="286" y1="130" x2="360" y2="130" stroke="#059669" stroke-width="2" marker-end="url(#c)"/>
+  <text x="292" y="58" font-size="13" fill="#b45309">v&#8321; sin &#952;&#8321;</text>
+  <text x="300" y="148" font-size="13" fill="#059669">v&#8321; cos &#952;&#8321;</text>
+  <circle cx="430" cy="78" r="4" fill="#0f172a"/>
+  <text x="414" y="58" font-size="15" fill="#0f172a">B</text>
+  <line x1="430" y1="78" x2="520" y2="78" stroke="#059669" stroke-width="2" marker-end="url(#c)"/>
+  <line x1="430" y1="78" x2="430" y2="156" stroke="#b45309" stroke-width="2" marker-end="url(#p)"/>
+  <text x="456" y="68" font-size="13" fill="#059669">v&#8322; cos &#952;&#8322;</text>
+  <text x="438" y="176" font-size="13" fill="#b45309">v&#8322; sin &#952;&#8322;</text>
+  <defs>
+    <marker id="v" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#1d4ed8"/></marker>
+    <marker id="c" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#059669"/></marker>
+    <marker id="p" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#b45309"/></marker>
+  </defs>
+</svg>

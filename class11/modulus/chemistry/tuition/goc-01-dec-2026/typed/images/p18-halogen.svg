@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 80" role="img">
+  <title>Carbanion stability falls from fluorine to iodine</title>
+  <g font-family="Georgia, 'Times New Roman', serif">
+  <text x="40" y="48" font-size="16" text-anchor="middle" fill="#1e3a8a">F</text>
+  <line x1="56" y1="42" x2="88" y2="28" stroke="#1e40af" stroke-width="2.2" stroke-linecap="round"/>
+  <line x1="88" y1="28" x2="118" y2="42" stroke="#1e40af" stroke-width="2.2" stroke-linecap="round"/>
+  <circle cx="136" cy="36" r="10" fill="#fff" stroke="#b91c1c" stroke-width="1.6"/>
+  <text x="136" y="40.5" font-size="14" text-anchor="middle" fill="#b91c1c" font-weight="700">−</text>
+  <text x="170" y="48" font-size="20" text-anchor="middle" fill="#b91c1c">&gt;</text>
+  <text x="195" y="48" font-size="16" text-anchor="middle" fill="#1e3a8a">Cl</text>
+  <line x1="211" y1="42" x2="243" y2="28" stroke="#1e40af" stroke-width="2.2" stroke-linecap="round"/>
+  <line x1="243" y1="28" x2="273" y2="42" stroke="#1e40af" stroke-width="2.2" stroke-linecap="round"/>
+  <circle cx="291" cy="36" r="10" fill="#fff" stroke="#b91c1c" stroke-width="1.6"/>
+  <text x="291" y="40.5" font-size="14" text-anchor="middle" fill="#b91c1c" font-weight="700">−</text>
+  <text x="325" y="48" font-size="20" text-anchor="middle" fill="#b91c1c">&gt;</text>
+  <text x="350" y="48" font-size="16" text-anchor="middle" fill="#1e3a8a">Br</text>
+  <line x1="366" y1="42" x2="398" y2="28" stroke="#1e40af" stroke-width="2.2" stroke-linecap="round"/>
+  <line x1="398" y1="28" x2="428" y2="42" stroke="#1e40af" stroke-width="2.2" stroke-linecap="round"/>
+  <circle cx="446" cy="36" r="10" fill="#fff" stroke="#b91c1c" stroke-width="1.6"/>
+  <text x="446" y="40.5" font-size="14" text-anchor="middle" fill="#b91c1c" font-weight="700">−</text>
+  <text x="480" y="48" font-size="20" text-anchor="middle" fill="#b91c1c">&gt;</text>
+  <text x="505" y="48" font-size="16" text-anchor="middle" fill="#1e3a8a">I</text>
+  <line x1="521" y1="42" x2="553" y2="28" stroke="#1e40af" stroke-width="2.2" stroke-linecap="round"/>
+  <line x1="553" y1="28" x2="583" y2="42" stroke="#1e40af" stroke-width="2.2" stroke-linecap="round"/>
+  <circle cx="601" cy="36" r="10" fill="#fff" stroke="#b91c1c" stroke-width="1.6"/>
+  <text x="601" y="40.5" font-size="14" text-anchor="middle" fill="#b91c1c" font-weight="700">−</text>
+  </g>
+</svg>

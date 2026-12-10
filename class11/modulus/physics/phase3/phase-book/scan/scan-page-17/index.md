@@ -1,0 +1,19 @@
+---
+layout: default
+title: "Scan 17"
+description: "Phys Ph-3 Phase Book — 9.11 (scan 17/50) — Rotational Dynamics"
+parent: Book scans
+grand_parent: Phase Book
+mathjax: false
+nav_exclude: true
+---
+
+# Rotational Dynamics — 9.11
+
+<span class="badge badge-modulus">Modulus</span> <span class="tag tag-medium">Scan 17/50</span> <span class="tag tag-easy">Theory</span>
+
+{% include pcm_phyph3_scan.html page=17 total=50 %}
+
+---
+
+[← scan 16]({{ '/class11/modulus/physics/phase3/phase-book/scan/scan-page-16/' | relative_url }}) · [Phase-book hub]({{ '/class11/modulus/physics/phase3/phase-book/' | relative_url }}) · [All scans]({{ '/class11/modulus/physics/phase3/phase-book/scan/' | relative_url }}) · [scan 18 →]({{ '/class11/modulus/physics/phase3/phase-book/scan/scan-page-18/' | relative_url }})

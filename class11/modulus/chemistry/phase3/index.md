@@ -2,6 +2,7 @@
 layout: default
 title: Chem Ph-3 Complete
 nav_order: 2
+parent: Chemistry
 description: "Modulus Phase 3 Chemistry — phase book, class notes, and practice worksheets"
 mathjax: true
 has_children: true

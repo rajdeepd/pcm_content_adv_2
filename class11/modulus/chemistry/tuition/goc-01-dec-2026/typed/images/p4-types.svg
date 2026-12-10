@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 250" role="img">
+  <title>Plus I groups and minus I groups</title>
+  <g font-family="Georgia, 'Times New Roman', serif">
+  <text x="200" y="28" font-size="18" text-anchor="middle" fill="#b91c1c" font-weight="700">+ I.E.</text>
+  <text x="600" y="28" font-size="18" text-anchor="middle" fill="#b91c1c" font-weight="700">− I.E.</text>
+  <text x="200" y="52" font-size="14" text-anchor="middle" fill="#1a1a1a">electron donating groups</text>
+  <text x="600" y="52" font-size="14" text-anchor="middle" fill="#1a1a1a">electron withdrawing groups</text>
+  <text x="40" y="92" font-size="15" text-anchor="start" fill="#1a1a1a">1.</text>
+  <text x="70" y="92" font-size="16" text-anchor="start" fill="#1e3a8a">R = alkyl</text>
+  <text x="230" y="92" font-size="16" text-anchor="start" fill="#1e3a8a">CH3 , C2H5 , C3H7</text>
+  <text x="40" y="130" font-size="15" text-anchor="start" fill="#1a1a1a">2.</text>
+  <text x="70" y="130" font-size="16" text-anchor="start" fill="#1e3a8a">OR = alkoxy</text>
+  <text x="250" y="124" font-size="16" text-anchor="start" fill="#1e3a8a">−OCH3</text>
+  <text x="250" y="148" font-size="16" text-anchor="start" fill="#1e3a8a">−OC2H5</text>
+  <text x="430" y="92" font-size="15" text-anchor="start" fill="#1a1a1a">1. lone pair on the atom</text>
+  <text x="470" y="130" font-size="16" text-anchor="middle" fill="#1e3a8a">F</text>
+  <circle cx="462" cy="112" r="3.2" fill="#b91c1c"/>
+  <circle cx="478" cy="112" r="3.2" fill="#b91c1c"/>
+  <text x="530" y="130" font-size="16" text-anchor="middle" fill="#1e3a8a">Cl</text>
+  <circle cx="522" cy="112" r="3.2" fill="#b91c1c"/>
+  <circle cx="538" cy="112" r="3.2" fill="#b91c1c"/>
+  <text x="590" y="130" font-size="16" text-anchor="middle" fill="#1e3a8a">Br</text>
+  <circle cx="582" cy="112" r="3.2" fill="#b91c1c"/>
+  <circle cx="598" cy="112" r="3.2" fill="#b91c1c"/>
+  <text x="650" y="130" font-size="16" text-anchor="middle" fill="#1e3a8a">I</text>
+  <circle cx="642" cy="112" r="3.2" fill="#b91c1c"/>
+  <circle cx="658" cy="112" r="3.2" fill="#b91c1c"/>
+  <text x="720" y="130" font-size="16" text-anchor="middle" fill="#1e3a8a">OH</text>
+  <circle cx="712" cy="112" r="3.2" fill="#b91c1c"/>
+  <circle cx="728" cy="112" r="3.2" fill="#b91c1c"/>
+  <text x="430" y="168" font-size="15" text-anchor="start" fill="#1a1a1a">2. a π bond in the group</text>
+  <text x="470" y="198" font-size="16" text-anchor="start" fill="#1e3a8a">−CN</text>
+  <text x="540" y="198" font-size="16" text-anchor="start" fill="#1e3a8a">−NO2</text>
+  <text x="640" y="188" font-size="16" text-anchor="start" fill="#1e3a8a">−C</text>
+  <line x1="678" y1="182" x2="678" y2="162" stroke="#1e40af" stroke-width="2.2" stroke-linecap="round"/>
+  <line x1="674" y1="182" x2="674" y2="166" stroke="#1e40af" stroke-width="2.2" stroke-linecap="round"/>
+  <text x="686" y="168" font-size="15" text-anchor="start" fill="#1e3a8a">O</text>
+  <text x="470" y="232" font-size="16" text-anchor="start" fill="#1e3a8a">3.  −NR3+    −NH3+</text>
+  </g>
+</svg>

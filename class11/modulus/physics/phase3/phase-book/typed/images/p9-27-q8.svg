@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="180" viewBox="0 0 240 180" font-family="Georgia, serif">
+  <defs>
+    <marker id="spin" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto">
+      <path d="M0,0 L6,3 L0,6 Z" fill="#111"/>
+    </marker>
+  </defs>
+  <rect width="240" height="180" fill="#fff"/>
+  <!-- right isosceles triangle to the left of vertical axis AB -->
+  <path d="M170,40 L50,40 L50,160 Z" fill="#e8e8e8" stroke="#111" stroke-width="1.6"/>
+  <!-- vertical axis AB -->
+  <line x1="170" y1="18" x2="170" y2="168" stroke="#111" stroke-width="2"/>
+  <text x="178" y="28" font-size="15" font-weight="700">A</text>
+  <text x="178" y="168" font-size="15" font-weight="700">B</text>
+  <!-- rotation arrow -->
+  <path d="M158,28 A16,10 0 0,1 182,28" fill="none" stroke="#111" stroke-width="1.3" marker-end="url(#spin)"/>
+  <!-- labels -->
+  <text x="100" y="34" font-size="14" font-style="italic">l</text>
+  <text x="28" y="105" font-size="14" font-style="italic">l</text>
+  <text x="78" y="100" font-size="15" font-style="italic">M</text>
+  <!-- 45 deg at A -->
+  <path d="M150,40 A20,20 0 0,1 156,54" fill="none" stroke="#111" stroke-width="1.1"/>
+  <text x="138" y="62" font-size="12">45&#176;</text>
+</svg>

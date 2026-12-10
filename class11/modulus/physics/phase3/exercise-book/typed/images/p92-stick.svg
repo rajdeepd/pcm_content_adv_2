@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="220" viewBox="0 0 460 220" font-family="Georgia, serif">
+  <rect width="460" height="220" fill="#fff"/>
+  <style>.halo { stroke:#fff; stroke-width:4px; paint-order:stroke fill; stroke-linejoin:round; }</style>
+  <defs>
+    <marker id="p92_stick_arrV" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="8" refY="6" orient="auto">
+      <path d="M0,2 L11,6 L0,10 Z" fill="#059669"/>
+    </marker>
+    <marker id="p92_stick_arrQ" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="8" refY="6" orient="auto">
+      <path d="M0,2 L11,6 L0,10 Z" fill="#b45309"/>
+    </marker>
+    <pattern id="p92_stick_hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="7" stroke="#94a3b8" stroke-width="1.2"/>
+    </pattern>
+  </defs>
+
+  <line x1="36" y1="168" x2="424" y2="168" stroke="#334155" stroke-width="2.2"/>
+  <rect x="36" y="168" width="388" height="12" fill="url(#p92_stick_hatch)"/>
+
+  <line x1="52" y1="128" x2="168" y2="128" stroke="#334155" stroke-width="2.2" stroke-linecap="round"/>
+  <line x1="52" y1="148" x2="168" y2="148" stroke="#334155" stroke-width="2.2" stroke-linecap="round"/>
+  <circle cx="180" cy="138" r="12" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+  <line x1="70" y1="96" x2="178" y2="96" stroke="#059669" stroke-width="2.4" marker-end="url(#p92_stick_arrV)"/>
+  <text class="halo" x="108" y="86" font-size="15" fill="#059669">blow</text>
+
+  <rect x="228" y="98" width="118" height="70" rx="3" fill="#fffbeb" stroke="#334155" stroke-width="2.2"/>
+  <text x="287" y="140" text-anchor="middle" font-size="18" fill="#0f172a">M</text>
+
+  <text class="halo" x="248" y="196" font-size="15" fill="#0f172a">&#956; = 0.2</text>
+  <line x1="346" y1="178" x2="414" y2="178" stroke="#b45309" stroke-width="1.6" marker-end="url(#p92_stick_arrQ)"/>
+  <text class="halo" x="350" y="204" font-size="14" fill="#b45309">s = 1.0 m</text>
+</svg>

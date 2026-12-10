@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="200" viewBox="0 0 240 200" font-family="Georgia, serif">
+  <defs>
+    <marker id="ax" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto">
+      <path d="M0,0 L6,3 L0,6 Z" fill="#111"/>
+    </marker>
+    <pattern id="hatch5" patternUnits="userSpaceOnUse" width="6" height="6" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="6" stroke="#94a3b8" stroke-width="1.2"/>
+    </pattern>
+    <clipPath id="remain">
+      <path d="M120,100 m-72,0 a72,72 0 1,0 144,0 a72,72 0 1,0 -144,0 M156,100 m-36,0 a36,36 0 1,1 72,0 a36,36 0 1,1 -72,0"/>
+    </clipPath>
+  </defs>
+  <rect width="240" height="200" fill="#fff"/>
+  <!-- remaining plate (large disc minus small disc) -->
+  <circle cx="120" cy="100" r="72" fill="url(#hatch5)" stroke="#111" stroke-width="1.6"/>
+  <circle cx="156" cy="100" r="36" fill="#fff" stroke="#111" stroke-width="1.5"/>
+  <!-- axes -->
+  <line x1="120" y1="100" x2="120" y2="28" stroke="#111" stroke-width="1.3" marker-end="url(#ax)"/>
+  <line x1="120" y1="100" x2="210" y2="100" stroke="#111" stroke-width="1.3" marker-end="url(#ax)"/>
+  <line x1="120" y1="100" x2="168" y2="148" stroke="#111" stroke-width="1.2" marker-end="url(#ax)"/>
+  <text x="128" y="34" font-size="14">y</text>
+  <text x="214" y="96" font-size="14">x</text>
+  <text x="172" y="160" font-size="14">z</text>
+  <circle cx="120" cy="100" r="2.4" fill="#111"/>
+  <text x="104" y="116" font-size="14" font-style="italic">O</text>
+  <!-- radius marks -->
+  <line x1="120" y1="100" x2="120" y2="28" stroke="none"/>
+  <line x1="120" y1="100" x2="48" y2="100" stroke="#111" stroke-width="1" stroke-dasharray="2 2"/>
+  <text x="72" y="94" font-size="13" font-style="italic">R</text>
+  <line x1="120" y1="100" x2="156" y2="100" stroke="#111" stroke-width="1"/>
+  <text x="128" y="92" font-size="12" font-style="italic">R/2</text>
+</svg>

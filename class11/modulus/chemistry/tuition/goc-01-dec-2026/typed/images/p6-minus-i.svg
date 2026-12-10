@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 268" role="img">
+  <title>Order of minus I strength, strongest on the left</title>
+  <g font-family="Georgia, 'Times New Roman', serif" fill="#1e3a8a">
+    <text x="16" y="28" font-size="16" fill="#b91c1c" font-weight="700">&#8722;I strength</text>
+    <path d="M16 34 q 8 5 16 0 t 16 0 t 16 0 t 16 0 t 16 0" fill="none" stroke="#b91c1c" stroke-width="1.4"/>
+
+    <!-- row 1: NH3+ > NO2 > CN > SO3H > CHO > COR -->
+    <text x="16" y="86" font-size="18" fill="#b91c1c">NH<tspan font-size="12" baseline-shift="sub">3</tspan><tspan font-size="13" baseline-shift="super">+</tspan></text>
+    <text x="78" y="86" font-size="18" text-anchor="middle" fill="#b91c1c">&gt;</text>
+    <text x="96" y="86" font-size="18">NO<tspan font-size="12" baseline-shift="sub">2</tspan></text>
+    <text x="158" y="86" font-size="18" text-anchor="middle" fill="#b91c1c">&gt;</text>
+    <text x="176" y="86" font-size="18">CN</text>
+    <text x="224" y="86" font-size="18" text-anchor="middle" fill="#b91c1c">&gt;</text>
+    <text x="242" y="86" font-size="18">SO<tspan font-size="12" baseline-shift="sub">3</tspan>H</text>
+    <text x="318" y="86" font-size="18" text-anchor="middle" fill="#b91c1c">&gt;</text>
+
+    <!-- CHO: carbon at (390, 80) -->
+    <line x1="348" y1="80" x2="390" y2="80" stroke="#1e40af" stroke-width="2" stroke-linecap="round"/>
+    <line x1="387" y1="80" x2="387" y2="58" stroke="#1e40af" stroke-width="2" stroke-linecap="butt"/>
+    <line x1="393" y1="80" x2="393" y2="58" stroke="#1e40af" stroke-width="2" stroke-linecap="butt"/>
+    <text x="390" y="50" font-size="16" text-anchor="middle">O</text>
+    <line x1="390" y1="80" x2="412" y2="80" stroke="#1e40af" stroke-width="2" stroke-linecap="round"/>
+    <text x="418" y="86" font-size="18">H</text>
+
+    <text x="468" y="86" font-size="18" text-anchor="middle" fill="#b91c1c">&gt;</text>
+
+    <!-- COR: carbon at (540, 80), chain continues, no letter -->
+    <line x1="498" y1="80" x2="540" y2="80" stroke="#1e40af" stroke-width="2" stroke-linecap="round"/>
+    <line x1="537" y1="80" x2="537" y2="58" stroke="#1e40af" stroke-width="2" stroke-linecap="butt"/>
+    <line x1="543" y1="80" x2="543" y2="58" stroke="#1e40af" stroke-width="2" stroke-linecap="butt"/>
+    <text x="540" y="50" font-size="16" text-anchor="middle">O</text>
+    <line x1="540" y1="80" x2="572" y2="80" stroke="#1e40af" stroke-width="2" stroke-linecap="round"/>
+
+    <!-- row 2: COOH > COCl > CONH2 > F > Cl > Br > I -->
+    <!-- COOH carbon at (70, 168) -->
+    <line x1="28" y1="168" x2="70" y2="168" stroke="#1e40af" stroke-width="2" stroke-linecap="round"/>
+    <line x1="67" y1="168" x2="67" y2="146" stroke="#1e40af" stroke-width="2" stroke-linecap="butt"/>
+    <line x1="73" y1="168" x2="73" y2="146" stroke="#1e40af" stroke-width="2" stroke-linecap="butt"/>
+    <text x="70" y="138" font-size="16" text-anchor="middle">O</text>
+    <line x1="70" y1="168" x2="92" y2="168" stroke="#1e40af" stroke-width="2" stroke-linecap="round"/>
+    <text x="98" y="174" font-size="18">OH</text>
+
+    <text x="158" y="174" font-size="18" text-anchor="middle" fill="#b91c1c">&gt;</text>
+
+    <!-- COCl carbon at (230, 168) -->
+    <line x1="188" y1="168" x2="230" y2="168" stroke="#1e40af" stroke-width="2" stroke-linecap="round"/>
+    <line x1="227" y1="168" x2="227" y2="146" stroke="#1e40af" stroke-width="2" stroke-linecap="butt"/>
+    <line x1="233" y1="168" x2="233" y2="146" stroke="#1e40af" stroke-width="2" stroke-linecap="butt"/>
+    <text x="230" y="138" font-size="16" text-anchor="middle">O</text>
+    <line x1="230" y1="168" x2="252" y2="168" stroke="#1e40af" stroke-width="2" stroke-linecap="round"/>
+    <text x="258" y="174" font-size="18">Cl</text>
+
+    <text x="308" y="174" font-size="18" text-anchor="middle" fill="#b91c1c">&gt;</text>
+
+    <!-- CONH2 carbon at (380, 168) -->
+    <line x1="338" y1="168" x2="380" y2="168" stroke="#1e40af" stroke-width="2" stroke-linecap="round"/>
+    <line x1="377" y1="168" x2="377" y2="146" stroke="#1e40af" stroke-width="2" stroke-linecap="butt"/>
+    <line x1="383" y1="168" x2="383" y2="146" stroke="#1e40af" stroke-width="2" stroke-linecap="butt"/>
+    <text x="380" y="138" font-size="16" text-anchor="middle">O</text>
+    <line x1="380" y1="168" x2="402" y2="168" stroke="#1e40af" stroke-width="2" stroke-linecap="round"/>
+    <text x="408" y="174" font-size="18">NH<tspan font-size="12" baseline-shift="sub">2</tspan></text>
+
+    <text x="478" y="174" font-size="18" text-anchor="middle" fill="#b91c1c">&gt;</text>
+    <text x="500" y="174" font-size="18">F</text>
+    <text x="536" y="174" font-size="18" text-anchor="middle" fill="#b91c1c">&gt;</text>
+    <text x="558" y="174" font-size="18">Cl</text>
+    <text x="600" y="174" font-size="18" text-anchor="middle" fill="#b91c1c">&gt;</text>
+    <text x="622" y="174" font-size="18">Br</text>
+    <text x="668" y="174" font-size="18" text-anchor="middle" fill="#b91c1c">&gt;</text>
+    <text x="690" y="174" font-size="18">I</text>
+
+    <!-- row 3 -->
+    <text x="16" y="236" font-size="18">OH</text>
+    <text x="64" y="236" font-size="18" text-anchor="middle" fill="#b91c1c">&gt;</text>
+    <text x="82" y="236" font-size="18">OR</text>
+    <text x="130" y="236" font-size="18" text-anchor="middle" fill="#b91c1c">&gt;</text>
+    <text x="148" y="236" font-size="18">NH<tspan font-size="12" baseline-shift="sub">2</tspan></text>
+    <text x="210" y="236" font-size="18" text-anchor="middle" fill="#b91c1c">&gt;</text>
+    <text x="228" y="236" font-size="18">C<tspan font-size="12" baseline-shift="sub">6</tspan>H<tspan font-size="12" baseline-shift="sub">5</tspan></text>
+    <text x="300" y="236" font-size="18" text-anchor="middle" fill="#b91c1c">&gt;</text>
+    <text x="318" y="236" font-size="18">CH<tspan font-size="12" baseline-shift="sub">2</tspan>=CH</text>
+    <text x="410" y="236" font-size="18" text-anchor="middle" fill="#b91c1c">&gt;</text>
+    <text x="428" y="236" font-size="18">H</text>
+    <text x="470" y="236" font-size="15" fill="#1a1a1a">less &#8722;I strength</text>
+  </g>
+</svg>

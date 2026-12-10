@@ -1,0 +1,33 @@
+{
+  "scan_file": "page-020.png",
+  "scan_num": null,
+  "book_page": "020",
+  "columns": 1,
+  "image": {
+    "width": 1400,
+    "height": 2155
+  },
+  "content_region": {
+    "x": 9,
+    "y": 45,
+    "w": 1382,
+    "h": 2101
+  },
+  "figure_count": 1,
+  "figures": [
+    {
+      "column": "left",
+      "bbox": {
+        "x": 255,
+        "y": 840,
+        "w": 450,
+        "h": 347
+      },
+      "area": 156150,
+      "aspect": 1.297,
+      "method": "manual",
+      "ink_density": 0,
+      "id": 1
+    }
+  ]
+}

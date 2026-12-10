@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="260" viewBox="0 0 300 260" font-family="Georgia, serif">
+  <rect width="300" height="260" fill="#fff"/>
+  <style>.halo { stroke:#fff; stroke-width:4px; paint-order:stroke fill; stroke-linejoin:round; }</style>
+  <defs>
+    <marker id="p25f2arrV" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0,1.5 L9,5 L0,8.5 Z" fill="#059669"/>
+    </marker>
+    <marker id="p25f2arrR" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0,1.5 L9,5 L0,8.5 Z" fill="#1d4ed8"/>
+    </marker>
+  </defs>
+  <circle cx="150" cy="140" r="72" fill="#eef4ff" stroke="#334155" stroke-width="2.2"/>
+  <line x1="150" y1="28" x2="150" y2="232" stroke="#334155" stroke-width="1.8"/>
+  <text class="halo" x="160" y="36" font-size="14" fill="#0f172a">axis</text>
+  <line x1="150" y1="140" x2="214" y2="140" stroke="#1d4ed8" stroke-width="2" marker-end="url(#p25f2arrR)"/>
+  <text class="halo" x="176" y="160" font-size="15" fill="#1d4ed8">r</text>
+  <line x1="214" y1="140" x2="250" y2="92" stroke="#059669" stroke-width="2.2" marker-end="url(#p25f2arrV)"/>
+  <text class="halo" x="252" y="88" font-size="16" font-weight="700" fill="#059669">v</text>
+  <circle cx="150" cy="140" r="2.6" fill="#334155"/>
+</svg>

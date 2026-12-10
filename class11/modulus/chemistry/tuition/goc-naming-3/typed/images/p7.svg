@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 0 646 319" width="646" height="319">
+<rect x="-4" y="0" width="646" height="319" fill="#ffffff"/>
+<line x1="250.0" y1="34.0" x2="286.0" y2="34.0" stroke="#1e293b" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="442.0" y1="34.0" x2="508.0" y2="34.0" stroke="#1e293b" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="53.6" y1="69.4" x2="64.6" y2="69.4" stroke="#1e293b" stroke-width="1.9" stroke-linecap="round"/>
+<line x1="93.1" y1="69.4" x2="104.1" y2="69.4" stroke="#1e293b" stroke-width="1.9" stroke-linecap="round"/>
+<line x1="22.0" y1="123.0" x2="46.0" y2="137.0" stroke="#1e293b" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="46.0" y1="137.0" x2="70.0" y2="123.0" stroke="#1e293b" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="104.0" y1="133.0" x2="126.0" y2="119.0" stroke="#1e293b" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="126.0" y1="119.0" x2="150.0" y2="133.0" stroke="#1e293b" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="22.0" y1="143.0" x2="70.0" y2="137.0" stroke="#c81e1e" stroke-width="1.4" stroke-linecap="round"/>
+<line x1="53.6" y1="194.4" x2="64.6" y2="194.4" stroke="#1e293b" stroke-width="1.9" stroke-linecap="round"/>
+<line x1="93.1" y1="194.4" x2="104.1" y2="194.4" stroke="#1e293b" stroke-width="1.9" stroke-linecap="round"/>
+<line x1="71.9" y1="208.0" x2="121.9" y2="208.0" stroke="#c81e1e" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="22.0" y1="277.0" x2="46.0" y2="263.0" stroke="#1e293b" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="46.0" y1="263.0" x2="70.0" y2="277.0" stroke="#1e293b" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="105.0" y1="263.0" x2="125.8" y2="275.0" stroke="#1e293b" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="125.8" y1="275.0" x2="146.6" y2="263.0" stroke="#1e293b" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="146.6" y1="263.0" x2="167.4" y2="275.0" stroke="#1e293b" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="167.4" y1="275.0" x2="188.2" y2="263.0" stroke="#1e293b" stroke-width="2.2" stroke-linecap="round"/>
+<text x="250.0" y="28.0" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#1e293b" text-anchor="start" font-weight="normal">CN</text>
+<text x="440.0" y="28.0" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#1e293b" text-anchor="start" font-weight="normal">IUPAC</text>
+<text x="20.0" y="75.0" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#1e293b" text-anchor="start" font-weight="normal">CH<tspan dy="4.8" font-size="12.2">3</tspan></text>
+<text x="66.6" y="75.0" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#1e293b" text-anchor="start" font-weight="normal">NH</text>
+<text x="106.1" y="75.0" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#1e293b" text-anchor="start" font-weight="normal">CH<tspan dy="4.8" font-size="12.2">3</tspan></text>
+<ellipse cx="35.81" cy="69" rx="26" ry="17" fill="none" stroke="#c81e1e" stroke-width="1.6"/>
+<ellipse cx="121.91000000000001" cy="69" rx="26" ry="17" fill="none" stroke="#c81e1e" stroke-width="1.6"/>
+<text x="250.0" y="75.0" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#c81e1e" text-anchor="start" font-weight="normal">Dimethyl amine</text>
+<text x="440.0" y="75.0" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#c81e1e" text-anchor="start" font-weight="normal">N-Methyl methanamine</text>
+<text x="73.0" y="133.0" font-family="Georgia, 'Times New Roman', serif" font-size="16" fill="#1e293b" text-anchor="start" font-weight="normal">NH</text>
+<ellipse cx="126.03999999999999" cy="126" rx="32" ry="16" fill="none" stroke="#c81e1e" stroke-width="1.6"/>
+<text x="250.0" y="135.0" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#c81e1e" text-anchor="start" font-weight="normal">Diethyl amine</text>
+<text x="440.0" y="135.0" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#c81e1e" text-anchor="start" font-weight="normal">N-Ethyl ethanamine</text>
+<text x="20.0" y="200.0" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#1e293b" text-anchor="start" font-weight="normal">CH<tspan dy="4.8" font-size="12.2">3</tspan></text>
+<text x="66.6" y="200.0" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#1e293b" text-anchor="start" font-weight="normal">NH</text>
+<text x="106.1" y="200.0" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#1e293b" text-anchor="start" font-weight="normal">C<tspan dy="4.8" font-size="12.2">2</tspan><tspan dy="-4.8">H</tspan><tspan dy="4.8" font-size="12.2">5</tspan></text>
+<ellipse cx="35.81" cy="194" rx="26" ry="17" fill="none" stroke="#c81e1e" stroke-width="1.6"/>
+<text x="250.0" y="200.0" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#c81e1e" text-anchor="start" font-weight="normal">Ethyl methyl amine</text>
+<text x="440.0" y="200.0" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#c81e1e" text-anchor="start" font-weight="normal">N-Methyl ethanamine</text>
+<text x="450.0" y="226.0" font-family="Georgia, 'Times New Roman', serif" font-size="14" fill="#c81e1e" text-anchor="start" font-weight="normal">(small C)  (large C)</text>
+<text x="76.0" y="269.0" font-family="Georgia, 'Times New Roman', serif" font-size="16" fill="#1e293b" text-anchor="start" font-weight="normal">NH</text>
+<text x="46.0" y="301.0" font-family="Georgia, 'Times New Roman', serif" font-size="15" fill="#c81e1e" text-anchor="middle" font-weight="normal">Pr</text>
+<text x="149.0" y="301.0" font-family="Georgia, 'Times New Roman', serif" font-size="15" fill="#c81e1e" text-anchor="middle" font-weight="normal">Pe</text>
+<text x="250.0" y="275.0" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#c81e1e" text-anchor="start" font-weight="normal">Pentyl propyl amine</text>
+<text x="440.0" y="275.0" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#c81e1e" text-anchor="start" font-weight="normal">N-Propyl pentanamine</text>
+</svg>

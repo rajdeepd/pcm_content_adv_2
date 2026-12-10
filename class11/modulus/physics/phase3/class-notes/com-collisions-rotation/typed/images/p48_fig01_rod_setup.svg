@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="140" viewBox="0 0 360 140" font-family="Georgia, serif">
+  <rect width="360" height="140" fill="#fff"/>
+  <style>.halo{stroke:#fff;stroke-width:4px;paint-order:stroke fill;stroke-linejoin:round}</style>
+  <defs>
+    <marker id="p48setupA" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#1d4ed8"/>
+    </marker>
+  </defs>
+  <rect x="40" y="58" width="280" height="10" rx="2" fill="#eef4ff" stroke="#334155" stroke-width="1.8"/>
+  <line x1="180" y1="16" x2="180" y2="118" stroke="#b91c1c" stroke-width="1.6" stroke-dasharray="6 3"/>
+  <text class="halo" x="188" y="22" font-size="14" fill="#b91c1c">axis</text>
+  <circle cx="180" cy="63" r="3.2" fill="#b91c1c"/>
+  <text class="halo" x="164" y="50" font-size="15" fill="#b91c1c">O</text>
+  <rect x="218" y="56" width="16" height="14" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.4"/>
+  <text class="halo" x="226" y="48" text-anchor="middle" font-size="14" fill="#1d4ed8">dm</text>
+  <line x1="180" y1="96" x2="226" y2="96" stroke="#1d4ed8" stroke-width="1.5" marker-end="url(#p48setupA)"/>
+  <text class="halo" x="203" y="114" text-anchor="middle" font-size="16" font-style="italic" fill="#1d4ed8">x</text>
+  <text class="halo" x="48" y="50" font-size="14" fill="#475569">&#8722;&#8467;/2</text>
+  <text class="halo" x="292" y="50" font-size="14" fill="#475569">+&#8467;/2</text>
+</svg>

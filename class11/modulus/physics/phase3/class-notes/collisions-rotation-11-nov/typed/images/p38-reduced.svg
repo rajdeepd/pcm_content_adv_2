@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 180" font-family="Georgia, 'Times New Roman', serif">
+<defs>
+<marker id="arr" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" refX="9" refY="5.5" orient="auto">
+<path d="M0,1.2 L10,5.5 L0,9.8 Z" fill="#334155"/>
+</marker>
+<style>.h{stroke:#fff;stroke-width:5px;paint-order:stroke fill;}</style>
+</defs>
+<rect width="480" height="180" fill="#ffffff"/>
+<line x1="70" y1="24" x2="70" y2="156" stroke="#334155" stroke-width="1.8" marker-end="url(#arr)"/>
+<text class="h" x="78" y="22" font-size="14" font-style="italic" fill="#0f172a" text-anchor="start">axis</text>
+<line x1="70" y1="96" x2="390" y2="96" stroke="#334155" stroke-width="2.4"/>
+<circle cx="390" cy="96" r="16" fill="#fef3c7" stroke="#334155" stroke-width="1.8"/>
+<text class="h" x="390" y="78" font-size="16" font-style="italic" fill="#0f172a" text-anchor="middle">mu</text>
+<line x1="70" y1="128" x2="390" y2="128" stroke="#334155" stroke-width="1.8"/>
+<line x1="70" y1="122" x2="70" y2="134" stroke="#334155" stroke-width="1.2"/>
+<line x1="390" y1="122" x2="390" y2="134" stroke="#334155" stroke-width="1.2"/>
+<text class="h" x="230" y="124" font-size="16" font-style="italic" fill="#0f172a" text-anchor="middle">l</text>
+<path d="M70,58 A18,18 0 0 1 88,76" fill="none" stroke="#334155" stroke-width="1.8" marker-end="url(#arr)"/>
+<text class="h" x="96" y="58" font-size="15" font-style="italic" fill="#0f172a" text-anchor="start">omega</text>
+<text class="h" x="240" y="164" font-size="14" font-style="italic" fill="#0f172a" text-anchor="middle">same I about the axis as the two masses</text>
+</svg>

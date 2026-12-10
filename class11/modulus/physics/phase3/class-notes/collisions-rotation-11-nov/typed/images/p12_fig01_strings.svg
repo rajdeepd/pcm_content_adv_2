@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="280" viewBox="0 0 520 280" font-family="Georgia, 'Times New Roman', serif">
+  <defs>
+    <pattern id="p12ceil" patternUnits="userSpaceOnUse" width="8" height="8" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#94a3b8" stroke-width="1.2"/>
+    </pattern>
+    <style>.halo { stroke:#fff; stroke-width:6px; paint-order:stroke fill; stroke-linejoin:round; }</style>
+  </defs>
+  <rect width="520" height="280" fill="#ffffff"/>
+  <rect x="64" y="36" width="392" height="16" fill="url(#p12ceil)" stroke="#334155" stroke-width="1.6"/>
+  <line x1="148" y1="52" x2="148" y2="198" stroke="#1d4ed8" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="372" y1="52" x2="372" y2="198" stroke="#1d4ed8" stroke-width="2.4" stroke-linecap="round"/>
+  <rect x="112" y="198" width="296" height="18" rx="8" fill="#eef4ff" stroke="#334155" stroke-width="2"/>
+  <circle cx="260" cy="207" r="3.6" fill="#334155"/>
+  <text class="halo" x="118" y="128" font-size="30" font-style="italic" fill="#0f172a">A</text>
+  <text class="halo" x="346" y="128" font-size="30" font-style="italic" fill="#0f172a">B</text>
+  <text class="halo" x="248" y="188" font-size="30" font-style="italic" fill="#0f172a">m</text>
+</svg>

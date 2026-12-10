@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 210" font-family="Georgia, 'Times New Roman', serif">
+<defs>
+<marker id="arr" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" refX="9" refY="5.5" orient="auto">
+<path d="M0,1.2 L10,5.5 L0,9.8 Z" fill="#334155"/>
+</marker>
+<style>.h{stroke:#fff;stroke-width:5px;paint-order:stroke fill;}</style>
+</defs>
+<rect width="560" height="210" fill="#ffffff"/>
+<line x1="16" y1="70" x2="232" y2="70" stroke="#334155" stroke-width="2.2"/>
+<line x1="232" y1="70" x2="232" y2="168" stroke="#334155" stroke-width="2.2"/>
+<line x1="328" y1="70" x2="328" y2="168" stroke="#334155" stroke-width="2.2"/>
+<line x1="328" y1="70" x2="544" y2="70" stroke="#334155" stroke-width="2.2"/>
+<circle cx="280" cy="118" r="48" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+<text class="h" x="280" y="122" font-size="16" font-style="italic" fill="#0f172a" text-anchor="middle">m</text>
+<text class="h" x="280" y="158" font-size="14" font-style="italic" fill="#0f172a" text-anchor="middle">R</text>
+<path d="M300,96 A22,22 0 1 1 268,90" fill="none" stroke="#334155" stroke-width="1.7" marker-end="url(#arr)"/>
+<text class="h" x="318" y="88" font-size="14" font-style="italic" fill="#0f172a" text-anchor="start">omega</text>
+<rect x="36" y="46" width="46" height="24" rx="3" fill="#dbeafe" stroke="#334155" stroke-width="1.6"/>
+<text class="h" x="59" y="63" font-size="14" font-style="italic" fill="#0f172a" text-anchor="middle">m</text>
+<line x1="86" y1="58" x2="130" y2="58" stroke="#334155" stroke-width="2" marker-end="url(#arr)"/>
+<text class="h" x="108" y="50" font-size="15" font-style="italic" fill="#0f172a" text-anchor="middle">u</text>
+<rect x="450" y="46" width="46" height="24" rx="3" fill="#dbeafe" stroke="#334155" stroke-width="1.6"/>
+<text class="h" x="473" y="63" font-size="14" font-style="italic" fill="#0f172a" text-anchor="middle">m</text>
+<line x1="500" y1="58" x2="536" y2="58" stroke="#334155" stroke-width="2" marker-end="url(#arr)"/>
+<text class="h" x="522" y="50" font-size="15" font-style="italic" fill="#0f172a" text-anchor="middle">v</text>
+<text class="h" x="280" y="196" font-size="14" font-style="italic" fill="#0f172a" text-anchor="middle">fixed axis</text>
+</svg>

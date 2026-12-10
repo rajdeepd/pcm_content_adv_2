@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 220" role="img" aria-labelledby="t">
+  <title id="t">Secondary amine metamers</title>
+  <rect width="600" height="220" fill="#fff"/>
+  <text x="24" y="30" font-size="17" fill="#b91c1c" font-family="Georgia, 'Times New Roman', serif">2° amines:</text>
+  <text x="140" y="30" font-size="15" fill="#b91c1c" font-family="Georgia, 'Times New Roman', serif">minimum 4C required</text>
+  <polyline points="40,90 65,75" fill="none" stroke="#1e3a8a" stroke-width="2.2"/>
+  <text x="70" y="85" font-size="14" fill="#0f172a" font-family="Georgia, 'Times New Roman', serif">NH</text>
+  <polyline points="100,75 125,90" fill="none" stroke="#1e3a8a" stroke-width="2.2"/>
+  <text x="160" y="88" font-size="14" fill="#0f172a" font-family="Georgia, 'Times New Roman', serif">diethylamine</text>
+  <text x="40" y="150" font-size="14" fill="#0f172a" font-family="Georgia, 'Times New Roman', serif">CH&#8323;—NH—</text>
+  <polyline points="140,140 165,125 190,140 215,125" fill="none" stroke="#1e3a8a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="240" y="145" font-size="14" fill="#0f172a" font-family="Georgia, 'Times New Roman', serif">methylpropylamine</text>
+  <path d="M420,70 C445,70 445,120 445,120 C445,170 445,180 420,180" fill="none" stroke="#0f172a" stroke-width="1.5"/>
+  <text x="460" y="115" font-size="14" fill="#0f172a" font-family="Georgia, 'Times New Roman', serif">2° amines</text>
+  <text x="460" y="140" font-size="14" fill="#b91c1c" font-family="Georgia, 'Times New Roman', serif">metamers</text>
+</svg>

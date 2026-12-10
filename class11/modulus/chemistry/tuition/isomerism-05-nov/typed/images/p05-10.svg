@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 260" role="img" aria-labelledby="t">
+  <title id="t">Positional isomers — 1-, 2-, 3-chloropentane</title>
+  <rect width="560" height="260" fill="#fff"/>
+  <text x="24" y="28" font-size="18" fill="#b91c1c" font-family="Georgia, 'Times New Roman', serif">Alkyl Halides</text>
+  <!-- 1-chloro -->
+  <polyline points="40,70 70,50 100,70 130,50 160,70" fill="none" stroke="#1e3a8a" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="168" y="76" font-size="15" fill="#b91c1c" font-family="Georgia, 'Times New Roman', serif">Cl</text>
+  <text x="240" y="70" font-size="15" fill="#0f172a" font-family="Georgia, 'Times New Roman', serif">1-chloropentane</text>
+  <!-- 2-chloro -->
+  <polyline points="40,130 70,110 100,130 130,110 160,130" fill="none" stroke="#1e3a8a" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="130" y1="110" x2="130" y2="88" stroke="#1e3a8a" stroke-width="2.3"/>
+  <text x="122" y="82" font-size="15" fill="#b91c1c" font-family="Georgia, 'Times New Roman', serif">Cl</text>
+  <text x="240" y="130" font-size="15" fill="#0f172a" font-family="Georgia, 'Times New Roman', serif">2-chloropentane</text>
+  <!-- 3-chloro -->
+  <polyline points="40,200 70,180 100,200 130,180 160,200" fill="none" stroke="#1e3a8a" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="100" y1="200" x2="100" y2="222" stroke="#1e3a8a" stroke-width="2.3"/>
+  <text x="92" y="240" font-size="15" fill="#b91c1c" font-family="Georgia, 'Times New Roman', serif">Cl</text>
+  <text x="240" y="205" font-size="15" fill="#0f172a" font-family="Georgia, 'Times New Roman', serif">3-chloropentane</text>
+  <path d="M420,55 C445,55 445,130 445,130 C445,205 445,215 420,215" fill="none" stroke="#0f172a" stroke-width="1.6"/>
+  <text x="460" y="120" font-size="14" fill="#0f172a" font-family="Georgia, 'Times New Roman', serif">Same M.F.</text>
+  <text x="460" y="142" font-size="14" fill="#0f172a" font-family="Georgia, 'Times New Roman', serif">Diff. Cl position</text>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 168" role="img">
+  <title>Inductive effect along a chain toward the more electronegative atom X</title>
+  <g font-family="Georgia, 'Times New Roman', serif">
+  <line x1="86" y1="78" x2="144" y2="78" stroke="#1e40af" stroke-width="2.2" stroke-linecap="round"/>
+  <line x1="176" y1="78" x2="234" y2="78" stroke="#1e40af" stroke-width="2.2" stroke-linecap="round"/>
+  <line x1="266" y1="78" x2="324" y2="78" stroke="#1e40af" stroke-width="2.2" stroke-linecap="round"/>
+  <line x1="356" y1="78" x2="414" y2="78" stroke="#1e40af" stroke-width="2.2" stroke-linecap="round"/>
+  <line x1="448" y1="78" x2="560" y2="78" stroke="#1e40af" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M548 78 L568 78 L560 70 M568 78 L560 86" fill="none" stroke="#b91c1c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="70" y="84" font-size="20" text-anchor="middle" fill="#1e3a8a">C</text>
+  <text x="70" y="50" font-size="15" text-anchor="middle" fill="#b91c1c">δ+4</text>
+  <text x="160" y="84" font-size="20" text-anchor="middle" fill="#1e3a8a">C</text>
+  <text x="160" y="50" font-size="15" text-anchor="middle" fill="#b91c1c">δ+3</text>
+  <text x="250" y="84" font-size="20" text-anchor="middle" fill="#1e3a8a">C</text>
+  <text x="250" y="50" font-size="15" text-anchor="middle" fill="#b91c1c">δ+2</text>
+  <text x="340" y="84" font-size="20" text-anchor="middle" fill="#1e3a8a">C</text>
+  <text x="340" y="50" font-size="15" text-anchor="middle" fill="#b91c1c">δ+</text>
+  <text x="430" y="84" font-size="20" text-anchor="middle" fill="#1e3a8a">C</text>
+  <text x="430" y="50" font-size="15" text-anchor="middle" fill="#b91c1c">δ−</text>
+  <text x="600" y="85" font-size="22" text-anchor="middle" fill="#b91c1c" font-weight="700">X</text>
+  <text x="600" y="28" font-size="14" text-anchor="middle" fill="#1a1a1a">X = more E.N. atom</text>
+  <path d="M430 96 C470 128, 520 128, 555 100" fill="none" stroke="#b91c1c" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M548 96 L560 100 L546 108" fill="none" stroke="#b91c1c" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="490" y="146" font-size="14" text-anchor="middle" fill="#b91c1c">sp3</text>
+  <path d="M70 100 L70 124" fill="none" stroke="#b91c1c" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M70 100 L64 110 M70 100 L76 110" fill="none" stroke="#b91c1c" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="70" y="142" font-size="14" text-anchor="middle" fill="#b91c1c">no I.E.</text>
+  </g>
+</svg>

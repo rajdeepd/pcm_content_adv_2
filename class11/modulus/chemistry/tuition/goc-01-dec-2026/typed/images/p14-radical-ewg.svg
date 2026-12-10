@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 50" role="img">
+  <title>Electron withdrawing group makes the radical less stable</title>
+  <g font-family="Georgia, 'Times New Roman', serif">
+  <text x="16" y="32" font-size="18" text-anchor="middle" fill="#1e3a8a">R</text>
+  <line x1="40" y1="26" x2="90" y2="26" stroke="#b91c1c" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M58 26 L44 20 M44 26 L58 32" fill="none" stroke="#b91c1c" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="106" y="32" font-size="16" text-anchor="middle" fill="#1e3a8a">CH2</text>
+  <circle cx="140" cy="24" r="3.2" fill="#b91c1c"/>
+  <text x="160" y="32" font-size="14" text-anchor="start" fill="#b91c1c">unstable, R = −I, EWG</text>
+  </g>
+</svg>

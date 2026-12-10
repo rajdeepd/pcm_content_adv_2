@@ -1,0 +1,89 @@
+{
+  "scan_file": "page-003.png",
+  "scan_num": null,
+  "book_page": "003",
+  "columns": 1,
+  "image": {
+    "width": 1400,
+    "height": 1901
+  },
+  "content_region": {
+    "x": 9,
+    "y": 45,
+    "w": 1382,
+    "h": 1847
+  },
+  "figure_count": 5,
+  "figures": [
+    {
+      "column": "left",
+      "bbox": {
+        "x": 155,
+        "y": 720,
+        "w": 976,
+        "h": 150
+      },
+      "area": 146400,
+      "aspect": 6.507,
+      "method": "manual",
+      "ink_density": 0,
+      "id": 1
+    },
+    {
+      "column": "right",
+      "bbox": {
+        "x": 864,
+        "y": 900,
+        "w": 185,
+        "h": 179
+      },
+      "area": 33115,
+      "aspect": 1.034,
+      "method": "manual",
+      "ink_density": 0,
+      "id": 2
+    },
+    {
+      "column": "left",
+      "bbox": {
+        "x": 228,
+        "y": 938,
+        "w": 262,
+        "h": 138
+      },
+      "area": 36156,
+      "aspect": 1.899,
+      "method": "manual",
+      "ink_density": 0,
+      "id": 3
+    },
+    {
+      "column": "left",
+      "bbox": {
+        "x": 228,
+        "y": 1100,
+        "w": 238,
+        "h": 185
+      },
+      "area": 44030,
+      "aspect": 1.286,
+      "method": "manual",
+      "ink_density": 0,
+      "id": 4
+    },
+    {
+      "column": "left",
+      "bbox": {
+        "x": 93,
+        "y": 1282,
+        "w": 665,
+        "h": 335
+      },
+      "area": 222775,
+      "aspect": 1.985,
+      "method": "manual",
+      "ink_density": 0,
+      "id": 5
+    }
+  ]
+}

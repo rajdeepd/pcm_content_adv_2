@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="240" viewBox="0 0 420 240" font-family="Georgia, serif">
+  <rect width="420" height="240" fill="#fff"/>
+  <line x1="90" y1="190" x2="250" y2="70" stroke="#1d4ed8" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="90" cy="190" r="5" fill="#1e3a8a"/>
+  <circle cx="250" cy="70" r="5" fill="#1e3a8a"/>
+  <text x="72" y="210" font-size="16" fill="#1e3a8a">A</text>
+  <text x="258" y="64" font-size="16" fill="#1e3a8a">B</text>
+  <line x1="90" y1="190" x2="90" y2="100" stroke="#047857" stroke-width="2.2" marker-end="url(#v)"/>
+  <text x="74" y="96" font-size="16" fill="#047857">v</text>
+  <line x1="250" y1="70" x2="360" y2="70" stroke="#b45309" stroke-width="2.2" marker-end="url(#vp)"/>
+  <text x="366" y="74" font-size="16" fill="#b45309">v&#8242;</text>
+  <path d="M90,160 A30,30 0 0 1 108,168" fill="none" stroke="#334155" stroke-width="1.2"/>
+  <text x="108" y="158" font-size="13" fill="#334155">30&#176;</text>
+  <path d="M290,70 A40,40 0 0 0 270,90" fill="none" stroke="#334155" stroke-width="1.2"/>
+  <text x="292" y="96" font-size="13" fill="#334155">60&#176;</text>
+  <text x="150" y="150" font-size="15" fill="#1d4ed8">&#8467;</text>
+  <defs>
+    <marker id="v" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#047857"/></marker>
+    <marker id="vp" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#b45309"/></marker>
+  </defs>
+</svg>

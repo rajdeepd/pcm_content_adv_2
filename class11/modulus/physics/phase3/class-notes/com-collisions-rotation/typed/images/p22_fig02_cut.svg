@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="280" viewBox="0 0 320 280" font-family="Georgia, serif">
+  <rect width="320" height="280" fill="#fff"/>
+  <style>.halo { stroke:#fff; stroke-width:4px; paint-order:stroke fill; stroke-linejoin:round; }</style>
+  <defs>
+    <marker id="p22_fig02_cut_arrV" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="8" refY="6" orient="auto">
+      <path d="M0,2 L11,6 L0,10 Z" fill="#059669"/>
+    </marker>
+    <marker id="p22_fig02_cut_arrT" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="8" refY="6" orient="auto">
+      <path d="M0,2 L11,6 L0,10 Z" fill="#1d4ed8"/>
+    </marker>
+    <marker id="p22_fig02_cut_arrQ" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="8" refY="6" orient="auto">
+      <path d="M0,2 L11,6 L0,10 Z" fill="#b45309"/>
+    </marker>
+    <marker id="p22_fig02_cut_arrS" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="8" refY="6" orient="auto">
+      <path d="M0,2 L11,6 L0,10 Z" fill="#334155"/>
+    </marker>
+    <pattern id="p22_fig02_cut_hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="7" stroke="#94a3b8" stroke-width="1.2"/>
+    </pattern>
+    
+  </defs>
+
+  <line x1="40" y1="36" x2="280" y2="36" stroke="#334155" stroke-width="2.2"/>
+  <rect x="40" y="26" width="240" height="10" fill="url(#p22_fig02_cut_hatch)"/>
+  <line x1="150" y1="36" x2="150" y2="20" stroke="#1d4ed8" stroke-width="2" marker-end="url(#p22_fig02_cut_arrT)"/>
+  <text class="halo" x="88" y="28" font-size="14" fill="#1d4ed8">T = ?</text>
+  <ellipse cx="150" cy="50" rx="5" ry="7" fill="none" stroke="#334155" stroke-width="1.6"/>
+    <ellipse cx="150" cy="66" rx="5" ry="7" fill="none" stroke="#334155" stroke-width="1.6"/>
+    <ellipse cx="150" cy="82" rx="5" ry="7" fill="none" stroke="#334155" stroke-width="1.6"/>
+    <ellipse cx="150" cy="98" rx="5" ry="7" fill="none" stroke="#334155" stroke-width="1.6"/>
+    <ellipse cx="150" cy="114" rx="5" ry="7" fill="none" stroke="#334155" stroke-width="1.6"/>
+    <ellipse cx="150" cy="130" rx="5" ry="7" fill="none" stroke="#334155" stroke-width="1.6"/>
+    <ellipse cx="150" cy="146" rx="5" ry="7" fill="none" stroke="#334155" stroke-width="1.6"/>
+    <ellipse cx="150" cy="162" rx="5" ry="7" fill="none" stroke="#334155" stroke-width="1.6"/>
+    <ellipse cx="150" cy="178" rx="5" ry="7" fill="none" stroke="#334155" stroke-width="1.6"/>
+  <ellipse cx="210" cy="90" rx="5" ry="7" fill="none" stroke="#334155" stroke-width="1.6"/>
+    <ellipse cx="210" cy="106" rx="5" ry="7" fill="none" stroke="#334155" stroke-width="1.6"/>
+    <ellipse cx="210" cy="122" rx="5" ry="7" fill="none" stroke="#334155" stroke-width="1.6"/>
+    <ellipse cx="210" cy="138" rx="5" ry="7" fill="none" stroke="#334155" stroke-width="1.6"/>
+    <ellipse cx="210" cy="154" rx="5" ry="7" fill="none" stroke="#334155" stroke-width="1.6"/>
+    <ellipse cx="210" cy="170" rx="5" ry="7" fill="none" stroke="#334155" stroke-width="1.6"/>
+  <line x1="232" y1="50" x2="232" y2="110" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="3 3"/>
+  <text class="halo" x="244" y="86" font-size="15" fill="#0f172a">y</text>
+  <line x1="210" y1="70" x2="210" y2="86" stroke="#059669" stroke-width="2" marker-end="url(#p22_fig02_cut_arrV)"/>
+  <text class="halo" x="250" y="150" font-size="13" fill="#059669">v = ?</text>
+  <path d="M 150 186 A 30 16 0 0 0 210 176" fill="none" stroke="#334155" stroke-width="1.8"/>
+
+</svg>

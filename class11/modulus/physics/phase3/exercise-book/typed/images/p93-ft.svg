@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="340" height="200" viewBox="0 0 340 200" font-family="Georgia, serif">
+  <rect width="340" height="200" fill="#fff"/>
+  <line x1="50" y1="156" x2="50" y2="40" stroke="#334155" stroke-width="1.6" marker-end="url(#ax)"/>
+  <line x1="50" y1="156" x2="300" y2="156" stroke="#334155" stroke-width="1.6" marker-end="url(#ax)"/>
+  <text x="62" y="34" font-size="14" fill="#0f172a">F (N)</text>
+  <text x="304" y="160" font-size="14" fill="#0f172a">t (s)</text>
+  <line x1="50" y1="76" x2="200" y2="76" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <line x1="200" y1="76" x2="200" y2="156" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <polyline points="50,156 200,76 250,156" fill="none" stroke="#1d4ed8" stroke-width="2.2"/>
+  <text x="28" y="80" font-size="14" fill="#0f172a">20</text>
+  <text x="44" y="174" font-size="14" fill="#0f172a">0</text>
+  <text x="194" y="174" font-size="14" fill="#0f172a">6</text>
+  <text x="244" y="174" font-size="14" fill="#0f172a">8</text>
+  <defs>
+    <marker id="ax" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#334155"/></marker>
+  </defs>
+</svg>

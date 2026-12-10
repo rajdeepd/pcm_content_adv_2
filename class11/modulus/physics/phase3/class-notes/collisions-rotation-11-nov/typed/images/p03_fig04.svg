@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="220" viewBox="0 0 240 220" font-family="Georgia, 'Times New Roman', serif">
+  <defs>
+    <style>.halo { stroke:#fff; stroke-width:6px; paint-order:stroke fill; stroke-linejoin:round; }</style>
+  </defs>
+  <rect width="240" height="220" fill="#ffffff"/>
+
+  <rect x="30" y="24" width="180" height="172" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+  <line x1="30" y1="24" x2="210" y2="196" stroke="#334155" stroke-width="1.6"/>
+  <line x1="210" y1="24" x2="30" y2="196" stroke="#334155" stroke-width="1.6"/>
+  <text class="halo" x="108" y="70" font-size="26" fill="#0f172a">M</text>
+  <text class="halo" x="58" y="118" font-size="26" fill="#0f172a">M</text>
+  <text class="halo" x="158" y="118" font-size="26" fill="#0f172a">M</text>
+  <text class="halo" x="108" y="166" font-size="26" fill="#0f172a">M</text>
+</svg>

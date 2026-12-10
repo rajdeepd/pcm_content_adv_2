@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300" font-family="Georgia, 'Times New Roman', serif">
+  <defs>
+    <marker id="arrV" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M0,1.5 L11,6 L0,10.5 Z" fill="#059669"/>
+    </marker>
+    <style>.halo { stroke:#fff; stroke-width:6px; paint-order:stroke fill; stroke-linejoin:round; }</style>
+  </defs>
+  <rect width="400" height="300" fill="#ffffff"/>
+
+  <!-- wedge, 37 degrees at the left -->
+  <polygon points="40,250 320,250 320,40" fill="#eef4ff" stroke="#334155" stroke-width="2"/>
+  <path d="M 86,250 A 46,46 0 0,0 76.7,222.3" fill="none" stroke="#334155" stroke-width="1.5"/>
+  <text class="halo" x="92" y="236" font-size="24" fill="#0f172a">37&#176;</text>
+  <text class="halo" x="228" y="210" font-size="30" fill="#0f172a">4 kg</text>
+
+  <!-- 1 kg block approaching along the normal -->
+  <line x1="140" y1="50" x2="200" y2="130" stroke="#059669" stroke-width="2.6" marker-end="url(#arrV)"/>
+  <circle cx="178" cy="101" r="16" fill="#fffbeb" stroke="#334155" stroke-width="2"/>
+  <text class="halo" x="72" y="36" font-size="26" fill="#0f172a">1 kg</text>
+  <text class="halo" x="20" y="108" font-size="26" fill="#0f172a">10 m/s</text>
+</svg>

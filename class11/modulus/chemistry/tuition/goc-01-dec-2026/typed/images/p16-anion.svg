@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 180" role="img">
+  <title>A carbanion is stabilised by an electron withdrawing group</title>
+  <g font-family="Georgia, 'Times New Roman', serif">
+  <text x="30" y="36" font-size="18" text-anchor="middle" fill="#1e3a8a">R</text>
+  <line x1="48" y1="30" x2="96" y2="30" stroke="#1e40af" stroke-width="2.2" stroke-linecap="round"/>
+  <text x="112" y="36" font-size="16" text-anchor="middle" fill="#1e3a8a">CH2</text>
+  <circle cx="158" cy="28" r="11" fill="#fff" stroke="#b91c1c" stroke-width="1.6"/>
+  <text x="158" y="32.5" font-size="14" text-anchor="middle" fill="#b91c1c" font-weight="700">−</text>
+  <text x="200" y="36" font-size="14" text-anchor="start" fill="#1a1a1a">C− is electron rich. Removing that density stabilises it.</text>
+  <text x="30" y="100" font-size="18" text-anchor="middle" fill="#1e3a8a">R</text>
+  <line x1="52" y1="94" x2="100" y2="94" stroke="#b91c1c" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M70 94 L56 88 M56 94 L70 100" fill="none" stroke="#b91c1c" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="116" y="100" font-size="16" text-anchor="middle" fill="#1e3a8a">CH2</text>
+  <circle cx="162" cy="92" r="11" fill="#fff" stroke="#b91c1c" stroke-width="1.6"/>
+  <text x="162" y="96.5" font-size="14" text-anchor="middle" fill="#b91c1c" font-weight="700">−</text>
+  <text x="200" y="100" font-size="15" text-anchor="start" fill="#b91c1c">R = −I, stable</text>
+  <text x="30" y="156" font-size="18" text-anchor="middle" fill="#1e3a8a">R</text>
+  <line x1="52" y1="150" x2="100" y2="150" stroke="#b91c1c" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M82 150 L96 144 M96 150 L82 156" fill="none" stroke="#b91c1c" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="116" y="156" font-size="16" text-anchor="middle" fill="#1e3a8a">CH2</text>
+  <circle cx="162" cy="148" r="11" fill="#fff" stroke="#b91c1c" stroke-width="1.6"/>
+  <text x="162" y="152.5" font-size="14" text-anchor="middle" fill="#b91c1c" font-weight="700">−</text>
+  <text x="200" y="156" font-size="15" text-anchor="start" fill="#b91c1c">R = +I, unstable</text>
+  </g>
+</svg>

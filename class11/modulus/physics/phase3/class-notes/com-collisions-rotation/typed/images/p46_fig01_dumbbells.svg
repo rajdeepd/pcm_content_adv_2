@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="156" viewBox="0 0 460 156" font-family="Georgia, serif">
+  <defs>
+    <pattern id="p46aHatch" patternUnits="userSpaceOnUse" width="5" height="5" patternTransform="rotate(42)">
+      <line x1="0" y1="0" x2="0" y2="5" stroke="#cbd5e1" stroke-width="1.3"/>
+    </pattern>
+    <marker id="p46aF" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0,1.4 L9,5 L0,8.6 Z" fill="#b45309"/>
+    </marker>
+    <style>.halo { stroke:#fff; stroke-width:4px; paint-order:stroke fill; stroke-linejoin:round; }</style>
+  </defs>
+  <rect width="460" height="156" fill="#fff"/>
+  <!-- rod, broken at the midpoint mark -->
+  <line x1="68" y1="78" x2="172" y2="78" stroke="#334155" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="200" y1="78" x2="304" y2="78" stroke="#334155" stroke-width="2.4" stroke-linecap="round"/>
+  <circle cx="52" cy="78" r="16" fill="#fffbeb" stroke="#334155" stroke-width="1.8"/>
+  <circle cx="52" cy="78" r="16" fill="url(#p46aHatch)"/>
+  <circle cx="52" cy="78" r="16" fill="none" stroke="#334155" stroke-width="1.8"/>
+  <circle cx="320" cy="78" r="16" fill="#fffbeb" stroke="#334155" stroke-width="1.8"/>
+  <circle cx="320" cy="78" r="16" fill="url(#p46aHatch)"/>
+  <circle cx="320" cy="78" r="16" fill="none" stroke="#334155" stroke-width="1.8"/>
+  <!-- midpoint -->
+  <circle cx="186" cy="78" r="8" fill="#fff" stroke="#334155" stroke-width="1.6"/>
+  <line x1="181" y1="73" x2="191" y2="83" stroke="#334155" stroke-width="1.5"/>
+  <line x1="191" y1="73" x2="181" y2="83" stroke="#334155" stroke-width="1.5"/>
+  <text class="halo" x="52" y="40" text-anchor="middle" font-size="15" fill="#0f172a">1 kg</text>
+  <text class="halo" x="346" y="84" font-size="15" fill="#0f172a">1 kg</text>
+  <text class="halo" x="119" y="112" text-anchor="middle" font-size="14" fill="#1d4ed8">0.5 m</text>
+  <text class="halo" x="253" y="112" text-anchor="middle" font-size="14" fill="#1d4ed8">0.5 m</text>
+  <line x1="320" y1="18" x2="320" y2="56" stroke="#b45309" stroke-width="2.2" marker-end="url(#p46aF)"/>
+  <text class="halo" x="336" y="34" font-size="15" fill="#b45309"><tspan font-style="italic">F</tspan> = 5 N</text>
+</svg>
