@@ -1,0 +1,77 @@
+{% comment %}
+  Prev/next navigation + expandable scan embed for Physics Ph-1 ex-book typed pages.
+  Unlike Chem Ph-2, these typed pages are topic-slug named (not sequential), so
+  prev/next are passed in explicitly as full slugs.
+  Usage:
+    {% include pcm_phyph1_typed_nav.html
+        scan=202 book_page="4.40" chapter="Ch 4: Newton's Laws of Motion"
+        prev_typed="jee-main-solutions-4-39" prev_label="p. 4.39"
+        next_typed="jee-main-solutions-4-41" next_label="p. 4.41" %}
+{% endcomment %}
+{% assign scan = include.scan | plus: 0 %}
+{% assign book_page = include.book_page | append: '' %}
+{% assign chapter = include.chapter | default: "Newton's Laws of Motion" %}
+{% assign typed_root = '/class11/modulus/physics/phase1/physics-ph1/typed/' %}
+{% assign scan_root = '/class11/modulus/physics/phase1/physics-ph1/scan/scan-page-' %}
+{% assign img_root = 'https://pcm-content-adv-2.s3.us-east-1.amazonaws.com/class11/physics/phase1/phase-book/scans/page-' %}
+{% assign pad = scan | prepend: '000' | slice: -3, 3 %}
+
+<div class="pcm-uam-typed-nav" data-scan="{{ scan }}" data-book-page="{{ book_page }}">
+  <nav class="pcm-uam-scan-nav" aria-label="Typed page navigation">
+    {% if include.prev_typed %}
+    <a class="pcm-uam-scan-nav-btn" href="{{ typed_root | append: include.prev_typed | append: '/' | relative_url }}" rel="prev">← Typed{% if include.prev_label %}&nbsp;{{ include.prev_label }}{% endif %}</a>
+    {% else %}
+    <span class="pcm-uam-scan-nav-btn pcm-uam-scan-nav-btn--disabled" aria-hidden="true">←</span>
+    {% endif %}
+    <span class="pcm-uam-scan-nav-label">Typed p.&nbsp;{{ book_page }} <span class="pcm-uam-scan-meta">· {{ chapter }}</span></span>
+    {% if include.next_typed %}
+    <a class="pcm-uam-scan-nav-btn" href="{{ typed_root | append: include.next_typed | append: '/' | relative_url }}" rel="next">Typed{% if include.next_label %}&nbsp;{{ include.next_label }}{% endif %} →</a>
+    {% else %}
+    <span class="pcm-uam-scan-nav-btn pcm-uam-scan-nav-btn--disabled" aria-hidden="true">→</span>
+    {% endif %}
+  </nav>
+  <p class="pcm-uam-typed-toggle">
+    <a href="{{ scan_root | append: scan | append: '/' | relative_url }}">Open scan p.&nbsp;{{ book_page }}</a>
+    · <a href="{{ typed_root | relative_url }}">All typed pages</a>
+    · <a href="{{ '/class11/modulus/physics/phase1/physics-ph1/' | relative_url }}">Chapter hub</a>
+  </p>
+</div>
+
+{% if include.always_show_scan %}
+<figure class="pcm-uam-scan-figure pcm-phyph1-scan-top">
+  <img
+    class="pcm-uam-scan-img"
+    src="{{ img_root }}{{ pad }}-{{ book_page }}.png"
+    alt="{{ chapter }} — page {{ book_page }} (scan {{ scan }})"
+    decoding="async"
+  />
+</figure>
+{% else %}
+<details class="pcm-classnotes-scan-embed pcm-chemph2-scan-embed" id="pcm-scan-embed">
+  <summary>Original scan — p.&nbsp;{{ book_page }} (scan {{ scan }})</summary>
+  <figure class="pcm-uam-scan-figure">
+    <a href="{{ scan_root | append: scan | append: '/' | relative_url }}">
+      <img
+        class="pcm-uam-scan-img"
+        src="{{ img_root }}{{ pad }}-{{ book_page }}.png"
+        alt="{{ chapter }} — page {{ book_page }} (scan {{ scan }})"
+        loading="lazy"
+        decoding="async"
+      />
+    </a>
+  </figure>
+</details>
+<script>
+(function(){
+  var K='pcm-scan-embed-open', el=document.getElementById('pcm-scan-embed');
+  if(el){
+    var stored=localStorage.getItem(K);
+    if(stored==='1') el.setAttribute('open','');
+    else el.removeAttribute('open');
+    el.addEventListener('toggle',function(){
+      localStorage.setItem(K, el.open?'1':'0');
+    });
+  }
+})();
+</script>
+{% endif %}

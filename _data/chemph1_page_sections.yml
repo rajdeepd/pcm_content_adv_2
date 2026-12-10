@@ -1,0 +1,68 @@
+# Explicit section banners for Chem Ph-1 book pages (theory / misc).
+# Exercise / intext / PYQ pages are resolved from chemph1_links.yml;
+# entries here fill gaps (theory) and can refine transition pages.
+#
+# kind: theory | intext | exercise | pyq | key | misc
+
+pages:
+  # —— Chapter 3 · Structure of Atoms ——
+  - { page: "3.1", section: "Theory · Atomic models / cathode rays", kind: theory }
+  - { page: "3.2", section: "Theory · Subatomic particles / isotopes", kind: theory }
+  - { page: "3.3", section: "Theory · Rutherford model", kind: theory }
+  - { page: "3.4", section: "Intext Exercise 1", kind: intext, detail: "Q1–6" }
+  - { page: "3.5", section: "Intext Exercise 1", kind: intext, detail: "Q7–10" }
+  - { page: "3.6", section: "Theory · Planck / dual nature", kind: theory }
+  - { page: "3.7", section: "Intext Exercise 2", kind: intext, detail: "Q11–20" }
+  - { page: "3.8", section: "Theory · Bohr model", kind: theory }
+  - { page: "3.9", section: "Theory · Bohr model (cont.)", kind: theory }
+  - { page: "3.10", section: "Intext Exercise 3", kind: intext, detail: "Q21–30" }
+  - { page: "3.11", section: "Theory · Hydrogen spectrum", kind: theory }
+  - { page: "3.12", section: "Theory · Hydrogen spectrum (cont.)", kind: theory }
+  - { page: "3.13", section: "Intext Exercise 4", kind: intext, detail: "Q31–40" }
+  - { page: "3.14", section: "Theory · Photoelectric / de Broglie", kind: theory }
+  - { page: "3.15", section: "Intext Exercise 5", kind: intext, detail: "Q41–46" }
+  - { page: "3.16", section: "Theory · Heisenberg / quantum numbers", kind: theory }
+  - { page: "3.17", section: "Theory · Quantum numbers / orbitals", kind: theory }
+  - { page: "3.18", section: "Theory · Quantum mechanical model", kind: theory }
+  - { page: "3.19", section: "Theory · QM model / configurations", kind: theory }
+  - { page: "3.20", section: "Theory · Electronic configuration", kind: theory }
+  - { page: "3.21", section: "Theory · Config rules / exceptions", kind: theory }
+  - { page: "3.22", section: "Theory · Radial probability / nodes", kind: theory }
+  - { page: "3.23", section: "Theory · Radial curves", kind: theory }
+  - { page: "3.24", section: "Theory · Nodes / RPDF", kind: theory }
+  - { page: "3.25", section: "Theory · Summary / bridge to exercises", kind: theory }
+  - { page: "3.26", section: "Exercise 1", kind: exercise, detail: "Q1–18" }
+  - { page: "3.27", section: "Exercise 1", kind: exercise, detail: "Q19–37" }
+  - { page: "3.28", section: "Exercise 1", kind: exercise, detail: "Q38–55" }
+  - { page: "3.29", section: "Exercise 1", kind: exercise, detail: "Q56–69" }
+  - { page: "3.30", section: "Exercise 1 (end) · Exercise 2 (start)", kind: exercise, detail: "Ex1 Q70 · Ex2 Q1–9" }
+  - { page: "3.31", section: "Exercise 2", kind: exercise, detail: "Q10–26" }
+  - { page: "3.32", section: "Exercise 2", kind: exercise, detail: "Q27–40" }
+  - { page: "3.33", section: "Exercise 2", kind: exercise, detail: "Q41–53" }
+  - { page: "3.34", section: "Exercise 2 (end) · Exercise 3 · Exercise 4 (start)", kind: exercise, detail: "Ex2 Q54–55 · Ex3 Q1–15 · Ex4 Q1–4" }
+  - { page: "3.35", section: "Exercise 4", kind: exercise, detail: "Q5–17" }
+  - { page: "3.36", section: "Exercise 4", kind: exercise, detail: "Q18–32" }
+  - { page: "3.37", section: "Exercise 4", kind: exercise, detail: "Q33–44" }
+  - { page: "3.38", section: "Exercise 4", kind: exercise, detail: "Q45–58" }
+  - { page: "3.39", section: "Exercise 4", kind: exercise, detail: "Q59–68" }
+  - { page: "3.40", section: "Exercise 4 (end) · Previous Year (EAMCET)", kind: pyq, detail: "Ex4 Q69–70 · EAMCET Q1–10" }
+  - { page: "3.41", section: "Previous Year (EAMCET) · Previous Year (JEE Main)", kind: pyq, detail: "EAMCET Q11–24 · JM Q1–2" }
+  - { page: "3.42", section: "Previous Year (JEE Main)", kind: pyq, detail: "Q3–14 · 2020–2021" }
+  - { page: "3.43", section: "Previous Year (JEE Main)", kind: pyq, detail: "Q15–24" }
+  - { page: "3.44", section: "Previous Year (JEE Main)", kind: pyq, detail: "Q25–44" }
+  - { page: "3.45", section: "Previous Year (JEE Main)", kind: pyq, detail: "Q45–55" }
+  - { page: "3.46", section: "Previous Year (JEE Main)", kind: pyq, detail: "Q56–71" }
+  - { page: "3.47", section: "Previous Year (JEE Main)", kind: pyq, detail: "Q72–83" }
+  - { page: "3.48", section: "Previous Year (JEE Main)", kind: pyq, detail: "Q84–96" }
+  - { page: "3.49", section: "Previous Year (JEE Main)", kind: pyq, detail: "Q97–112" }
+  - { page: "3.50", section: "Previous Year (JEE Main)", kind: pyq, detail: "Q113–123" }
+  - { page: "3.51", section: "Previous Year (JEE Main)", kind: pyq, detail: "Q124–132" }
+  - { page: "3.52", section: "Previous Year (JEE Main)", kind: pyq, detail: "Q133–143" }
+  - { page: "3.53", section: "Previous Year (JEE Main) · JEE Advanced (start)", kind: pyq, detail: "JM Q144–148 · JA" }
+  - { page: "3.54", section: "Previous Year (JEE Advanced)", kind: pyq }
+  - { page: "3.55", section: "Answer keys · Intext + Exercise 1–4", kind: key }
+  - { page: "3.56", section: "Answer keys · EAMCET + JEE Main + JEE Advanced", kind: key }
+  - { page: "4.9", section: "Theory · Variation of atomic radii (period / group / ionic)", kind: theory, detail: "§7.4–§7.7" }
+  - { page: "4.10", section: "Illustrations 3–4 · Factors affecting atomic size · Intext 3", kind: intext, detail: "§7.8 · Q21–30" }
+  - { page: "4.11", section: "Theory · Ionization energy (factors, variation)", kind: theory, detail: "§8–§8.2" }
+  - { page: "4.39", section: "Answer keys · Intext + Exercise 1–4", kind: key }

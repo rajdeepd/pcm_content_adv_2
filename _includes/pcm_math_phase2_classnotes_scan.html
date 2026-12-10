@@ -1,0 +1,66 @@
+{% comment %}
+  Embedded Maths Phase 2 class-notes scan with prev/next navigation + a
+  right-side topic jump-list (site.data.maths_phase2_classnotes_trig_eqn_topics).
+  Usage: {% include pcm_math_phase2_classnotes_scan.html page=1 total=28 title="Trigonometric Equations — Class Notes" %}
+{% endcomment %}
+{% assign p = include.page | plus: 0 %}
+{% assign total = include.total | plus: 0 %}
+{% assign first = include.first | default: 1 | plus: 0 %}
+{% assign title = include.title | default: "Trigonometric Equations — Class Notes" %}
+{% assign base = include.base | default: '/class11/modulus/maths/phase2/class-notes' %}
+{% assign scan_root = base | append: '/scan/scan-page-' %}
+{% assign img_root = include.img_root | default: '/pcm_content_adv_2/class11/modulus/maths/phase2/class-notes/pdf/scans/page-' %}
+{% assign prev_page = p | minus: 1 %}
+{% assign next_page = p | plus: 1 %}
+{% if include.topics %}
+{% assign topics = site.data[include.topics] %}
+{% else %}
+{% assign topics = site.data.maths_phase2_classnotes_trig_eqn_topics %}
+{% endif %}
+
+<div class="pcm-uam-scan-layout">
+  <div class="pcm-uam-scan pcm-cpp-scan" data-book-page="{{ p }}" data-pdf-page="{{ p }}">
+    <nav class="pcm-uam-scan-nav" aria-label="Scan page navigation">
+      {% if p > first %}
+      <a class="pcm-uam-scan-nav-btn" href="{{ scan_root | append: prev_page | append: '/' | relative_url }}" rel="prev">← p.&nbsp;{{ prev_page }}</a>
+      {% else %}
+      <span class="pcm-uam-scan-nav-btn pcm-uam-scan-nav-btn--disabled" aria-hidden="true">←</span>
+      {% endif %}
+      <span class="pcm-uam-scan-nav-label">{{ title }} <span class="pcm-uam-scan-meta">· p.&nbsp;{{ p }}/{{ total }}</span></span>
+      {% if p < total %}
+      <a class="pcm-uam-scan-nav-btn" href="{{ scan_root | append: next_page | append: '/' | relative_url }}" rel="next">p.&nbsp;{{ next_page }} →</a>
+      {% else %}
+      <span class="pcm-uam-scan-nav-btn pcm-uam-scan-nav-btn--disabled" aria-hidden="true">→</span>
+      {% endif %}
+    </nav>
+    {% assign img_num = p | prepend: '000' | slice: -3, 3 %}
+    {% assign scan_img = img_root | append: img_num | append: '.png' %}
+    {% assign raw_img = '' %}
+    {% if include.cleaned == true or include.cleaned == 'true' %}
+    {% assign raw_img = scan_img %}
+    {% assign scan_img = img_root | replace: '/scans-raw/page-', '/scans-cleaned/page-' | replace: '/scans/page-', '/scans-cleaned/page-' | append: img_num | append: '.png' %}
+    {% endif %}
+    {% capture scan_alt %}{{ title }} — page {{ p }}{% endcapture %}
+    {% include pcm_chem_scan_source.html scan_img=scan_img raw_img=raw_img alt=scan_alt %}
+    <p class="pcm-uam-scan-foot">
+      <a href="{{ base | append: '/scan/' | relative_url }}">All scans</a>
+      · <a href="{{ base | append: '/' | relative_url }}">Notes hub</a>
+      · arrow keys ← → to turn pages
+    </p>
+  </div>
+  {% if topics %}
+  <aside class="pcm-uam-scan-topicnav" aria-label="Jump to topic">
+    <p class="pcm-uam-scan-topicnav-title">Topics</p>
+    <ol class="pcm-uam-scan-topicnav-list">
+      {% for t in topics %}
+      <li{% if p >= t.start and p <= t.end %} class="is-active"{% endif %}>
+        <a href="{{ scan_root | append: t.start | append: '/' | relative_url }}">
+          <span class="pcm-uam-scan-topicnav-range">p.&nbsp;{{ t.start }}{% if t.end != t.start %}–{{ t.end }}{% endif %}{% if t.date %} <span class="pcm-uam-scan-topicnav-date">{{ t.date }}</span>{% endif %}</span>
+          <span class="pcm-uam-scan-topicnav-name">{{ t.name }}</span>
+        </a>
+      </li>
+      {% endfor %}
+    </ol>
+  </aside>
+  {% endif %}
+</div>

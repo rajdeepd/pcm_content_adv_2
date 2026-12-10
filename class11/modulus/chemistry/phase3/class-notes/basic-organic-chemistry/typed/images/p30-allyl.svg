@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 220" role="img" aria-labelledby="p30allylT">
+  <title id="p30allylT">CH2-CH=CH2 with a circled H below the first CH2, captioned replace H with functional group; then CH2-CH=CH2 with an arrow pointing up at the first CH2, labelled Allyl position</title>
+  <defs><marker id="a30" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#1e40af"/></marker></defs>
+  <circle cx="115.5" cy="60.0" r="9.5" fill="none" stroke="#1e40af" stroke-width="1.6"/>
+  <g fill="none" stroke="#1e40af" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M143.5 28.5 L157.5 28.5"/>
+    <path d="M187.5 25.5 L201.5 25.5"/>
+    <path d="M187.5 31.5 L201.5 31.5"/>
+    <path d="M115.5 39.0 L115.5 49.0"/>
+    <path d="M143.5 144.5 L157.5 144.5"/>
+    <path d="M187.5 141.5 L201.5 141.5"/>
+    <path d="M187.5 147.5 L201.5 147.5"/>
+    <path d="M115.5 180.0 L115.5 158.0" stroke-width="1.6" marker-end="url(#a30)"/>
+  </g>
+  <g fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">
+    <text x="110.0" y="34.0" font-size="16" xml:space="preserve">CH<tspan dy="4" font-size="11">2</tspan><tspan dy="-4"></tspan></text>
+    <text x="161.0" y="34.0" font-size="16" xml:space="preserve">CH</text>
+    <text x="205.0" y="34.0" font-size="16" xml:space="preserve">CH<tspan dy="4" font-size="11">2</tspan><tspan dy="-4"></tspan></text>
+    <text x="115.5" y="65.0" font-size="13" text-anchor="middle" xml:space="preserve">H</text>
+    <text x="110.0" y="96.0" font-size="14" font-style="italic" xml:space="preserve">replace H with func&#8319; grp</text>
+    <text x="110.0" y="150.0" font-size="16" xml:space="preserve">CH<tspan dy="4" font-size="11">2</tspan><tspan dy="-4"></tspan></text>
+    <text x="161.0" y="150.0" font-size="16" xml:space="preserve">CH</text>
+    <text x="205.0" y="150.0" font-size="16" xml:space="preserve">CH<tspan dy="4" font-size="11">2</tspan><tspan dy="-4"></tspan></text>
+    <text x="115.5" y="200.0" font-size="14" text-anchor="middle" font-style="italic" xml:space="preserve">Allyl pos&#8319;</text>
+  </g>
+</svg>

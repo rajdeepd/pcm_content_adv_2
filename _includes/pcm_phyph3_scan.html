@@ -1,0 +1,52 @@
+{% comment %}
+  Physics Phase 3 phase-book scan with prev/next and the contents dock.
+  Images: s3://pcm-content-adv/class11/physics/phase3/phase-book/page-NNN.png
+  Scans 7–50 are printed pages 9.1–9.44 (printed minor = scan − 6).
+  Usage: {% include pcm_phyph3_scan.html page=7 total=50 title="Phase Book" %}
+{% endcomment %}
+{% assign p = include.page | plus: 0 %}
+{% assign total = include.total | plus: 0 %}
+{% assign title = include.title | default: "Phase Book" %}
+{% assign base = '/class11/modulus/physics/phase3/phase-book' %}
+{% assign scan_root = base | append: '/scan/scan-page-' %}
+{% assign img_root = 'https://pcm-content-adv-2.s3.us-east-1.amazonaws.com/class11/physics/phase3/phase-book/page-' %}
+{% assign prev_page = p | minus: 1 %}
+{% assign next_page = p | plus: 1 %}
+{% assign printed = "" %}
+{% if p >= 7 %}
+  {% assign minor = p | minus: 6 %}
+  {% assign printed = "9." | append: minor %}
+{% endif %}
+
+<div class="pcm-uam-scan-layout pcm-ipe-scan-layout">
+{% include pcm_notes_ipe_toc.html toc_key="phyph3_toc" page=p scan_root=scan_root book="phys-ph3" %}
+<div class="pcm-uam-scan pcm-cpp-scan pcm-ipe-scan" data-book-page="{{ p }}" data-pdf-page="{{ p }}"{% if printed != "" %} data-printed-page="{{ printed }}"{% endif %}>
+  <nav class="pcm-uam-scan-nav" aria-label="Scan page navigation">
+    {% if p > 1 %}
+    <a class="pcm-uam-scan-nav-btn" href="{{ scan_root | append: prev_page | append: '/' | relative_url }}" rel="prev">← scan&nbsp;{{ prev_page }}</a>
+    {% else %}
+    <span class="pcm-uam-scan-nav-btn pcm-uam-scan-nav-btn--disabled" aria-hidden="true">←</span>
+    {% endif %}
+    <span class="pcm-uam-scan-nav-label">{{ title }} <span class="pcm-uam-scan-meta">· scan&nbsp;{{ p }}/{{ total }}{% if printed != "" %} · {{ printed }}{% endif %}</span></span>
+    {% if p < total %}
+    <a class="pcm-uam-scan-nav-btn" href="{{ scan_root | append: next_page | append: '/' | relative_url }}" rel="next">scan&nbsp;{{ next_page }} →</a>
+    {% else %}
+    <span class="pcm-uam-scan-nav-btn pcm-uam-scan-nav-btn--disabled" aria-hidden="true">→</span>
+    {% endif %}
+  </nav>
+  <figure class="pcm-uam-scan-figure">
+    <img
+      class="pcm-uam-scan-img"
+      src="{{ img_root }}{{ p | prepend: '000' | slice: -3, 3 }}.png"
+      alt="{{ title }} — scan {{ p }}{% if printed != "" %}, page {{ printed }}{% endif %}"
+      loading="lazy"
+      decoding="async"
+    />
+  </figure>
+  <p class="pcm-uam-scan-foot">
+    <a href="{{ base | append: '/scan/' | relative_url }}">All scans</a>
+    · <a href="{{ base | append: '/' | relative_url }}">Phase-book hub</a>
+    · arrow keys ← → to turn pages
+  </p>
+</div>
+</div>

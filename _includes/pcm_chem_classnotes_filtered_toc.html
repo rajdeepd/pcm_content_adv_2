@@ -1,0 +1,36 @@
+{% comment %}
+  Topic table filtered by `section` on a class-notes YAML.
+  Usage:
+    {% include pcm_chem_classnotes_filtered_toc.html
+         topics="chem_classnotes_nov21_pblock_topics"
+         section="p-block"
+         base="/class11/modulus/chemistry/phase3/class-notes/nov-21-p-block"
+         typed_todo=false %}
+{% endcomment %}
+{% assign rows = site.data[include.topics] %}
+{% assign base = include.base %}
+<div markdown="0">
+<table>
+  <thead>
+    <tr><th>Topic</th><th>Pages</th><th>Open</th></tr>
+  </thead>
+  <tbody>
+{% for t in rows %}
+{% if t.section == include.section %}
+    <tr>
+      <td>{{ t.name }}</td>
+      <td>p.&nbsp;{{ t.start }}{% if t.end != t.start %}–{{ t.end }}{% endif %}</td>
+      <td>
+        <a href="{{ base | append: '/scan/scan-page-' | append: t.start | append: '/' | relative_url }}">Scan</a>
+        {%- if include.typed_todo and t.typed != true -%}
+         · <a href="{{ base | append: '/typed/typed-page-' | append: t.start | append: '/' | relative_url }}">Typed TODO</a>
+        {%- else -%}
+         · <a href="{{ base | append: '/typed/typed-page-' | append: t.start | append: '/' | relative_url }}">Typed</a>
+        {%- endif -%}
+      </td>
+    </tr>
+{% endif %}
+{% endfor %}
+  </tbody>
+</table>
+</div>

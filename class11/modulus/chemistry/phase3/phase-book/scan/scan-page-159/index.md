@@ -1,0 +1,19 @@
+---
+layout: default
+title: "Scan 159"
+description: "Chem Ph-3 Phase Book — 11.57 (scan 159/282) — General Organic Chemistry"
+parent: Book scans
+grand_parent: Chem Ph-3 Phase Book
+mathjax: false
+nav_exclude: true
+---
+
+# General Organic Chemistry — 11.57
+
+<span class="badge badge-modulus">Modulus</span> <span class="tag tag-medium">Scan 159/282</span>
+
+{% include pcm_chemph3_scan.html page=159 %}
+
+---
+
+[Phase-book hub]({{ '/class11/modulus/chemistry/phase3/phase-book/' | relative_url }}) · [All scans]({{ '/class11/modulus/chemistry/phase3/phase-book/scan/' | relative_url }}) · [← scan 158]({{ '/class11/modulus/chemistry/phase3/phase-book/scan/scan-page-158/' | relative_url }}) · [scan 160 →]({{ '/class11/modulus/chemistry/phase3/phase-book/scan/scan-page-160/' | relative_url }})

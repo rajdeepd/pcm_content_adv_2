@@ -1,0 +1,65 @@
+# Maths Phase 2 Class Notes — Determinants & Inverse of a Matrix topic map (page ranges)
+# Source: "Maths notes 17 Aug 2026 onwards" (58 handwritten pages).
+- name: "Minors & Cofactors (with example)"
+  start: 1
+  end: 3
+- name: "Determinant — Definition & Expansion"
+  start: 4
+  end: 4
+- name: "Properties of Determinants"
+  start: 5
+  end: 6
+- name: "Adjoint of a Matrix (with example)"
+  start: 7
+  end: 9
+- name: "Inverse of a Matrix"
+  start: 10
+  end: 12
+- name: "Matrix Equation Results"
+  start: 13
+  end: 13
+- name: "Properties of the Adjoint"
+  start: 14
+  end: 16
+- name: "Characteristic Equation & Cayley–Hamilton"
+  start: 17
+  end: 18
+- name: "Cube Roots of Unity"
+  start: 19
+  end: 19
+- name: "Reflection Matrix"
+  start: 20
+  end: 20
+- name: "Solved Problems — Adjoint, Inverse & Trace"
+  start: 21
+  end: 30
+- name: "Determinant Properties & Row–Column Operations"
+  start: 31
+  end: 35
+- name: "Solved Problems — Determinants"
+  start: 36
+  end: 38
+- name: "Product of Determinants"
+  start: 39
+  end: 41
+- name: "Summation of a Determinant"
+  start: 42
+  end: 42
+- name: "Differentiation of a Determinant"
+  start: 43
+  end: 44
+- name: "System of Linear Equations (Lines & Planes)"
+  start: 45
+  end: 46
+- name: "Cramer's Rule"
+  start: 47
+  end: 49
+- name: "Matrix Inverse Method"
+  start: 50
+  end: 51
+- name: "Sub-matrix, Rank & Equivalent Matrices"
+  start: 52
+  end: 53
+- name: "Row-Echelon & Gauss–Jordan Method"
+  start: 54
+  end: 58

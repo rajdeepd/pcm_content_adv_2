@@ -1,0 +1,242 @@
+<style>
+  /* NCERT Class 11 Chemistry — typography sampled from kech106 scans */
+  .pcm-ncert-book {
+    --ncert-pink: #f4a8d0;
+    --ncert-pink-soft: #f8b2db;
+    --ncert-blue: #00ade8;
+    --ncert-ink: #221e1f;
+    --ncert-rule: #7ec8ea;
+    --ncert-font: "Times New Roman", Times, "Liberation Serif", "Nimbus Roman", serif;
+    max-width: 58rem;
+    margin: 1.1rem 0 1.6rem;
+    padding: 2.6rem 12% 2.2rem;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 10px 28px rgba(15, 23, 42, 0.06);
+    color: var(--ncert-ink);
+    font-family: var(--ncert-font);
+    font-size: 0.875rem;
+    line-height: 1.28;
+    letter-spacing: 0;
+  }
+  .main-content .pcm-ncert-book,
+  .main-content .pcm-ncert-book p,
+  .main-content .pcm-ncert-book li,
+  .main-content .pcm-ncert-book td,
+  .main-content .pcm-ncert-book th,
+  .main-content .pcm-ncert-book div,
+  .main-content .pcm-ncert-book span:not(.katex),
+  .main-content .pcm-ncert-book strong,
+  .main-content .pcm-ncert-book em,
+  .main-content .pcm-ncert-book h2,
+  .main-content .pcm-ncert-book h3,
+  .main-content .pcm-ncert-book h4 {
+    font-family: var(--ncert-font) !important;
+    color: var(--ncert-ink);
+    line-height: 1.28;
+  }
+  .pcm-ncert-running {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    margin: 0 0 1.05rem;
+    padding: 0 0 0.2rem;
+    border-bottom: 1px solid #94a3b8;
+    font-family: var(--ncert-font);
+    font-size: 0.68rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--ncert-ink);
+  }
+  .pcm-ncert-running__folio {
+    letter-spacing: 0.02em;
+    font-variant-numeric: lining-nums;
+  }
+  .pcm-ncert-cols {
+    column-count: 2;
+    column-gap: 2rem;
+    column-rule: none;
+    overflow-x: clip;
+  }
+  .pcm-ncert-cols > * {
+    break-inside: auto;
+  }
+  .main-content .pcm-ncert-book h2,
+  .main-content .pcm-ncert-book h3,
+  .main-content .pcm-ncert-book h4 {
+    color: var(--ncert-blue) !important;
+    border: none;
+    margin: 0.45rem 0 0.18rem !important;
+    padding: 0;
+    break-after: avoid;
+    font-weight: 700 !important;
+    line-height: 1.2 !important;
+    letter-spacing: 0 !important;
+    text-transform: none !important;
+  }
+  .main-content .pcm-ncert-book h2 { font-size: 0.94rem !important; }
+  .main-content .pcm-ncert-book h3 { font-size: 0.94rem !important; }
+  .main-content .pcm-ncert-book h4 { font-size: 0.875rem !important; }
+  .main-content .pcm-ncert-book p { margin: 0 0 0.16rem; }
+  .main-content .pcm-ncert-book ul,
+  .main-content .pcm-ncert-book ol { margin: 0.08rem 0 0.28rem 1.05rem; }
+  .main-content .pcm-ncert-book li { margin: 0.04rem 0; }
+  .main-content .pcm-ncert-book strong,
+  .main-content .pcm-ncert-book b {
+    color: var(--ncert-ink);
+    font-weight: 700;
+  }
+  .pcm-ncert-box {
+    background: var(--ncert-pink-soft);
+    border: none;
+    padding: 0.38rem 0.55rem 0.28rem;
+    margin: 0.4rem 0;
+    break-inside: auto;
+    overflow-x: clip;
+  }
+  .pcm-ncert-box-title {
+    margin: 0 0 0.12rem !important;
+    font-family: var(--ncert-font) !important;
+    font-weight: 700;
+    color: var(--ncert-ink) !important;
+    font-size: inherit;
+    line-height: 1.28;
+  }
+  .pcm-ncert-box--problem,
+  .pcm-ncert-box--solution { background: var(--ncert-pink-soft); }
+  .pcm-ncert-book .table-wrapper,
+  .main-content .pcm-ncert-book .table-wrapper {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    margin: 0.22rem 0 0.4rem;
+    overflow: visible !important;
+    box-shadow: none;
+    border-radius: 0;
+  }
+  .pcm-ncert-ice {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0 !important;
+    border-collapse: collapse;
+    table-layout: fixed;
+    font-size: 0.78rem;
+    margin: 0.22rem 0 0.32rem;
+  }
+  .pcm-ncert-ice th,
+  .pcm-ncert-ice td {
+    border: none;
+    padding: 0.06rem 0.18rem;
+    text-align: center;
+    background: transparent !important;
+    color: var(--ncert-ink);
+    font-family: var(--ncert-font);
+    line-height: 1.28;
+    word-break: break-word;
+    overflow-wrap: anywhere;
+  }
+  .pcm-ncert-ice th { font-weight: 700; }
+  .pcm-ncert-ice td:first-child,
+  .pcm-ncert-ice th:first-child { text-align: left; }
+  .pcm-ncert-book table,
+  .main-content .pcm-ncert-book table {
+    font-size: 0.78rem;
+    width: 100%;
+    max-width: 100%;
+    min-width: 0 !important;
+    table-layout: fixed;
+    margin: 0.28rem 0 0.45rem;
+    break-inside: avoid;
+  }
+  .pcm-ncert-book table th,
+  .pcm-ncert-book table td {
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+  .pcm-ncert-book table th {
+    background: #e8eef6;
+    color: var(--ncert-blue);
+  }
+  .pcm-ncert-book img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 0.35rem auto;
+  }
+  .pcm-ncert-book .katex,
+  .pcm-ncert-book .katex * {
+    color: var(--ncert-ink);
+  }
+  .pcm-ncert-book .katex-display,
+  .pcm-ncert-book .katex-display > .katex,
+  .pcm-ncert-book .katex-html,
+  .pcm-ncert-book mjx-container,
+  .pcm-ncert-book mjx-container[display="true"] {
+    max-width: 100%;
+    box-sizing: border-box;
+  }
+  .pcm-ncert-book .katex-display,
+  .pcm-ncert-book mjx-container[display="true"] {
+    margin: 0.18rem 0;
+    font-size: 0.92em !important;
+  }
+  .pcm-ncert-book .katex-display > .katex {
+    white-space: normal;
+    font-size: 1em;
+  }
+  .pcm-ncert-reprint {
+    margin: 0.55rem 0 0;
+    padding-top: 0.28rem;
+    border-top: 1px solid #94a3b8;
+    text-align: center;
+    font-family: var(--ncert-font);
+    font-size: 0.68rem;
+    letter-spacing: 0.06em;
+    color: #4a4a4a;
+  }
+  .pcm-ncert-unit {
+    text-align: right;
+    color: #e31c23;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    font-size: 1.02rem;
+    margin: 0.15rem 0 0.1rem;
+    font-family: var(--ncert-font);
+  }
+  .main-content .pcm-ncert-book .pcm-ncert-chapter {
+    color: var(--ncert-blue) !important;
+    font-size: 1.55rem !important;
+    letter-spacing: 0.14em;
+    border-bottom: 3px solid #3db5f2 !important;
+    padding-bottom: 0.28rem !important;
+    margin: 0 0 0.7rem !important;
+    line-height: 1.15;
+  }
+  .pcm-ncert-open-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.15fr);
+    gap: 1.2rem;
+  }
+  .pcm-ncert-objectives {
+    border-top: 4px solid #3db5f2;
+    border-bottom: 4px solid #3db5f2;
+    padding: 0.5rem 0.15rem 0.35rem;
+    font-size: 0.84rem;
+  }
+  .main-content .pcm-ncert-book .pcm-ncert-objectives h3 {
+    margin-top: 0 !important;
+    color: var(--ncert-blue) !important;
+  }
+  .pcm-ncert-book--chapter .pcm-ncert-cols { column-count: 1; }
+  @media (max-width: 800px) {
+    .pcm-ncert-book {
+      padding: 1.6rem 8% 1.4rem;
+    }
+    .pcm-ncert-cols,
+    .pcm-ncert-open-grid {
+      column-count: 1;
+      display: block;
+    }
+  }
+</style>

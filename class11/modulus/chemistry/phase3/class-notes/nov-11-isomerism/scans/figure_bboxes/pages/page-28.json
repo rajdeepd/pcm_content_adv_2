@@ -1,0 +1,18 @@
+{
+  "scan_file": "page-28.png",
+  "scan_num": null,
+  "book_page": "28",
+  "columns": 1,
+  "image": {
+    "width": 1400,
+    "height": 2101
+  },
+  "content_region": {
+    "x": 9,
+    "y": 45,
+    "w": 1382,
+    "h": 2047
+  },
+  "figure_count": 0,
+  "figures": []
+}

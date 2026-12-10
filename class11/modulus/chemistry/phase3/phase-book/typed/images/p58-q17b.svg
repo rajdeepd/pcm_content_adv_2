@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 106 50" role="img">
+<title>Benzaldehyde oxime</title>
+<rect width="106" height="50" fill="#ffffff"/>
+<g fill="none" stroke="#1a1a1a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+<polygon points="40.0,28.0 31.0,43.6 13.0,43.6 4.0,28.0 13.0,12.4 31.0,12.4"/>
+<line x1="35.1" y1="29.3" x2="29.7" y2="38.7"/>
+<line x1="14.3" y1="38.7" x2="8.9" y2="29.3"/>
+<line x1="16.6" y1="16.0" x2="27.4" y2="16.0"/>
+<line x1="40.0" y1="28.0" x2="53.0" y2="35.5"/>
+<line x1="54.4" y1="36.2" x2="62.6" y2="20.6"/>
+<line x1="51.6" y1="34.8" x2="59.8" y2="19.1"/>
+<text x="64.0" y="19.1" font-size="13" text-anchor="middle" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none">N</text>
+<line x1="70.0" y1="14.5" x2="78.0" y2="14.5"/>
+<text x="79.0" y="19.1" font-size="13" text-anchor="start" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none">OH</text>
+</g>
+</svg>

@@ -1,0 +1,125 @@
+/* Interactive MCQ quiz (assets/js/pcm-quiz.js). */
+.pcm-quiz {
+  --quiz-border: #cbd5e1;
+  --quiz-bg: #f8fafc;
+  --quiz-card: #ffffff;
+  --quiz-muted: #64748b;
+  --quiz-accent: #2563eb;
+  --quiz-ok: #16a34a;
+  --quiz-ok-bg: #dcfce7;
+  --quiz-bad: #dc2626;
+  --quiz-bad-bg: #fee2e2;
+  --quiz-warn: #d97706;
+  border: 1px solid var(--quiz-border);
+  border-radius: 10px;
+  background: var(--quiz-bg);
+  padding: 1rem 1.1rem;
+  margin: 1rem 0 1.5rem;
+}
+
+.pcm-quiz-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-bottom: 0.75rem;
+}
+.pcm-quiz-name { display: flex; flex-direction: column; font-size: 0.85rem; color: var(--quiz-muted); }
+.pcm-quiz-name input {
+  margin-top: 0.25rem;
+  padding: 0.35rem 0.55rem;
+  border: 1px solid var(--quiz-border);
+  border-radius: 6px;
+  font-size: 0.95rem;
+  min-width: 14rem;
+  background: var(--quiz-card);
+  color: inherit;
+}
+.pcm-quiz-progress {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--quiz-accent);
+}
+
+.pcm-quiz-list { list-style: none; padding: 0; margin: 0; }
+.pcm-quiz-list > li.pcm-quiz-q::before { content: none; }
+.pcm-quiz-q {
+  background: var(--quiz-card);
+  border: 1px solid var(--quiz-border);
+  border-left: 4px solid var(--quiz-border);
+  border-radius: 8px;
+  padding: 0.75rem 0.9rem;
+  margin: 0 0 0.75rem;
+}
+.pcm-quiz-q.is-unanswered { border-left-color: var(--quiz-warn); }
+.pcm-quiz-q.is-correct { border-left-color: var(--quiz-ok); }
+.pcm-quiz-q.is-wrong { border-left-color: var(--quiz-bad); }
+.pcm-quiz-q.is-skipped { border-left-color: var(--quiz-warn); }
+
+.pcm-quiz-stem { margin-bottom: 0.5rem; }
+.pcm-quiz-options { display: grid; gap: 0.3rem; }
+.pcm-quiz-opt {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.3rem 0.5rem;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.pcm-quiz-opt:hover { background: rgba(37, 99, 235, 0.07); }
+.pcm-quiz-opt input { margin: 0; flex: none; }
+.pcm-quiz-opt input:disabled { cursor: default; }
+.pcm-quiz-opt.opt-correct { background: var(--quiz-ok-bg); font-weight: 600; }
+.pcm-quiz-opt.opt-wrong { background: var(--quiz-bad-bg); text-decoration: line-through; }
+
+.pcm-quiz-feedback { margin-top: 0.45rem; font-size: 0.88rem; font-weight: 600; }
+.is-correct .pcm-quiz-feedback { color: var(--quiz-ok); }
+.is-wrong .pcm-quiz-feedback { color: var(--quiz-bad); }
+.is-skipped .pcm-quiz-feedback { color: var(--quiz-warn); }
+.pcm-quiz-reason { margin-top: 0.2rem; font-size: 0.88rem; color: var(--quiz-muted); }
+
+.pcm-quiz-controls { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 0.75rem 0; }
+.pcm-quiz-btn {
+  padding: 0.45rem 0.95rem;
+  border: 1px solid var(--quiz-border);
+  border-radius: 6px;
+  background: var(--quiz-card);
+  color: inherit;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+.pcm-quiz-btn:hover { border-color: var(--quiz-accent); }
+.pcm-quiz-btn--primary { background: var(--quiz-accent); border-color: var(--quiz-accent); color: #fff; font-weight: 600; }
+.pcm-quiz-btn--primary:hover { filter: brightness(1.08); }
+.pcm-quiz-btn--danger { color: var(--quiz-bad); }
+.pcm-quiz-btn--danger:hover { border-color: var(--quiz-bad); }
+
+.pcm-quiz-result {
+  border: 1px solid var(--quiz-accent);
+  border-radius: 8px;
+  background: var(--quiz-card);
+  padding: 0.8rem 1rem;
+  margin: 0.5rem 0 1rem;
+}
+.pcm-quiz-score { font-size: 1.6rem; font-weight: 700; color: var(--quiz-accent); }
+.pcm-quiz-score span { font-size: 1rem; font-weight: 500; color: var(--quiz-muted); }
+.pcm-quiz-meta { font-size: 0.88rem; color: var(--quiz-muted); margin-top: 0.2rem; }
+
+.pcm-quiz-key, .pcm-quiz-history { margin-top: 1rem; }
+.pcm-quiz-key h3, .pcm-quiz-history h3 { margin: 0 0 0.5rem; font-size: 1.05rem; }
+.pcm-quiz-key table, .pcm-quiz-history table { width: 100%; font-size: 0.88rem; }
+
+html.pcm-dark .pcm-quiz {
+  --quiz-border: #334155;
+  --quiz-bg: #0f172a;
+  --quiz-card: #111c33;
+  --quiz-muted: #94a3b8;
+  --quiz-accent: #60a5fa;
+  --quiz-ok: #4ade80;
+  --quiz-ok-bg: rgba(34, 197, 94, 0.18);
+  --quiz-bad: #f87171;
+  --quiz-bad-bg: rgba(239, 68, 68, 0.18);
+  --quiz-warn: #fbbf24;
+}
+html.pcm-dark .pcm-quiz-btn--primary { color: #0b1220; }

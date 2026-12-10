@@ -1,0 +1,41 @@
+{% comment %}
+  Reference diagrams for CPP-1 Trigonometry MTC Q3 (sin/cos/tan ordering in radians).
+  Usage: {% include pcm_cpp_mtc3_figures.html %}
+{% endcomment %}
+{% assign img_base = '/pcm_content_adv_2/class11/modulus/maths/phase1/0-worksheets/cpp1-trigonometry/images' %}
+
+<section class="pcm-cpp-mtc3-figures" id="cpp1-mtc3-figures" markdown="0">
+  <h3>MTC Q3 — comparing $\sin\theta$, $\cos\theta$, $\tan\theta$ (radians)</h3>
+  <p class="pcm-passage">Arguments in the question are in <strong>radians</strong>: $1\ \text{rad} \approx 57.3°$ (Q&nbsp;I) and $2\ \text{rad} \approx 114.6°$ (Q&nbsp;II). Use the graph and unit circles to read signs and orderings.</p>
+
+  <figure class="pcm-cpp-mtc3-fig pcm-cpp-mtc3-fig--wide">
+    <img
+      src="{{ img_base }}/mtc3-trig-graph-sin-cos-tan.png"
+      alt="Graph of y equals sin x, cos x, and tan x from 0 to 180 degrees with markers at 114.6 degrees (2 rad) and 135 degrees (3 pi over 4 rad)"
+      loading="lazy"
+      decoding="async"
+    />
+    <figcaption>Graph of $\sin x$, $\cos x$, $\tan x$ ($x$ in degrees). Vertical lines at $114.6° \approx 2\ \text{rad}$ and $135° = \dfrac{3\pi}{4}\ \text{rad}$.</figcaption>
+  </figure>
+
+  <div class="pcm-cpp-mtc3-fig-pair">
+    <figure class="pcm-cpp-mtc3-fig">
+      <img
+        src="{{ img_base }}/mtc3-unit-circle-2rad.png"
+        alt="Unit circle at 114 degrees about 2 radians: sin positive, cos negative"
+        loading="lazy"
+        decoding="async"
+      />
+      <figcaption>$114° \approx 2\ \text{rad}$ — $\sin 2 > 0 > \cos 2$; $\tan 2 < 0$.</figcaption>
+    </figure>
+    <figure class="pcm-cpp-mtc3-fig">
+      <img
+        src="{{ img_base }}/mtc3-unit-circle-135deg.png"
+        alt="Unit circle at 135 degrees three pi over four radians: sin positive, cos negative, both magnitude root 2 over 2"
+        loading="lazy"
+        decoding="async"
+      />
+      <figcaption>$135° = \dfrac{3\pi}{4}\ \text{rad}$ — Q&nbsp;II reference: $\sin > 0$, $\cos < 0$.</figcaption>
+    </figure>
+  </div>
+</section>

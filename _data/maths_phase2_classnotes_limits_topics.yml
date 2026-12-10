@@ -1,0 +1,76 @@
+# Maths Phase 2 Class Notes — Limits and Continuity topic map (notebook pp. 28–61).
+# Same physical notebook as Inverse Trigonometric Functions; split into its own
+# section. Page numbers match the notebook / scan filenames (page-028.png …).
+#
+# `date` is the class heading written in the notebook. Pp. 28–33 are undated;
+# 34–38 carry 23/oct, 39–40 carry 24/oct, 41–49 carry 26/oct (p. 42 and p. 49
+# also show a date chip in the notebook).
+- name: "Limit of a function — definition, RHL and LHL"
+  start: 28
+  end: 30
+- name: "Limits of piecewise functions; 1/x at 0"
+  start: 31
+  end: 31
+- name: "Algebraic limits — (xⁿ − aⁿ)/(x − a) and (1 + x)ⁿ"
+  start: 32
+  end: 33
+- name: "Series expansions; (eˣ − 1)/x; properties of limits"
+  start: 34
+  end: 35
+  date: "23 Oct"
+- name: "Exponential and logarithmic limits"
+  start: 36
+  end: 36
+  date: "23 Oct"
+- name: "Trigonometric limits; practice questions"
+  start: 37
+  end: 38
+  date: "23 Oct"
+- name: "Continuity — at a point, one-sided, on an interval"
+  start: 39
+  end: 39
+  date: "24 Oct"
+- name: "Continuity questions — finding λ and f(0)"
+  start: 40
+  end: 40
+  date: "24 Oct"
+- name: "Discontinuity — removable, first kind, second kind"
+  start: 41
+  end: 42
+  date: "26 Oct"
+- name: "Discontinuity examples — [x], sin(1/x), jumps"
+  start: 43
+  end: 46
+  date: "26 Oct"
+- name: "Algebra of continuous functions"
+  start: 47
+  end: 49
+  date: "26 Oct"
+- name: "Differentiability implies continuity"
+  start: 50
+  end: 50
+  date: "28 Oct"
+- name: "xᵖ sin(1/x); piecewise sign and fractional part"
+  start: 51
+  end: 52
+  date: "28 Oct"
+- name: "Differentiability on an interval; elementary failures"
+  start: 53
+  end: 54
+  date: "28 Oct"
+- name: "Algebra of differentiability"
+  start: 55
+  end: 55
+  date: "3 Nov"
+- name: "Where to suspect non-differentiability"
+  start: 56
+  end: 56
+  date: "3 Nov"
+- name: "Differentiability using derivatives"
+  start: 57
+  end: 60
+  date: "3 Nov"
+- name: "How to discuss differentiability"
+  start: 61
+  end: 61
+  date: "3 Nov"

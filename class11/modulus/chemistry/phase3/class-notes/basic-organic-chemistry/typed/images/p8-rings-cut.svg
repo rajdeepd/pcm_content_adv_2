@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 170" role="img" aria-labelledby="p8cutT">
+  <title id="p8cutT">Two fused six-membered rings. Cutting the shared vertical bond and one base bond opens both rings.</title>
+  <g fill="none" stroke="#1e40af" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M70 30 L110 30 L130 64 L110 98 L70 98 L50 64 Z"/>
+    <path d="M110 30 L150 30 L170 64 L150 98 L110 98"/>
+  </g>
+  <path d="M110 30 L110 98" fill="none" stroke="#b91c1c" stroke-width="2.6" stroke-dasharray="6 4" stroke-linecap="round"/>
+  <path d="M70 98 L110 98" fill="none" stroke="#1d4ed8" stroke-width="2.6" stroke-dasharray="6 4" stroke-linecap="round"/>
+  <g fill="#b91c1c" font-family="Georgia, 'Times New Roman', serif" font-size="13">
+    <text x="118" y="68">cut 1</text>
+  </g>
+  <g fill="#1d4ed8" font-family="Georgia, 'Times New Roman', serif" font-size="13">
+    <text x="72" y="118">cut 2</text>
+  </g>
+  <g fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif" font-size="14">
+    <text x="20" y="152">2 rings &#8594; break 2 bonds &#8594; open chain</text>
+  </g>
+</svg>

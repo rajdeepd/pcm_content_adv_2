@@ -1,0 +1,342 @@
+# All Chemistry Phase 1 scans — book_page → scan number
+pages:
+  - scan: 1
+    book_page: "cover"
+  - scan: 2
+    book_page: "blank"
+  - scan: 3
+    book_page: "intro"
+  - scan: 4
+    book_page: "blank"
+  - scan: 5
+    book_page: "toc"
+  - scan: 6
+    book_page: "blank"
+  - scan: 7
+    book_page: "1.1"
+  - scan: 8
+    book_page: "1.2"
+  - scan: 9
+    book_page: "1.3"
+  - scan: 10
+    book_page: "1.4"
+  - scan: 11
+    book_page: "1.5"
+  - scan: 12
+    book_page: "1.6"
+  - scan: 13
+    book_page: "1.7"
+  - scan: 14
+    book_page: "1.8"
+  - scan: 15
+    book_page: "1.9"
+  - scan: 16
+    book_page: "1.10"
+  - scan: 17
+    book_page: "1.11"
+  - scan: 18
+    book_page: "1.12"
+  - scan: 19
+    book_page: "1.13"
+  - scan: 20
+    book_page: "1.14"
+  - scan: 21
+    book_page: "1.15"
+  - scan: 22
+    book_page: "1.16"
+  - scan: 23
+    book_page: "1.17"
+  - scan: 24
+    book_page: "1.18"
+  - scan: 25
+    book_page: "1.19"
+  - scan: 26
+    book_page: "1.20"
+  - scan: 27
+    book_page: "1.21"
+  - scan: 28
+    book_page: "1.22"
+  - scan: 29
+    book_page: "1.23"
+  - scan: 30
+    book_page: "1.24"
+  - scan: 31
+    book_page: "1.25"
+  - scan: 32
+    book_page: "1.26"
+  - scan: 33
+    book_page: "1.27"
+  - scan: 34
+    book_page: "1.28"
+  - scan: 35
+    book_page: "1.29"
+  - scan: 36
+    book_page: "1.30"
+  - scan: 37
+    book_page: "1.31"
+  - scan: 38
+    book_page: "1.32"
+  - scan: 39
+    book_page: "1.33"
+  - scan: 40
+    book_page: "1.34"
+  - scan: 41
+    book_page: "1.35"
+  - scan: 42
+    book_page: "1.36"
+  - scan: 43
+    book_page: "2.1"
+  - scan: 44
+    book_page: "2.2"
+  - scan: 45
+    book_page: "2.3"
+  - scan: 46
+    book_page: "2.4"
+  - scan: 47
+    book_page: "2.5"
+  - scan: 48
+    book_page: "2.6"
+  - scan: 49
+    book_page: "2.7"
+  - scan: 50
+    book_page: "2.8"
+  - scan: 51
+    book_page: "2.9"
+  - scan: 52
+    book_page: "2.10"
+  - scan: 53
+    book_page: "2.11"
+  - scan: 54
+    book_page: "2.12"
+  - scan: 55
+    book_page: "2.13"
+  - scan: 56
+    book_page: "2.14"
+  - scan: 57
+    book_page: "2.15"
+  - scan: 58
+    book_page: "2.16"
+  - scan: 59
+    book_page: "2.17"
+  - scan: 60
+    book_page: "2.18"
+  - scan: 61
+    book_page: "2.19"
+  - scan: 62
+    book_page: "2.20"
+  - scan: 63
+    book_page: "2.21"
+  - scan: 64
+    book_page: "2.22"
+  - scan: 65
+    book_page: "2.23"
+  - scan: 66
+    book_page: "2.24"
+  - scan: 67
+    book_page: "2.25"
+  - scan: 68
+    book_page: "2.26"
+  - scan: 69
+    book_page: "2.27"
+  - scan: 70
+    book_page: "2.28"
+  - scan: 71
+    book_page: "2.29"
+  - scan: 72
+    book_page: "2.30"
+  - scan: 73
+    book_page: "3.1"
+  - scan: 74
+    book_page: "3.2"
+  - scan: 75
+    book_page: "3.3"
+  - scan: 76
+    book_page: "3.4"
+  - scan: 77
+    book_page: "3.5"
+  - scan: 78
+    book_page: "3.6"
+  - scan: 79
+    book_page: "3.7"
+  - scan: 80
+    book_page: "3.8"
+  - scan: 81
+    book_page: "3.9"
+  - scan: 82
+    book_page: "3.10"
+  - scan: 83
+    book_page: "3.11"
+  - scan: 84
+    book_page: "3.12"
+  - scan: 85
+    book_page: "3.13"
+  - scan: 86
+    book_page: "3.14"
+  - scan: 87
+    book_page: "3.15"
+  - scan: 88
+    book_page: "3.16"
+  - scan: 89
+    book_page: "3.17"
+  - scan: 90
+    book_page: "3.18"
+  - scan: 91
+    book_page: "3.19"
+  - scan: 92
+    book_page: "3.20"
+  - scan: 93
+    book_page: "3.21"
+  - scan: 94
+    book_page: "3.22"
+  - scan: 95
+    book_page: "3.23"
+  - scan: 96
+    book_page: "3.24"
+  - scan: 97
+    book_page: "3.25"
+  - scan: 98
+    book_page: "3.26"
+  - scan: 99
+    book_page: "3.27"
+  - scan: 100
+    book_page: "3.28"
+  - scan: 101
+    book_page: "3.29"
+  - scan: 102
+    book_page: "3.30"
+  - scan: 103
+    book_page: "3.31"
+  - scan: 104
+    book_page: "3.32"
+  - scan: 105
+    book_page: "3.33"
+  - scan: 106
+    book_page: "3.34"
+  - scan: 107
+    book_page: "3.35"
+  - scan: 108
+    book_page: "3.36"
+  - scan: 109
+    book_page: "3.37"
+  - scan: 110
+    book_page: "3.38"
+  - scan: 111
+    book_page: "3.39"
+  - scan: 112
+    book_page: "3.40"
+  - scan: 113
+    book_page: "3.41"
+  - scan: 114
+    book_page: "3.42"
+  - scan: 115
+    book_page: "3.43"
+  - scan: 116
+    book_page: "3.44"
+  - scan: 117
+    book_page: "3.45"
+  - scan: 118
+    book_page: "3.46"
+  - scan: 119
+    book_page: "3.47"
+  - scan: 120
+    book_page: "3.48"
+  - scan: 121
+    book_page: "3.49"
+  - scan: 122
+    book_page: "3.50"
+  - scan: 123
+    book_page: "3.51"
+  - scan: 124
+    book_page: "3.52"
+  - scan: 125
+    book_page: "3.53"
+  - scan: 126
+    book_page: "3.54"
+  - scan: 127
+    book_page: "3.55"
+  - scan: 128
+    book_page: "3.56"
+  - scan: 129
+    book_page: "4.1"
+  - scan: 130
+    book_page: "4.2"
+  - scan: 131
+    book_page: "4.3"
+  - scan: 132
+    book_page: "4.4"
+  - scan: 133
+    book_page: "4.5"
+  - scan: 134
+    book_page: "4.6"
+  - scan: 135
+    book_page: "4.7"
+  - scan: 136
+    book_page: "4.8"
+  - scan: 137
+    book_page: "4.9"
+  - scan: 138
+    book_page: "4.10"
+  - scan: 139
+    book_page: "4.11"
+  - scan: 140
+    book_page: "4.12"
+  - scan: 141
+    book_page: "4.13"
+  - scan: 142
+    book_page: "4.14"
+  - scan: 143
+    book_page: "4.15"
+  - scan: 144
+    book_page: "4.16"
+  - scan: 145
+    book_page: "4.17"
+  - scan: 146
+    book_page: "4.18"
+  - scan: 147
+    book_page: "4.19"
+  - scan: 148
+    book_page: "4.20"
+  - scan: 149
+    book_page: "4.21"
+  - scan: 150
+    book_page: "4.22"
+  - scan: 151
+    book_page: "4.23"
+  - scan: 152
+    book_page: "4.24"
+  - scan: 153
+    book_page: "4.25"
+  - scan: 154
+    book_page: "4.26"
+  - scan: 155
+    book_page: "4.27"
+  - scan: 156
+    book_page: "4.28"
+  - scan: 157
+    book_page: "4.29"
+  - scan: 158
+    book_page: "4.30"
+  - scan: 159
+    book_page: "4.31"
+  - scan: 160
+    book_page: "4.32"
+  - scan: 161
+    book_page: "4.33"
+  - scan: 162
+    book_page: "4.34"
+  - scan: 163
+    book_page: "4.35"
+  - scan: 164
+    book_page: "4.36"
+  - scan: 165
+    book_page: "4.37"
+  - scan: 166
+    book_page: "4.38"
+  - scan: 167
+    book_page: "4.39"
+  - scan: 168
+    book_page: "4.40"
+  - scan: 169
+    book_page: "blank"
+  - scan: 170
+    book_page: "ad"

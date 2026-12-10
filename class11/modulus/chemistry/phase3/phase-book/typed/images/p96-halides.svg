@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 460" role="img">
+<title>Classification of alkyl halides: methyl, primary, secondary, tertiary</title>
+<g fill="none" stroke="#1a1a1a" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round">
+<line x1="150.0" y1="44.0" x2="150.0" y2="26.0"/>
+<line x1="150.0" y1="56.0" x2="150.0" y2="74.0"/>
+<line x1="142.0" y1="50.0" x2="116.0" y2="50.0"/>
+<line x1="158.0" y1="50.0" x2="182.0" y2="50.0"/>
+<line x1="150.0" y1="156.0" x2="150.0" y2="138.0"/>
+<line x1="150.0" y1="168.0" x2="150.0" y2="186.0"/>
+<line x1="142.0" y1="162.0" x2="116.0" y2="162.0"/>
+<line x1="158.0" y1="162.0" x2="182.0" y2="162.0"/>
+<line x1="150.0" y1="268.0" x2="150.0" y2="250.0"/>
+<line x1="150.0" y1="280.0" x2="150.0" y2="298.0"/>
+<line x1="142.0" y1="274.0" x2="116.0" y2="274.0"/>
+<line x1="158.0" y1="274.0" x2="182.0" y2="274.0"/>
+<line x1="150.0" y1="380.0" x2="150.0" y2="362.0"/>
+<line x1="150.0" y1="392.0" x2="150.0" y2="410.0"/>
+<line x1="142.0" y1="386.0" x2="116.0" y2="386.0"/>
+<line x1="158.0" y1="386.0" x2="182.0" y2="386.0"/>
+</g>
+<g fill="#1a1a1a" font-family="Times New Roman, Times, serif" text-anchor="middle">
+<text x="150.0" y="20.0" font-size="17" text-anchor="middle">H</text>
+<text x="150.0" y="92.0" font-size="17" text-anchor="middle">H</text>
+<text x="110.0" y="54.0" font-size="17" text-anchor="end">H</text>
+<text x="188.0" y="54.0" font-size="18" text-anchor="start">Br</text>
+<text x="150.0" y="55.0" font-size="18" text-anchor="middle">C</text>
+<text x="230.0" y="42.0" font-size="16" text-anchor="start">0 carbons</text>
+<text x="230.0" y="60.0" font-size="17" text-anchor="start">Methyl halide</text>
+<text x="150.0" y="132.0" font-size="17" text-anchor="middle">H</text>
+<text x="150.0" y="204.0" font-size="17" text-anchor="middle">H</text>
+<text x="110.0" y="166.0" font-size="17" text-anchor="end">CH<tspan baseline-shift="sub" font-size="12">3</tspan></text>
+<text x="188.0" y="166.0" font-size="18" text-anchor="start">Cl</text>
+<text x="150.0" y="167.0" font-size="18" text-anchor="middle">C</text>
+<text x="230.0" y="154.0" font-size="16" text-anchor="start">1 carbon directly attached</text>
+<text x="230.0" y="172.0" font-size="17" text-anchor="start">Primary (1&#176;) alkyl halide</text>
+<text x="150.0" y="244.0" font-size="17" text-anchor="middle">CH<tspan baseline-shift="sub" font-size="12">3</tspan></text>
+<text x="150.0" y="316.0" font-size="17" text-anchor="middle">H</text>
+<text x="110.0" y="278.0" font-size="17" text-anchor="end">CH<tspan baseline-shift="sub" font-size="12">3</tspan></text>
+<text x="188.0" y="278.0" font-size="18" text-anchor="start">Br</text>
+<text x="150.0" y="279.0" font-size="18" text-anchor="middle">C</text>
+<text x="230.0" y="266.0" font-size="16" text-anchor="start">2 carbons directly attached</text>
+<text x="230.0" y="284.0" font-size="17" text-anchor="start">Secondary (2&#176;) alkyl halide</text>
+<text x="150.0" y="356.0" font-size="17" text-anchor="middle">CH<tspan baseline-shift="sub" font-size="12">3</tspan></text>
+<text x="150.0" y="428.0" font-size="17" text-anchor="middle">CH<tspan baseline-shift="sub" font-size="12">3</tspan></text>
+<text x="110.0" y="390.0" font-size="17" text-anchor="end">CH<tspan baseline-shift="sub" font-size="12">3</tspan></text>
+<text x="188.0" y="390.0" font-size="18" text-anchor="start">I</text>
+<text x="150.0" y="391.0" font-size="18" text-anchor="middle">C</text>
+<text x="230.0" y="378.0" font-size="16" text-anchor="start">3 carbons directly attached</text>
+<text x="230.0" y="396.0" font-size="17" text-anchor="start">Tertiary (3&#176;) alkyl halide</text>
+</g>
+</svg>

@@ -1,0 +1,666 @@
+# Phys Ph-2 phase-book typed pages.
+# Prev/next stay inside `series`. `also` is a same-scan sibling (illustrations ↔ intext).
+
+pages:
+  # Chapter 5 — Friction exercises
+  - slug: exercise-2-solutions-5.13
+    series: friction
+    book: "5.13"
+    scan: 19
+    label: "5.13"
+    title: "Ex 1 tail · Ex 2 Q1–9"
+  - slug: exercise-2-solutions-5.14
+    series: friction
+    book: "5.14"
+    scan: 20
+    label: "5.14"
+    title: "Ex 2 Q10–19"
+  - slug: exercise-2-solutions-5.15
+    series: friction
+    book: "5.15"
+    scan: 21
+    label: "5.15"
+    title: "Ex 2 Q20–29"
+  - slug: exercise-2-solutions-5.16
+    series: friction
+    book: "5.16"
+    scan: 22
+    label: "5.16"
+    title: "Ex 2 Q30–40"
+  - slug: exercise-2-3-solutions-5.17
+    series: friction
+    book: "5.17"
+    scan: 23
+    label: "5.17"
+    title: "Ex 2 Q41–45 · Ex 3 Q1–6"
+  - slug: exercise-3-4-solutions-5.18
+    series: friction
+    book: "5.18"
+    scan: 24
+    label: "5.18"
+    title: "Ex 3 Q7–10 · Ex 4 Q1–6"
+  - slug: exercise-4-solutions-5.19
+    series: friction
+    book: "5.19"
+    scan: 25
+    label: "5.19"
+    title: "Ex 4 Q7–13"
+  - slug: exercise-4-solutions-5.20
+    series: friction
+    book: "5.20"
+    scan: 26
+    label: "5.20"
+    title: "Ex 4 Q14–20"
+  - slug: exercise-4-solutions-5.21
+    series: friction
+    book: "5.21"
+    scan: 27
+    label: "5.21"
+    title: "Ex 4 Q21–28"
+
+  # Chapter 6 — Circular Motion
+  - slug: illustrations-6.1
+    series: circular
+    book: "6.1"
+    scan: 39
+    label: "6.1"
+    title: "Angular variables"
+  - slug: illustrations-6.2
+    series: circular
+    book: "6.2"
+    scan: 40
+    label: "6.2"
+    title: "Ill. 1–3 · v and ω"
+  - slug: illustrations-6.3
+    series: circular
+    book: "6.3"
+    scan: 41
+    label: "6.3"
+    title: "Ill. 4–6 · UCM"
+  - slug: illustrations-6.4
+    series: circular
+    book: "6.4"
+    scan: 42
+    label: "6.4"
+    title: "Ill. 7–8 · α, relative ω"
+  - slug: illustrations-6.5
+    series: circular
+    book: "6.5"
+    scan: 43
+    label: "6.5"
+    title: "Ill. 9 · Intext 1"
+  - slug: illustrations-6.6
+    series: circular
+    book: "6.6"
+    scan: 44
+    label: "6.6"
+    title: "Ill. 10–11"
+  - slug: illustrations-6.7
+    series: circular
+    book: "6.7"
+    scan: 45
+    label: "6.7"
+    title: "Ill. 12–14"
+  - slug: illustrations-6.8
+    series: circular
+    book: "6.8"
+    scan: 46
+    label: "6.8"
+    title: "Ill. 15–16 · Intext 2"
+  - slug: illustrations-6.9
+    series: circular
+    book: "6.9"
+    scan: 47
+    label: "6.9"
+    title: "Intext 2 · Ill. 17"
+  - slug: illustrations-6.10
+    series: circular
+    book: "6.10"
+    scan: 48
+    label: "6.10"
+    title: "Banking · Ill. 18"
+  - slug: illustrations-6.11
+    series: circular
+    book: "6.11"
+    scan: 49
+    label: "6.11"
+    title: "Ill. 18–19 · centrifugal"
+  - slug: illustrations-6.12
+    series: circular
+    book: "6.12"
+    scan: 50
+    label: "6.12"
+    title: "Intext 3 Q24–30"
+  - slug: exercise-1-solutions-6.13
+    series: circular
+    book: "6.13"
+    scan: 51
+    label: "6.13"
+    title: "Ex 1 Q1–13"
+  - slug: exercise-1-solutions-6.14
+    series: circular
+    book: "6.14"
+    scan: 52
+    label: "6.14"
+    title: "Ex 1 Q14–27"
+  - slug: exercise-1-2-solutions-6.15
+    series: circular
+    book: "6.15"
+    scan: 53
+    label: "6.15"
+    title: "Ex 1 Q28–35 · Ex 2 Q1–2"
+  - slug: exercise-2-solutions-6.16
+    series: circular
+    book: "6.16"
+    scan: 54
+    label: "6.16"
+    title: "Ex 2 Q3–13"
+  - slug: exercise-2-solutions-6.17
+    series: circular
+    book: "6.17"
+    scan: 55
+    label: "6.17"
+    title: "Ex 2 Q14–22"
+  - slug: exercise-2-3-solutions-6.18
+    series: circular
+    book: "6.18"
+    scan: 56
+    label: "6.18"
+    title: "Ex 2 Q23–30 · Ex 3 Q1–4"
+  - slug: exercise-3-4-solutions-6.19
+    series: circular
+    book: "6.19"
+    scan: 57
+    label: "6.19"
+    title: "Ex 3 Q5–10 · Ex 4 Q1–6"
+  - slug: exercise-4-solutions-6.20
+    series: circular
+    book: "6.20"
+    scan: 58
+    label: "6.20"
+    title: "Ex 4 Q7–15"
+  - slug: exercise-4-solutions-6.21
+    series: circular
+    book: "6.21"
+    scan: 59
+    label: "6.21"
+    title: "Ex 4 Q16–24 · Multiple Correct"
+  - slug: exercise-4-solutions-6.22
+    series: circular
+    book: "6.22"
+    scan: 60
+    label: "6.22"
+    title: "Ex 4 Q25–34"
+  - slug: exercise-4-solutions-6.23
+    series: circular
+    book: "6.23"
+    scan: 61
+    label: "6.23"
+    title: "Ex 4 Q35–45"
+  - slug: pyq-eamcet-jee-main-6.24
+    series: circular
+    book: "6.24"
+    scan: 62
+    label: "6.24"
+    title: "EAMCET + JEE Main PYQ"
+  - slug: pyq-jee-main-6.25
+    series: circular
+    book: "6.25"
+    scan: 63
+    label: "6.25"
+    title: "JEE Main PYQ (cont.)"
+  - slug: pyq-jee-main-6.26
+    series: circular
+    book: "6.26"
+    scan: 64
+    label: "6.26"
+    title: "JEE Main PYQ · 2023"
+  - slug: pyq-jee-main-6.27
+    series: circular
+    book: "6.27"
+    scan: 65
+    label: "6.27"
+    title: "JEE Main PYQ · 2024"
+  - slug: pyq-jee-main-6.28
+    series: circular
+    book: "6.28"
+    scan: 66
+    label: "6.28"
+    title: "JEE Main PYQ · 2025–26"
+  - slug: pyq-jee-advanced-6.29
+    series: circular
+    book: "6.29"
+    scan: 67
+    label: "6.29"
+    title: "JEE Advanced PYQ"
+
+  # Chapter 7 — WPE illustrations
+  - slug: illustrations-7.1
+    series: wpe-ill
+    book: "7.1"
+    scan: 69
+    label: "7.1"
+    title: "Ill. 1–2"
+  - slug: illustrations-7.2
+    series: wpe-ill
+    book: "7.2"
+    scan: 70
+    label: "7.2"
+    title: "Ill. 2–3"
+  - slug: illustrations-7.3
+    series: wpe-ill
+    book: "7.3"
+    scan: 71
+    label: "7.3"
+    title: "Ill. 4–5"
+  - slug: illustrations-7.4
+    series: wpe-ill
+    book: "7.4"
+    scan: 72
+    label: "7.4"
+    title: "Ill. 6–8"
+  - slug: illustrations-7.5
+    series: wpe-ill
+    book: "7.5"
+    scan: 73
+    label: "7.5"
+    title: "Ill. 9"
+    also:
+      - slug: intext-1-solutions-7.5
+        label: "Intext 1 Q1–8 on this page"
+  - slug: illustrations-7.6
+    series: wpe-ill
+    book: "7.6"
+    scan: 74
+    label: "7.6"
+    title: "Ill. 10–12"
+    also:
+      - slug: intext-1-solutions-7.6
+        label: "Intext 1 Q9–10 on this page"
+  - slug: illustrations-7.7
+    series: wpe-ill
+    book: "7.7"
+    scan: 75
+    label: "7.7"
+    title: "Ill. 13–14"
+    also:
+      - slug: intext-2-solutions-7.7
+        label: "Intext 2 Q11–16 on this page"
+  - slug: illustrations-7.8
+    series: wpe-ill
+    book: "7.8"
+    scan: 76
+    label: "7.8"
+    title: "Ill. 15"
+    also:
+      - slug: intext-2-solutions-7.8
+        label: "Intext 2 Q17–20 on this page"
+  - slug: illustrations-7.9
+    series: wpe-ill
+    book: "7.9"
+    scan: 77
+    label: "7.9"
+    title: "Ill. 16"
+  - slug: illustrations-7.10
+    series: wpe-ill
+    book: "7.10"
+    scan: 78
+    label: "7.10"
+    title: "Ill. 17–18"
+    also:
+      - slug: intext-3-solutions-7.10
+        label: "Intext 3 Q21–23 on this page"
+
+  # Chapter 7 — WPE intext solutions
+  - slug: intext-1-solutions-7.5
+    series: wpe-intext
+    book: "7.5"
+    scan: 73
+    label: "7.5"
+    title: "Intext 1 Q1–8"
+    also:
+      - slug: illustrations-7.5
+        label: "Illustration 9 on this page"
+  - slug: intext-1-solutions-7.6
+    series: wpe-intext
+    book: "7.6"
+    scan: 74
+    label: "7.6"
+    title: "Intext 1 Q9–10"
+    also:
+      - slug: illustrations-7.6
+        label: "Illustrations 10–12 on this page"
+  - slug: intext-2-solutions-7.7
+    series: wpe-intext
+    book: "7.7"
+    scan: 75
+    label: "7.7"
+    title: "Intext 2 Q11–16"
+    also:
+      - slug: illustrations-7.7
+        label: "Illustrations 13–14 on this page"
+  - slug: intext-2-solutions-7.8
+    series: wpe-intext
+    book: "7.8"
+    scan: 76
+    label: "7.8"
+    title: "Intext 2 Q17–20"
+    also:
+      - slug: illustrations-7.8
+        label: "Illustration 15 on this page"
+  - slug: intext-3-solutions-7.10
+    series: wpe-intext
+    book: "7.10"
+    scan: 78
+    label: "7.10"
+    title: "Intext 3 Q21–23"
+    also:
+      - slug: illustrations-7.10
+        label: "Illustrations 17–18 on this page"
+  - slug: intext-3-solutions-7.11
+    series: wpe-intext
+    book: "7.11"
+    scan: 79
+    label: "7.11"
+    title: "Intext 3 Q24–30"
+  - slug: intext-4-solutions-7.14
+    series: wpe-intext
+    book: "7.14"
+    scan: 82
+    label: "7.14"
+    title: "Intext 4 Q31–39"
+  - slug: intext-4-solutions-7.15
+    series: wpe-intext
+    book: "7.15"
+    scan: 83
+    label: "7.15"
+    title: "Intext 4 Q40"
+
+  # Chapter 7 — WPE previous year
+  - slug: pyq-jee-main-7.37
+    series: wpe-pyq
+    book: "7.37"
+    scan: 105
+    label: "7.37"
+    title: "EAMCET Q22–24 · JEE Main 2020 Q1–6"
+  - slug: pyq-jee-main-7.38
+    series: wpe-pyq
+    book: "7.38"
+    scan: 106
+    label: "7.38"
+    title: "JEE Main Q7–18"
+  - slug: pyq-jee-main-7.39
+    series: wpe-pyq
+    book: "7.39"
+    scan: 107
+    label: "7.39"
+    title: "JEE Main Q19–32"
+  - slug: pyq-jee-main-7.40
+    series: wpe-pyq
+    book: "7.40"
+    scan: 108
+    label: "7.40"
+    title: "JEE Main 2022 Q33–44"
+  - slug: pyq-jee-main-7.41
+    series: wpe-pyq
+    book: "7.41"
+    scan: 109
+    label: "7.41"
+    title: "JEE Main Q45–55"
+  - slug: pyq-jee-main-7.45
+    series: wpe-pyq
+    book: "7.45"
+    scan: 113
+    label: "7.45"
+    title: "JEE Main Q101–110"
+  - slug: pyq-jee-main-7.46
+    series: wpe-pyq
+    book: "7.46"
+    scan: 114
+    label: "7.46"
+    title: "JEE Main Q111–119"
+
+  # Chapter 8 — Centre of Mass. Printed p. 8.2 is scan 120
+  # (scan 118 is printed 7.50, so this page is one behind the scan-header label).
+  - slug: illustrations-8.2
+    series: com
+    book: "8.2"
+    scan: 120
+    label: "8.2"
+    title: "Ill. 2–3 · continuous COM"
+  - slug: illustrations-8.3
+    series: com
+    book: "8.3"
+    scan: 121
+    label: "8.3"
+    title: "Ill. 4–6 · rod and half ring"
+  - slug: illustrations-8.4
+    series: com
+    book: "8.4"
+    scan: 122
+    label: "8.4"
+    title: "Ill. 7–9 · disc, annulus, cones"
+  - slug: illustrations-8.5
+    series: com
+    book: "8.5"
+    scan: 123
+    label: "8.5"
+    title: "Ill. 10–11 · intext 1"
+  - slug: illustrations-8.6
+    series: com
+    book: "8.6"
+    scan: 124
+    label: "8.6"
+    title: "Motion of the centre of mass"
+  - slug: illustrations-8.7
+    series: com
+    book: "8.7"
+    scan: 125
+    label: "8.7"
+    title: "Ill. 12–15 · zero displacement of CM"
+  - slug: illustrations-8.8
+    series: com
+    book: "8.8"
+    scan: 126
+    label: "8.8"
+    title: "Intext 2 · conservation of momentum"
+  - slug: illustrations-8.9
+    series: com
+    book: "8.9"
+    scan: 127
+    label: "8.9"
+    title: "Ill. 16–18 · C frame begins"
+  - slug: illustrations-8.10
+    series: com
+    book: "8.10"
+    scan: 128
+    label: "8.10"
+    title: "Ill. 19–20 · C frame, intext 3"
+  - slug: illustrations-8.11
+    series: com
+    book: "8.11"
+    scan: 129
+    label: "8.11"
+    title: "Ill. 21 · intext 3, impulse"
+  - slug: illustrations-8.12
+    series: com
+    book: "8.12"
+    scan: 130
+    label: "8.12"
+    title: "Collisions · Ill. 22"
+  - slug: illustrations-8.13
+    series: com
+    book: "8.13"
+    scan: 131
+    label: "8.13"
+    title: "Ill. 22–23 · oblique"
+  - slug: illustrations-8.14
+    series: com
+    book: "8.14"
+    scan: 132
+    label: "8.14"
+    title: "Ill. 24–26 · oblique, impulse"
+  - slug: illustrations-8.15
+    series: com
+    book: "8.15"
+    scan: 133
+    label: "8.15"
+    title: "Ill. 27–29 · variable mass"
+  - slug: illustrations-8.16
+    series: com
+    book: "8.16"
+    scan: 134
+    label: "8.16"
+    title: "Rocket · Ill. 30, intext 4"
+  - slug: illustrations-8.17
+    series: com
+    book: "8.17"
+    scan: 135
+    label: "8.17"
+    title: "Intext 4 · Q34–40"
+  - slug: illustrations-8.18
+    series: com
+    book: "8.18"
+    scan: 136
+    label: "8.18"
+    title: "Exercise 1 · COM Q1–9"
+  - slug: illustrations-8.19
+    series: com
+    book: "8.19"
+    scan: 137
+    label: "8.19"
+    title: "Exercise 1 · Q10–21"
+  - slug: illustrations-8.20
+    series: com
+    book: "8.20"
+    scan: 138
+    label: "8.20"
+    title: "Exercise 1 · Q22–35"
+  - slug: illustrations-8.21
+    series: com
+    book: "8.21"
+    scan: 139
+    label: "8.21"
+    title: "Exercise 2 · COM Q1–10"
+  - slug: illustrations-8.22
+    series: com
+    book: "8.22"
+    scan: 140
+    label: "8.22"
+    title: "Exercise 2 · Q11–19"
+  - slug: illustrations-8.23
+    series: com
+    book: "8.23"
+    scan: 141
+    label: "8.23"
+    title: "Exercise 2 · Q20–27"
+  - slug: illustrations-8.24
+    series: com
+    book: "8.24"
+    scan: 142
+    label: "8.24"
+    title: "Exercise 2 · Q28–35"
+  - slug: illustrations-8.25
+    series: com
+    book: "8.25"
+    scan: 143
+    label: "8.25"
+    title: "Exercise 2 · Q36–46"
+  - slug: illustrations-8.26
+    series: com
+    book: "8.26"
+    scan: 144
+    label: "8.26"
+    title: "Exercise 2–3 · Q47–50, integers"
+  - slug: illustrations-8.27
+    series: com
+    book: "8.27"
+    scan: 145
+    label: "8.27"
+    title: "Exercise 3 Q9–15 · Exercise 4 Q1–2"
+  - slug: illustrations-8.28
+    series: com
+    book: "8.28"
+    scan: 146
+    label: "8.28"
+    title: "Exercise 4 · Q3–10"
+  - slug: illustrations-8.29
+    series: com
+    book: "8.29"
+    scan: 147
+    label: "8.29"
+    title: "Exercise 4 · Q11–21"
+  - slug: illustrations-8.30
+    series: com
+    book: "8.30"
+    scan: 148
+    label: "8.30"
+    title: "Exercise 4 · Q22–28"
+  - slug: illustrations-8.31
+    series: com
+    book: "8.31"
+    scan: 149
+    label: "8.31"
+    title: "Exercise 4 · Q29–35"
+  - slug: illustrations-8.32
+    series: com
+    book: "8.32"
+    scan: 150
+    label: "8.32"
+    title: "Exercise 4 · numerical Q36–45"
+  - slug: illustrations-8.33
+    series: com
+    book: "8.33"
+    scan: 151
+    label: "8.33"
+    title: "Exercise 4 · passages Q46–56"
+  - slug: illustrations-8.34
+    series: com
+    book: "8.34"
+    scan: 152
+    label: "8.34"
+    title: "Exercise 4 · Q57, matching Q58–60"
+
+  # Chapter 8 — JEE Main previous year. Printed 8.36 is scan 154.
+  - slug: pyq-jee-main-8.36
+    series: com-pyq
+    book: "8.36"
+    scan: 154
+    label: "8.36"
+    title: "JEE Main 2020 Q1–9"
+
+  - slug: pyq-jee-main-8.37
+    series: com-pyq
+    book: "8.37"
+    scan: 155
+    label: "8.37"
+    title: "JEE Main 2020 Q10–16, 2021 Q17–19"
+
+  - slug: pyq-jee-main-8.38
+    series: com-pyq
+    book: "8.38"
+    scan: 156
+    label: "8.38"
+    title: "JEE Main 2021 Q20–29"
+
+  - slug: pyq-jee-main-8.39
+    series: com-pyq
+    book: "8.39"
+    scan: 157
+    label: "8.39"
+    title: "JEE Main 2021 Q30–37, 2022 Q38–39"
+
+  # Chapter 8 — JEE Advanced previous year. Q1–2 start on p. 8.43 (scan 161).
+  # Slugs keep their original 8.44 / 8.45 names so published links still work.
+  - slug: pyq-jee-advanced-8.44
+    series: com-pyq
+    book: "8.43"
+    scan: 161
+    label: "8.43"
+    title: "JEE Advanced Q1–10"
+  - slug: pyq-jee-advanced-8.45
+    series: com-pyq
+    book: "8.44"
+    scan: 162
+    label: "8.44"
+    title: "JEE Advanced Q2–8"

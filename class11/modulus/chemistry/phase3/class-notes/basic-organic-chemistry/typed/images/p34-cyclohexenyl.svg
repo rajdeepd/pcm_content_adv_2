@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 150" role="img" aria-labelledby="p34cyclohexenylT">
+  <title id="p34cyclohexenylT">Cyclohexene ring numbered 1 to 6 with the double bond between C3 and C4; C1 carries a two-carbon chain ending in COOH, chain carbons numbered 2 and 1</title>
+  <g fill="none" stroke="#1e40af" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M70.0 44.0 L101.2 62.0 L101.2 98.0 L70.0 116.0 L38.8 98.0 L38.8 62.0 Z"/>
+    <path d="M45.3 68.5 L45.3 91.5"/>
+    <path d="M101.2 62.0 L131.2 44.0"/>
+    <path d="M131.2 44.0 L161.2 62.0"/>
+  </g>
+  <g fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">
+    <text x="70.0" y="34.8" font-size="12" text-anchor="middle" xml:space="preserve">2</text>
+    <text x="90.6" y="72.6" font-size="12" text-anchor="middle" xml:space="preserve">1</text>
+    <text x="113.6" y="109.7" font-size="12" text-anchor="middle" xml:space="preserve">6</text>
+    <text x="70.0" y="134.2" font-size="12" text-anchor="middle" xml:space="preserve">5</text>
+    <text x="24.8" y="110.6" font-size="12" text-anchor="middle" xml:space="preserve">4</text>
+    <text x="24.8" y="58.4" font-size="12" text-anchor="middle" xml:space="preserve">3</text>
+    <text x="131.2" y="36.0" font-size="12" text-anchor="middle" xml:space="preserve">2</text>
+    <text x="165.2" y="68.0" font-size="16" xml:space="preserve">COOH</text>
+    <text x="169.2" y="86.0" font-size="12" xml:space="preserve">1</text>
+  </g>
+</svg>

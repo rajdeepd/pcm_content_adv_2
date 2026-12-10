@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 110" width="140" height="110" role="img">
+<title>N,N-Dimethylbenzenamine</title>
+<rect width="140" height="110" fill="#ffffff"/>
+<g fill="none" stroke="#1a1a1a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+<line x1="70.0" y1="38.0" x2="90.8" y2="50.0"/>
+<line x1="90.8" y1="50.0" x2="90.8" y2="74.0"/>
+<line x1="90.8" y1="74.0" x2="70.0" y2="86.0"/>
+<line x1="70.0" y1="86.0" x2="49.2" y2="74.0"/>
+<line x1="49.2" y1="74.0" x2="49.2" y2="50.0"/>
+<line x1="49.2" y1="50.0" x2="70.0" y2="38.0"/>
+<circle cx="70.0" cy="62.0" r="10.1"/>
+<line x1="70.0" y1="38.0" x2="70.0" y2="22.0"/>
+<line x1="70.0" y1="22.0" x2="56.0" y2="8.0"/>
+<line x1="70.0" y1="22.0" x2="84.0" y2="8.0"/>
+</g>
+<g fill="#1a1a1a" font-family="Times New Roman, Times, serif" font-size="13">
+<text x="80.0" y="26.0" text-anchor="start" font-size="13">N</text>
+</g>
+</svg>

@@ -1,0 +1,74 @@
+{% comment %}
+  Section banner for Chem Ph-1 scan / typed pages.
+  Usage: {% include pcm_chemph1_section_banner.html book_page="3.41" %}
+  Resolves label from chemph1_page_sections.yml (preferred), else chemph1_links.
+{% endcomment %}
+{% assign book_str = include.book_page | append: '' %}
+{% assign sec_label = '' %}
+{% assign sec_detail = '' %}
+{% assign sec_kind = '' %}
+
+{% for p in site.data.chemph1_page_sections.pages %}
+  {% if p.page == book_str %}
+    {% assign sec_label = p.section %}
+    {% if p.detail %}{% assign sec_detail = p.detail %}{% endif %}
+    {% if p.kind %}{% assign sec_kind = p.kind %}{% endif %}
+  {% endif %}
+{% endfor %}
+
+{% if sec_label == '' %}
+  {% comment %} Fallback: collect from intext / exercises / pyq {% endcomment %}
+  {% assign parts = '' %}
+  {% for item in site.data.chemph1_links.intext %}
+    {% for sp in item.scan_pages %}
+      {% if sp.page == book_str %}
+        {% if parts != '' %}{% assign parts = parts | append: ' · ' %}{% endif %}
+        {% assign parts = parts | append: item.label %}
+        {% if sp.note %}{% assign sec_detail = sp.note %}{% endif %}
+        {% assign sec_kind = 'intext' %}
+      {% endif %}
+    {% endfor %}
+  {% endfor %}
+  {% for item in site.data.chemph1_links.exercises %}
+    {% for sp in item.scan_pages %}
+      {% if sp.page == book_str %}
+        {% if parts != '' %}{% assign parts = parts | append: ' · ' %}{% endif %}
+        {% assign parts = parts | append: item.label %}
+        {% if sp.note %}{% assign sec_detail = sp.note %}{% endif %}
+        {% assign sec_kind = 'exercise' %}
+      {% endif %}
+    {% endfor %}
+  {% endfor %}
+  {% for item in site.data.chemph1_links.pyq %}
+    {% for sp in item.scan_pages %}
+      {% if sp.page == book_str %}
+        {% if parts != '' %}{% assign parts = parts | append: ' · ' %}{% endif %}
+        {% assign parts = parts | append: item.label %}
+        {% if sp.note %}{% assign sec_detail = sp.note %}{% endif %}
+        {% assign sec_kind = 'pyq' %}
+      {% endif %}
+    {% endfor %}
+  {% endfor %}
+  {% if parts != '' %}
+    {% assign sec_label = parts %}
+  {% endif %}
+{% endif %}
+
+{% if sec_label != '' %}
+<div class="chemph1-section-banner chemph1-section-banner--{{ sec_kind | default: 'misc' }}" role="status">
+  <span class="chemph1-section-banner__kind">
+    {% case sec_kind %}
+      {% when 'theory' %}Theory
+      {% when 'intext' %}Intext
+      {% when 'exercise' %}Exercise
+      {% when 'pyq' %}PYQ
+      {% when 'key' %}Key
+      {% else %}Section
+    {% endcase %}
+  </span>
+  <span class="chemph1-section-banner__label">{{ sec_label }}</span>
+  {% if sec_detail != '' %}
+  <span class="chemph1-section-banner__detail">{{ sec_detail }}</span>
+  {% endif %}
+</div>
+{% endif %}

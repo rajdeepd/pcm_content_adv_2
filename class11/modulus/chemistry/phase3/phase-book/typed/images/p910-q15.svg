@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 140" role="img">
+<title>Branched chain whose longest chain must be chosen before naming</title>
+<g fill="none" stroke="#1a1a1a" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round">
+<line x1="84.0" y1="28.0" x2="106.0" y2="28.0"/>
+<line x1="134.0" y1="28.0" x2="156.0" y2="28.0"/>
+<line x1="184.0" y1="28.0" x2="206.0" y2="28.0"/>
+<line x1="234.0" y1="28.0" x2="256.0" y2="28.0"/>
+<line x1="70.0" y1="36.0" x2="70.0" y2="56.0"/>
+<line x1="70.0" y1="72.0" x2="42.0" y2="72.0"/>
+<line x1="220.0" y1="36.0" x2="220.0" y2="58.0"/>
+<line x1="232.0" y1="64.0" x2="268.0" y2="64.0"/>
+<line x1="220.0" y1="72.0" x2="220.0" y2="92.0"/>
+<line x1="220.0" y1="112.0" x2="220.0" y2="118.0"/>
+</g>
+<g fill="#1a1a1a" font-family="Times New Roman, Times, serif" text-anchor="middle">
+<text x="70.0" y="32.0" font-size="13" text-anchor="middle">CH</text>
+<text x="120.0" y="32.0" font-size="13" text-anchor="middle">CH</text>
+<text x="170.0" y="32.0" font-size="13" text-anchor="middle">CH<tspan baseline-shift="sub" font-size="10">2</tspan></text>
+<text x="220.0" y="32.0" font-size="13" text-anchor="middle">CH</text>
+<text x="270.0" y="32.0" font-size="13" text-anchor="middle">CH<tspan baseline-shift="sub" font-size="10">3</tspan></text>
+<text x="70.0" y="68.0" font-size="12" text-anchor="middle">CH<tspan baseline-shift="sub" font-size="10">2</tspan></text>
+<text x="34.0" y="76.0" font-size="12" text-anchor="end">CH<tspan baseline-shift="sub" font-size="10">3</tspan></text>
+<text x="220.0" y="68.0" font-size="12" text-anchor="middle">CH</text>
+<text x="276.0" y="68.0" font-size="12" text-anchor="start">CH<tspan baseline-shift="sub" font-size="10">3</tspan></text>
+<text x="220.0" y="106.0" font-size="12" text-anchor="middle">CH<tspan baseline-shift="sub" font-size="10">2</tspan></text>
+<text x="220.0" y="128.0" font-size="12" text-anchor="middle">CH<tspan baseline-shift="sub" font-size="10">3</tspan></text>
+</g>
+</svg>

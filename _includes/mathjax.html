@@ -1,0 +1,118 @@
+<script>
+MathJax = {
+  tex: {
+    inlineMath: [['$', '$'], ['\\(', '\\)']],
+    displayMath: [['$$', '$$'], ['\\[', '\\]']],
+    processEscapes: true,
+    packages: {'[+]': ['ams', 'newcommand', 'textmacros']},
+    macros: {
+      AA: '\\mathring{\\mathrm{A}}',
+      angstrom: '\\mathring{\\mathrm{A}}'
+    }
+  },
+  options: {
+    skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']
+  },
+  chtml: {
+    scale: 1
+  },
+  loader: {
+    load: ['[tex]/ams', '[tex]/newcommand', '[tex]/textmacros']
+  }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js" id="MathJax-script" async></script>
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  function whenMathJaxReady(fn) {
+    if (window.MathJax && MathJax.startup && MathJax.startup.promise) {
+      MathJax.startup.promise.then(fn);
+      return;
+    }
+    var s = document.getElementById('MathJax-script');
+    if (s) {
+      s.addEventListener('load', function () {
+        if (window.MathJax && MathJax.startup && MathJax.startup.promise) MathJax.startup.promise.then(fn);
+        else setTimeout(fn, 100);
+      });
+    } else {
+      setTimeout(function () { whenMathJaxReady(fn); }, 100);
+    }
+  }
+
+  function fixMjxContainers(selector, opts) {
+    opts = opts || {};
+    document.querySelectorAll(selector).forEach(function (node) {
+      if (!opts.preserveOverflow) {
+        node.removeAttribute('overflow');
+      }
+      node.style.maxWidth = '100%';
+      node.style.maxHeight = 'none';
+      if (opts.fontScale) {
+        node.style.fontSize = opts.fontScale;
+      }
+      if (opts.overflowX) {
+        node.style.overflowX = opts.overflowX;
+        node.style.overflowY = 'visible';
+      } else if (opts.preserveOverflow) {
+        node.style.overflow = 'visible';
+      }
+      node.style.boxSizing = 'border-box';
+      var isDisplay = node.getAttribute('display') === 'true';
+      var isLinebreak = node.getAttribute('overflow') === 'linebreak';
+      if (isDisplay || isLinebreak) {
+        node.style.width = '100%';
+        node.style.display = 'block';
+      } else if (!opts.preserveOverflow) {
+        node.style.display = 'inline-block';
+        node.style.verticalAlign = 'middle';
+      }
+      var math = node.querySelector('mjx-math');
+      if (math) {
+        math.style.maxWidth = '100%';
+        if (opts.overflowX) {
+          math.style.overflowX = opts.overflowX;
+          math.style.overflowY = 'visible';
+        } else if (opts.preserveOverflow) {
+          math.style.overflow = 'visible';
+        }
+      }
+      var mml = node.querySelector('mjx-assistive-mml');
+      if (mml) {
+        mml.style.maxWidth = '100%';
+        mml.style.right = '0';
+        mml.style.bottom = '0';
+      }
+    });
+  }
+
+  var solMjxOpts = {
+    preserveOverflow: true,
+    overflowX: 'visible',
+    fontScale: '84%'
+  };
+
+  whenMathJaxReady(function () {
+    fixMjxContainers('.booklet-page--exbook mjx-container', { overflowX: 'clip' });
+    fixMjxContainers('.formulas-exam-sheet--a4 mjx-container', {
+      preserveOverflow: true,
+      overflowX: 'visible'
+    });
+    fixMjxContainers('.booklet-page--modulus:has(.booklet-exercise-solution) mjx-container', solMjxOpts);
+    fixMjxContainers('.booklet-page--modulus .ill-sol-content mjx-container', solMjxOpts);
+    fixMjxContainers('.booklet-page--modulus .booklet-exercise-solution-body mjx-container', solMjxOpts);
+    fixMjxContainers('.booklet-page--modulus .booklet-exercise-solution-stem mjx-container', solMjxOpts);
+    /* Re-typeset only pads that still contain raw TeX. Re-running typeset
+       on already-rendered mjx-containers nests them and collapses equations. */
+    try {
+      var pads = [];
+      document.querySelectorAll('.pcm-classnotes-pad, .pcm-kindle-spread').forEach(function (pad) {
+        if (pad.querySelector('mjx-container')) return;
+        if (!/[\$]|\\\[|\\\(/.test(pad.textContent || '')) return;
+        pads.push(pad);
+      });
+      if (pads.length && MathJax.typesetPromise) MathJax.typesetPromise(pads);
+    } catch (e) {}
+  });
+});
+</script>

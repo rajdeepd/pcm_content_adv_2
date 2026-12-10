@@ -1,0 +1,18 @@
+- start: 1
+  end: 3
+  name: "Type-I MCQ (Q1–)"
+- start: 4
+  end: 5
+  name: "Type-I wrap · Type-II MCQ"
+- start: 6
+  end: 6
+  name: "Short answer · Matching"
+- start: 7
+  end: 7
+  name: "Matching · Assertion–Reason"
+- start: 8
+  end: 8
+  name: "Long answer"
+- start: 9
+  end: 9
+  name: "Answers"

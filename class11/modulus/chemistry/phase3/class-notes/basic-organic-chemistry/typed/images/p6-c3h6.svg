@@ -1,0 +1,17 @@
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 168" role="img" aria-labelledby="p6dT">
+  <title id="p6dT">C3H6 drawn two ways: a double bond rising to the right then a horizontal single bond (one pi bond), and a three-membered ring with no pi bond. Both have DOU 1</title>
+  <text x="4" y="92" font-family="Georgia, 'Times New Roman', serif" font-size="18" fill="#1e3a8a">C<tspan font-size="13" dy="4">3</tspan><tspan font-size="18" dy="-4">H</tspan><tspan font-size="13" dy="4">6</tspan></text>
+  <path d="M118 30 L84 86 L118 146" fill="none" stroke="#1e40af" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M136 74 L186 32 L262 32" fill="none" stroke="#1e40af" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M147 74 L186 41" fill="none" stroke="#1e40af" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M150 146 L214 146 L182 100 Z" fill="none" stroke="#1e40af" stroke-width="2.4" stroke-linejoin="round"/>
+  <g fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif" font-size="15">
+    <text x="300" y="28">no. &#960; bond</text>
+    <text x="430" y="28">DOU</text>
+    <text x="338" y="72">1</text>
+    <text x="444" y="72">1</text>
+    <text x="338" y="132">0</text>
+    <text x="444" y="132">1</text>
+  </g>
+  <path d="M290 40 L480 40" fill="none" stroke="#1e40af" stroke-width="1.2"/>
+</svg>

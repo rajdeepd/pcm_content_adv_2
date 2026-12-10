@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 210" role="img" aria-labelledby="p21bisT">
+  <title id="p21bisT">Six-carbon zigzag numbered 1 to 4 from the left. C2 carries a carbon bearing two Cl above it; C3 carries a carbon bearing two Cl below it. Named 2,3 bis dichloromethyl</title>
+  <g fill="none" stroke="#1e40af" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M40.0 108.0 L80.0 82.0 L120.0 108.0 L160.0 82.0 L200.0 108.0 L240.0 82.0"/>
+    <path d="M80.0 82.0 L80.0 62.0"/>
+    <path d="M75.0 46.0 L66.0 34.0"/>
+    <path d="M85.0 46.0 L94.0 34.0"/>
+    <path d="M120.0 108.0 L120.0 130.0"/>
+    <path d="M115.0 148.0 L106.0 158.0"/>
+    <path d="M125.0 148.0 L134.0 158.0"/>
+  </g>
+  <g fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">
+    <text x="32.0" y="102.0" font-size="12" text-anchor="middle" xml:space="preserve">1</text>
+    <text x="70.0" y="80.0" font-size="12" text-anchor="middle" xml:space="preserve">2</text>
+    <text x="130.0" y="130.0" font-size="12" text-anchor="middle" xml:space="preserve">3</text>
+    <text x="160.0" y="72.0" font-size="12" text-anchor="middle" xml:space="preserve">4</text>
+    <text x="80.0" y="59.0" font-size="15" text-anchor="middle" xml:space="preserve">C</text>
+    <text x="62.0" y="32.0" font-size="15" text-anchor="middle" xml:space="preserve">Cl</text>
+    <text x="100.0" y="32.0" font-size="15" text-anchor="middle" xml:space="preserve">Cl</text>
+    <text x="120.0" y="147.0" font-size="15" text-anchor="middle" xml:space="preserve">C</text>
+    <text x="100.0" y="172.0" font-size="15" text-anchor="middle" xml:space="preserve">Cl</text>
+    <text x="140.0" y="172.0" font-size="15" text-anchor="middle" xml:space="preserve">Cl</text>
+    <text x="250.0" y="200.0" font-size="14" text-anchor="middle" font-style="italic" xml:space="preserve">2,3 bis dichloromethyl</text>
+  </g>
+</svg>

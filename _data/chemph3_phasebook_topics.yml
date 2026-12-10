@@ -1,0 +1,70 @@
+- start: 1
+  end: 6
+  name: "Front matter"
+- start: 7
+  end: 30
+  name: "IUPAC · theory"
+- start: 31
+  end: 45
+  name: "IUPAC · exercises"
+- start: 46
+  end: 51
+  name: "IUPAC · PYQ"
+- start: 52
+  end: 52
+  name: "IUPAC · answer key"
+- start: 53
+  end: 76
+  name: "Isomerism · theory"
+  kind: Theory
+- start: 77
+  end: 94
+  name: "Isomerism · exercises"
+  kind: Exercise
+- start: 95
+  end: 101
+  name: "Isomerism · PYQ"
+  kind: PYQ
+- start: 102
+  end: 102
+  name: "Isomerism · answer key"
+  kind: Answer key
+- start: 103
+  end: 125
+  name: "GOC · theory"
+- start: 126
+  end: 147
+  name: "GOC · exercises"
+- start: 148
+  end: 159
+  name: "GOC · PYQ"
+- start: 160
+  end: 162
+  name: "GOC · answer key"
+- start: 163
+  end: 198
+  name: "Hydrocarbons · theory"
+- start: 199
+  end: 218
+  name: "Hydrocarbons · exercises"
+- start: 219
+  end: 231
+  name: "Hydrocarbons · PYQ"
+- start: 232
+  end: 234
+  name: "Hydrocarbons · answer key"
+- start: 235
+  end: 251
+  name: "Aromatic · theory"
+- start: 252
+  end: 265
+  name: "Aromatic · exercises"
+- start: 266
+  end: 278
+  name: "Aromatic · PYQ"
+- start: 279
+  end: 280
+  name: "Aromatic · answer key"
+- start: 281
+  end: 282
+  name: "Back matter"

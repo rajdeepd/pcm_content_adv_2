@@ -1,0 +1,69 @@
+# 11 Nov 2026 — Isomerism — 33 handwritten pages (sheets dated 9 Nov, 12 Nov, 13 Nov).
+- name: "Cyclohexane conformational interconversion"
+  start: 1
+  end: 1
+  slug: "cyclohexane-interconversion"
+- name: "Monosubstituted cyclohexane"
+  start: 2
+  end: 2
+  slug: "monosubstituted"
+- name: "Disubstituted cyclohexane"
+  start: 3
+  end: 4
+  slug: "disubstituted"
+- name: "Geometrical isomerism — C=C"
+  start: 5
+  end: 6
+  slug: "gi-cc"
+- name: "Geometrical isomerism in a ring"
+  start: 7
+  end: 7
+  slug: "gi-ring"
+- name: "Double bond inside a ring"
+  start: 8
+  end: 8
+  slug: "gi-double-in-ring"
+- name: "Cumulenes"
+  start: 9
+  end: 9
+  slug: "cumulenes"
+- name: "Spirenes"
+  start: 10
+  end: 10
+  slug: "spirenes"
+- name: "Stereogenic and geometric centres"
+  start: 11
+  end: 12
+  slug: "stereogenic"
+- name: "Isomer counting practice"
+  start: 13
+  end: 14
+  slug: "isomer-counting"
+- name: "Stereogenic centres — practice"
+  start: 15
+  end: 15
+  slug: "stereogenic-practice"
+- name: "E/Z system and CIP rules"
+  start: 16
+  end: 18
+  slug: "ez-cip"
+- name: "Syn–anti system (oximes, hydrazones)"
+  start: 19
+  end: 21
+  slug: "syn-anti"
+- name: "Counting geometrical isomers"
+  start: 22
+  end: 23
+  slug: "gi-count"
+- name: "Physical properties of geometrical isomers"
+  start: 24
+  end: 25
+  slug: "gi-properties"
+- name: "Optical isomerism and polarimetry"
+  start: 26
+  end: 31
+  slug: "optical"
+- name: "Elements of symmetry"
+  start: 32
+  end: 33
+  slug: "symmetry"

@@ -1,0 +1,137 @@
+# Chemical Equilibrium Class Notes — topic map
+# 1–26 = book 21–46; 27–30 = chem-notes-sep19; 31–40 = book 47–56 (22 Sep, Le Chatelier);
+# 41–47 = Book 23 Sep 2026 chem, book pages 1–7.
+- name: "Equilibrium intro — reversible/irreversible, homo/hetero"
+  start: 1
+  end: 2
+  slug: "eq-intro"
+  pb: "7.1"
+  pb_scan: 109
+  pb_typed: 109
+- name: "Rate of reaction"
+  start: 3
+  end: 4
+  slug: "rate"
+- name: "Characteristics of equilibrium"
+  start: 5
+  end: 5
+  slug: "eq-characteristics"
+  pb: "7.2"
+  pb_scan: 110
+  pb_typed: 110
+- name: "Law of Mass Action · active mass"
+  start: 6
+  end: 6
+  slug: "lma"
+  pb: "7.3"
+  pb_scan: 111
+  pb_typed: 111
+- name: "$r_f$, $r_b$ and $K=k_f/k_b$"
+  start: 7
+  end: 8
+  slug: "k-from-rates"
+  pb: "7.3"
+  pb_scan: 111
+  pb_typed: 111
+- name: "How $K$ changes (reverse, $n$, add)"
+  start: 9
+  end: 10
+  slug: "k-changes"
+  pb: "7.5"
+  pb_scan: 113
+  pb_typed: 113
+- name: '$K_c$, $K_p$, units, $\Delta n_g$'
+  start: 11
+  end: 13
+  slug: "kc-kp"
+  pb: "7.4"
+  pb_scan: 112
+  pb_typed: 112
+- name: "$Q$ vs $K$ · ICE numericals"
+  start: 14
+  end: 16
+  slug: "q-ice"
+  pb: "7.7"
+  pb_scan: 115
+  pb_typed: 115
+- name: "Energy profile, catalyst, $E_a$"
+  start: 17
+  end: 20
+  slug: "energy"
+  pb: "7.2"
+  pb_scan: 110
+  pb_typed: 110
+- name: 'Extent, $\alpha$, vapour density, association'
+  start: 21
+  end: 26
+  slug: "alpha"
+  pb: "7.8"
+  pb_scan: 116
+  pb_typed: 116
+- name: '$K_c$, $K_p$ in terms of $\alpha$ · HI, $\mathrm{PCl_5}$'
+  start: 27
+  end: 30
+  slug: "kc-alpha"
+  pb: "7.9"
+  pb_scan: 117
+  pb_typed: 117
+- name: "Le Chatelier · moles / concentration"
+  start: 31
+  end: 34
+  slug: "le-chatelier-conc"
+  pb: "7.10"
+  pb_scan: 118
+  pb_typed: 118
+- name: 'Le Chatelier · $P$, $V$, $\Delta n_g$'
+  start: 35
+  end: 38
+  slug: "le-chatelier-pv"
+  pb: "7.10"
+  pb_scan: 118
+  pb_typed: 118
+  pb_scan_alt: 119
+- name: "Inert gas (const $V$ / const $P$)"
+  start: 39
+  end: 40
+  slug: "inert-gas"
+  pb: "7.11"
+  pb_scan: 119
+- name: "Temperature · van’t Hoff"
+  start: 41
+  end: 42
+  slug: "vant-hoff"
+  pb: "7.5"
+  pb_scan: 113
+  pb_typed: 113
+  pb_scan_alt: 120
+- name: "Le Chatelier · physical equilibrium"
+  start: 43
+  end: 45
+  slug: "physical-eq"
+  pb: "7.11"
+  pb_scan: 119
+- name: 'Solubility and $\Delta G^{\circ}$'
+  start: 46
+  end: 47
+  slug: "dg-k"
+  pb: "7.12"
+  pb_scan: 120
+  pb_scan_alt: 119
+- name: "Simultaneous equilibrium"
+  start: 48
+  end: 50
+  slug: "simultaneous"
+  pb: "7.13"
+  pb_scan: 121
+- name: "Vapour pressure · Clausius–Clapeyron"
+  start: 51
+  end: 51
+  slug: "vapour-pressure"
+  pb: "7.11"
+  pb_scan: 119
+- name: "Relative humidity · deliquescence"
+  start: 52
+  end: 53
+  slug: "humidity"
+  pb: "7.11"
+  pb_scan: 119

@@ -1,0 +1,176 @@
+# 19 Sep class-notes knowledge graph — nodes, one-hop links, and page seeds.
+# Used by pcm_chem_kg_rail.html on bonding 120–124, gas 1–15, eq 1–30.
+
+graph: /class11/modulus/chemistry/phase2/class-notes/knowledge-graph/
+
+nodes:
+  - { id: book, label: "19 Sep book", cluster: hub, section: gas, page: 1, blurb: "One notebook: bonding 1–5, gas 6–20, equilibrium 21–46." }
+  - { id: imf, label: "IMF", cluster: bond, section: bond, page: 120, blurb: "Weak attraction between molecules. MP and BP ∝ strength." }
+  - { id: bridge, label: "3c–4e / 3c–2e", cluster: bond, section: bond, page: 120, blurb: "LP on the surrounding atom → 3c–4e⁻; none → 3c–2e⁻." }
+  - { id: id, label: "Ion–dipole", cluster: bond, section: bond, page: 121, blurb: "Ion + polar molecule. NaCl in water. ∝ 1/r²." }
+  - { id: iid, label: "Ion–ind. dipole", cluster: bond, section: bond, page: 121, blurb: "Ion + non-polar. I₃⁻. ∝ 1/r⁴." }
+  - { id: dd, label: "Dipole–dipole", cluster: bond, section: bond, page: 121, blurb: "Keesom. Two polar molecules. Antiparallel is stronger." }
+  - { id: did, label: "Debye", cluster: bond, section: bond, page: 122, blurb: "Polar + non-polar. Noble-gas solubility. ∝ 1/r⁶." }
+  - { id: london, label: "London", cluster: bond, section: bond, page: 122, blurb: "ID–ID. Two non-polar molecules. Solid I₂, liquefaction order." }
+  - { id: vdw, label: "van der Waals", cluster: bond, section: bond, page: 123, blurb: "Only D–D, D–ID, ID–ID. ∝ volume, area, mass." }
+  - { id: hbond, label: "H-bonding", cluster: bond, section: bond, page: 122, blurb: "Special D–D / I–D. Lifts HF and NH₃." }
+  - { id: mpbp, label: "MP & BP", cluster: bond, section: bond, page: 123, blurb: "I–D > D–D > I–ID > D–ID > ID–ID. Network > ionic > H-bond > vdW." }
+  - { id: metallic, label: "Metallic", cluster: bond, section: bond, page: 124, blurb: "Electron-sea. Strength ∝ free electrons. Conductivity falls with T." }
+  - { id: states, label: "States of matter", cluster: gas, section: gas, page: 1, blurb: "IMF vs translational KE. Gas: low IMF, high KE." }
+  - { id: boyle, label: "Boyle", cluster: gas, section: gas, page: 2, blurb: "P ∝ 1/V at fixed n, T. log P vs log V has slope −1." }
+  - { id: charles, label: "Charles", cluster: gas, section: gas, page: 3, blurb: "V ∝ T at fixed n, P." }
+  - { id: gaylussac, label: "Gay-Lussac", cluster: gas, section: gas, page: 3, blurb: "P ∝ T at fixed n, V. Rigid closed container." }
+  - { id: avogadro, label: "Avogadro", cluster: gas, section: gas, page: 4, blurb: "V ∝ n. 22.4 L/mol at STP." }
+  - { id: ige, label: "PV = nRT", cluster: gas, section: gas, page: 5, blurb: "Ideal gas equation. Same RT that links Kc to Kp." }
+  - { id: graphs, label: "Gas graphs", cluster: gas, section: gas, page: 6, blurb: "Isotherms, isobars, isochores, log–log." }
+  - { id: density, label: "P = dRT/M", cluster: gas, section: gas, page: 9, blurb: "Density / molar-mass form. Feeds vapour-density α." }
+  - { id: containers, label: "Containers", cluster: gas, section: gas, page: 11, blurb: "Which variable is fixed: V, P, or n." }
+  - { id: dalton, label: "Dalton", cluster: gas, section: gas, page: 12, blurb: "P = Σ Pi, Pi = xi P. Partial pressures enter Kp." }
+  - { id: flask, label: "Open flask", cluster: gas, section: gas, page: 15, blurb: "Open rigid: nT = constant. Pond bubble: hydrostatic P." }
+  - { id: chemEq, label: "Chemical eq.", cluster: eq, section: eq, page: 1, blurb: "Properties constant; rf = rb. Dynamic, not stopped." }
+  - { id: rev, label: "Reversible", cluster: eq, section: eq, page: 1, blurb: "Both directions. Closed vessel. Does not go to completion." }
+  - { id: irrev, label: "Irreversible", cluster: eq, section: eq, page: 1, blurb: "One-way. Completion. Open vessel lets a gas escape." }
+  - { id: homo, label: "Homogeneous", cluster: eq, section: eq, page: 1, blurb: "One phase — all gases or all liquids." }
+  - { id: hetero, label: "Heterogeneous", cluster: eq, section: eq, page: 1, blurb: "More than one phase. Solids drop out of K." }
+  - { id: rate, label: "Rate", cluster: eq, section: eq, page: 3, blurb: "Δc / Δt. At equilibrium the two rates are equal." }
+  - { id: lma, label: "Mass action", cluster: eq, section: eq, page: 6, blurb: "Rate ∝ active masses to stoich. powers." }
+  - { id: K, label: "K", cluster: eq, section: eq, page: 8, blurb: "K = kf/kb. Depends on T and how the equation is written." }
+  - { id: stoich, label: "Stoich. of K", cluster: eq, section: eq, page: 9, blurb: "Reverse 1/K; ×n → Kⁿ; add → K1 K2." }
+  - { id: Kc, label: "Kc", cluster: eq, section: eq, page: 11, blurb: "Concentrations. Units (conc.)^Δn." }
+  - { id: Kp, label: "Kp", cluster: eq, section: eq, page: 11, blurb: "Partial pressures. Kp = Kc (RT)^Δng." }
+  - { id: dn, label: "Δn_g", cluster: eq, section: eq, page: 11, blurb: "Gaseous products minus gaseous reactants." }
+  - { id: Q, label: "Q vs K", cluster: eq, section: eq, page: 14, blurb: "Same form as K, any instant. Q < K forward." }
+  - { id: ice, label: "ICE", cluster: eq, section: eq, page: 14, blurb: "Initial / change / equilibrium mole table." }
+  - { id: energy, label: "Energy profile", cluster: eq, section: eq, page: 18, blurb: "Endo / exo. T is what changes K." }
+  - { id: catalyst, label: "Catalyst", cluster: eq, section: eq, page: 19, blurb: "Lowers both Ea. Speeds approach; K unchanged." }
+  - { id: alpha, label: "Degree α", cluster: eq, section: eq, page: 21, blurb: "Fraction that splits. From Kp or MT/Mo." }
+  - { id: assoc, label: "Association", cluster: eq, section: eq, page: 25, blurb: "Opposite of dissociation. nA ⇌ An." }
+  - { id: kAlpha, label: "K(α)", cluster: eq, section: eq, page: 27, blurb: "Kc needs a and V; Kp needs only α and PT." }
+  - { id: hi, label: "HI eqm", cluster: eq, section: eq, page: 28, blurb: "2HI ⇌ H2 + I2. Δn = 0 so Kp = Kc." }
+  - { id: pcl5, label: "PCl5", cluster: eq, section: eq, page: 30, blurb: "Kp = α²P/(1−α²). Higher α needs lower P." }
+
+links:
+  - { s: book, t: imf }
+  - { s: book, t: ige }
+  - { s: book, t: chemEq }
+  - { s: bridge, t: imf }
+  - { s: imf, t: id }
+  - { s: imf, t: iid }
+  - { s: imf, t: vdw }
+  - { s: vdw, t: dd }
+  - { s: vdw, t: did }
+  - { s: vdw, t: london }
+  - { s: dd, t: hbond }
+  - { s: id, t: hbond }
+  - { s: imf, t: mpbp }
+  - { s: hbond, t: mpbp }
+  - { s: london, t: mpbp }
+  - { s: mpbp, t: metallic }
+  - { s: imf, t: states }
+  - { s: states, t: boyle }
+  - { s: boyle, t: ige }
+  - { s: charles, t: ige }
+  - { s: gaylussac, t: ige }
+  - { s: avogadro, t: ige }
+  - { s: charles, t: gaylussac }
+  - { s: ige, t: graphs }
+  - { s: boyle, t: graphs }
+  - { s: ige, t: density }
+  - { s: ige, t: containers }
+  - { s: gaylussac, t: containers }
+  - { s: ige, t: dalton }
+  - { s: avogadro, t: dalton }
+  - { s: ige, t: flask }
+  - { s: containers, t: flask }
+  - { s: rev, t: chemEq }
+  - { s: irrev, t: chemEq }
+  - { s: homo, t: rev }
+  - { s: hetero, t: rev }
+  - { s: flask, t: irrev }
+  - { s: containers, t: irrev }
+  - { s: rate, t: chemEq }
+  - { s: rate, t: lma }
+  - { s: lma, t: K }
+  - { s: chemEq, t: K }
+  - { s: stoich, t: K }
+  - { s: K, t: Kc }
+  - { s: K, t: Kp }
+  - { s: Kc, t: Kp }
+  - { s: dn, t: Kp }
+  - { s: hetero, t: Kc }
+  - { s: ige, t: Kp }
+  - { s: dalton, t: Kp }
+  - { s: lma, t: dalton }
+  - { s: Q, t: K }
+  - { s: Q, t: ice }
+  - { s: ice, t: Kp }
+  - { s: ice, t: dalton }
+  - { s: energy, t: K }
+  - { s: energy, t: rate }
+  - { s: catalyst, t: energy }
+  - { s: catalyst, t: K }
+  - { s: alpha, t: Kp }
+  - { s: density, t: alpha }
+  - { s: assoc, t: alpha }
+  - { s: assoc, t: ige }
+  - { s: alpha, t: kAlpha }
+  - { s: kAlpha, t: Kc }
+  - { s: kAlpha, t: Kp }
+  - { s: hi, t: kAlpha }
+  - { s: hi, t: dn }
+  - { s: hi, t: ice }
+  - { s: pcl5, t: alpha }
+  - { s: pcl5, t: kAlpha }
+  - { s: pcl5, t: Kp }
+
+pages:
+  - { section: bond, page: 120, nodes: [bridge, imf] }
+  - { section: bond, page: 121, nodes: [id, iid, dd] }
+  - { section: bond, page: 122, nodes: [dd, did, london, hbond] }
+  - { section: bond, page: 123, nodes: [vdw, london, mpbp] }
+  - { section: bond, page: 124, nodes: [mpbp, metallic] }
+  - { section: gas, page: 1, nodes: [states] }
+  - { section: gas, page: 2, nodes: [boyle] }
+  - { section: gas, page: 3, nodes: [charles, gaylussac] }
+  - { section: gas, page: 4, nodes: [gaylussac, avogadro] }
+  - { section: gas, page: 5, nodes: [ige] }
+  - { section: gas, page: 6, nodes: [graphs] }
+  - { section: gas, page: 7, nodes: [graphs, boyle] }
+  - { section: gas, page: 8, nodes: [containers] }
+  - { section: gas, page: 9, nodes: [density] }
+  - { section: gas, page: 10, nodes: [density, flask] }
+  - { section: gas, page: 11, nodes: [containers] }
+  - { section: gas, page: 12, nodes: [dalton] }
+  - { section: gas, page: 13, nodes: [dalton] }
+  - { section: gas, page: 14, nodes: [flask] }
+  - { section: gas, page: 15, nodes: [flask] }
+  - { section: eq, page: 1, nodes: [chemEq, rev, irrev, homo, hetero] }
+  - { section: eq, page: 2, nodes: [chemEq, homo] }
+  - { section: eq, page: 3, nodes: [rate] }
+  - { section: eq, page: 4, nodes: [rate] }
+  - { section: eq, page: 5, nodes: [chemEq] }
+  - { section: eq, page: 6, nodes: [lma] }
+  - { section: eq, page: 7, nodes: [lma, K] }
+  - { section: eq, page: 8, nodes: [K] }
+  - { section: eq, page: 9, nodes: [stoich] }
+  - { section: eq, page: 10, nodes: [stoich] }
+  - { section: eq, page: 11, nodes: [Kc, Kp, dn] }
+  - { section: eq, page: 12, nodes: [Kp, hetero] }
+  - { section: eq, page: 13, nodes: [Kc] }
+  - { section: eq, page: 14, nodes: [Q, ice] }
+  - { section: eq, page: 15, nodes: [ice, Kp] }
+  - { section: eq, page: 16, nodes: [ice, Kp] }
+  - { section: eq, page: 17, nodes: [energy] }
+  - { section: eq, page: 18, nodes: [energy] }
+  - { section: eq, page: 19, nodes: [catalyst, energy] }
+  - { section: eq, page: 20, nodes: [energy] }
+  - { section: eq, page: 21, nodes: [alpha] }
+  - { section: eq, page: 22, nodes: [alpha] }
+  - { section: eq, page: 23, nodes: [alpha] }
+  - { section: eq, page: 24, nodes: [alpha] }
+  - { section: eq, page: 25, nodes: [assoc] }
+  - { section: eq, page: 26, nodes: [assoc] }
+  - { section: eq, page: 27, nodes: [alpha, kAlpha] }
+  - { section: eq, page: 28, nodes: [kAlpha, hi] }
+  - { section: eq, page: 29, nodes: [kAlpha, Kp] }
+  - { section: eq, page: 30, nodes: [hi, pcl5] }

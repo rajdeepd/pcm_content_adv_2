@@ -1,0 +1,6 @@
+- [Structural isomerism]({{ '/class11/modulus/chemistry/phase3/class-notes/basic-organic-chemistry/scan/scan-page-48/' | relative_url }}) — chain, positional, functional
+- [3D formulae]({{ '/class11/modulus/chemistry/phase3/class-notes/basic-organic-chemistry/scan/scan-page-53/' | relative_url }}) — wedge and Fischer
+- [Conformational isomerism]({{ '/class11/modulus/chemistry/phase3/class-notes/basic-organic-chemistry/scan/scan-page-57/' | relative_url }}) — Newman, sawhorse, ethane to cyclohexane
+- [Geometrical isomerism]({{ '/class11/modulus/chemistry/phase3/class-notes/nov-11-isomerism/scan/scan-page-5/' | relative_url }}) — C=C, rings, E/Z, syn–anti
+- [Optical isomerism]({{ '/class11/modulus/chemistry/phase3/class-notes/nov-11-isomerism/scan/scan-page-26/' | relative_url }}) — polarimetry, R/S, D/L
+- [Erythro/threo, prochiral, R/S]({{ '/class11/modulus/chemistry/phase3/class-notes/nov-21-p-block/scan/scan-page-14/' | relative_url }}) — 21 Nov pp. 14–18

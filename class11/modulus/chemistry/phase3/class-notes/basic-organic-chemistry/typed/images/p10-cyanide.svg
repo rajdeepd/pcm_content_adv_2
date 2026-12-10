@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 56" role="img" aria-labelledby="p10-cyanideT">
+  <title id="p10-cyanideT">Cyanide: a triple bond between carbon and nitrogen</title>
+  <g fill="none" stroke="#1e40af" stroke-width="2.15" stroke-linecap="butt" stroke-linejoin="round">
+    <path d="M22.0 34.0 L28.0 34.0"/>
+    <path d="M52.0 30.4 L86.0 30.4"/>
+    <path d="M52.0 34.0 L86.0 34.0"/>
+    <path d="M52.0 37.6 L86.0 37.6"/>
+    <path d="M218.0 34.0 L224.0 34.0"/>
+    <path d="M248.0 30.4 L282.0 30.4"/>
+    <path d="M248.0 34.0 L282.0 34.0"/>
+    <path d="M248.0 37.6 L282.0 37.6"/>
+  </g>
+  <g fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif" font-size="17">
+    <text x="4" y="40" font-size="17">R</text>
+    <text x="34" y="40" font-size="17">C</text>
+    <text x="92" y="40" font-size="17">N</text>
+    <text x="180" y="40" font-size="17">CH<tspan font-size="12" dy="4">3</tspan></text>
+    <text x="230" y="40" font-size="17">C</text>
+    <text x="288" y="40" font-size="17">N</text>
+  </g>
+</svg>

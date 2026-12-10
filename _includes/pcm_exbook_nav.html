@@ -1,0 +1,29 @@
+{% comment %}
+  Exercise-book day navigation (typed / questions pages).
+  Usage:
+    typed day 2: {% include pcm_exbook_nav.html mode="typed" day_num="2" day_name="Basic Trigonometry" book_pages="7–12" next_path="/class11/modulus/maths/phase1-ex-book/typed/day-3/" next_label="Day 3" toggle_questions="/class11/modulus/maths/phase1-ex-book/questions/day-2/" %}
+    typed day 3: {% include pcm_exbook_nav.html mode="typed" day_num="3" day_name="Standard Angles" book_pages="13–14" prev_path="..." prev_label="Day 2" toggle_questions="..." %}
+{% endcomment %}
+<div class="pcm-uam-typed-nav" data-book-page="Day {{ include.day_num }}">
+  <nav class="pcm-uam-scan-nav" aria-label="{% if include.mode == 'questions' %}Question{% else %}Solution{% endif %} page navigation">
+    {% if include.prev_path %}
+    <a class="pcm-uam-scan-nav-btn" href="{{ include.prev_path | relative_url }}" rel="prev">← {{ include.prev_label }}</a>
+    {% else %}
+    <span class="pcm-uam-scan-nav-btn pcm-uam-scan-nav-btn--disabled" aria-hidden="true">←</span>
+    {% endif %}
+    <span class="pcm-uam-scan-nav-label">Day {{ include.day_num }} — {{ include.day_name }} <span class="pcm-uam-scan-meta">· {% if include.mode == 'questions' %}questions only · {% else %}solutions · {% endif %}book pp. {{ include.book_pages }}</span></span>
+    {% if include.next_path %}
+    <a class="pcm-uam-scan-nav-btn" href="{{ include.next_path | relative_url }}" rel="next">{{ include.next_label }} →</a>
+    {% else %}
+    <span class="pcm-uam-scan-nav-btn pcm-uam-scan-nav-btn--disabled" aria-hidden="true">→</span>
+    {% endif %}
+  </nav>
+  <p class="pcm-uam-typed-toggle">
+    {% if include.mode == 'questions' %}
+    <a href="{{ '/class11/modulus/maths/phase1-ex-book/questions/' | relative_url }}">All questions pages</a> · <a href="{{ include.toggle_typed | relative_url }}"><strong>Typed solutions ↗</strong></a>
+    {% else %}
+    <a href="{{ '/class11/modulus/maths/phase1-ex-book/typed/' | relative_url }}">All typed solutions</a> · <a href="{{ include.toggle_questions | relative_url }}"><strong>Questions only ↗</strong></a>
+    {% endif %}
+  </p>
+  {% include pcm_exbook_day_scans.html day=include.day_num mode="to_scans" %}
+</div>

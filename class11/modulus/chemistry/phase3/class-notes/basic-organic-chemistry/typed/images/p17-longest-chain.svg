@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 190" role="img" aria-labelledby="p17longestchainT">
+  <title id="p17longestchainT">Branched skeleton with two five-carbon chains circled. The straight horizontal chain is crossed out; the chain that bends down through the branch, picking up two substituents, is ticked. The same skeleton is redrawn on the right and ticked</title>
+  <g fill="none" stroke="#1e40af" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M40.0 92.0 L75.0 70.0 L110.0 92.0 L145.0 70.0 L180.0 92.0"/>
+    <path d="M110.0 92.0 L110.0 130.0"/>
+    <path d="M110.0 130.0 L88.0 162.0"/>
+    <path d="M110.0 130.0 L142.0 152.0"/>
+    <path d="M22 84 C24 52 196 50 202 84 C206 112 30 116 22 84 Z" stroke-width="1.4"/>
+    <path d="M96 76 C100 52 150 48 172 66 C190 78 212 86 204 98 C196 108 170 104 164 114 C156 128 172 160 158 172 C140 186 96 180 80 166 C64 150 92 132 92 112 C92 96 94 86 96 76 Z" stroke-width="1.4"/>
+    <path d="M178 26 L194 42 M194 26 L178 42" stroke-width="1.8"/>
+    <path d="M174 182 L179 188 L191 173" stroke-width="1.8"/>
+    <path d="M442.0 96.0 L398.0 62.0 L350.0 96.0 L349.0 134.0"/>
+    <path d="M349.0 134.0 L328.0 166.0"/>
+    <path d="M349.0 134.0 L378.0 156.0"/>
+    <path d="M452 128 L457 134 L469 119" stroke-width="1.8"/>
+  </g>
+  <g fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">
+  </g>
+</svg>

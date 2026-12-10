@@ -1,0 +1,213 @@
+{% comment %}
+  Chemistry Phase 3 phase-book scan viewer. Images stay on S3 as
+  page-001.png … page-282.png. Filename comes from
+  _data/chemph3_phasebook_scans.yml.
+  Usage: {% include pcm_chemph3_scan.html page=7 %}
+{% endcomment %}
+{% assign page = include.page | plus: 0 %}
+{% assign pages = site.data.chemph3_phasebook_scans %}
+{% assign total = pages | size %}
+{% assign title = include.title | default: "Chem Ph-3 Phase Book" %}
+{% assign base = '/class11/modulus/chemistry/phase3/phase-book' %}
+{% assign scan_root = base | append: '/scan/scan-page-' %}
+{% assign img_root = 'https://pcm-content-adv-2.s3.us-east-1.amazonaws.com/class11/chem/phase3/phase-book/' %}
+{% assign rec = nil %}
+{% assign prev_file = nil %}
+{% assign next_file = nil %}
+{% assign prev_book = nil %}
+{% assign next_book = nil %}
+{% assign pf_n2_file = nil %}
+{% assign pf_p2_file = nil %}
+{% assign prev_page = page | minus: 1 %}
+{% assign next_page = page | plus: 1 %}
+{% assign pf_n2 = page | plus: 2 %}
+{% assign pf_p2 = page | minus: 2 %}
+{% for p in pages %}
+  {% if p.scan == page %}{% assign rec = p %}{% endif %}
+  {% if p.scan == prev_page %}{% assign prev_file = p.file %}{% assign prev_book = p.book_page %}{% endif %}
+  {% if p.scan == next_page %}{% assign next_file = p.file %}{% assign next_book = p.book_page %}{% endif %}
+  {% if p.scan == pf_n2 %}{% assign pf_n2_file = p.file %}{% endif %}
+  {% if p.scan == pf_p2 %}{% assign pf_p2_file = p.file %}{% endif %}
+{% endfor %}
+{% assign book_page = rec.book_page | default: page %}
+{% assign img_file = rec.file %}
+{% assign topics = site.data.chemph3_phasebook_topics %}
+{% assign content_kind = nil %}
+{% for t in topics %}
+  {% if page >= t.start %}
+    {% if page <= t.end %}
+      {% if t.kind %}
+        {% assign content_kind = t.kind %}
+      {% endif %}
+    {% endif %}
+  {% endif %}
+{% endfor %}
+
+<div class="pcm-uam-scan-layout">
+<div class="pcm-uam-scan pcm-cpp-scan" data-book-page="{{ page }}" data-pdf-page="{{ page }}" data-print-page="{{ book_page }}">
+  <nav class="pcm-uam-scan-nav" aria-label="Scan page navigation">
+    {% if page > 1 %}
+    <a class="pcm-uam-scan-nav-btn" href="{{ scan_root | append: prev_page | append: '/' | relative_url }}" rel="prev">← {% if prev_book %}{{ prev_book }}{% else %}p.&nbsp;{{ prev_page }}{% endif %}</a>
+    {% else %}
+    <span class="pcm-uam-scan-nav-btn pcm-uam-scan-nav-btn--disabled" aria-hidden="true">←</span>
+    {% endif %}
+    <span class="pcm-uam-scan-nav-label">{{ title }} <span class="pcm-uam-scan-meta">· p.&nbsp;{{ book_page }}{% if content_kind %} · {{ content_kind }}{% endif %} · scan {{ page }}/{{ total }}</span></span>
+    <form class="pcm-uam-page-jump" role="search" aria-label="Go to scan page" data-jump-prefix="{{ scan_root | relative_url }}" data-jump-suffix="/" data-jump-min="1" data-jump-max="{{ total }}">
+      <label class="pcm-uam-page-jump__label" for="pcm-scan-jump-input">Go to</label>
+      <input class="pcm-uam-page-jump__input pcm-uam-page-jump__input--book" id="pcm-scan-jump-input" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" placeholder="9.1" title="Book page (9.1, 10.3) or scan number" aria-label="Book page such as 9.1, or scan number" />
+      <button class="pcm-uam-page-jump__go" type="submit">Go</button>
+    </form>
+    {% if page < total %}
+    <a class="pcm-uam-scan-nav-btn" href="{{ scan_root | append: next_page | append: '/' | relative_url }}" rel="next">{% if next_book %}{{ next_book }}{% else %}p.&nbsp;{{ next_page }}{% endif %} →</a>
+    {% else %}
+    <span class="pcm-uam-scan-nav-btn pcm-uam-scan-nav-btn--disabled" aria-hidden="true">→</span>
+    {% endif %}
+  </nav>
+  <figure class="pcm-uam-scan-figure">
+    <img
+      class="pcm-uam-scan-img"
+      src="{{ img_root }}{{ img_file }}"
+      alt="{{ title }} — {{ book_page }} (scan {{ page }})"
+      loading="lazy"
+      decoding="async"
+    />
+  </figure>
+  {% assign typed_url = base | append: '/typed/typed-page-' | append: page | append: '/' %}
+  <p class="pcm-uam-scan-foot">
+    <a href="{{ typed_url | relative_url }}">Typed p.&nbsp;{{ book_page }}</a>
+    · <a href="{{ base | append: '/typed/' | relative_url }}">All typed</a>
+    · <a href="{{ base | append: '/scan/' | relative_url }}">All scans</a>
+    · <a href="{{ base | append: '/topic-map/' | relative_url }}">Topic map</a>
+    · <a href="{{ base | append: '/' | relative_url }}">Phase-book hub</a>
+    · arrow keys ← → to turn pages
+  </p>
+</div>
+{% if topics %}
+<aside class="pcm-uam-scan-topicnav pcm-uam-scan-topicnav--dock" aria-label="Jump to topic">
+  <details class="pcm-uam-scan-topics" id="pcm-chemph3-topics">
+    <summary class="pcm-uam-scan-topicnav-title">Topics</summary>
+    <ol class="pcm-uam-scan-topicnav-list">
+      {% for t in topics %}
+      <li{% if page >= t.start and page <= t.end %} class="is-active"{% endif %}>
+        <a href="{{ scan_root | append: t.start | append: '/' | relative_url }}">
+          <span class="pcm-uam-scan-topicnav-range">p.&nbsp;{{ t.start }}{% if t.end != t.start %}–{{ t.end }}{% endif %}</span>
+          <span class="pcm-uam-scan-topicnav-name">{{ t.name }}</span>
+        </a>
+      </li>
+      {% endfor %}
+    </ol>
+  </details>
+</aside>
+<style>
+  .pcm-uam-scan-topicnav--dock .pcm-uam-scan-topics { margin: 0; }
+  .pcm-uam-scan-topicnav--dock .pcm-uam-scan-topics > summary {
+    list-style: none;
+    cursor: pointer;
+    margin: 0;
+    user-select: none;
+  }
+  .pcm-uam-scan-topicnav--dock .pcm-uam-scan-topics > summary::-webkit-details-marker { display: none; }
+  .pcm-uam-scan-topicnav--dock .pcm-uam-scan-topics > summary::before {
+    content: "▾ ";
+    color: #64748b;
+  }
+  .pcm-uam-scan-topicnav--dock .pcm-uam-scan-topics:not([open]) > summary::before {
+    content: "▸ ";
+  }
+  .pcm-uam-scan-layout:has(.pcm-uam-scan-topics:not([open])) .pcm-uam-scan-topicnav--dock {
+    flex: 0 0 2.4rem;
+    width: 2.4rem;
+    max-height: none;
+    overflow: visible;
+    padding: 0.45rem 0.2rem;
+  }
+  .pcm-uam-scan-topicnav--dock .pcm-uam-scan-topics:not([open]) > summary {
+    writing-mode: vertical-rl;
+    transform: rotate(180deg);
+    letter-spacing: 0.08em;
+    text-align: center;
+    width: 100%;
+    padding: 0.35rem 0;
+  }
+  .pcm-uam-scan-topicnav--dock .pcm-uam-scan-topics > summary:hover { color: #0f172a; }
+  @media (max-width: 900px) {
+    .pcm-uam-scan-layout:has(.pcm-uam-scan-topics:not([open])) .pcm-uam-scan-topicnav--dock {
+      flex: 1 1 auto;
+      width: 100%;
+      padding: 0.45rem 0.7rem;
+    }
+    .pcm-uam-scan-topicnav--dock .pcm-uam-scan-topics:not([open]) > summary {
+      writing-mode: horizontal-tb;
+      transform: none;
+      text-align: left;
+    }
+  }
+</style>
+{% endif %}
+</div>
+
+{% if next_file %}
+<link rel="prefetch" as="image" href="{{ img_root }}{{ next_file }}">
+<link rel="prefetch" href="{{ scan_root | append: next_page | append: '/' | relative_url }}">
+{% endif %}
+{% if pf_n2_file %}
+<link rel="prefetch" as="image" href="{{ img_root }}{{ pf_n2_file }}">
+<link rel="prefetch" href="{{ scan_root | append: pf_n2 | append: '/' | relative_url }}">
+{% endif %}
+{% if prev_file %}
+<link rel="prefetch" as="image" href="{{ img_root }}{{ prev_file }}">
+<link rel="prefetch" href="{{ scan_root | append: prev_page | append: '/' | relative_url }}">
+{% endif %}
+{% if pf_p2_file %}
+<link rel="prefetch" as="image" href="{{ img_root }}{{ pf_p2_file }}">
+<link rel="prefetch" href="{{ scan_root | append: pf_p2 | append: '/' | relative_url }}">
+{% endif %}
+
+<script src="{{ '/assets/js/pcm-chemph3-pages.js' | relative_url }}"></script>
+<script src="{{ '/assets/js/pcm-nav-dock.js' | relative_url }}"></script>
+{% include pcm_chemph3_page_jump.html %}
+<script>
+(function () {
+  var form = document.querySelector('.pcm-uam-scan-nav .pcm-uam-page-jump');
+  if (!form || form.dataset.pcmScanJumpInit) return;
+  form.dataset.pcmScanJumpInit = '1';
+  var input = form.querySelector('.pcm-uam-page-jump__input');
+  var prefix = form.getAttribute('data-jump-prefix') || '';
+  var suffix = form.getAttribute('data-jump-suffix') || '/';
+  var min = parseInt(form.getAttribute('data-jump-min'), 10);
+  var max = parseInt(form.getAttribute('data-jump-max'), 10);
+  input.addEventListener('input', function () { input.setCustomValidity(''); });
+  function goToResolved(raw, opts) {
+    var resolve = (window.pcmChemPh3Pages && window.pcmChemPh3Pages.resolve) || window.pcmChemPh3ResolvePage;
+    var n = resolve ? resolve(raw) : null;
+    if (n === null) return false;
+    if (!isNaN(min) && n < min) n = min;
+    if (!isNaN(max) && n > max) n = max;
+    var dest = prefix + n + suffix;
+    var here = window.location.pathname.replace(/\/?$/, '/');
+    if (opts && opts.skipIfHere && dest.replace(/\/?$/, '/') === here) return true;
+    window.location.href = dest;
+    return true;
+  }
+  try {
+    var q = new URLSearchParams(window.location.search).get('p') || new URLSearchParams(window.location.search).get('goto');
+    if (q) goToResolved(q, { skipIfHere: true });
+  } catch (err) {}
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    if (!goToResolved(input.value)) {
+      input.setCustomValidity('No such page. Try a book page like 9.1 or a scan number.');
+      input.reportValidity();
+    }
+  });
+})();
+(function () {
+  var det = document.getElementById('pcm-chemph3-topics');
+  if (!det) return;
+  var key = 'pcm-chemph3-topics-open';
+  try { if (localStorage.getItem(key) === '1') det.open = true; } catch (e) {}
+  det.addEventListener('toggle', function () {
+    try { localStorage.setItem(key, det.open ? '1' : '0'); } catch (e) {}
+  });
+})();
+</script>

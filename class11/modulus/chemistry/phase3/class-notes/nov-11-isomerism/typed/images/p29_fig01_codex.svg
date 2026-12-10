@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-6 -12 375 232" role="img" aria-labelledby="t">
+  <title id="t">Biot’s law</title>
+  <rect x="-6" y="-12" width="375" height="232" fill="#fff"/>
+  <text x="180" y="25" font-size="22" text-anchor="middle" fill="#0f172a" font-family="Georgia, 'Times New Roman', serif" font-weight="700">Biot’s law</text>
+  <text x="45" y="76" font-size="25" text-anchor="middle" fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">θ</text>
+  <text x="77" y="76" font-size="23" text-anchor="middle" fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">=</text>
+  <text x="112" y="76" font-size="25" text-anchor="middle" fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">[α]</text>
+  <text x="150" y="76" font-size="21" text-anchor="middle" fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">×</text>
+  <text x="190" y="76" font-size="25" text-anchor="middle" fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">ℓ</text>
+  <text x="232" y="76" font-size="21" text-anchor="middle" fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">×</text>
+  <text x="285" y="76" font-size="25" text-anchor="middle" fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">c</text>
+  <path d="M45,87 v26 m-4,-5 l4,5 l4,-5" fill="none" stroke="#1e3a8a" stroke-width="1.6"/>
+  <path d="M190,87 v26 m-4,-5 l4,5 l4,-5" fill="none" stroke="#1e3a8a" stroke-width="1.6"/>
+  <path d="M285,87 v26 m-4,-5 l4,5 l4,-5" fill="none" stroke="#1e3a8a" stroke-width="1.6"/>
+  <text x="45" y="136" font-size="15" text-anchor="middle" fill="#334155" font-family="Georgia, 'Times New Roman', serif">Observed</text>
+  <text x="45" y="155" font-size="15" text-anchor="middle" fill="#334155" font-family="Georgia, 'Times New Roman', serif">rotation</text>
+  <text x="180" y="136" font-size="15" text-anchor="middle" fill="#334155" font-family="Georgia, 'Times New Roman', serif">Sample path</text>
+  <text x="180" y="155" font-size="15" text-anchor="middle" fill="#334155" font-family="Georgia, 'Times New Roman', serif">length</text>
+  <text x="300" y="136" font-size="15" text-anchor="middle" fill="#334155" font-family="Georgia, 'Times New Roman', serif">Concentration</text>
+  <text x="180" y="195" font-size="17" text-anchor="middle" fill="#334155" font-family="Georgia, 'Times New Roman', serif">[α] = specific rotation</text>
+</svg>

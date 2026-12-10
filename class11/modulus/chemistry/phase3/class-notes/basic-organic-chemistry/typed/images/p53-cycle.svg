@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="200" viewBox="0 0 500 200" font-family="Georgia, serif" role="img">
+  <title>Chair to half-chair to twist-boat to boat and back</title>
+  <rect width="500" height="200" fill="#fff"/>
+<path d="M6,28 L22,12 L50,12 L66,28 L50,44 L22,44 Z" transform="translate(30 16)" fill="none" stroke="#1e3a8a" stroke-width="2"/>
+<text x="12" y="90" text-anchor="middle" font-size="15" fill="#047857">I</text>
+<path d="M6,30 L24,14 L48,18 L66,32 L50,44 L22,44 Z" transform="translate(150 16)" fill="none" stroke="#1e3a8a" stroke-width="2"/>
+<text x="186" y="90" text-anchor="middle" font-size="15" fill="#047857">II</text>
+<path d="M8,34 L22,14 L46,20 L64,30 L48,22 L24,28 Z" transform="translate(270 16)" fill="none" stroke="#1e3a8a" stroke-width="2"/>
+<text x="306" y="90" text-anchor="middle" font-size="15" fill="#047857">III</text>
+<path d="M8,36 L22,16 L50,16 L66,36 L50,26 L22,26 Z" transform="translate(390 16)" fill="none" stroke="#1e3a8a" stroke-width="2"/>
+<text x="426" y="14" text-anchor="middle" font-size="15" fill="#047857">IV</text>
+<path d="M6,28 L22,12 L50,12 L66,28 L50,44 L22,44 Z" transform="translate(30 110)" fill="none" stroke="#1e3a8a" stroke-width="2"/>
+<text x="66" y="184" text-anchor="middle" font-size="15" fill="#047857">VII</text>
+<path d="M6,30 L24,14 L48,18 L66,32 L50,44 L22,44 Z" transform="translate(150 110)" fill="none" stroke="#1e3a8a" stroke-width="2"/>
+<text x="186" y="184" text-anchor="middle" font-size="15" fill="#047857">VI</text>
+<path d="M8,34 L22,14 L46,20 L64,30 L48,22 L24,28 Z" transform="translate(270 110)" fill="none" stroke="#1e3a8a" stroke-width="2"/>
+<text x="306" y="184" text-anchor="middle" font-size="15" fill="#047857">V</text>
+<line x1="108" y1="46" x2="148" y2="46" stroke="#64748b" stroke-width="1.4" marker-end="url(#arr)"/>
+<line x1="228" y1="46" x2="268" y2="46" stroke="#64748b" stroke-width="1.4" marker-end="url(#arr)"/>
+<line x1="348" y1="46" x2="388" y2="46" stroke="#64748b" stroke-width="1.4" marker-end="url(#arr)"/>
+<line x1="456" y1="72" x2="456" y2="128" stroke="#64748b" stroke-width="1.4" marker-end="url(#arr)"/>
+<line x1="448" y1="140" x2="348" y2="140" stroke="#64748b" stroke-width="1.4" marker-end="url(#arr)"/>
+<line x1="268" y1="140" x2="228" y2="140" stroke="#64748b" stroke-width="1.4" marker-end="url(#arr)"/>
+<line x1="148" y1="140" x2="108" y2="140" stroke="#64748b" stroke-width="1.4" marker-end="url(#arr)"/>
+<line x1="66" y1="108" x2="66" y2="78" stroke="#64748b" stroke-width="1.4" marker-end="url(#arr)"/>
+<defs><marker id="arr" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#64748b"/></marker></defs>
+</svg>

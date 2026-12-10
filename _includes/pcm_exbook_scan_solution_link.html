@@ -1,0 +1,97 @@
+{% comment %}
+  Prominent 1:1 worked-solutions link + embedded preview below a Math Ph-1
+  ex-book scan page. Usage: {% include pcm_exbook_scan_solution_link.html book=34 %}
+{% endcomment %}
+{% assign base = '/class11/modulus/maths/phase1-ex-book' %}
+{% assign book_str = include.book | append: '' %}
+{% assign sol_url = '' %}
+{% assign sol_label = '' %}
+{% assign sol_extra = '' %}
+{% if book_str == '34' %}
+  {% assign sol_url = base | append: '/typed/book-p34/' %}
+  {% assign sol_label = 'book p. 34 (Q19–31)' %}
+  {% capture sol_extra %} · <a href="{{ base | append: '/typed/day-7/#sc-19' | relative_url }}">Day 7 index</a> · <a href="{{ base | append: '/scan/scan-page-37/' | relative_url }}">Answer key (p.&nbsp;35)</a>{% endcapture %}
+{% elsif book_str == '38' %}
+  {% assign sol_url = base | append: '/typed/book-p38/' %}
+  {% assign sol_label = 'book p. 38 (Q7–9)' %}
+  {% capture sol_extra %} · <a href="{{ base | append: '/typed/day-8/#q7' | relative_url }}">Day 8 index</a>{% endcapture %}
+{% elsif book_str == '39' %}
+  {% assign sol_url = base | append: '/typed/book-p39/' %}
+  {% assign sol_label = 'book p. 39 (Q10–13)' %}
+  {% capture sol_extra %} · <a href="{{ base | append: '/typed/day-8/#q10' | relative_url }}">Day 8 index</a>{% endcapture %}
+{% elsif book_str == '40' %}
+  {% assign sol_url = base | append: '/typed/book-p40/' %}
+  {% assign sol_label = 'book p. 40 (Q14–18)' %}
+  {% capture sol_extra %} · <a href="{{ base | append: '/typed/day-8/#q14' | relative_url }}">Day 8 index</a>{% endcapture %}
+{% elsif book_str == '50' %}
+  {% assign sol_url = base | append: '/typed/book-p50/' %}
+  {% assign sol_label = 'book p. 50 (Q1 max/min i–x)' %}
+  {% capture sol_extra %} · <a href="{{ base | append: '/typed/day-12/' | relative_url }}">Day 12 index</a>{% endcapture %}
+{% elsif book_str == '51' %}
+  {% assign sol_url = base | append: '/typed/book-p51/' %}
+  {% assign sol_label = 'book p. 51 (SC Q1–Q12)' %}
+  {% capture sol_extra %} · <a href="{{ base | append: '/typed/day-12/' | relative_url }}">Day 12 index</a>{% endcapture %}
+{% elsif book_str == '52' %}
+  {% assign sol_url = base | append: '/typed/book-p52/' %}
+  {% assign sol_label = 'book p. 52 (SC 13–15 · Num · Match)' %}
+  {% capture sol_extra %} · <a href="{{ base | append: '/typed/day-12/' | relative_url }}">Day 12 index</a>{% endcapture %}
+{% elsif book_str == '69' %}
+  {% assign sol_url = base | append: '/typed/book-p69/' %}
+  {% assign sol_label = 'book p. 69 (Adv Model Q1–8)' %}
+  {% capture sol_extra %} · <a href="{{ base | append: '/typed/book-p70/' | relative_url }}">p.&nbsp;70 (Q9–18)</a>{% endcapture %}
+{% elsif book_str == '70' %}
+  {% assign sol_url = base | append: '/typed/book-p70/' %}
+  {% assign sol_label = 'book p. 70 (Adv Model Q9–18)' %}
+  {% capture sol_extra %} · <a href="{{ base | append: '/typed/book-p69/' | relative_url }}">p.&nbsp;69 (Q1–8)</a>{% endcapture %}
+{% elsif book_str == '71' %}
+  {% assign sol_url = base | append: '/typed/straight-lines-day-1/' %}
+  {% assign sol_label = 'book p. 71 (Subjective Q1–4)' %}
+  {% capture sol_extra %} · <a href="{{ base | append: '/scan/scan-page-73/' | relative_url }}">Scan p. 71</a>{% endcapture %}
+{% elsif book_str == '72' %}
+  {% assign sol_url = base | append: '/typed/straight-lines-day-1/#q5' %}
+  {% assign sol_label = 'book p. 72 (Subjective Q5–Q7)' %}
+  {% capture sol_extra %} · <a href="{{ base | append: '/scan/scan-page-73/' | relative_url }}">Scan p. 71</a>{% endcapture %}
+{% elsif book_str == '73' %}
+  {% assign sol_url = base | append: '/typed/straight-lines-day-1/#q8' %}
+  {% assign sol_label = 'book p. 73 (Q8–Q9 + Objective Q1–Q5)' %}
+  {% capture sol_extra %} · <a href="{{ base | append: '/scan/scan-page-73/' | relative_url }}">Scan p. 71</a>{% endcapture %}
+{% elsif book_str == '76' %}
+  {% assign sol_url = base | append: '/typed/straight-lines-day-2/' %}
+  {% assign sol_label = 'book p. 76 (Day 2)' %}
+{% elsif book_str == '80' %}
+  {% assign sol_url = base | append: '/typed/straight-lines-day-3/' %}
+  {% assign sol_label = 'book p. 80 (Day 3 · Subjective Q1–Q3 + Objective Q1–Q4)' %}
+{% elsif book_str == '81' %}
+  {% assign sol_url = base | append: '/typed/straight-lines-day-3/#sc-5' %}
+  {% assign sol_label = 'book p. 81 (Day 3 · Objective Q5–Q14)' %}
+{% elsif book_str == '82' %}
+  {% assign sol_url = base | append: '/typed/straight-lines-day-3/#sc-15' %}
+  {% assign sol_label = 'book p. 82 (Day 3 · Objective Q15–Q27)' %}
+{% elsif book_str == '83' %}
+  {% assign sol_url = base | append: '/typed/straight-lines-day-3/#sc-28' %}
+  {% assign sol_label = 'book p. 83 (Day 3 · Passage 1, Q28–Q29)' %}
+{% elsif book_str == '84' %}
+  {% assign sol_url = base | append: '/typed/straight-lines-day-4/' %}
+  {% assign sol_label = 'book p. 84 (Day 4)' %}
+{% elsif book_str == '87' %}
+  {% assign sol_url = base | append: '/typed/straight-lines-day-5/' %}
+  {% assign sol_label = 'book p. 87 (Day 5 · Locus)' %}
+{% elsif book_str == '92' %}
+  {% assign sol_url = base | append: '/typed/straight-lines-day-6/' %}
+  {% assign sol_label = 'book p. 92 (Day 6 · Locus advanced)' %}
+{% elsif book_str == '96' %}
+  {% assign sol_url = base | append: '/typed/straight-lines-day-7/' %}
+  {% assign sol_label = 'book p. 96 (Day 7 · Transformation)' %}
+{% elsif book_str == '100' %}
+  {% assign sol_url = base | append: '/typed/straight-lines-day-8/' %}
+  {% assign sol_label = 'book p. 100 (Day 8 · Rotation of axes)' %}
+{% elsif book_str == '103' %}
+  {% assign sol_url = base | append: '/typed/straight-lines-day-9/' %}
+  {% assign sol_label = 'book p. 103 (Day 9 · Equations of lines)' %}
+{% endif %}
+{% if sol_url != '' %}
+<p class="pcm-exbook-verify pcm-exbook-verify--scan-links">
+<a href="{{ sol_url | relative_url }}"><strong>Worked solutions — {{ sol_label }} →</strong></a>{{ sol_extra }}
+</p>
+{% include pcm_exbook_typed_embed.html url=sol_url label=sol_label %}
+{% endif %}

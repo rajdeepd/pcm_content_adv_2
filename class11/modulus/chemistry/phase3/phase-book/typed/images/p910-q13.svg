@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 130" role="img">
+<title>Branched carbon skeleton for the longest-chain count</title>
+<g fill="none" stroke="#1a1a1a" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round">
+<line x1="34.0" y1="110.0" x2="54.0" y2="110.0"/>
+<line x1="74.0" y1="110.0" x2="94.0" y2="110.0"/>
+<line x1="114.0" y1="110.0" x2="134.0" y2="110.0"/>
+<line x1="154.0" y1="110.0" x2="174.0" y2="110.0"/>
+<line x1="74.0" y1="58.0" x2="94.0" y2="58.0"/>
+<line x1="114.0" y1="58.0" x2="134.0" y2="58.0"/>
+<line x1="104.0" y1="70.0" x2="104.0" y2="98.0"/>
+<line x1="104.0" y1="46.0" x2="104.0" y2="32.0"/>
+<line x1="96.0" y1="20.0" x2="112.0" y2="20.0"/>
+</g>
+<g fill="#1a1a1a" font-family="Times New Roman, Times, serif" text-anchor="middle">
+<text x="24.0" y="114.0" font-size="14" text-anchor="middle">C</text>
+<text x="64.0" y="114.0" font-size="14" text-anchor="middle">C</text>
+<text x="104.0" y="114.0" font-size="14" text-anchor="middle">C</text>
+<text x="144.0" y="114.0" font-size="14" text-anchor="middle">C</text>
+<text x="184.0" y="114.0" font-size="14" text-anchor="middle">C</text>
+<text x="64.0" y="62.0" font-size="14" text-anchor="middle">C</text>
+<text x="104.0" y="62.0" font-size="14" text-anchor="middle">C</text>
+<text x="144.0" y="62.0" font-size="14" text-anchor="middle">C</text>
+<text x="86.0" y="24.0" font-size="14" text-anchor="middle">C</text>
+<text x="122.0" y="24.0" font-size="14" text-anchor="middle">C</text>
+</g>
+</svg>

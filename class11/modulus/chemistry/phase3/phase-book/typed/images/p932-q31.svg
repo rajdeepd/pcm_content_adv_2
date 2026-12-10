@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 116" width="250" height="116" role="img">
+<title>3-(3-Nitropropyl)hexanedioic acid</title>
+<rect width="250" height="116" fill="#ffffff"/>
+
+<g fill="none" stroke="#1a1a1a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+<line x1="120" y1="62" x2="98" y2="44"/>
+<line x1="98" y1="44" x2="76" y2="30"/>
+<line x1="70" y1="26" x2="70" y2="12"/>
+<line x1="80" y1="26" x2="80" y2="12"/>
+<line x1="120" y1="62" x2="148" y2="46"/>
+<line x1="148" y1="46" x2="176" y2="62"/>
+<line x1="176" y1="62" x2="204" y2="46"/>
+<line x1="198" y1="52" x2="198" y2="68"/>
+<line x1="208" y1="52" x2="208" y2="68"/>
+<line x1="120" y1="62" x2="98" y2="80"/>
+<line x1="98" y1="80" x2="76" y2="68"/>
+<line x1="76" y1="68" x2="54" y2="84"/>
+</g>
+<g fill="#1a1a1a" font-family="Times New Roman, Times, serif" font-size="13">
+<text x="62" y="12">O</text>
+<text x="86" y="40">OH</text>
+<text x="214" y="44">O</text>
+<text x="214" y="74">OH</text>
+<text x="32" y="100">O<tspan baseline-shift="sub" font-size="10">2</tspan>N</text>
+</g>
+
+</svg>

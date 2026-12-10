@@ -1,0 +1,44 @@
+{% comment %}
+  Embedded booklet scan with prev/next navigation.
+  Usage: {% include pcm_uam_scan.html book_page=13 %}
+         {% include pcm_uam_scan.html book_page=43 compact=true %}
+{% endcomment %}
+{% assign book = include.book_page | plus: 0 %}
+{% assign pdf = book | minus: 12 %}
+{% assign first_book = 13 %}
+{% assign last_book = 70 %}
+{% assign scan_root = '/class11/modulus/physics/tuition/units-and-measurement/scan/scan-page-' %}
+{% assign img_root = '/pcm_content_adv_2/class11/modulus/physics/tuition/units-and-measurement/pages/page-' %}
+{% assign compact = include.compact | default: 'false' %}
+{% assign prev_book = book | minus: 1 %}
+{% assign next_book = book | plus: 1 %}
+
+<div class="pcm-uam-scan{% if compact == 'true' %} pcm-uam-scan--compact{% endif %}" data-book-page="{{ book }}" data-pdf-page="{{ pdf }}">
+  <nav class="pcm-uam-scan-nav" aria-label="Scan page navigation">
+    {% if book > first_book %}
+    <a class="pcm-uam-scan-nav-btn" href="{{ scan_root | append: prev_book | append: '/' | relative_url }}" rel="prev">← p.&nbsp;{{ prev_book }}</a>
+    {% else %}
+    <span class="pcm-uam-scan-nav-btn pcm-uam-scan-nav-btn--disabled" aria-hidden="true">←</span>
+    {% endif %}
+    <span class="pcm-uam-scan-nav-label">Book p.&nbsp;{{ book }} <span class="pcm-uam-scan-meta">· scan {{ pdf }}/58</span></span>
+    {% if book < last_book %}
+    <a class="pcm-uam-scan-nav-btn" href="{{ scan_root | append: next_book | append: '/' | relative_url }}" rel="next">p.&nbsp;{{ next_book }} →</a>
+    {% else %}
+    <span class="pcm-uam-scan-nav-btn pcm-uam-scan-nav-btn--disabled" aria-hidden="true">→</span>
+    {% endif %}
+  </nav>
+  <figure class="pcm-uam-scan-figure">
+    <img
+      class="pcm-uam-scan-img"
+      src="{{ img_root }}{{ pdf }}-{{ book }}.png"
+      alt="Units and Measurement — book page {{ book }}"
+      loading="lazy"
+      decoding="async"
+    />
+  </figure>
+  <p class="pcm-uam-scan-foot">
+    <a href="{{ '/class11/modulus/physics/tuition/units-and-measurement/scan/' | relative_url }}">All scans</a>
+    · <a href="{{ '/class11/modulus/physics/tuition/units-and-measurement/typed/typed-page-' | append: book | append: '/' | relative_url }}">Typed p.&nbsp;{{ book }}</a>
+    · arrow keys ← → to turn pages
+  </p>
+</div>

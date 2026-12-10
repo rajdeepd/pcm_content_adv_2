@@ -1,0 +1,109 @@
+{% comment %}
+  Modulus Phase-1 Mathematics exercise-book scan viewer with prev/next.
+  Usage: {% include pcm_mathexbook_scan.html pdf=3 book=1 img="page-003-001.png" %}
+    pdf  = continuous scan/PDF page number (1..168) — drives navigation
+    book = printed book-page number (optional; shown in label/footer)
+    img  = exact image filename inside /scans/
+{% endcomment %}
+{% assign pdf = include.pdf | plus: 0 %}
+{% assign total = 168 %}
+{% assign base = '/class11/modulus/maths/phase1-ex-book' %}
+{% assign scan_root = base | append: '/scan/scan-page-' %}
+{% assign img_src = '/pcm_content_adv_2' | append: base | append: '/scans/' | append: include.img %}
+{% assign prev = pdf | minus: 1 %}
+{% assign next = pdf | plus: 1 %}
+
+<div class="pcm-uam-scan pcm-cpp-scan" data-pdf-page="{{ pdf }}"{% if include.book %} data-book-page="{{ include.book }}"{% endif %}>
+  <nav class="pcm-uam-scan-nav" aria-label="Scan page navigation">
+    {% if pdf > 1 %}
+    <a class="pcm-uam-scan-nav-btn" href="{{ scan_root | append: prev | append: '/' | relative_url }}" rel="prev">← prev</a>
+    {% else %}
+    <span class="pcm-uam-scan-nav-btn pcm-uam-scan-nav-btn--disabled" aria-hidden="true">←</span>
+    {% endif %}
+    <span class="pcm-uam-scan-nav-label">Math Ph-1 Exercise Book <span class="pcm-uam-scan-meta">· {% if include.book %}book p.&nbsp;{{ include.book }} · {% endif %}scan {{ pdf }}/{{ total }}</span></span>
+    {% if pdf < total %}
+    <a class="pcm-uam-scan-nav-btn" href="{{ scan_root | append: next | append: '/' | relative_url }}" rel="next">next →</a>
+    {% else %}
+    <span class="pcm-uam-scan-nav-btn pcm-uam-scan-nav-btn--disabled" aria-hidden="true">→</span>
+    {% endif %}
+  </nav>
+  <details class="pcm-uam-scan-collapse" open>
+    <summary class="pcm-uam-scan-collapse-summary">Book scan <span class="pcm-uam-scan-collapse-hint">(click to minimise)</span></summary>
+    <figure class="pcm-uam-scan-figure">
+      <img
+        class="pcm-uam-scan-img"
+        src="{{ img_src }}"
+        alt="Math Ph-1 Exercise Book — {% if include.book %}book page {{ include.book }} ({% endif %}scan {{ pdf }}{% if include.book %}){% endif %}"
+        loading="lazy"
+        decoding="async"
+      />
+    </figure>
+  </details>
+  <p class="pcm-uam-scan-foot">
+    <a href="{{ base | append: '/scan/' | relative_url }}">All scans</a>
+    · <a href="{{ base | append: '/' | relative_url }}">Exercise-book hub</a>
+    {% if include.book %}
+    {% assign bp = include.book | plus: 0 %}
+    {% assign scan_bp = bp %}
+    {% if bp >= 7 and bp <= 12 %}
+    {% include pcm_exbook_day_scans.html day="2" book=include.book mode="resolve_typed" %}
+    {% elsif bp >= 13 and bp <= 15 %}
+    {% include pcm_exbook_day_scans.html day="3" book=include.book mode="resolve_typed" %}
+    {% elsif bp >= 16 and bp <= 20 %}
+    {% include pcm_exbook_day_scans.html day="4" book=include.book mode="resolve_typed" %}
+    {% elsif bp >= 21 and bp <= 24 %}
+    {% include pcm_exbook_day_scans.html day="5" book=include.book mode="resolve_typed" %}
+    {% elsif bp >= 25 and bp <= 27 %}
+    {% include pcm_exbook_day_scans.html day="6" book=include.book mode="resolve_typed" %}
+    {% elsif bp >= 28 and bp <= 35 %}
+    {% include pcm_exbook_day_scans.html day="7" book=include.book mode="resolve_typed" %}
+    {% if bp == 34 %}
+    {% assign exbook_typed_url = base | append: '/typed/book-p34/' %}
+    {% assign exbook_typed_label = 'book p. 34 (Q19–31)' %}
+    {% endif %}
+    {% elsif bp >= 36 and bp <= 40 %}
+    {% include pcm_exbook_day_scans.html day="8" book=include.book mode="resolve_typed" %}
+    {% if bp == 38 %}
+    {% assign exbook_typed_url = base | append: '/typed/book-p38/' %}
+    {% assign exbook_typed_label = 'book p. 38 (Q7–9)' %}
+    {% elsif bp == 39 %}
+    {% assign exbook_typed_url = base | append: '/typed/book-p39/' %}
+    {% assign exbook_typed_label = 'book p. 39 (Q10–13)' %}
+    {% elsif bp == 40 %}
+    {% assign exbook_typed_url = base | append: '/typed/book-p40/' %}
+    {% assign exbook_typed_label = 'book p. 40 (Q14–18)' %}
+    {% endif %}
+    {% elsif bp >= 50 and bp <= 53 %}
+    {% include pcm_exbook_day_scans.html day="12" book=include.book mode="resolve_typed" %}
+    {% if bp == 50 %}
+    {% assign exbook_typed_url = base | append: '/typed/book-p50/' %}
+    {% assign exbook_typed_label = 'book p. 50 (Q1 max/min i–x)' %}
+    {% elsif bp == 51 %}
+    {% assign exbook_typed_url = base | append: '/typed/book-p51/' %}
+    {% assign exbook_typed_label = 'book p. 51 (SC Q1–Q12)' %}
+    {% elsif bp == 52 %}
+    {% assign exbook_typed_url = base | append: '/typed/book-p52/' %}
+    {% assign exbook_typed_label = 'book p. 52 (SC 13–15 · Num · Match)' %}
+    {% endif %}
+    {% elsif bp == 69 %}
+    {% assign exbook_typed_url = base | append: '/typed/book-p69/' %}
+    {% assign exbook_typed_label = 'book p. 69 (Adv Model Q1–8)' %}
+    {% elsif bp == 70 %}
+    {% assign exbook_typed_url = base | append: '/typed/book-p70/' %}
+    {% assign exbook_typed_label = 'book p. 70 (Adv Model Q9–18)' %}
+    {% endif %}
+    {% if exbook_typed_url %}
+    · <a href="{{ exbook_typed_url | relative_url }}">Worked solutions →</a>
+    · <a href="{{ base | append: '/typed/' | relative_url }}">All typed</a>
+    {% endif %}
+    {% endif %}
+    · arrow keys ← → to turn pages
+  </p>
+</div>
+{% comment %} Book pages with pcm_exbook_scan_solution_link.html already embed solutions — skip duplicate iframe. {% endcomment %}
+{% if exbook_typed_url and scan_bp != 34 and scan_bp != 38 and scan_bp != 39 and scan_bp != 40 and scan_bp != 50 and scan_bp != 51 and scan_bp != 52 and scan_bp != 69 and scan_bp != 70 %}
+  {% unless exbook_typed_label %}
+    {% assign exbook_typed_label = 'book p. ' | append: scan_bp %}
+  {% endunless %}
+  {% include pcm_exbook_typed_embed.html url=exbook_typed_url label=exbook_typed_label %}
+{% endif %}

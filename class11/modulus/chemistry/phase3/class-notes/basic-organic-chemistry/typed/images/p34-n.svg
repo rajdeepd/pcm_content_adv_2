@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 170 120" role="img" aria-labelledby="p34nT">
+  <title id="p34nT">Six-membered ring with COOH on one carbon</title>
+  <g fill="none" stroke="#1e40af" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M60.0 26.0 L91.2 44.0 L91.2 80.0 L60.0 98.0 L28.8 80.0 L28.8 44.0 Z"/>
+    <path d="M91.2 44.0 L113.2 32.0"/>
+  </g>
+  <g fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">
+    <text x="116.2" y="35.0" font-size="16" xml:space="preserve">COOH</text>
+  </g>
+</svg>

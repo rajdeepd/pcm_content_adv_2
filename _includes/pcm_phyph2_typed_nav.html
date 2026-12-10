@@ -1,0 +1,137 @@
+{% comment %}
+  Prev/next for Phys Ph-2 phase-book typed pages (YAML: _data/phyph2_typed.yml).
+
+  Usage: {% include pcm_phyph2_typed_nav.html slug="illustrations-6.5" %}
+
+  Arrow buttons use rel="prev" / rel="next" so Kindle and keyboard paging
+  follow the series. data-book-page stays the printed label (6.5), not the slug.
+{% endcomment %}
+{% assign slug = include.slug | default: page.book_page %}
+{% assign typed_root = '/class11/modulus/physics/phase2/phase-book/typed/' %}
+{% assign scan_root = '/class11/modulus/physics/phase2/phase-book/scan/scan-page-' %}
+{% assign all = site.data.phyph2_typed.pages %}
+{% assign current = nil %}
+{% for p in all %}
+  {% if p.slug == slug %}
+    {% assign current = p %}
+  {% endif %}
+{% endfor %}
+
+{% if current %}
+{% assign series_pages = all | where: "series", current.series %}
+{% assign has_prev = false %}
+{% assign has_next = false %}
+{% assign prev_slug = '' %}
+{% assign next_slug = '' %}
+{% assign prev_label = '' %}
+{% assign next_label = '' %}
+{% for p in series_pages %}
+  {% if p.slug == slug %}
+    {% unless forloop.first %}{% assign has_prev = true %}{% endunless %}
+    {% unless forloop.last %}{% assign has_next = true %}{% endunless %}
+    {% assign cur_idx = forloop.index0 %}
+  {% endif %}
+{% endfor %}
+{% if has_prev %}
+  {% assign prev_idx = cur_idx | minus: 1 %}
+  {% for p in series_pages %}
+    {% if forloop.index0 == prev_idx %}
+      {% assign prev_slug = p.slug %}
+      {% assign prev_label = p.label %}
+    {% endif %}
+  {% endfor %}
+{% endif %}
+{% if has_next %}
+  {% assign next_idx = cur_idx | plus: 1 %}
+  {% for p in series_pages %}
+    {% if forloop.index0 == next_idx %}
+      {% assign next_slug = p.slug %}
+      {% assign next_label = p.label %}
+    {% endif %}
+  {% endfor %}
+{% endif %}
+{% comment %}
+  At the ends of a typed series, the arrows continue into the neighbouring
+  book scan so a reader can move between typed pages and scans.
+{% endcomment %}
+{% assign prev_scan = current.scan | minus: 1 %}
+{% assign next_scan = current.scan | plus: 1 %}
+{% assign prev_scan_label = '' %}
+{% assign next_scan_label = '' %}
+{% for page_ch in site.data.phyph2_pages %}
+  {% if prev_scan >= page_ch.scan_start and prev_scan <= page_ch.scan_end %}
+    {% assign book_n_prev = prev_scan | minus: page_ch.offset %}
+    {% assign prev_scan_label = page_ch.chapter | append: '.' | append: book_n_prev %}
+  {% endif %}
+  {% if next_scan >= page_ch.scan_start and next_scan <= page_ch.scan_end %}
+    {% assign book_n_next = next_scan | minus: page_ch.offset %}
+    {% assign next_scan_label = page_ch.chapter | append: '.' | append: book_n_next %}
+  {% endif %}
+{% endfor %}
+
+<div class="pcm-uam-typed-nav" data-book-page="{{ current.book }}" data-chapter="{{ current.book | slice: 0, 1 }}">
+  <nav class="pcm-uam-scan-nav" aria-label="Typed page navigation">
+    {% if has_prev %}
+    <a class="pcm-uam-scan-nav-btn" href="{{ typed_root | append: prev_slug | append: '/' | relative_url }}" rel="prev">&larr;&nbsp;p.&nbsp;{{ prev_label }}</a>
+    {% elsif prev_scan > 0 %}
+    <a class="pcm-uam-scan-nav-btn" href="{{ scan_root | append: prev_scan | append: '/' | relative_url }}" rel="prev">&larr;&nbsp;{% if prev_scan_label != '' %}p.&nbsp;{{ prev_scan_label }}{% else %}scan&nbsp;{{ prev_scan }}{% endif %}</a>
+    {% else %}
+    <span class="pcm-uam-scan-nav-btn pcm-uam-scan-nav-btn--disabled" aria-hidden="true">&larr;</span>
+    {% endif %}
+    <span class="pcm-uam-scan-nav-label">Typed p.&nbsp;{{ current.label }}{% if current.title %} <span class="pcm-uam-scan-meta">· {{ current.title }}</span>{% endif %}</span>
+    {% if has_next %}
+    <a class="pcm-uam-scan-nav-btn" href="{{ typed_root | append: next_slug | append: '/' | relative_url }}" rel="next">p.&nbsp;{{ next_label }}&nbsp;&rarr;</a>
+    {% elsif next_scan <= 166 %}
+    <a class="pcm-uam-scan-nav-btn" href="{{ scan_root | append: next_scan | append: '/' | relative_url }}" rel="next">{% if next_scan_label != '' %}p.&nbsp;{{ next_scan_label }}{% else %}scan&nbsp;{{ next_scan }}{% endif %}&nbsp;&rarr;</a>
+    {% else %}
+    <span class="pcm-uam-scan-nav-btn pcm-uam-scan-nav-btn--disabled" aria-hidden="true">&rarr;</span>
+    {% endif %}
+  </nav>
+  <p class="pcm-uam-typed-toggle">
+    <a href="{{ scan_root | append: current.scan | append: '/' | relative_url }}">Scan (p.&nbsp;{{ current.book }})</a>
+    · <a href="{{ typed_root | relative_url }}">All typed pages</a>
+    {% if current.series == "circular" %}
+    · <a href="{{ typed_root | append: 'circular-knowledge-graph/' | relative_url }}">Ch 6 graph</a>
+    {% endif %}
+    {% if current.also %}
+      {% for extra in current.also %}
+    · <a href="{{ typed_root | append: extra.slug | append: '/' | relative_url }}">{{ extra.label }}</a>
+      {% endfor %}
+    {% endif %}
+  </p>
+</div>
+<script>
+(function(){
+  function bindFigToggles(){
+    var FIG_KEY='pcm-phyph2-fig-mode';
+    function applyFig(root, mode){
+      root.querySelectorAll('.pcm-classnotes-visual-btn').forEach(function(b){
+        b.classList.toggle('is-active', b.getAttribute('data-mode')===mode);
+      });
+      root.querySelectorAll('.pcm-classnotes-visual-panel').forEach(function(p){
+        var show=p.getAttribute('data-panel')===mode;
+        if(show) p.removeAttribute('hidden'); else p.setAttribute('hidden','');
+      });
+    }
+    document.querySelectorAll('[data-pcm-fig-toggle]').forEach(function(root){
+      if(root.getAttribute('data-bound')) return;
+      root.setAttribute('data-bound','1');
+      var saved=localStorage.getItem(FIG_KEY)||'drawn';
+      if(!root.querySelector('[data-mode="drawn"]')) saved='scan';
+      applyFig(root, saved);
+      root.querySelectorAll('.pcm-classnotes-visual-btn').forEach(function(btn){
+        btn.addEventListener('click', function(){
+          var mode=btn.getAttribute('data-mode');
+          localStorage.setItem(FIG_KEY, mode);
+          document.querySelectorAll('[data-pcm-fig-toggle]').forEach(function(r){
+            if(r.querySelector('[data-mode="'+mode+'"]')) applyFig(r, mode);
+          });
+        });
+      });
+    });
+  }
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded', bindFigToggles);
+  else bindFigToggles();
+})();
+</script>
+{% endif %}

@@ -1,0 +1,69 @@
+{% comment %}
+  Prev/next navigation bar across Phys Ph-1 ex-book typed-solution pages,
+  ordered by scan number (visually + functionally matches the scan viewer's
+  nav bar in pcm_phyph1ex_scan.html, including ← / → arrow-key support).
+  Usage: {% include pcm_phyph1ex_typed_nav.html scan=56 %}
+{% endcomment %}
+{% assign pages = site.data.phyph1ex_typed.pages | sort: 'scan' %}
+{% assign scan_n = include.scan | plus: 0 %}
+{% assign idx = -1 %}
+{% for p in pages %}
+  {% if p.scan == scan_n %}
+    {% assign idx = forloop.index0 %}
+    {% break %}
+  {% endif %}
+{% endfor %}
+{% if idx > -1 %}
+{% assign total = pages.size %}
+{% assign current = pages[idx] %}
+{% assign prev_idx = idx | minus: 1 %}
+{% assign next_idx = idx | plus: 1 %}
+{% assign prev_entry = nil %}
+{% assign next_entry = nil %}
+{% if prev_idx >= 0 %}{% assign prev_entry = pages[prev_idx] %}{% endif %}
+{% if next_idx < total %}{% assign next_entry = pages[next_idx] %}{% endif %}
+<nav class="pcm-uam-scan-nav" aria-label="Typed solution page navigation">
+  {% if prev_entry %}
+  <a class="pcm-uam-scan-nav-btn" href="{{ prev_entry.url | relative_url }}" rel="prev">← prev</a>
+  {% else %}
+  <span class="pcm-uam-scan-nav-btn pcm-uam-scan-nav-btn--disabled" aria-hidden="true">←</span>
+  {% endif %}
+  <span class="pcm-uam-scan-nav-label">Phys Ph-1 Typed Solutions <span class="pcm-uam-scan-meta">· {{ current.title }} · {{ idx | plus: 1 }}/{{ total }}</span></span>
+  <form class="pcm-uam-page-jump" role="search" aria-label="Go to typed solution by scan page">
+    <label class="pcm-uam-page-jump__label" for="pcm-typed-jump-input">Go to scan</label>
+    <input class="pcm-uam-page-jump__input" id="pcm-typed-jump-input" type="number" inputmode="numeric" step="1" placeholder="{{ scan_n }}" aria-label="Scan page number" />
+    <button class="pcm-uam-page-jump__go" type="submit">Go</button>
+  </form>
+  {% if next_entry %}
+  <a class="pcm-uam-scan-nav-btn" href="{{ next_entry.url | relative_url }}" rel="next">next →</a>
+  {% else %}
+  <span class="pcm-uam-scan-nav-btn pcm-uam-scan-nav-btn--disabled" aria-hidden="true">→</span>
+  {% endif %}
+</nav>
+<script>
+(function () {
+  var form = document.querySelector('.pcm-uam-scan-nav .pcm-uam-page-jump');
+  if (!form || form.dataset.pcmTypedJumpInit) return;
+  form.dataset.pcmTypedJumpInit = '1';
+  var input = form.querySelector('.pcm-uam-page-jump__input');
+  /* Typed solutions exist only for some scans; jump snaps to the nearest one. */
+  var pages = [
+    {% for p in pages %}{ scan: {{ p.scan }}, url: '{{ p.url | relative_url }}' }{% unless forloop.last %},{% endunless %}
+    {% endfor %}
+  ];
+  if (!pages.length) return;
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var n = parseInt(input.value, 10);
+    if (isNaN(n)) return;
+    var best = pages[0];
+    var bestDist = Math.abs(pages[0].scan - n);
+    for (var i = 1; i < pages.length; i++) {
+      var d = Math.abs(pages[i].scan - n);
+      if (d < bestDist) { bestDist = d; best = pages[i]; }
+    }
+    window.location.href = best.url;
+  });
+})();
+</script>
+{% endif %}

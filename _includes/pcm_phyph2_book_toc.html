@@ -1,0 +1,40 @@
+{% comment %}
+  One contents list for the Phys Ph-2 phase-book.
+  Master links at the top, then every printed page of chapters 5–8.
+  A page with no entry in phyph2_typed.yml shows a placeholder.
+{% endcomment %}
+<nav class="pcm-book-toc-master" aria-label="Chapters">
+  <p><strong>Contents</strong></p>
+  <ol>
+    {% for ch in site.data.phyph2_pages %}
+    <li><a href="#chapter-{{ ch.chapter }}">Chapter {{ ch.chapter }} — {{ ch.short }}</a> <span class="pcm-book-toc-range">{{ ch.chapter }}.{{ ch.book_start }}–{{ ch.chapter }}.{{ ch.book_end }}</span></li>
+    {% endfor %}
+  </ol>
+</nav>
+
+{% for ch in site.data.phyph2_pages %}
+<h2 id="chapter-{{ ch.chapter }}">Chapter {{ ch.chapter }} — {{ ch.short }}</h2>
+<p>Book pages {{ ch.chapter }}.{{ ch.book_start }}–{{ ch.chapter }}.{{ ch.book_end }} · scans {{ ch.scan_start }}–{{ ch.scan_end }}</p>
+{% assign ch_key = ch.chapter | append: '' %}
+{% capture typed_links %}{% for tp in site.data.phyph2_typed.pages %}{% assign tp_ch = tp.book | split: '.' | first %}{% if tp_ch == ch_key %}<a class="pcm-book-toc-chip" href="{{ '/class11/modulus/physics/phase2/phase-book/typed/' | append: tp.slug | append: '/' | relative_url }}">{{ tp.label }}</a>{% endif %}{% endfor %}{% endcapture %}
+{% if typed_links contains 'href=' %}
+<p class="pcm-book-toc-typed"><span class="pcm-book-toc-typed-label">Typed pages</span> {{ typed_links | strip }}</p>
+{% endif %}
+<table class="pcm-book-toc-table">
+  <thead>
+    <tr><th>Book page</th><th>Scan</th><th>Typed page</th></tr>
+  </thead>
+  <tbody>
+    {% for n in (ch.book_start..ch.book_end) %}
+    {% assign scan = n | plus: ch.offset %}
+    {% assign book = ch.chapter | append: '.' | append: n %}
+    {% capture typed_cell %}{% assign sep = '' %}{% for tp in site.data.phyph2_typed.pages %}{% if tp.book == book %}{{ sep }}<a href="{{ '/class11/modulus/physics/phase2/phase-book/typed/' | append: tp.slug | append: '/' | relative_url }}">{{ tp.title | default: tp.label }}</a>{% assign sep = ' · ' %}{% endif %}{% endfor %}{% endcapture %}
+    <tr>
+      <td><a href="{{ '/class11/modulus/physics/phase2/phase-book/scan/scan-page-' | append: scan | append: '/' | relative_url }}">{{ book }}</a></td>
+      <td>{{ scan }}</td>
+      <td class="{% if typed_cell contains 'href=' %}pcm-book-toc-ready{% else %}pcm-book-toc-pending{% endif %}">{% if typed_cell contains 'href=' %}{{ typed_cell | strip }}{% else %}Not typed yet{% endif %}</td>
+    </tr>
+    {% endfor %}
+  </tbody>
+</table>
+{% endfor %}

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 480" role="img">
+<title>Classification of alcohols: methyl, primary, secondary, tertiary</title>
+<g fill="none" stroke="#1a1a1a" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round">
+<line x1="118.0" y1="48.0" x2="118.0" y2="28.0"/>
+<line x1="118.0" y1="60.0" x2="118.0" y2="80.0"/>
+<line x1="110.0" y1="54.0" x2="82.0" y2="54.0"/>
+<line x1="126.0" y1="54.0" x2="154.0" y2="54.0"/>
+<line x1="118.0" y1="166.0" x2="118.0" y2="146.0"/>
+<line x1="118.0" y1="178.0" x2="118.0" y2="198.0"/>
+<line x1="110.0" y1="172.0" x2="82.0" y2="172.0"/>
+<line x1="126.0" y1="172.0" x2="154.0" y2="172.0"/>
+<line x1="118.0" y1="284.0" x2="118.0" y2="264.0"/>
+<line x1="118.0" y1="296.0" x2="118.0" y2="316.0"/>
+<line x1="110.0" y1="290.0" x2="82.0" y2="290.0"/>
+<line x1="126.0" y1="290.0" x2="154.0" y2="290.0"/>
+<line x1="118.0" y1="402.0" x2="118.0" y2="382.0"/>
+<line x1="118.0" y1="414.0" x2="118.0" y2="434.0"/>
+<line x1="110.0" y1="408.0" x2="82.0" y2="408.0"/>
+<line x1="126.0" y1="408.0" x2="154.0" y2="408.0"/>
+</g>
+<g fill="#1a1a1a" font-family="Times New Roman, Times, serif" text-anchor="middle">
+<text x="118.0" y="22.0" font-size="17" text-anchor="middle">H</text>
+<text x="118.0" y="98.0" font-size="17" text-anchor="middle">H</text>
+<text x="76.0" y="58.0" font-size="17" text-anchor="end">H</text>
+<text x="160.0" y="58.0" font-size="17" text-anchor="start">OH</text>
+<text x="118.0" y="59.0" font-size="18" text-anchor="middle">C</text>
+<text x="250.0" y="46.0" font-size="16" text-anchor="start">0 carbons</text>
+<text x="250.0" y="64.0" font-size="17" text-anchor="start">Methyl alcohol</text>
+<text x="118.0" y="140.0" font-size="17" text-anchor="middle">H</text>
+<text x="118.0" y="216.0" font-size="17" text-anchor="middle">H</text>
+<text x="76.0" y="176.0" font-size="17" text-anchor="end">CH<tspan baseline-shift="sub" font-size="12">3</tspan></text>
+<text x="160.0" y="176.0" font-size="17" text-anchor="start">OH</text>
+<text x="118.0" y="177.0" font-size="18" text-anchor="middle">C</text>
+<text x="250.0" y="164.0" font-size="16" text-anchor="start">1 carbon directly attached</text>
+<text x="250.0" y="182.0" font-size="17" text-anchor="start">Primary (1&#176;) alcohol</text>
+<text x="118.0" y="258.0" font-size="17" text-anchor="middle">CH<tspan baseline-shift="sub" font-size="12">3</tspan></text>
+<text x="118.0" y="334.0" font-size="17" text-anchor="middle">H</text>
+<text x="76.0" y="294.0" font-size="17" text-anchor="end">CH<tspan baseline-shift="sub" font-size="12">3</tspan></text>
+<text x="160.0" y="294.0" font-size="17" text-anchor="start">OH</text>
+<text x="118.0" y="295.0" font-size="18" text-anchor="middle">C</text>
+<text x="250.0" y="282.0" font-size="16" text-anchor="start">2 carbons directly attached</text>
+<text x="250.0" y="300.0" font-size="17" text-anchor="start">Secondary (2&#176;) alcohol</text>
+<text x="118.0" y="376.0" font-size="17" text-anchor="middle">CH<tspan baseline-shift="sub" font-size="12">3</tspan></text>
+<text x="118.0" y="452.0" font-size="17" text-anchor="middle">CH<tspan baseline-shift="sub" font-size="12">3</tspan></text>
+<text x="76.0" y="412.0" font-size="17" text-anchor="end">CH<tspan baseline-shift="sub" font-size="12">3</tspan></text>
+<text x="160.0" y="412.0" font-size="17" text-anchor="start">OH</text>
+<text x="118.0" y="413.0" font-size="18" text-anchor="middle">C</text>
+<text x="250.0" y="400.0" font-size="16" text-anchor="start">3 carbons directly attached</text>
+<text x="250.0" y="418.0" font-size="17" text-anchor="start">Tertiary (3&#176;) alcohol</text>
+</g>
+</svg>

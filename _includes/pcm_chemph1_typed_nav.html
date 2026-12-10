@@ -1,0 +1,103 @@
+{% comment %}
+  Prev/next navigation for Chemistry Ph-1 typed pages.
+  Usage: {% include pcm_chemph1_typed_nav.html book_page="1.1" chapter="1" %}
+{% endcomment %}
+{% assign book_str = include.book_page | append: '' %}
+{% assign ch_key = include.chapter | default: '' | append: '' %}
+{% if ch_key == '' %}
+  {% assign ch_key = book_str | slice: 0, 1 %}
+{% endif %}
+{% assign typed_root = '/class11/modulus/chemistry/phase1/chemistry-ph1/typed/page-' %}
+{% assign scan_root = '/class11/modulus/chemistry/phase1/chemistry-ph1/scan/scan-page-' %}
+{% if ch_key == '2' %}
+  {% assign pages = site.data.chemph1_ch2.pages %}
+{% elsif ch_key == '3' %}
+  {% assign pages = site.data.chemph1_ch3.pages %}
+{% else %}
+  {% assign pages = site.data.chemph1_ch1.pages %}
+{% endif %}
+
+{% assign scan_num = 0 %}
+{% assign display_label = book_str %}
+{% assign has_prev = false %}
+{% assign has_next = false %}
+{% assign prev_slug = '' %}
+{% assign next_slug = '' %}
+{% assign prev_label = '' %}
+{% assign next_label = '' %}
+
+{% for p in pages %}
+  {% if p.slug == book_str %}
+    {% assign scan_num = p.scan %}
+    {% assign display_label = p.label %}
+    {% assign cur_idx = forloop.index0 %}
+    {% unless forloop.first %}
+      {% assign has_prev = true %}
+    {% endunless %}
+    {% unless forloop.last %}
+      {% assign has_next = true %}
+    {% endunless %}
+  {% endif %}
+{% endfor %}
+
+{% if has_prev %}
+  {% assign prev_idx = cur_idx | minus: 1 %}
+  {% for p in pages %}
+    {% if forloop.index0 == prev_idx %}
+      {% assign prev_slug = p.slug %}
+      {% assign prev_label = p.label %}
+    {% endif %}
+  {% endfor %}
+{% endif %}
+{% if has_next %}
+  {% assign next_idx = cur_idx | plus: 1 %}
+  {% for p in pages %}
+    {% if forloop.index0 == next_idx %}
+      {% assign next_slug = p.slug %}
+      {% assign next_label = p.label %}
+    {% endif %}
+  {% endfor %}
+{% endif %}
+
+<div class="pcm-uam-typed-nav" data-book-page="{{ book_str }}" data-chapter="{{ ch_key }}">
+  {% include pcm_chemph1_section_banner.html book_page=book_str %}
+  <nav class="pcm-uam-scan-nav" aria-label="Typed page navigation">
+    {% if has_prev %}
+    <a class="pcm-uam-scan-nav-btn" href="{{ typed_root | append: prev_slug | append: '/' | relative_url }}" rel="prev">← p.&nbsp;{{ prev_label }}</a>
+    {% else %}
+    <span class="pcm-uam-scan-nav-btn pcm-uam-scan-nav-btn--disabled" aria-hidden="true">←</span>
+    {% endif %}
+    <span class="pcm-uam-scan-nav-label">Typed p.&nbsp;{{ display_label }} <span class="pcm-uam-scan-meta">· book layout</span></span>
+    {% if has_next %}
+    <a class="pcm-uam-scan-nav-btn" href="{{ typed_root | append: next_slug | append: '/' | relative_url }}" rel="next">p.&nbsp;{{ next_label }} →</a>
+    {% else %}
+    <span class="pcm-uam-scan-nav-btn pcm-uam-scan-nav-btn--disabled" aria-hidden="true">→</span>
+    {% endif %}
+  </nav>
+  {% assign typed_root_full = '/class11/modulus/chemistry/phase1/chemistry-ph1/typed/' %}
+  {% assign nav_intext = nil %}
+  {% assign nav_exercise = nil %}
+  {% for item in site.data.chemph1_links.intext %}
+    {% if item.typed == book_str %}
+      {% assign nav_intext = item %}
+    {% endif %}
+  {% endfor %}
+  {% for item in site.data.chemph1_links.exercises %}
+    {% if item.typed == book_str %}
+      {% assign nav_exercise = item %}
+    {% endif %}
+  {% endfor %}
+  <p class="pcm-uam-typed-toggle">
+    <a href="{{ scan_root | append: scan_num | append: '/' | relative_url }}">View scan p.&nbsp;{{ display_label }}</a>
+    · <a href="{{ '/class11/modulus/chemistry/phase1/chemistry-ph1/typed/' | relative_url }}">All typed pages</a>
+    · <a href="{{ '/class11/modulus/chemistry/phase1/chemistry-ph1/illustrations-solutions/' | relative_url }}">Illustration solutions</a>
+    {% if nav_intext %}
+    · {% if nav_intext.solutions %}<a href="{{ typed_root_full | append: nav_intext.solutions | append: '/' | relative_url }}">{{ nav_intext.label }} solutions</a>{% else %}<a href="{{ scan_root | append: nav_intext.scan_pages[0].scan | append: '/' | relative_url }}">{{ nav_intext.label }} (scan)</a>{% endif %}
+    · <a href="{{ scan_root | append: nav_intext.answer_scan | append: '/' | relative_url }}">Answer key (p.&nbsp;{{ nav_intext.answer_key }})</a>
+    {% endif %}
+    {% if nav_exercise %}
+    · <a href="{{ scan_root | append: nav_exercise.scan_pages[0].scan | append: '/' | relative_url }}">{{ nav_exercise.label }} (scan)</a>
+    · <a href="{{ scan_root | append: nav_exercise.answer_scan | append: '/' | relative_url }}">Answer key (p.&nbsp;{{ nav_exercise.answer_key }})</a>
+    {% endif %}
+  </p>
+</div>

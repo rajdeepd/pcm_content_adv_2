@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 70" role="img" aria-labelledby="p28isohexaneT">
+  <title id="p28isohexaneT">CH3-CH2-CH2-CH-CH3 with CH3 below the fourth carbon</title>
+  <g fill="none" stroke="#1e40af" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M43.5 20.5 L57.5 20.5"/>
+    <path d="M94.5 20.5 L108.5 20.5"/>
+    <path d="M145.5 20.5 L159.5 20.5"/>
+    <path d="M189.5 20.5 L203.5 20.5"/>
+    <path d="M168.5 31.0 L168.5 43.0"/>
+  </g>
+  <g fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">
+    <text x="10.0" y="26.0" font-size="16" xml:space="preserve">CH<tspan dy="4" font-size="11">3</tspan><tspan dy="-4"></tspan></text>
+    <text x="61.0" y="26.0" font-size="16" xml:space="preserve">CH<tspan dy="4" font-size="11">2</tspan><tspan dy="-4"></tspan></text>
+    <text x="112.0" y="26.0" font-size="16" xml:space="preserve">CH<tspan dy="4" font-size="11">2</tspan><tspan dy="-4"></tspan></text>
+    <text x="163.0" y="26.0" font-size="16" xml:space="preserve">CH</text>
+    <text x="207.0" y="26.0" font-size="16" xml:space="preserve">CH<tspan dy="4" font-size="11">3</tspan><tspan dy="-4"></tspan></text>
+    <text x="168.5" y="59.0" font-size="16" text-anchor="middle" xml:space="preserve">CH<tspan dy="4" font-size="11">3</tspan><tspan dy="-4"></tspan></text>
+  </g>
+</svg>

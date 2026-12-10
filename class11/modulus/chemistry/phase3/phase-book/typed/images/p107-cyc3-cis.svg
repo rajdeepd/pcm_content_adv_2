@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 116 98" role="img">
+<title>Cyclopropane cis</title>
+<g fill="none" stroke="#1a1a1a" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round">
+<line x1="58.0" y1="30.0" x2="32.0" y2="58.0"/>
+<line x1="32.0" y1="58.0" x2="84.0" y2="58.0"/>
+<line x1="84.0" y1="58.0" x2="58.0" y2="30.0"/>
+<line x1="32.0" y1="34.0" x2="32.0" y2="74.0"/>
+<line x1="84.0" y1="34.0" x2="84.0" y2="74.0"/>
+</g><g fill="#1a1a1a" stroke="none" font-family="Times New Roman, Times, serif">
+<text x="32.0" y="31.0" font-size="12" text-anchor="middle">a</text>
+<text x="84.0" y="31.0" font-size="12" text-anchor="middle">a</text>
+<text x="32.0" y="88.0" font-size="12" text-anchor="middle">b</text>
+<text x="84.0" y="88.0" font-size="12" text-anchor="middle">b</text>
+</g></svg>

@@ -1,0 +1,65 @@
+# Book 1 Oct 2026 Physics notes — site pages 1–61
+- name: "COM of hemisphere and cone"
+  start: 1
+  end: 3
+  slug: "com-hemisphere-cone"
+- name: "Combined bodies and stacked blocks"
+  start: 4
+  end: 5
+  slug: "combined-bodies"
+- name: "Conservation of momentum; monkey and balloon"
+  start: 6
+  end: 7
+  slug: "conservation"
+- name: "Recoil: neutron decay, suitcase"
+  start: 8
+  end: 9
+  slug: "recoil"
+- name: "Collisions, impulse, coefficient of restitution"
+  start: 10
+  end: 15
+  slug: "collisions"
+- name: "Oblique collisions"
+  start: 16
+  end: 17
+  slug: "oblique"
+- name: "Variable mass systems"
+  start: 18
+  end: 23
+  slug: "variable-mass"
+- name: "Rotational dynamics; torque"
+  start: 24
+  end: 26
+  slug: "rotation-intro"
+- name: "Moment of inertia; parallel and perpendicular axes"
+  start: 27
+  end: 31
+  slug: "moment-of-inertia"
+- name: "Collision problems (Ph-2 book)"
+  start: 32
+  end: 35
+  slug: "collision-problems"
+- name: "Torque equilibrium and couple"
+  start: 36
+  end: 45
+  slug: "torque-couple"
+- name: "Moment of inertia — standard bodies (29 Oct)"
+  start: 46
+  end: 50
+  slug: "mi-standard-bodies"
+- name: "Moment of inertia of combined mass (31 Oct)"
+  start: 51
+  end: 51
+  slug: "mi-combined-mass"
+- name: "Parallel and perpendicular axes (30 Oct)"
+  start: 52
+  end: 53
+  slug: "axes-30oct"
+- name: "Hollow sphere, plate and cone"
+  start: 54
+  end: 56
+  slug: "mi-proofs-nov"
+- name: "Angular acceleration of a rigid body"
+  start: 57
+  end: 61
+  slug: "rigid-accel"

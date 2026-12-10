@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 250" role="img" aria-labelledby="p2-ethane-energysvg">
+  <title id="p2-ethane-energysvg">Potential energy against angle of rotation for ethane</title>
+  <rect width="640" height="250" fill="#fff"/>
+  <line x1="78.0" y1="34.0" x2="78.0" y2="188.0" stroke="#334155" stroke-width="1.6" stroke-linecap="round"/>
+  <line x1="78.0" y1="188.0" x2="624.0" y2="188.0" stroke="#334155" stroke-width="1.6" stroke-linecap="round"/>
+  <line x1="78.0" y1="34.0" x2="74.0" y2="44.0" stroke="#334155" stroke-width="1.6" stroke-linecap="round"/>
+  <line x1="78.0" y1="34.0" x2="82.0" y2="44.0" stroke="#334155" stroke-width="1.6" stroke-linecap="round"/>
+  <line x1="624.0" y1="188.0" x2="614.0" y2="184.0" stroke="#334155" stroke-width="1.6" stroke-linecap="round"/>
+  <line x1="624.0" y1="188.0" x2="614.0" y2="192.0" stroke="#334155" stroke-width="1.6" stroke-linecap="round"/>
+  <text x="70.0" y="46.0" text-anchor="end" font-size="13" fill="#334155" font-family="Georgia, 'Times New Roman', serif">P.E.</text>
+  <polyline points="78.0,64.3 167.7,146.8 257.3,64.3 347.0,146.8 436.7,64.3 526.3,146.8 616.0,64.3" fill="none" stroke="#1e3a8a" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="78.0" cy="64.3" r="3.2" fill="#1e3a8a" stroke="#1e3a8a" stroke-width="0"/>
+  <circle cx="167.7" cy="146.8" r="3.2" fill="#1e3a8a" stroke="#1e3a8a" stroke-width="0"/>
+  <circle cx="257.3" cy="64.3" r="3.2" fill="#1e3a8a" stroke="#1e3a8a" stroke-width="0"/>
+  <circle cx="347.0" cy="146.8" r="3.2" fill="#1e3a8a" stroke="#1e3a8a" stroke-width="0"/>
+  <circle cx="436.7" cy="64.3" r="3.2" fill="#1e3a8a" stroke="#1e3a8a" stroke-width="0"/>
+  <circle cx="526.3" cy="146.8" r="3.2" fill="#1e3a8a" stroke="#1e3a8a" stroke-width="0"/>
+  <circle cx="616.0" cy="64.3" r="3.2" fill="#1e3a8a" stroke="#1e3a8a" stroke-width="0"/>
+  <text x="78.0" y="206.0" text-anchor="middle" font-size="12" fill="#334155" font-family="Georgia, 'Times New Roman', serif">0&#176;</text>
+  <text x="167.7" y="206.0" text-anchor="middle" font-size="12" fill="#334155" font-family="Georgia, 'Times New Roman', serif">60&#176;</text>
+  <text x="257.3" y="206.0" text-anchor="middle" font-size="12" fill="#334155" font-family="Georgia, 'Times New Roman', serif">120&#176;</text>
+  <text x="347.0" y="206.0" text-anchor="middle" font-size="12" fill="#334155" font-family="Georgia, 'Times New Roman', serif">180&#176;</text>
+  <text x="436.7" y="206.0" text-anchor="middle" font-size="12" fill="#334155" font-family="Georgia, 'Times New Roman', serif">240&#176;</text>
+  <text x="526.3" y="206.0" text-anchor="middle" font-size="12" fill="#334155" font-family="Georgia, 'Times New Roman', serif">300&#176;</text>
+  <text x="616.0" y="206.0" text-anchor="middle" font-size="12" fill="#334155" font-family="Georgia, 'Times New Roman', serif">360&#176;</text>
+  <text x="86.0" y="80.3" text-anchor="start" font-size="12" fill="#b45309" font-family="Georgia, 'Times New Roman', serif">eclipsed</text>
+  <text x="167.7" y="164.8" text-anchor="middle" font-size="12" fill="#b45309" font-family="Georgia, 'Times New Roman', serif">staggered</text>
+  <text x="257.3" y="50.3" text-anchor="middle" font-size="12" fill="#b45309" font-family="Georgia, 'Times New Roman', serif">eclipsed</text>
+  <text x="347.0" y="164.8" text-anchor="middle" font-size="12" fill="#b45309" font-family="Georgia, 'Times New Roman', serif">staggered</text>
+  <text x="347.0" y="234.0" text-anchor="middle" font-size="13" fill="#334155" font-family="Georgia, 'Times New Roman', serif">angle of rotation (&#945;)</text>
+  <text x="624.0" y="22.0" text-anchor="end" font-size="13" fill="#0f766e" font-family="Georgia, 'Times New Roman', serif">&#916;E = 12.1 kJ/mol = 2.9 kcal/mol</text>
+</svg>

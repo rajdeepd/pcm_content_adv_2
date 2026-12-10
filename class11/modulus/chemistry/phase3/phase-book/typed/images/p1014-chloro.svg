@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 290" role="img">
+<title>Four Fischer projections of 3-chlorobutan-2-ol. I mirrors II, and III mirrors IV.</title>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="100.0" y="16.0" text-anchor="middle" font-family="Times New Roman, Times, serif" font-size="13" fill="#1a1a1a"><tspan>CH</tspan><tspan dy="3.2" font-size="8">3</tspan><tspan dy="-3.2" font-size="13">&#8203;</tspan></text>
+<line x1="100" y1="22" x2="100" y2="76" stroke="#1a1a1a" stroke-width="1.4"/>
+<line x1="74" y1="34" x2="126" y2="34" stroke="#1a1a1a" stroke-width="1.4"/>
+<text x="70.0" y="38.0" text-anchor="end" font-family="Times New Roman, Times, serif" font-size="13" fill="#1a1a1a"><tspan>H</tspan></text>
+<text x="130.0" y="38.0" text-anchor="start" font-family="Times New Roman, Times, serif" font-size="13" fill="#1a1a1a"><tspan>Cl</tspan></text>
+<line x1="74" y1="62" x2="126" y2="62" stroke="#1a1a1a" stroke-width="1.4"/>
+<text x="70.0" y="66.0" text-anchor="end" font-family="Times New Roman, Times, serif" font-size="13" fill="#1a1a1a"><tspan>H</tspan></text>
+<text x="130.0" y="66.0" text-anchor="start" font-family="Times New Roman, Times, serif" font-size="13" fill="#1a1a1a"><tspan>OH</tspan></text>
+<text x="100.0" y="92.0" text-anchor="middle" font-family="Times New Roman, Times, serif" font-size="13" fill="#1a1a1a"><tspan>CH</tspan><tspan dy="3.2" font-size="8">3</tspan><tspan dy="-3.2" font-size="13">&#8203;</tspan></text>
+<text x="100.0" y="110.0" text-anchor="middle" font-family="Times New Roman, Times, serif" font-size="13" fill="#1a1a1a"><tspan>I</tspan></text>
+<text x="330.0" y="16.0" text-anchor="middle" font-family="Times New Roman, Times, serif" font-size="13" fill="#1a1a1a"><tspan>CH</tspan><tspan dy="3.2" font-size="8">3</tspan><tspan dy="-3.2" font-size="13">&#8203;</tspan></text>
+<line x1="330" y1="22" x2="330" y2="76" stroke="#1a1a1a" stroke-width="1.4"/>
+<line x1="304" y1="34" x2="356" y2="34" stroke="#1a1a1a" stroke-width="1.4"/>
+<text x="300.0" y="38.0" text-anchor="end" font-family="Times New Roman, Times, serif" font-size="13" fill="#1a1a1a"><tspan>Cl</tspan></text>
+<text x="360.0" y="38.0" text-anchor="start" font-family="Times New Roman, Times, serif" font-size="13" fill="#1a1a1a"><tspan>H</tspan></text>
+<line x1="304" y1="62" x2="356" y2="62" stroke="#1a1a1a" stroke-width="1.4"/>
+<text x="300.0" y="66.0" text-anchor="end" font-family="Times New Roman, Times, serif" font-size="13" fill="#1a1a1a"><tspan>HO</tspan></text>
+<text x="360.0" y="66.0" text-anchor="start" font-family="Times New Roman, Times, serif" font-size="13" fill="#1a1a1a"><tspan>H</tspan></text>
+<text x="330.0" y="92.0" text-anchor="middle" font-family="Times New Roman, Times, serif" font-size="13" fill="#1a1a1a"><tspan>CH</tspan><tspan dy="3.2" font-size="8">3</tspan><tspan dy="-3.2" font-size="13">&#8203;</tspan></text>
+<text x="330.0" y="110.0" text-anchor="middle" font-family="Times New Roman, Times, serif" font-size="13" fill="#1a1a1a"><tspan>II</tspan></text>
+<text x="100.0" y="168.0" text-anchor="middle" font-family="Times New Roman, Times, serif" font-size="13" fill="#1a1a1a"><tspan>CH</tspan><tspan dy="3.2" font-size="8">3</tspan><tspan dy="-3.2" font-size="13">&#8203;</tspan></text>
+<line x1="100" y1="174" x2="100" y2="228" stroke="#1a1a1a" stroke-width="1.4"/>
+<line x1="74" y1="186" x2="126" y2="186" stroke="#1a1a1a" stroke-width="1.4"/>
+<text x="70.0" y="190.0" text-anchor="end" font-family="Times New Roman, Times, serif" font-size="13" fill="#1a1a1a"><tspan>Cl</tspan></text>
+<text x="130.0" y="190.0" text-anchor="start" font-family="Times New Roman, Times, serif" font-size="13" fill="#1a1a1a"><tspan>H</tspan></text>
+<line x1="74" y1="214" x2="126" y2="214" stroke="#1a1a1a" stroke-width="1.4"/>
+<text x="70.0" y="218.0" text-anchor="end" font-family="Times New Roman, Times, serif" font-size="13" fill="#1a1a1a"><tspan>H</tspan></text>
+<text x="130.0" y="218.0" text-anchor="start" font-family="Times New Roman, Times, serif" font-size="13" fill="#1a1a1a"><tspan>OH</tspan></text>
+<text x="100.0" y="244.0" text-anchor="middle" font-family="Times New Roman, Times, serif" font-size="13" fill="#1a1a1a"><tspan>CH</tspan><tspan dy="3.2" font-size="8">3</tspan><tspan dy="-3.2" font-size="13">&#8203;</tspan></text>
+<text x="100.0" y="262.0" text-anchor="middle" font-family="Times New Roman, Times, serif" font-size="13" fill="#1a1a1a"><tspan>III</tspan></text>
+<text x="330.0" y="168.0" text-anchor="middle" font-family="Times New Roman, Times, serif" font-size="13" fill="#1a1a1a"><tspan>CH</tspan><tspan dy="3.2" font-size="8">3</tspan><tspan dy="-3.2" font-size="13">&#8203;</tspan></text>
+<line x1="330" y1="174" x2="330" y2="228" stroke="#1a1a1a" stroke-width="1.4"/>
+<line x1="304" y1="186" x2="356" y2="186" stroke="#1a1a1a" stroke-width="1.4"/>
+<text x="300.0" y="190.0" text-anchor="end" font-family="Times New Roman, Times, serif" font-size="13" fill="#1a1a1a"><tspan>H</tspan></text>
+<text x="360.0" y="190.0" text-anchor="start" font-family="Times New Roman, Times, serif" font-size="13" fill="#1a1a1a"><tspan>Cl</tspan></text>
+<line x1="304" y1="214" x2="356" y2="214" stroke="#1a1a1a" stroke-width="1.4"/>
+<text x="300.0" y="218.0" text-anchor="end" font-family="Times New Roman, Times, serif" font-size="13" fill="#1a1a1a"><tspan>HO</tspan></text>
+<text x="360.0" y="218.0" text-anchor="start" font-family="Times New Roman, Times, serif" font-size="13" fill="#1a1a1a"><tspan>H</tspan></text>
+<text x="330.0" y="244.0" text-anchor="middle" font-family="Times New Roman, Times, serif" font-size="13" fill="#1a1a1a"><tspan>CH</tspan><tspan dy="3.2" font-size="8">3</tspan><tspan dy="-3.2" font-size="13">&#8203;</tspan></text>
+<text x="330.0" y="262.0" text-anchor="middle" font-family="Times New Roman, Times, serif" font-size="13" fill="#1a1a1a"><tspan>IV</tspan></text>
+<line x1="215" y1="14" x2="215" y2="270" stroke="#1a1a1a" stroke-width="1" stroke-dasharray="2 3"/>
+</svg>

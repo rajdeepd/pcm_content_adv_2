@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 74" role="img" aria-labelledby="p9-carboxylicT">
+  <title id="p9-carboxylicT">Carboxylic acid shape: R-C with oxygen double-bonded above and OH to the right, and the same shape for acetic acid</title>
+  <g fill="none" stroke="#1e40af" stroke-width="2.15" stroke-linecap="butt" stroke-linejoin="round">
+    <path d="M22.0 50.0 L36.0 50.0"/>
+    <path d="M41.9 24.0 L41.9 40.0"/>
+    <path d="M48.1 24.0 L48.1 40.0"/>
+    <path d="M56.0 50.0 L74.0 50.0"/>
+    <path d="M238.0 50.0 L252.0 50.0"/>
+    <path d="M257.9 24.0 L257.9 40.0"/>
+    <path d="M264.1 24.0 L264.1 40.0"/>
+    <path d="M272.0 50.0 L290.0 50.0"/>
+  </g>
+  <g fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif" font-size="17">
+    <text x="4" y="56" font-size="17">R</text>
+    <text x="38" y="56" font-size="17">C</text>
+    <text x="38" y="16" font-size="17">O</text>
+    <text x="78" y="56" font-size="17">OH</text>
+    <text x="200" y="56" font-size="17">CH<tspan font-size="12" dy="4">3</tspan></text>
+    <text x="254" y="56" font-size="17">C</text>
+    <text x="254" y="16" font-size="17">O</text>
+    <text x="294" y="56" font-size="17">OH</text>
+  </g>
+</svg>

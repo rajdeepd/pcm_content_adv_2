@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 240" width="420" height="240">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <text x="150.0" y="148.0" font-family="Times New Roman, Times, serif" font-size="24" fill="#1a1a1a" text-anchor="middle"><tspan>C</tspan></text>
+  <path d="M150.0,128.0 C124.0,99.3 125.3,46.0 150.0,46.0 C174.7,46.0 176.0,99.3 150.0,128.0 Z" fill="none" stroke="#1a1a1a" stroke-width="1.5" transform="rotate(0 150.0 128.0)"/>
+  <path d="M150.0,150.0 C130.0,130.4 131.0,94.0 150.0,94.0 C169.0,94.0 170.0,130.4 150.0,150.0 Z" fill="none" stroke="#1a1a1a" stroke-width="1.5" transform="rotate(180 150.0 150.0)"/>
+  <line x1="138.0" y1="140.0" x2="98.0" y2="140.0" stroke="#1a1a1a" stroke-width="1.6" stroke-linecap="round"/>
+  <text x="92.0" y="148.0" font-family="Times New Roman, Times, serif" font-size="22" fill="#1a1a1a" text-anchor="end"><tspan>H</tspan></text>
+  <line x1="162.0" y1="140.0" x2="202.0" y2="140.0" stroke="#1a1a1a" stroke-width="1.6" stroke-linecap="round"/>
+  <text x="208.0" y="148.0" font-family="Times New Roman, Times, serif" font-size="22" fill="#1a1a1a" text-anchor="start"><tspan>H</tspan></text>
+  <line x1="150.0" y1="152.0" x2="150.0" y2="202.0" stroke="#1a1a1a" stroke-width="1.6" stroke-linecap="round"/>
+  <text x="150.0" y="226.0" font-family="Times New Roman, Times, serif" font-size="22" fill="#1a1a1a" text-anchor="middle"><tspan>H</tspan></text>
+  <circle cx="126.0" cy="124.0" r="7" fill="none" stroke="#1a1a1a" stroke-width="1.2"/>
+  <line x1="122.2" y1="124.0" x2="129.8" y2="124.0" stroke="#1a1a1a" stroke-width="1.2" stroke-linecap="round"/>
+  <line x1="126.0" y1="120.2" x2="126.0" y2="127.8" stroke="#1a1a1a" stroke-width="1.2" stroke-linecap="round"/>
+  <path d="M46,64 h-10 v170 h10" fill="none" stroke="#1a1a1a" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M254,64 h10 v170 h-10" fill="none" stroke="#1a1a1a" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M262.0,28.0 Q200.0,22.0 178.0,64.0" fill="none" stroke="#1a1a1a" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+  <polygon points="178.0,64.0 179.0,55.5 184.4,58.3" fill="#1a1a1a" stroke="#1a1a1a" stroke-width="0"/>
+  <text x="270.0" y="34.0" font-family="Times New Roman, Times, serif" font-size="19" fill="#1a1a1a" text-anchor="start" font-style="italic"><tspan>Vacant p-orbital</tspan></text>
+</svg>

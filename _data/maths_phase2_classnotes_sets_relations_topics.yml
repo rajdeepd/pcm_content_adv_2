@@ -1,0 +1,50 @@
+# Maths Phase 2 Class Notes — Sets & Relations topic map (page ranges).
+# Source: "Maths notes 17 Aug 2026 onwards" book pages 59–79 (classes of 1–5 Sept 2026).
+- name: "Sets — counting formulae, roster & set-builder form"
+  start: 1
+  end: 1
+- name: "Set operations, symmetric difference & De Morgan's laws"
+  start: 2
+  end: 2
+- name: "Algebra of sets & the Cartesian product"
+  start: 3
+  end: 3
+- name: "Relations — definition, domain & range"
+  start: 4
+  end: 4
+- name: "Inverse & composite relations"
+  start: 5
+  end: 6
+- name: "Identity relation & types of relations on A × B"
+  start: 7
+  end: 7
+- name: "Reflexive relations (with counting)"
+  start: 8
+  end: 9
+- name: "Symmetric relations (with counting)"
+  start: 10
+  end: 11
+- name: "Transitive relations"
+  start: 12
+  end: 12
+- name: "Equivalence relations & counting them by partitions"
+  start: 13
+  end: 14
+- name: "Anti-symmetric relations (with counting)"
+  start: 15
+  end: 15
+- name: "System of equations with no solution — determinant & Gauss–Jordan; divisibility by 6"
+  start: 16
+  end: 17
+- name: "Three sets with equal symmetric differences — minimum of n(A ∪ B ∪ C)"
+  start: 18
+  end: 18
+- name: "Transitivity of a² + b² ∈ ℚ; powers of a cube root of unity"
+  start: 19
+  end: 19
+- name: "Distinct elements of the ω-set; modulus equation in 3ˣ"
+  start: 20
+  end: 20
+- name: "Modulus equation concluded; two families of sets with the same union"
+  start: 21
+  end: 21

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 150" role="img" aria-labelledby="p19numberingT">
+  <title id="p19numberingT">Six-carbon zigzag with Br up on C2, Cl down on C3, a short stub up on C4 and Cl down on C5. Numbers 1 to 6 left to right sit above and are ticked L-R; numbers 6 to 1 right to left sit below and are crossed R-L</title>
+  <g fill="none" stroke="#1e40af" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M40.0 92.0 L88.0 56.0 L136.0 92.0 L184.0 56.0 L232.0 92.0 L280.0 56.0"/>
+    <path d="M88.0 56.0 L88.0 38.0"/>
+    <path d="M136.0 92.0 L136.0 112.0"/>
+    <path d="M184.0 56.0 L184.0 40.0"/>
+    <path d="M232.0 92.0 L232.0 112.0"/>
+    <path d="M300 48 L305 54 L316 40" stroke-width="1.8"/>
+    <path d="M301 71 L311 81 M311 71 L301 81" stroke-width="1.8"/>
+  </g>
+  <g fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">
+    <text x="88.0" y="32.0" font-size="15" text-anchor="middle" xml:space="preserve">Br</text>
+    <text x="136.0" y="130.0" font-size="15" text-anchor="middle" xml:space="preserve">Cl</text>
+    <text x="232.0" y="130.0" font-size="15" text-anchor="middle" xml:space="preserve">Cl</text>
+    <text x="30.0" y="92.0" font-size="12" text-anchor="middle" xml:space="preserve">1</text>
+    <text x="76.0" y="50.0" font-size="12" text-anchor="middle" xml:space="preserve">2</text>
+    <text x="136.0" y="80.0" font-size="12" text-anchor="middle" xml:space="preserve">3</text>
+    <text x="172.0" y="50.0" font-size="12" text-anchor="middle" xml:space="preserve">4</text>
+    <text x="232.0" y="80.0" font-size="12" text-anchor="middle" xml:space="preserve">5</text>
+    <text x="292.0" y="52.0" font-size="12" text-anchor="middle" xml:space="preserve">6</text>
+    <text x="40.0" y="110.0" font-size="12" text-anchor="middle" xml:space="preserve">6</text>
+    <text x="88.0" y="76.0" font-size="12" text-anchor="middle" xml:space="preserve">5</text>
+    <text x="148.0" y="106.0" font-size="12" text-anchor="middle" xml:space="preserve">4</text>
+    <text x="184.0" y="76.0" font-size="12" text-anchor="middle" xml:space="preserve">3</text>
+    <text x="244.0" y="106.0" font-size="12" text-anchor="middle" xml:space="preserve">2</text>
+    <text x="290.0" y="76.0" font-size="12" text-anchor="middle" xml:space="preserve">1</text>
+    <text x="322.0" y="52.0" font-size="12" xml:space="preserve">L-R</text>
+    <text x="322.0" y="80.0" font-size="12" xml:space="preserve">R-L</text>
+  </g>
+</svg>

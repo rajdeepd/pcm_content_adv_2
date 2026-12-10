@@ -1,0 +1,83 @@
+{% comment %}
+  Embedded Chemistry Phase 1 Atomic Structure class-notes scan with prev/next
+  navigation + optional right-side topic jump-list.
+  Usage:
+    {% include pcm_chem_classnotes_scan.html page=1 total=79 title="Atomic Structure Class Notes" %}
+    {% include pcm_chem_classnotes_scan.html page=1 total=79 topics="chem_classnotes_atomic_structure_topics" %}
+{% endcomment %}
+{% assign page = include.page | plus: 0 %}
+{% assign total = include.total | plus: 0 %}
+{% assign title = include.title | default: "Class notes" %}
+{% assign base = include.base | default: '/class11/modulus/chemistry/phase1/class-notes/atomic-structure' %}
+{% assign scan_root = base | append: '/scan/scan-page-' %}
+{% comment %} Bases listed in site.s3_scan_bases load their page images from S3 (same path); the PNGs are excluded from the Pages build. {% endcomment %}
+{% capture img_host %}{% include pcm_s3_scan_host.html base=base %}{% endcapture %}
+{% assign img_host = img_host | strip %}
+{% assign img_root = img_host | append: base | append: '/scans/page-' %}
+{% assign prev_page = page | minus: 1 %}
+{% assign next_page = page | plus: 1 %}
+{% assign topics_key = include.topics | default: 'chem_classnotes_atomic_structure_topics' %}
+{% assign topics = site.data[topics_key] %}
+
+<div class="pcm-uam-scan-layout">
+<div class="pcm-uam-scan pcm-cpp-scan" data-book-page="{{ page }}" data-pdf-page="{{ page }}">
+  <nav class="pcm-uam-scan-nav" aria-label="Scan page navigation">
+    {% if page > 1 %}
+    <a class="pcm-uam-scan-nav-btn" href="{{ scan_root | append: prev_page | append: '/' | relative_url }}" rel="prev">← p.&nbsp;{{ prev_page }}</a>
+    {% else %}
+    <span class="pcm-uam-scan-nav-btn pcm-uam-scan-nav-btn--disabled" aria-hidden="true">←</span>
+    {% endif %}
+    <span class="pcm-uam-scan-nav-label">{{ title }} <span class="pcm-uam-scan-meta">· p.&nbsp;{{ page }}/{{ total }}</span></span>
+    {% if page < total %}
+    <a class="pcm-uam-scan-nav-btn" href="{{ scan_root | append: next_page | append: '/' | relative_url }}" rel="next">p.&nbsp;{{ next_page }} →</a>
+    {% else %}
+    <span class="pcm-uam-scan-nav-btn pcm-uam-scan-nav-btn--disabled" aria-hidden="true">→</span>
+    {% endif %}
+  </nav>
+  <figure class="pcm-uam-scan-figure">
+    <img
+      class="pcm-uam-scan-img"
+      src="{{ img_root }}{{ page }}.png"
+      alt="{{ title }} — page {{ page }}"
+      loading="lazy"
+      decoding="async"
+    />
+  </figure>
+  {% if page <= 1 %}{% assign typed_topic = 'subatomic-particles' %}
+  {% elsif page <= 3 %}{% assign typed_topic = 'nuclear-species-radiation' %}
+  {% elsif page <= 10 %}{% assign typed_topic = 'atomic-models' %}
+  {% elsif page <= 15 %}{% assign typed_topic = 'em-waves-spectrum' %}
+  {% elsif page <= 24 %}{% assign typed_topic = 'quantum-radiation' %}
+  {% elsif page <= 28 %}{% assign typed_topic = 'discovery-experiments' %}
+  {% elsif page <= 41 %}{% assign typed_topic = 'photoelectric-effect' %}
+  {% elsif page <= 56 %}{% assign typed_topic = 'bohr-model' %}
+  {% elsif page <= 68 %}{% assign typed_topic = 'spectrum' %}
+  {% elsif page <= 73 %}{% assign typed_topic = 'dual-nature' %}
+  {% elsif page <= 79 %}{% assign typed_topic = 'heisenberg-uncertainty' %}
+  {% else %}{% assign typed_topic = '' %}
+  {% endif %}
+  <p class="pcm-uam-scan-foot">
+    {% if typed_topic != '' %}<a href="{{ base | append: '/typed/' | append: typed_topic | append: '/typed-page-' | append: page | append: '/' | relative_url }}">Typed p.&nbsp;{{ page }}</a>
+    · {% endif %}<a href="{{ base | append: '/topic-map/' | relative_url }}">Topic map</a>
+    · <a href="{{ base | append: '/scan/' | relative_url }}">All scans</a>
+    · <a href="{{ base | append: '/typed/' | relative_url }}">All typed</a>
+    · <a href="{{ base | append: '/' | relative_url }}">Notes hub</a>
+    · arrow keys ← → to turn pages
+  </p>
+</div>
+{% if topics %}
+<aside class="pcm-uam-scan-topicnav" aria-label="Jump to topic">
+  <p class="pcm-uam-scan-topicnav-title">Topics</p>
+  <ol class="pcm-uam-scan-topicnav-list">
+    {% for t in topics %}
+    <li{% if page >= t.start and page <= t.end %} class="is-active"{% endif %}>
+      <a href="{{ scan_root | append: t.start | append: '/' | relative_url }}">
+        <span class="pcm-uam-scan-topicnav-range">p.&nbsp;{{ t.start }}{% if t.end != t.start %}–{{ t.end }}{% endif %}</span>
+        <span class="pcm-uam-scan-topicnav-name">{{ t.name }}</span>
+      </a>
+    </li>
+    {% endfor %}
+  </ol>
+</aside>
+{% endif %}
+</div>

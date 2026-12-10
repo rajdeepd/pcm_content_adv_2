@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 168" role="img" aria-labelledby="p5hT">
+  <title id="p5hT">Primary, secondary, and tertiary hydrogen on a carbon chain</title>
+  <g fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif" font-size="18">
+    <text x="8" y="78">CH<tspan font-size="13" dy="5">3</tspan></text>
+    <text x="86" y="78">CH<tspan font-size="13" dy="5">2</tspan></text>
+    <text x="164" y="78">CH<tspan font-size="13" dy="5">3</tspan></text>
+    <text x="300" y="28">CH<tspan font-size="13" dy="5">3</tspan></text>
+    <text x="292" y="92">CH</text>
+    <text x="248" y="132">CH<tspan font-size="13" dy="5">3</tspan></text>
+    <text x="360" y="132">CH<tspan font-size="13" dy="5">3</tspan></text>
+  </g>
+  <g fill="none" stroke="#1e40af" stroke-width="1.8" stroke-linecap="round">
+    <path d="M52 72 L82 72"/>
+    <path d="M130 72 L160 72"/>
+    <path d="M308 40 L308 72"/>
+    <path d="M292 86 L268 112"/>
+    <path d="M316 86 L360 112"/>
+  </g>
+  <g fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif" font-size="15">
+    <text x="4" y="112">1&#176;H</text>
+    <text x="86" y="112">2&#176;H</text>
+    <text x="164" y="112">1&#176;H</text>
+    <text x="400" y="96">3&#176;H</text>
+  </g>
+  <g fill="none" stroke="#1e40af" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M330 86 L392 86"/>
+    <path d="M384 82 L392 86 L384 90"/>
+  </g>
+</svg>

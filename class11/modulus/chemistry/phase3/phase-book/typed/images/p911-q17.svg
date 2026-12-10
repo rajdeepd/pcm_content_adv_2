@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 270 116" role="img">
+<title>Bond-line alkane with two methyl branches</title>
+<g fill="none" stroke="#1a1a1a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+<line x1="16.0" y1="48.0" x2="48.0" y2="72.0"/>
+<line x1="48.0" y1="72.0" x2="80.0" y2="48.0"/>
+<line x1="80.0" y1="48.0" x2="112.0" y2="72.0"/>
+<line x1="112.0" y1="72.0" x2="148.0" y2="40.0"/>
+<line x1="148.0" y1="40.0" x2="184.0" y2="68.0"/>
+<line x1="184.0" y1="68.0" x2="214.0" y2="46.0"/>
+<line x1="48.0" y1="72.0" x2="48.0" y2="100.0"/>
+<line x1="148.0" y1="40.0" x2="148.0" y2="14.0"/>
+<line x1="184.0" y1="68.0" x2="214.0" y2="96.0"/>
+<line x1="214.0" y1="96.0" x2="250.0" y2="96.0"/>
+<circle cx="16" cy="48" r="2.4" fill="#1a1a1a" stroke="none"/>
+<circle cx="48" cy="72" r="2.4" fill="#1a1a1a" stroke="none"/>
+<circle cx="80" cy="48" r="2.4" fill="#1a1a1a" stroke="none"/>
+<circle cx="112" cy="72" r="2.4" fill="#1a1a1a" stroke="none"/>
+<circle cx="148" cy="40" r="2.4" fill="#1a1a1a" stroke="none"/>
+<circle cx="184" cy="68" r="2.4" fill="#1a1a1a" stroke="none"/>
+<circle cx="214" cy="46" r="2.4" fill="#1a1a1a" stroke="none"/>
+<circle cx="48" cy="100" r="2.4" fill="#1a1a1a" stroke="none"/>
+<circle cx="148" cy="14" r="2.4" fill="#1a1a1a" stroke="none"/>
+<circle cx="250" cy="96" r="2.4" fill="#1a1a1a" stroke="none"/>
+</g>
+<g fill="#1a1a1a" font-family="Times New Roman, Times, serif" text-anchor="middle">
+
+</g>
+</svg>

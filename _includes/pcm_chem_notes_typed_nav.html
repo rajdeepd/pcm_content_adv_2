@@ -1,0 +1,80 @@
+{% comment %}
+  Prev/next navigation for Chemistry Phase 1 chemistry-notes typed pages.
+  Usage: {% include pcm_chem_notes_typed_nav.html page=1 total=39 title="Atomic Structure — de Broglie & Heisenberg" %}
+{% endcomment %}
+{% assign page = include.page | plus: 0 %}
+{% assign total = include.total | plus: 0 %}
+{% assign title = include.title | default: "Class notes" %}
+{% assign base = include.base | default: '/class11/modulus/chemistry/phase1/chemistry-notes-tuition-k' %}
+{% if include.topic %}
+{% assign typed_root = base | append: '/typed/' | append: include.topic | append: '/typed-page-' %}
+{% else %}
+{% assign typed_root = base | append: '/typed/typed-page-' %}
+{% endif %}
+{% assign scan_root = base | append: '/scan/scan-page-' %}
+{% assign prev_page = page | minus: 1 %}
+{% assign next_page = page | plus: 1 %}
+
+{% assign prev_topic = include.prev_topic | default: include.topic %}
+{% assign next_topic = include.next_topic | default: include.topic %}
+
+{% capture img_host %}{% include pcm_s3_scan_host.html base=base %}{% endcapture %}
+{% assign img_host = img_host | strip %}
+{% assign img_root = img_host | append: base | append: '/scans/page-' %}
+
+<div class="pcm-uam-typed-nav" data-book-page="{{ page }}">
+  <nav class="pcm-uam-scan-nav" aria-label="Typed notes navigation">
+    {% if page > 1 %}
+    <a class="pcm-uam-scan-nav-btn" href="{{ base | append: '/typed/' | append: prev_topic | append: '/typed-page-' | append: prev_page | append: '/' | relative_url }}" rel="prev">← p.&nbsp;{{ prev_page }}</a>
+    {% else %}
+    <span class="pcm-uam-scan-nav-btn pcm-uam-scan-nav-btn--disabled" aria-hidden="true">←</span>
+    {% endif %}
+    <span class="pcm-uam-scan-nav-label">{{ title }} <span class="pcm-uam-scan-meta">· typed p.&nbsp;{{ page }}/{{ total }}</span></span>
+    {% if page < total %}
+    <a class="pcm-uam-scan-nav-btn" href="{{ base | append: '/typed/' | append: next_topic | append: '/typed-page-' | append: next_page | append: '/' | relative_url }}" rel="next">p.&nbsp;{{ next_page }} →</a>
+    {% else %}
+    <span class="pcm-uam-scan-nav-btn pcm-uam-scan-nav-btn--disabled" aria-hidden="true">→</span>
+    {% endif %}
+  </nav>
+  <p class="pcm-uam-typed-toggle">
+    <a href="{{ scan_root | append: page | append: '/' | relative_url }}">View scan p.&nbsp;{{ page }}</a>
+    · <a href="{{ base | append: '/typed/' | relative_url }}">All topics</a>
+    · <a href="{{ base | append: '/' | relative_url }}">Notes hub</a>
+  </p>
+</div>
+
+{% comment %} Skip scan preview when this typed page is already shown under a scan (iframe embed). {% endcomment %}
+<details class="pcm-classnotes-scan-embed" id="pcm-scan-embed">
+  <summary>Original scan — p.&nbsp;{{ page }}</summary>
+  <figure class="pcm-uam-scan-figure">
+    <a href="{{ scan_root | append: page | append: '/' | relative_url }}">
+      <img
+        class="pcm-uam-scan-img"
+        src="{{ img_root }}{{ page }}.png"
+        alt="{{ title }} — page {{ page }} (scan)"
+        loading="lazy"
+        decoding="async"
+      />
+    </a>
+  </figure>
+</details>
+<script>
+(function(){
+  var inFrame = false;
+  try { inFrame = window.self !== window.top; } catch (e) { inFrame = true; }
+  var embedQs = /(?:\?|&)embed=1(?:&|$)/.test(window.location.search);
+  var el = document.getElementById('pcm-scan-embed');
+  if (!el) return;
+  if (inFrame || embedQs) {
+    el.remove();
+    return;
+  }
+  var K = 'pcm-scan-embed-open';
+  var stored = localStorage.getItem(K);
+  if (stored === '0') el.removeAttribute('open');
+  else el.setAttribute('open', '');
+  el.addEventListener('toggle', function () {
+    localStorage.setItem(K, el.open ? '1' : '0');
+  });
+})();
+</script>

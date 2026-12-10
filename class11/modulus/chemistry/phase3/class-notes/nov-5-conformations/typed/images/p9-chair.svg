@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 340" role="img" aria-labelledby="p9-chairsvg">
+  <title id="p9-chairsvg">Chair conformation of cyclohexane and its staggered Newman projection</title>
+  <rect width="900" height="340" fill="#fff"/>
+  <line x1="110.0" y1="175.0" x2="185.0" y2="118.0" stroke="#1e3a8a" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="185.0" y1="118.0" x2="305.0" y2="118.0" stroke="#1e3a8a" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="305.0" y1="118.0" x2="380.0" y2="175.0" stroke="#1e3a8a" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="380.0" y1="175.0" x2="305.0" y2="228.0" stroke="#1e3a8a" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="305.0" y1="228.0" x2="185.0" y2="228.0" stroke="#1e3a8a" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="185.0" y1="228.0" x2="110.0" y2="175.0" stroke="#1e3a8a" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="110.0" y1="175.0" x2="110.0" y2="230.0" stroke="#1e3a8a" stroke-width="1.5" stroke-linecap="round"/>
+  <text x="110.0" y="248.0" text-anchor="middle" font-size="14" fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif" >H</text>
+  <line x1="185.0" y1="118.0" x2="185.0" y2="70.0" stroke="#1e3a8a" stroke-width="1.5" stroke-linecap="round"/>
+  <text x="185.0" y="58.0" text-anchor="middle" font-size="14" fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif" >H</text>
+  <line x1="305.0" y1="118.0" x2="305.0" y2="168.0" stroke="#1e3a8a" stroke-width="1.5" stroke-linecap="round"/>
+  <text x="322.0" y="162.0" text-anchor="start" font-size="14" fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif" >H</text>
+  <line x1="380.0" y1="175.0" x2="380.0" y2="118.0" stroke="#1e3a8a" stroke-width="1.5" stroke-linecap="round"/>
+  <text x="380.0" y="104.0" text-anchor="middle" font-size="14" fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif" >H</text>
+  <line x1="305.0" y1="228.0" x2="305.0" y2="286.0" stroke="#1e3a8a" stroke-width="1.5" stroke-linecap="round"/>
+  <text x="305.0" y="302.0" text-anchor="middle" font-size="14" fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif" >H</text>
+  <line x1="185.0" y1="228.0" x2="185.0" y2="178.0" stroke="#1e3a8a" stroke-width="1.5" stroke-linecap="round"/>
+  <text x="168.0" y="170.0" text-anchor="end" font-size="14" fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif" >H</text>
+  <line x1="110.0" y1="175.0" x2="62.0" y2="160.0" stroke="#1e3a8a" stroke-width="1.5" stroke-linecap="round"/>
+  <text x="46.0" y="156.0" text-anchor="end" font-size="14" fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif" >H</text>
+  <line x1="185.0" y1="118.0" x2="150.0" y2="78.0" stroke="#1e3a8a" stroke-width="1.5" stroke-linecap="round"/>
+  <text x="136.0" y="66.0" text-anchor="end" font-size="14" fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif" >H</text>
+  <line x1="305.0" y1="118.0" x2="345.0" y2="78.0" stroke="#1e3a8a" stroke-width="1.5" stroke-linecap="round"/>
+  <text x="360.0" y="66.0" text-anchor="start" font-size="14" fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif" >H</text>
+  <line x1="380.0" y1="175.0" x2="428.0" y2="160.0" stroke="#1e3a8a" stroke-width="1.5" stroke-linecap="round"/>
+  <text x="444.0" y="156.0" text-anchor="start" font-size="14" fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif" >H</text>
+  <line x1="305.0" y1="228.0" x2="345.0" y2="268.0" stroke="#1e3a8a" stroke-width="1.5" stroke-linecap="round"/>
+  <text x="360.0" y="282.0" text-anchor="start" font-size="14" fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif" >H</text>
+  <line x1="185.0" y1="228.0" x2="145.0" y2="268.0" stroke="#1e3a8a" stroke-width="1.5" stroke-linecap="round"/>
+  <text x="128.0" y="282.0" text-anchor="end" font-size="14" fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif" >H</text>
+  <text x="245.0" y="326.0" text-anchor="middle" font-size="14" fill="#334155" font-family="Georgia, 'Times New Roman', serif">chair</text>
+  <line x1="490.0" y1="175.0" x2="555.0" y2="175.0" stroke="#1e3a8a" stroke-width="1.6" stroke-linecap="round"/>
+  <line x1="555.0" y1="175.0" x2="546.0" y2="179.0" stroke="#1e3a8a" stroke-width="1.6" stroke-linecap="round"/>
+  <line x1="555.0" y1="175.0" x2="546.0" y2="171.0" stroke="#1e3a8a" stroke-width="1.6" stroke-linecap="round"/>
+  <circle cx="720.0" cy="160.0" r="20" fill="#fff" stroke="#1e3a8a" stroke-width="2"/>
+  <line x1="703.5" y1="150.5" x2="690.6" y2="143.0" stroke="#1e3a8a" stroke-width="1.7" stroke-linecap="round"/>
+  <text x="673.0" y="126.0" text-anchor="end" font-size="14" fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif" >H</text>
+  <line x1="720.0" y1="179.0" x2="720.0" y2="194.0" stroke="#1e3a8a" stroke-width="1.7" stroke-linecap="round"/>
+  <text x="720.0" y="222.0" text-anchor="middle" font-size="14" fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif" >H</text>
+  <line x1="736.5" y1="150.5" x2="749.4" y2="143.0" stroke="#1e3a8a" stroke-width="1.7" stroke-linecap="round"/>
+  <text x="767.0" y="126.0" text-anchor="start" font-size="14" fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif" >H</text>
+  <line x1="720.0" y1="160.0" x2="720.0" y2="120.0" stroke="#1e3a8a" stroke-width="2.4" stroke-linecap="round"/>
+  <text x="720.0" y="86.0" text-anchor="middle" font-size="15" fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif" >H</text>
+  <line x1="720.0" y1="160.0" x2="685.4" y2="180.0" stroke="#1e3a8a" stroke-width="2.4" stroke-linecap="round"/>
+  <text x="660.8" y="203.0" text-anchor="end" font-size="15" fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif" >H</text>
+  <line x1="720.0" y1="160.0" x2="754.6" y2="180.0" stroke="#1e3a8a" stroke-width="2.4" stroke-linecap="round"/>
+  <text x="779.2" y="203.0" text-anchor="start" font-size="15" fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif" >H</text>
+  <text x="720.0" y="244.0" text-anchor="middle" font-size="13" fill="#334155" font-family="Georgia, 'Times New Roman', serif">Newman · staggered, 60&#176;</text>
+</svg>

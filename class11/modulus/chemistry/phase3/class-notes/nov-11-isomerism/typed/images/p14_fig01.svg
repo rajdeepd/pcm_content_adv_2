@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 210" role="img" aria-labelledby="t">
+  <title id="t">Skeletal 3-methylhexane and hexan-1-amine</title>
+  <rect width="340" height="210" fill="#fff"/>
+  <!-- 3-methylhexane (6-carbon zigzag, methyl on C4 from left) -->
+  <polyline points="30,75 60,45 90,75 120,45 150,75 180,45" fill="none" stroke="#1e3a8a" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="120" y1="45" x2="120" y2="14" stroke="#1e3a8a" stroke-width="2.3" stroke-linecap="round"/>
+  <!-- hexan-1-amine -->
+  <polyline points="30,160 60,130 90,160 120,130 150,160 180,130" fill="none" stroke="#1e3a8a" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="192" y="138" font-size="20" fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">NH&#8322;</text>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 214" role="img">
+<title>Parent chain numbered so substituents receive locants 2, 3 and 4</title>
+<g fill="none" stroke="#1a1a1a" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round">
+<line x1="48.0" y1="56.0" x2="70.0" y2="56.0"/>
+<line x1="100.0" y1="56.0" x2="116.0" y2="56.0"/>
+<line x1="146.0" y1="56.0" x2="166.0" y2="56.0"/>
+<line x1="196.0" y1="56.0" x2="214.0" y2="56.0"/>
+<line x1="180.0" y1="48.0" x2="180.0" y2="28.0"/>
+<line x1="130.0" y1="64.0" x2="130.0" y2="92.0"/>
+<line x1="146.0" y1="100.0" x2="170.0" y2="100.0"/>
+<line x1="200.0" y1="100.0" x2="222.0" y2="100.0"/>
+<line x1="250.0" y1="100.0" x2="270.0" y2="100.0"/>
+<line x1="130.0" y1="108.0" x2="130.0" y2="132.0"/>
+<line x1="130.0" y1="148.0" x2="130.0" y2="168.0"/>
+</g>
+<g fill="#1a1a1a" font-family="Times New Roman, Times, serif" text-anchor="middle">
+<text x="30.0" y="60.0" font-size="13" text-anchor="middle">CH<tspan baseline-shift="sub" font-size="10">3</tspan></text>
+<text x="86.0" y="60.0" font-size="13" text-anchor="middle">CH<tspan baseline-shift="sub" font-size="10">2</tspan></text>
+<text x="130.0" y="60.0" font-size="13" text-anchor="middle">CH</text>
+<text x="180.0" y="60.0" font-size="13" text-anchor="middle">CH</text>
+<text x="230.0" y="60.0" font-size="13" text-anchor="middle">CH<tspan baseline-shift="sub" font-size="10">3</tspan></text>
+<text x="180.0" y="22.0" font-size="12" text-anchor="middle">CH<tspan baseline-shift="sub" font-size="10">3</tspan></text>
+<text x="196.0" y="50.0" font-size="11" text-anchor="middle">2</text>
+<text x="244.0" y="50.0" font-size="11" text-anchor="middle">1</text>
+<text x="112.0" y="50.0" font-size="11" text-anchor="middle">3</text>
+<text x="130.0" y="108.0" font-size="12" text-anchor="middle">CH</text>
+<text x="112.0" y="96.0" font-size="11" text-anchor="middle">4</text>
+<text x="186.0" y="104.0" font-size="12" text-anchor="middle">CH<tspan baseline-shift="sub" font-size="10">2</tspan></text>
+<text x="186.0" y="90.0" font-size="11" text-anchor="middle">5</text>
+<text x="236.0" y="104.0" font-size="12" text-anchor="middle">CH<tspan baseline-shift="sub" font-size="10">2</tspan></text>
+<text x="236.0" y="90.0" font-size="11" text-anchor="middle">6</text>
+<text x="286.0" y="104.0" font-size="12" text-anchor="middle">CH<tspan baseline-shift="sub" font-size="10">3</tspan></text>
+<text x="286.0" y="90.0" font-size="11" text-anchor="middle">7</text>
+<text x="154.0" y="144.0" font-size="12" text-anchor="start">CH<tspan baseline-shift="sub" font-size="10">2</tspan></text>
+<text x="154.0" y="176.0" font-size="12" text-anchor="start">CH<tspan baseline-shift="sub" font-size="10">2</tspan></text>
+<text x="154.0" y="200.0" font-size="12" text-anchor="start">CH<tspan baseline-shift="sub" font-size="10">3</tspan></text>
+</g>
+</svg>

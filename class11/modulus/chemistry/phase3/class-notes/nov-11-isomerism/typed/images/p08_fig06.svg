@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 255" role="img" aria-labelledby="t">
+  <title id="t">trans-cyclodecene (trans-decene)</title>
+  <rect width="360" height="255" fill="#fff"/>
+  <path d="M 180.2,134.0 L 130.0,163.0 L 79.8,134.0 L 79.8,76.0 L 130.0,47.0 L 180.2,76.0 Z" fill="none" stroke="#1e3a8a" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M 280.2,134.0 L 230.0,163.0 L 179.8,134.0 L 179.8,76.0 L 230.0,47.0 L 280.2,76.0 Z" fill="none" stroke="#1e3a8a" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+  <line x1="188.2" y1="81.0" x2="188.2" y2="129.0" stroke="#0f172a" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="180.2" y1="76.0" x2="180.2" y2="42.0" stroke="#1e3a8a" stroke-width="2.4" stroke-linecap="round"/>
+  <text x="180.2" y="32.0" text-anchor="middle" font-size="18" fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">H</text>
+  <line x1="180.2" y1="134.0" x2="180.2" y2="168.0" stroke="#1e3a8a" stroke-width="2.4" stroke-linecap="round"/>
+  <text x="180.2" y="188.0" text-anchor="middle" font-size="18" fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">H</text>
+  <text x="180.0" y="230.0" text-anchor="middle" font-size="16" fill="#334155" font-family="Georgia, 'Times New Roman', serif">trans-decene</text>
+</svg>

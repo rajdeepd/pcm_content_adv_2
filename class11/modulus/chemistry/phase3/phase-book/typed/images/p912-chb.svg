@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 116" role="img">
+<title>Cyclohexylbenzene</title>
+<g fill="none" stroke="#1a1a1a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+<line x1="70.0" y1="48.0" x2="58.0" y2="68.8"/>
+<line x1="178.0" y1="48.0" x2="167.0" y2="67.1"/>
+<line x1="58.0" y1="68.8" x2="34.0" y2="68.8"/>
+<line x1="167.0" y1="67.1" x2="145.0" y2="67.1"/>
+<line x1="34.0" y1="68.8" x2="22.0" y2="48.0"/>
+<line x1="145.0" y1="67.1" x2="134.0" y2="48.0"/>
+<line x1="22.0" y1="48.0" x2="34.0" y2="27.2"/>
+<line x1="134.0" y1="48.0" x2="145.0" y2="28.9"/>
+<line x1="34.0" y1="27.2" x2="58.0" y2="27.2"/>
+<line x1="145.0" y1="28.9" x2="167.0" y2="28.9"/>
+<line x1="58.0" y1="27.2" x2="70.0" y2="48.0"/>
+<line x1="167.0" y1="28.9" x2="178.0" y2="48.0"/>
+<circle cx="156" cy="48" r="12"/>
+<line x1="70.0" y1="48.0" x2="134.0" y2="48.0"/>
+</g>
+<g fill="#1a1a1a" font-family="Times New Roman, Times, serif" text-anchor="middle">
+<text x="100.0" y="100.0" font-size="12" text-anchor="middle">Cyclohexylbenzene</text>
+</g>
+</svg>

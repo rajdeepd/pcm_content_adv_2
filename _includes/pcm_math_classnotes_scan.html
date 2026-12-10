@@ -1,0 +1,85 @@
+{% comment %}
+  Embedded Maths class-notes scan with prev/next navigation + a right-side
+  topic jump-list (site.data.maths_classnotes_topics).
+  Usage: {% include pcm_math_classnotes_scan.html page=1 total=126 title="Maths Class Notes" %}
+{% endcomment %}
+{% assign p = include.page | plus: 0 %}
+{% assign total = include.total | plus: 0 %}
+{% assign title = include.title | default: "Maths Class Notes" %}
+{% assign base = include.base | default: '/class11/modulus/maths/phase1/class-notes' %}
+{% assign scan_root = base | append: '/scan/scan-page-' %}
+{% assign img_root = include.img_root | default: 'https://pcm-content-adv-2.s3.us-east-1.amazonaws.com/class11/maths/phase1/class-notes/scans/page-' %}
+{% assign prev_page = p | minus: 1 %}
+{% assign next_page = p | plus: 1 %}
+{% if include.topics %}
+{% assign topics = site.data[include.topics] %}
+{% else %}
+{% assign topics = site.data.maths_classnotes_topics %}
+{% endif %}
+
+{% assign typed_pages = "1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,76,111,112,113,114,115,116,117,118,119,120,121,122,123,124,125,126,127,128,129,130,131,132,133,134,135,136,137,138,139,140,141,142,143,144,145,146,147,148,149,150,151,152,153,154,155,156,157,158,159,160,161,162,163,164,165,166,167,168,169,170,171,172,173,174,175,176,177,178,179,180,181,182,183,184,185,186,187,188,189,190,191,192,193,194,195,196,197,198,199,200,201,202,203,204,205,206,207,208" | split: ',' %}
+{% assign p_str = p | append: '' %}
+{% assign has_typed = false %}
+{% if typed_pages contains p_str %}{% assign has_typed = true %}{% endif %}
+
+<div class="pcm-uam-scan-layout">
+  <div class="pcm-uam-scan pcm-cpp-scan" data-book-page="{{ p }}" data-pdf-page="{{ p }}">
+    <nav class="pcm-uam-scan-nav" aria-label="Scan page navigation">
+      {% if p > 1 %}
+      <a class="pcm-uam-scan-nav-btn" href="{{ scan_root | append: prev_page | append: '/' | relative_url }}" rel="prev">← p.&nbsp;{{ prev_page }}</a>
+      {% else %}
+      <span class="pcm-uam-scan-nav-btn pcm-uam-scan-nav-btn--disabled" aria-hidden="true">←</span>
+      {% endif %}
+      <span class="pcm-uam-scan-nav-label">{{ title }} <span class="pcm-uam-scan-meta">· p.&nbsp;{{ p }}/{{ total }}</span></span>
+      {% if p < total %}
+      <a class="pcm-uam-scan-nav-btn" href="{{ scan_root | append: next_page | append: '/' | relative_url }}" rel="next">p.&nbsp;{{ next_page }} →</a>
+      {% else %}
+      <span class="pcm-uam-scan-nav-btn pcm-uam-scan-nav-btn--disabled" aria-hidden="true">→</span>
+      {% endif %}
+    </nav>
+    <figure class="pcm-uam-scan-figure">
+      <img
+        class="pcm-uam-scan-img"
+        src="{{ img_root }}{{ p | prepend: '000' | slice: -3, 3 }}.png"
+        alt="{{ title }} — page {{ p }}"
+        loading="lazy"
+        decoding="async"
+      />
+    </figure>
+    <p class="pcm-uam-scan-foot">
+      {% if has_typed %}
+        {% assign is_straight_lines = false %}
+        {% if p >= 111 and p <= 208 %}{% assign is_straight_lines = true %}{% endif %}
+        {% if p == 76 %}{% assign is_straight_lines = true %}{% endif %}
+        {% if is_straight_lines %}
+          {% assign typed_url = '/class11/modulus/maths/phase1/class-notes/straight-lines/typed/typed-page-' | append: p | append: '/' %}
+        {% else %}
+          {% assign typed_url = '/class11/modulus/maths/phase1/class-notes/typed/typed-page-' | append: p | append: '/' %}
+        {% endif %}
+        <a href="{{ typed_url | relative_url }}">Typed p.&nbsp;{{ p }}</a> ·
+      {% endif %}
+      <a href="{{ base | append: '/scan/' | relative_url }}">All scans</a>
+      · <a href="{{ base | append: '/' | relative_url }}">Notes hub</a>
+      · arrow keys ← → to turn pages
+    </p>
+    {% if has_typed %}
+      {% assign typed_label = 'Typed p. ' | append: p | append: ' · ' | append: title %}
+      {% include pcm_exbook_typed_embed.html url=typed_url label=typed_label %}
+    {% endif %}
+  </div>
+  {% if topics %}
+  <aside class="pcm-uam-scan-topicnav" aria-label="Jump to topic">
+    <p class="pcm-uam-scan-topicnav-title">Topics</p>
+    <ol class="pcm-uam-scan-topicnav-list">
+      {% for t in topics %}
+      <li{% if p >= t.start and p <= t.end %} class="is-active"{% endif %}>
+        <a href="{{ scan_root | append: t.start | append: '/' | relative_url }}">
+          <span class="pcm-uam-scan-topicnav-range">p.&nbsp;{{ t.start }}{% if t.end != t.start %}–{{ t.end }}{% endif %}</span>
+          <span class="pcm-uam-scan-topicnav-name">{{ t.name }}</span>
+        </a>
+      </li>
+      {% endfor %}
+    </ol>
+  </aside>
+  {% endif %}
+</div>

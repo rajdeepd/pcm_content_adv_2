@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 170" role="img" aria-labelledby="p35vT">
+  <title id="p35vT">Six-membered cyclic anhydride: top C=O, ring O at upper right, lower-right C=O, two CH2, and a CH carrying a methyl at upper left. It opens to a five-carbon diacid numbered 1 to 5, methyl on C2, labelled 2-methyl pentan-1,5-di...</title>
+  <defs><marker id="a35v" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#1e40af"/></marker></defs>
+  <g fill="none" stroke="#1e40af" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M90.0 50.0 L126.0 70.0 L124.0 110.0 L88.0 132.0 L50.0 112.0 L52.0 70.0 Z"/>
+    <path d="M86.8 50.0 L86.8 32.0"/>
+    <path d="M93.2 50.0 L93.2 32.0"/>
+    <path d="M125.6 107.2 L141.2 116.2"/>
+    <path d="M122.4 112.8 L138.0 121.8"/>
+    <path d="M52.0 70.0 L22.0 70.0"/>
+    <path d="M180.0 92.0 L230.0 92.0" stroke-width="2.1" marker-end="url(#a35v)"/>
+    <path d="M312.0 58.0 L278.0 70.0 L276.0 112.0 L312.0 134.0 L344.0 104.0"/>
+    <path d="M308.8 58.0 L308.8 40.0"/>
+    <path d="M315.2 58.0 L315.2 40.0"/>
+    <path d="M312.0 58.0 L340.0 72.0"/>
+    <path d="M278.0 70.0 L250.0 70.0"/>
+    <path d="M344.0 104.0 L366.0 88.0"/>
+    <path d="M346.1 101.5 L358.3 111.8"/>
+    <path d="M341.9 106.5 L354.2 116.7"/>
+  </g>
+  <g fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">
+    <rect x="118" y="60" width="16" height="18" fill="white" stroke="none"/>
+    <text x="126" y="75.5" font-size="16" text-anchor="middle">O</text>
+    <text x="90.0" y="28.0" font-size="16" text-anchor="middle" xml:space="preserve">O</text>
+    <text x="148.2" y="129.5" font-size="16" text-anchor="middle" xml:space="preserve">O</text>
+    <text x="312.0" y="36.0" font-size="16" text-anchor="middle" xml:space="preserve">O</text>
+    <text x="343.0" y="78.0" font-size="16" xml:space="preserve">OH</text>
+    <text x="369.0" y="90.0" font-size="16" xml:space="preserve">OH</text>
+    <text x="363.9" y="126.2" font-size="16" text-anchor="middle" xml:space="preserve">O</text>
+    <text x="312.0" y="74.0" font-size="11" text-anchor="middle" xml:space="preserve">1</text>
+    <text x="288.0" y="84.0" font-size="11" text-anchor="middle" xml:space="preserve">2</text>
+    <text x="286.0" y="114.0" font-size="11" text-anchor="middle" xml:space="preserve">3</text>
+    <text x="312.0" y="128.0" font-size="11" text-anchor="middle" xml:space="preserve">4</text>
+    <text x="332.0" y="106.0" font-size="11" text-anchor="middle" xml:space="preserve">5</text>
+    <text x="400.0" y="116.0" font-size="13" font-style="italic" xml:space="preserve">2-methyl pentan-1,5-di&#8230;</text>
+  </g>
+</svg>

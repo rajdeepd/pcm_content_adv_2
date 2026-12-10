@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 190 146" role="img">
+<title>Propylcyclopropane</title>
+<g fill="none" stroke="#1a1a1a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+<line x1="70.0" y1="56.0" x2="89.1" y2="89.0"/>
+<line x1="89.1" y1="89.0" x2="50.9" y2="89.0"/>
+<line x1="50.9" y1="89.0" x2="70.0" y2="56.0"/>
+<line x1="70.0" y1="56.0" x2="70.0" y2="36.0"/>
+<line x1="70.0" y1="36.0" x2="108.0" y2="36.0"/>
+<line x1="108.0" y1="36.0" x2="140.0" y2="36.0"/>
+</g>
+<g fill="#1a1a1a" font-family="Times New Roman, Times, serif" text-anchor="middle">
+<text x="88.0" y="32.0" font-size="12" text-anchor="middle">CH<tspan baseline-shift="sub" font-size="10">2</tspan></text>
+<text x="124.0" y="32.0" font-size="12" text-anchor="middle">CH<tspan baseline-shift="sub" font-size="10">2</tspan></text>
+<text x="156.0" y="32.0" font-size="12" text-anchor="start">CH<tspan baseline-shift="sub" font-size="10">3</tspan></text>
+<text x="70.0" y="130.0" font-size="12" text-anchor="middle">Propylcyclopropane</text>
+</g>
+</svg>

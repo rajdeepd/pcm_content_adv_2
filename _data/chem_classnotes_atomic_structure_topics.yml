@@ -1,0 +1,47 @@
+# Atomic Structure Class Notes — topic map (scan page ranges).
+# Source: class-notes/pdf/Book 27 Jun 2026 Class notes Atomic Structure*.pdf (79 pages)
+# Matches typed/ topic folders under class-notes/atomic-structure/typed/
+- name: "Subatomic particles"
+  slug: subatomic-particles
+  start: 1
+  end: 1
+- name: "Nuclear species & radiation"
+  slug: nuclear-species-radiation
+  start: 2
+  end: 3
+- name: "Atomic models"
+  slug: atomic-models
+  start: 4
+  end: 10
+- name: "EM waves & spectrum"
+  slug: em-waves-spectrum
+  start: 11
+  end: 15
+- name: "Quantum radiation"
+  slug: quantum-radiation
+  start: 16
+  end: 24
+- name: "Discovery experiments"
+  slug: discovery-experiments
+  start: 25
+  end: 28
+- name: "Photoelectric effect"
+  slug: photoelectric-effect
+  start: 29
+  end: 41
+- name: "Bohr model"
+  slug: bohr-model
+  start: 42
+  end: 56
+- name: "Hydrogen spectrum"
+  slug: spectrum
+  start: 57
+  end: 68
+- name: "Dual nature of matter"
+  slug: dual-nature
+  start: 69
+  end: 73
+- name: "Heisenberg uncertainty"
+  slug: heisenberg-uncertainty
+  start: 74
+  end: 79

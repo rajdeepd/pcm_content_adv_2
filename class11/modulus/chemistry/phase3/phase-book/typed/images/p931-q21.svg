@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 170 110" width="170" height="110" role="img">
+<title>3,4-Dimethylpent-1-en-3-ol</title>
+<rect width="170" height="110" fill="#ffffff"/>
+<g fill="none" stroke="#1a1a1a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+<line x1="78" y1="48" x2="78" y2="28"/>
+<line x1="78" y1="48" x2="100" y2="36"/>
+<line x1="100" y1="36" x2="122" y2="48"/>
+<line x1="116" y1="40" x2="128" y2="32"/>
+<line x1="78" y1="48" x2="56" y2="60"/>
+<line x1="56" y1="60" x2="36" y2="48"/>
+<line x1="56" y1="60" x2="40" y2="76"/>
+<line x1="78" y1="48" x2="96" y2="66"/>
+</g>
+<g fill="#1a1a1a" font-family="Times New Roman, Times, serif" font-size="13">
+<text x="70" y="22">OH</text>
+</g>
+</svg>

@@ -1,0 +1,43 @@
+# Physics Phase 2 — Circular Motion class notes
+# Site pages 1–17 map to Book 2 v2 pages 20–25 and 27–37 (v2 page 26 is WPE leftover)
+# Site pages 18–21 map to Book 2 v3 pages 38–41 (vertical circle, 22 Sep)
+- name: "Angular variables and position"
+  start: 1
+  end: 2
+  slug: "angular-variables"
+- name: "Uniformly accelerated circular motion; a_t and a_n"
+  start: 3
+  end: 4
+  slug: "at-an"
+- name: "Kinematics problems"
+  start: 5
+  end: 6
+  slug: "kinematics-problems"
+- name: "Centripetal and tangential force"
+  start: 7
+  end: 7
+  slug: "centripetal-force"
+- name: "String, banking, cone"
+  start: 8
+  end: 10
+  slug: "banking-cone"
+- name: "Centrifugal force and rotating frames"
+  start: 11
+  end: 13
+  slug: "centrifugal"
+- name: "Friction on a rotating table; crest and trough"
+  start: 14
+  end: 15
+  slug: "friction-crest"
+- name: "Rotating-box pair; conical pendulum"
+  start: 16
+  end: 17
+  slug: "conical-pendulum"
+- name: "Vertical circle; string in the upper half"
+  start: 18
+  end: 19
+  slug: "vertical-circle"
+- name: "Pendulum from the bottom — energy and tension"
+  start: 20
+  end: 21
+  slug: "pendulum-tension"

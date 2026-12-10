@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 200" role="img" aria-labelledby="t">
+  <title id="t">Lactic acid CH3-CHOH-COOH</title>
+  <rect width="340" height="200" fill="#fff"/>
+  <text x="100" y="40" text-anchor="middle" font-size="20" fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">COOH</text>
+  <line x1="100" y1="48" x2="100" y2="78" stroke="#1e3a8a" stroke-width="2.2"/>
+  <text x="100" y="100" text-anchor="middle" font-size="20" fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">CHOH</text>
+  <line x1="100" y1="108" x2="100" y2="138" stroke="#1e3a8a" stroke-width="2.2"/>
+  <text x="100" y="160" text-anchor="middle" font-size="20" fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">CH&#8323;</text>
+  <text x="240" y="110" text-anchor="middle" font-size="16" fill="#334155" font-family="Georgia, 'Times New Roman', serif">lactic acid</text>
+</svg>

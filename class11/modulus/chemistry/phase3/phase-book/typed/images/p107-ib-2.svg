@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 148 104" role="img">
+<title>Exocyclic isomer, methyl down</title>
+<g fill="none" stroke="#1a1a1a" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round">
+<line x1="34.0" y1="34.0" x2="12.0" y2="60.0"/>
+<line x1="12.0" y1="60.0" x2="56.0" y2="60.0"/>
+<line x1="56.0" y1="60.0" x2="34.0" y2="34.0"/>
+<line x1="34.0" y1="34.0" x2="34.0" y2="18.0"/>
+<line x1="56.0" y1="61.4" x2="84.0" y2="61.4"/><line x1="56.0" y1="58.6" x2="84.0" y2="58.6"/>
+<line x1="96.2" y1="53.2" x2="103.7" y2="41.3"/>
+<line x1="96.2" y1="66.8" x2="103.7" y2="78.7"/>
+</g><g fill="#1a1a1a" stroke="none" font-family="Times New Roman, Times, serif">
+<text x="34.0" y="14.0" font-size="12" text-anchor="middle">CH3</text>
+<text x="92.0" y="64.0" font-size="13" text-anchor="middle">C</text>
+<text x="109.0" y="36.9" font-size="12" text-anchor="middle">H</text>
+<text x="109.0" y="91.1" font-size="12" text-anchor="middle">CH3</text>
+</g></svg>

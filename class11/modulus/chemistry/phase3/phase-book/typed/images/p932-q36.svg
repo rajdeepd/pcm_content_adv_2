@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 120" width="160" height="120" role="img">
+<title>2-Hydroxycyclopentanecarbaldehyde</title>
+<rect width="160" height="120" fill="#ffffff"/>
+
+<g fill="none" stroke="#1a1a1a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+<line x1="36" y1="42" x2="62" y2="30"/>
+<line x1="62" y1="30" x2="82" y2="50"/>
+<line x1="82" y1="50" x2="62" y2="72"/>
+<line x1="62" y1="72" x2="36" y2="60"/>
+<line x1="36" y1="60" x2="36" y2="42"/>
+<line x1="82" y1="50" x2="108" y2="38"/>
+<line x1="108" y1="38" x2="128" y2="26"/>
+<line x1="122" y1="32" x2="138" y2="18"/>
+<line x1="128" y1="32" x2="144" y2="18"/>
+<line x1="62" y1="72" x2="62" y2="92"/>
+</g>
+<g fill="#1a1a1a" font-family="Times New Roman, Times, serif" font-size="13">
+<text x="100" y="22">H</text>
+<text x="146" y="16">O</text>
+<text x="52" y="108">OH</text>
+</g>
+
+</svg>

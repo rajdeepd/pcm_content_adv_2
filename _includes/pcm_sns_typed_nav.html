@@ -1,0 +1,31 @@
+{% comment %}
+  Prev/next navigation for Arihant Sequence & Series typed booklet pages.
+  Usage: {% include pcm_sns_typed_nav.html book_page=207 %}
+{% endcomment %}
+{% assign book = include.book_page | plus: 0 %}
+{% assign first_book = 207 %}
+{% assign last_book = 299 %}
+{% assign typed_root = '/class11/arihant/maths/sequence-and-series/typed/typed-page-' %}
+{% assign scan_root = '/class11/arihant/maths/sequence-and-series/scan/scan-page-' %}
+{% assign prev_book = book | minus: 1 %}
+{% assign next_book = book | plus: 1 %}
+
+<div class="pcm-uam-typed-nav" data-book-page="{{ book }}">
+  <nav class="pcm-uam-scan-nav" aria-label="Typed page navigation">
+    {% if book > first_book %}
+    <a class="pcm-uam-scan-nav-btn" href="{{ typed_root | append: prev_book | append: '/' | relative_url }}" rel="prev">← p.&nbsp;{{ prev_book }}</a>
+    {% else %}
+    <span class="pcm-uam-scan-nav-btn pcm-uam-scan-nav-btn--disabled" aria-hidden="true">←</span>
+    {% endif %}
+    <span class="pcm-uam-scan-nav-label">Typed p.&nbsp;{{ book }} <span class="pcm-uam-scan-meta">· book layout</span></span>
+    {% if book < last_book %}
+    <a class="pcm-uam-scan-nav-btn" href="{{ typed_root | append: next_book | append: '/' | relative_url }}" rel="next">p.&nbsp;{{ next_book }} →</a>
+    {% else %}
+    <span class="pcm-uam-scan-nav-btn pcm-uam-scan-nav-btn--disabled" aria-hidden="true">→</span>
+    {% endif %}
+  </nav>
+  <p class="pcm-uam-typed-toggle">
+    <a href="{{ scan_root | append: book | append: '/' | relative_url }}">View scan p.&nbsp;{{ book }}</a>
+    · <a href="{{ '/class11/arihant/maths/sequence-and-series/typed/' | relative_url }}">All typed pages</a>
+  </p>
+</div>

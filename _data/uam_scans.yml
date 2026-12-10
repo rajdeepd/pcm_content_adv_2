@@ -1,0 +1,34 @@
+# Units and Measurement — Akash NEET booklet scans (book pp. 13–70)
+first_book: 13
+last_book: 70
+book_offset: 12  # pdf_page = book_page - book_offset
+
+sections:
+  - id: theory
+    title: Theory §2.1–§2.10
+    book_from: 13
+    book_to: 40
+  - id: assess
+    title: Assess Yourself
+    book_from: 41
+    book_to: 42
+  - id: synopsis
+    title: Synopsis
+    book_from: 43
+    book_to: 46
+  - id: exercise-1a
+    title: Exercise IA
+    book_from: 47
+    book_to: 57
+  - id: exercise-1b
+    title: Exercise IB
+    book_from: 58
+    book_to: 59
+  - id: exercise-2
+    title: Exercise II
+    book_from: 59
+    book_to: 66
+  - id: exercise-3
+    title: Exercise III
+    book_from: 64
+    book_to: 70

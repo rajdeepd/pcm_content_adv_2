@@ -1,0 +1,55 @@
+  </div>
+  <p class="pcm-ncert-reprint">Reprint 2026-27</p>
+</div>
+<script>
+(function () {
+  function columnWidth(el) {
+    var box = el.closest(".pcm-ncert-box");
+    if (box && box.clientWidth > 40) return box.clientWidth - 8;
+    var cols = el.closest(".pcm-ncert-cols");
+    if (cols && cols.clientWidth > 40) {
+      var gap = parseFloat(getComputedStyle(cols).columnGap) || 0;
+      var n = parseInt(getComputedStyle(cols).columnCount, 10) || 1;
+      if (n > 1) return (cols.clientWidth - gap * (n - 1)) / n;
+      return cols.clientWidth;
+    }
+    return el.clientWidth;
+  }
+  function fitOne(el) {
+    el.style.transform = "";
+    el.style.marginBottom = "";
+    el.style.fontSize = "";
+    var inner = el.querySelector("mjx-math, .katex") || el;
+    var avail = columnWidth(el) - 6;
+    var need = 0;
+    try { need = inner.getBoundingClientRect().width; } catch (e) { need = inner.scrollWidth; }
+    if (!avail || need <= avail + 1) return;
+    var s = avail / need;
+    if (s >= 0.995) return;
+    var isDisplay = el.getAttribute("display") === "true" || el.classList.contains("katex-display");
+    if (isDisplay) {
+      el.style.transformOrigin = "left top";
+      el.style.transform = "scale(" + s + ")";
+      el.style.marginBottom = (s - 1) * el.offsetHeight + "px";
+    } else {
+      el.style.fontSize = Math.max(0.72, s) * 100 + "%";
+    }
+  }
+  function fitAll() {
+    document.querySelectorAll(".pcm-ncert-book mjx-container, .pcm-ncert-book .katex-display").forEach(fitOne);
+  }
+  function afterMath(fn) {
+    if (window.MathJax && MathJax.startup && MathJax.startup.promise) {
+      MathJax.startup.promise.then(fn).catch(fn);
+      return;
+    }
+    document.addEventListener("DOMContentLoaded", function () { setTimeout(fn, 300); });
+  }
+  afterMath(function () {
+    fitAll();
+    setTimeout(fitAll, 80);
+    setTimeout(fitAll, 400);
+  });
+  window.addEventListener("resize", fitAll);
+})();
+</script>

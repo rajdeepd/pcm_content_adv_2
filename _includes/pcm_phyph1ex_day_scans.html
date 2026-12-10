@@ -1,0 +1,35 @@
+{% comment %}
+  Day ↔ scan sibling links for the Phys Ph-1 exercise book.
+  Usage: {% include pcm_phyph1ex_day_scans.html book=31 %}
+{% endcomment %}
+{% assign base = '/class11/modulus/physics/phase1/physics-ph1-ex' %}
+{% assign scan_root = base | append: '/scan/scan-page-' %}
+{% assign bp = include.book | plus: 0 %}
+{% assign day_entry = nil %}
+{% for entry in site.data.phyph1ex_days.days %}
+  {% assign start = entry.book_start | plus: 0 %}
+  {% assign end = entry.book_end | plus: 0 %}
+  {% if bp >= start and bp <= end %}
+    {% assign day_entry = entry %}
+    {% break %}
+  {% endif %}
+{% endfor %}
+{% if day_entry %}
+  {% assign topic_key = day_entry.topic %}
+  {% assign topic_label = site.data.phyph1ex_days.topics[topic_key].label %}
+  {% assign start = day_entry.book_start | plus: 0 %}
+  {% assign end = day_entry.book_end | plus: 0 %}
+<p class="pcm-exbook-verify pcm-exbook-verify--scan">
+  <span class="pcm-exbook-verify-label">Day {{ day_entry.day }} · {{ topic_label }}:</span>
+  {% for p in (start..end) %}
+    {% assign scan_n = p | plus: 2 %}
+    {% if p == bp %}
+  <strong>p.&nbsp;{{ p }}</strong>
+    {% else %}
+  <a href="{{ scan_root | append: scan_n | append: '/' | relative_url }}">p.&nbsp;{{ p }}</a>
+    {% endif %}
+    {% unless forloop.last %} · {% endunless %}
+  {% endfor %}
+  · <a href="{{ base | append: '/days/' | relative_url }}">All days</a>
+</p>
+{% endif %}

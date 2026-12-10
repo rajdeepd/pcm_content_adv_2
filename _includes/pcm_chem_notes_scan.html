@@ -1,0 +1,255 @@
+{% comment %}
+  Embedded Chemistry Phase 1 chemistry-notes scan with prev/next navigation
+  + optional right-side topic jump-list.
+  Usage:
+    {% include pcm_chem_notes_scan.html page=1 total=39 title="..." %}
+    {% include pcm_chem_notes_scan.html page=1 total=49 base="..." topics="chem_classnotes_quantum_periodic_topics" show_typed=false %}
+    prev_href/next_href (with prev_label/next_label) continue the arrow-key
+    sequence into another booklet, including from a page in the middle.
+    A topic entry with href and range jumps outside this booklet.
+{% endcomment %}
+{% assign page = include.page | plus: 0 %}
+{% assign total = include.total | plus: 0 %}
+{% assign title = include.title | default: "Class notes" %}
+{% assign base = include.base | default: '/class11/modulus/chemistry/phase1/chemistry-notes-tuition-k' %}
+{% assign scan_root = base | append: '/scan/scan-page-' %}
+{% comment %} Bases listed in site.s3_scan_bases load their page images from S3 (same path); the PNGs are excluded from the Pages build. {% endcomment %}
+{% capture img_host %}{% include pcm_s3_scan_host.html base=base %}{% endcapture %}
+{% assign img_host = img_host | strip %}
+{% if include.img_root %}
+{% assign img_root = include.img_root %}
+{% else %}
+{% assign img_root = img_host | append: base | append: '/scans/page-' %}
+{% endif %}
+{% assign img_pad = include.img_pad | default: 0 | plus: 0 %}
+{% if img_pad == 2 %}
+{% assign img_num = page | prepend: '00' | slice: -2, 2 %}
+{% elsif img_pad == 3 %}
+{% assign img_num = page | prepend: '000' | slice: -3, 3 %}
+{% else %}
+{% assign img_num = page %}
+{% endif %}
+{% if include.img_file %}
+{% assign scan_img_name = include.img_file | uri_escape %}
+{% assign scan_img = img_host | append: base | append: '/scans/' | append: scan_img_name %}
+{% else %}
+{% assign scan_img = img_root | append: img_num | append: '.png' %}
+{% endif %}
+{% assign raw_img = '' %}
+{% if include.raw == true or include.raw == 'true' %}
+{% assign raw_img = img_host | append: base | append: '/scans/raw/page-' | append: img_num | append: '.png' %}
+{% endif %}
+{% if include.cleaned == true or include.cleaned == 'true' %}
+{% assign raw_img = scan_img %}
+{% assign scan_img = img_host | append: base | append: '/scans-cleaned/page-' | append: img_num | append: '.png' %}
+{% endif %}
+{% assign cleaned_missing = false %}
+{% if base == '/class11/modulus/chemistry/phase3/class-notes/basic-organic-chemistry' %}
+{% assign raw_img = scan_img %}
+{% if page <= 30 %}
+{% assign scan_img = img_host | append: base | append: '/scans-cleaned/page-' | append: page | append: '.png' %}
+{% else %}
+{% assign cleaned_missing = true %}
+{% endif %}
+{% endif %}
+{% assign prev_page = page | minus: 1 %}
+{% assign next_page = page | plus: 1 %}
+{% assign prev_href = include.prev_href | default: '' %}
+{% assign next_href = include.next_href | default: '' %}
+{% assign prev_label = include.prev_label | default: '←' %}
+{% assign next_label = include.next_label | default: '→' %}
+{% comment %} Optional reference back to the original source-scan folder.
+   src_dir  = URL-encoded path to the source folder (under /pcm_content_adv_2)
+   src_offset = number added to this page to get the source page number
+   src_label  = human name of the source booklet {% endcomment %}
+{% if include.src_offset %}
+  {% assign src_page = page | plus: include.src_offset %}
+{% endif %}
+{% if include.topics %}
+{% assign topics = site.data[include.topics] %}
+{% else %}
+{% assign topics = nil %}
+{% endif %}
+{% comment %} Sections whose typed pages sit directly under /typed/, with no topic folder {% endcomment %}
+{% assign flat_typed_bases = '/class11/modulus/chemistry/phase1/class-notes/periodocity,/class11/modulus/chemistry/phase1/class-notes/stoichiometry,/class11/modulus/chemistry/phase1/class-notes/chemical-bonding,/class11/modulus/chemistry/phase2/class-notes/gaseous-state,/class11/modulus/chemistry/phase2/class-notes/chemical-equilibrium,/class11/modulus/chemistry/phase3/class-notes/basic-organic-chemistry,/class11/modulus/chemistry/phase3/class-notes/oct-31-conformations,/class11/modulus/chemistry/phase3/class-notes/nov-5-conformations,/class11/modulus/chemistry/phase3/class-notes/nov-11-isomerism,/class11/modulus/chemistry/phase3/class-notes/nov-19-optical,/class11/modulus/chemistry/phase3/class-notes/nov-21-p-block,/class11/modulus/chemistry/phase4/s-block-elements,/class11/modulus/chemistry/phase4/s-block-elements/additional-ncert' | split: ',' %}
+{% assign flat_typed = false %}
+{% if flat_typed_bases contains base %}{% assign flat_typed = true %}{% endif %}
+
+<div class="pcm-uam-scan-layout">
+<div class="pcm-uam-scan pcm-cpp-scan" data-book-page="{{ page }}" data-pdf-page="{{ page }}">
+  <nav class="pcm-uam-scan-nav" aria-label="Scan page navigation">
+    {% if prev_href != '' %}
+    <a class="pcm-uam-scan-nav-btn" href="{{ prev_href | relative_url }}" rel="prev">{{ prev_label }}</a>
+    {% elsif page > 1 %}
+    <a class="pcm-uam-scan-nav-btn" href="{{ scan_root | append: prev_page | append: '/' | relative_url }}" rel="prev">← p.&nbsp;{{ prev_page }}</a>
+    {% else %}
+    <span class="pcm-uam-scan-nav-btn pcm-uam-scan-nav-btn--disabled" aria-hidden="true">←</span>
+    {% endif %}
+    <span class="pcm-uam-scan-nav-label">{{ title }} <span class="pcm-uam-scan-meta">· p.&nbsp;{{ page }}/{{ total }}</span></span>
+    <form class="pcm-uam-page-jump" role="search" aria-label="Go to scan page" data-jump-prefix="{{ scan_root | relative_url }}" data-jump-suffix="/" data-jump-min="1" data-jump-max="{{ total }}">
+      <label class="pcm-uam-page-jump__label" for="pcm-scan-jump-input">Go to p.</label>
+      <input class="pcm-uam-page-jump__input" id="pcm-scan-jump-input" type="number" inputmode="numeric" min="1" max="{{ total }}" step="1" placeholder="{{ page }}" aria-label="Scan page number" />
+      <button class="pcm-uam-page-jump__go" type="submit">Go</button>
+    </form>
+    {% if next_href != '' %}
+    <a class="pcm-uam-scan-nav-btn" href="{{ next_href | relative_url }}" rel="next">{{ next_label }}</a>
+    {% elsif page < total %}
+    <a class="pcm-uam-scan-nav-btn" href="{{ scan_root | append: next_page | append: '/' | relative_url }}" rel="next">p.&nbsp;{{ next_page }} →</a>
+    {% else %}
+    <span class="pcm-uam-scan-nav-btn pcm-uam-scan-nav-btn--disabled" aria-hidden="true">→</span>
+    {% endif %}
+  </nav>
+  {% if include.inline_typed == true or include.inline_typed == 'true' %}
+  <details class="pcm-uam-scan-collapse" open>
+    <summary class="pcm-uam-scan-collapse-summary">Book scan <span class="pcm-uam-scan-collapse-hint">(click to minimise)</span></summary>
+    {% assign scan_alt = title | append: ' — page ' | append: page %}
+    {% if raw_img != '' %}
+    {% include pcm_chem_scan_source.html scan_img=scan_img raw_img=raw_img alt=scan_alt cleaned_missing=cleaned_missing %}
+    {% else %}
+    {% include pcm_chem_scan_source.html scan_img=scan_img alt=scan_alt cleaned_missing=cleaned_missing %}
+    {% endif %}
+  </details>
+  {% else %}
+  {% assign scan_alt = title | append: ' — page ' | append: page %}
+  {% if raw_img != '' %}
+  {% include pcm_chem_scan_source.html scan_img=scan_img raw_img=raw_img alt=scan_alt cleaned_missing=cleaned_missing %}
+  {% else %}
+  {% include pcm_chem_scan_source.html scan_img=scan_img alt=scan_alt cleaned_missing=cleaned_missing %}
+  {% endif %}
+  {% endif %}
+  {% if include.show_typed == false or include.show_typed == 'false' %}
+  {% assign show_typed = false %}
+  {% else %}
+  {% assign show_typed = true %}
+  {% endif %}
+  {% if include.topic %}{% assign typed_topic = include.topic %}
+  {% elsif page <= 25 %}{% assign typed_topic = 'de-broglie' %}
+  {% else %}{% assign typed_topic = 'heisenberg' %}
+  {% endif %}
+  <p class="pcm-uam-scan-foot">
+    {% if show_typed %}
+      {% if flat_typed %}
+      <a href="{{ base | append: '/typed/typed-page-' | append: page | append: '/' | relative_url }}">Typed p.&nbsp;{{ page }}</a>
+      {% else %}
+      <a href="{{ base | append: '/typed/' | append: typed_topic | append: '/typed-page-' | append: page | append: '/' | relative_url }}">Typed p.&nbsp;{{ page }}</a>
+      {% endif %}
+    · <a href="{{ base | append: '/typed/' | relative_url }}">All typed</a>
+    ·
+    {% endif %}
+    {% if topics %}<a href="{{ base | append: '/topic-map/' | relative_url }}">Topic map</a> · {% endif %}
+    <a href="{{ base | append: '/scan/' | relative_url }}">All scans</a>
+    · <a href="{{ base | append: '/' | relative_url }}">Notes hub</a>
+    · arrow keys ← → to turn pages
+  </p>
+  {% if src_page and include.src_dir %}
+  <p class="pcm-uam-scan-srcref">
+    Original: <a href="{{ '/pcm_content_adv_2/' | append: include.src_dir | append: '/page-' | append: src_page | append: '.png' }}" target="_blank" rel="noopener">{{ include.src_label | default: 'source scan' }} — p.&nbsp;{{ src_page }}</a>
+  </p>
+  {% endif %}
+  {% if show_typed %}
+    {% if flat_typed %}
+    {% assign typed_url = base | append: '/typed/typed-page-' | append: page | append: '/' %}
+    {% else %}
+    {% assign typed_url = base | append: '/typed/' | append: typed_topic | append: '/typed-page-' | append: page | append: '/' %}
+    {% endif %}
+  {% assign typed_label = 'Typed p. ' | append: page | append: ' · ' | append: title %}
+  {% if include.inline_typed == true or include.inline_typed == 'true' %}
+  <div class="pcm-scan-typed-embed">
+    <div class="pcm-scan-typed-embed-summary">
+      <span style="font-weight:700;font-size:0.88rem;display:flex;align-items:center;gap:0.4rem;font-family:system-ui,-apple-system,sans-serif;">✏️ Typed notes — {{ typed_label }}</span>
+      <a href="{{ typed_url | relative_url }}" target="_blank" rel="noopener" class="pcm-uam-scan-nav-btn" style="background:#0284c7;color:white !important;padding:0.35rem 0.85rem;border-radius:6px;text-decoration:none;font-weight:700;font-size:0.82rem;border:none;margin:0;display:inline-block;">Open in new tab →</a>
+    </div>
+    <iframe class="pcm-scan-typed-iframe" src="{{ typed_url | append: '?embed=1' | relative_url }}" title="{{ typed_label }}" loading="lazy" scrolling="no"></iframe>
+  </div>
+  {% else %}
+  {% include pcm_exbook_typed_embed.html url=typed_url label=typed_label %}
+  {% endif %}
+  {% endif %}
+</div>
+{% if topics %}
+<aside class="pcm-uam-scan-topicnav" aria-label="Jump to topic">
+  <p class="pcm-uam-scan-topicnav-title">Topics</p>
+  <ol class="pcm-uam-scan-topicnav-list">
+    {% for t in topics %}
+    <li{% if t.href %}{% elsif page >= t.start and page <= t.end %} class="is-active"{% endif %}>
+      {% if t.href %}
+      <a href="{{ t.href | relative_url }}">
+        <span class="pcm-uam-scan-topicnav-range">{{ t.range }}</span>
+        <span class="pcm-uam-scan-topicnav-name">{{ t.name }}</span>
+      </a>
+      {% else %}
+      <a href="{{ scan_root | append: t.start | append: '/' | relative_url }}">
+        <span class="pcm-uam-scan-topicnav-range">p.&nbsp;{{ t.start }}{% if t.end != t.start %}–{{ t.end }}{% endif %}</span>
+        <span class="pcm-uam-scan-topicnav-name">{{ t.name }}</span>
+      </a>
+      {% endif %}
+    </li>
+    {% endfor %}
+  </ol>
+</aside>
+{% endif %}
+</div>
+
+{% assign pcm_pf_n1 = page | plus: 1 %}
+{% assign pcm_pf_n2 = page | plus: 2 %}
+{% assign pcm_pf_p1 = page | minus: 1 %}
+{% assign pcm_pf_p2 = page | minus: 2 %}
+{% if img_pad == 2 %}
+{% assign pcm_pf_n1s = pcm_pf_n1 | prepend: '00' | slice: -2, 2 %}
+{% assign pcm_pf_n2s = pcm_pf_n2 | prepend: '00' | slice: -2, 2 %}
+{% assign pcm_pf_p1s = pcm_pf_p1 | prepend: '00' | slice: -2, 2 %}
+{% assign pcm_pf_p2s = pcm_pf_p2 | prepend: '00' | slice: -2, 2 %}
+{% elsif img_pad == 3 %}
+{% assign pcm_pf_n1s = pcm_pf_n1 | prepend: '000' | slice: -3, 3 %}
+{% assign pcm_pf_n2s = pcm_pf_n2 | prepend: '000' | slice: -3, 3 %}
+{% assign pcm_pf_p1s = pcm_pf_p1 | prepend: '000' | slice: -3, 3 %}
+{% assign pcm_pf_p2s = pcm_pf_p2 | prepend: '000' | slice: -3, 3 %}
+{% else %}
+{% assign pcm_pf_n1s = pcm_pf_n1 %}
+{% assign pcm_pf_n2s = pcm_pf_n2 %}
+{% assign pcm_pf_p1s = pcm_pf_p1 %}
+{% assign pcm_pf_p2s = pcm_pf_p2 %}
+{% endif %}
+{% if pcm_pf_n1 <= total %}
+<link rel="prefetch" as="image" href="{{ img_root }}{{ pcm_pf_n1s }}.png">
+<link rel="prefetch" href="{{ scan_root | append: pcm_pf_n1 | append: '/' | relative_url }}">
+{% endif %}
+{% if pcm_pf_n2 <= total %}
+<link rel="prefetch" as="image" href="{{ img_root }}{{ pcm_pf_n2s }}.png">
+<link rel="prefetch" href="{{ scan_root | append: pcm_pf_n2 | append: '/' | relative_url }}">
+{% endif %}
+{% if pcm_pf_p1 >= 1 %}
+<link rel="prefetch" as="image" href="{{ img_root }}{{ pcm_pf_p1s }}.png">
+<link rel="prefetch" href="{{ scan_root | append: pcm_pf_p1 | append: '/' | relative_url }}">
+{% endif %}
+{% if pcm_pf_p2 >= 1 %}
+<link rel="prefetch" as="image" href="{{ img_root }}{{ pcm_pf_p2s }}.png">
+<link rel="prefetch" href="{{ scan_root | append: pcm_pf_p2 | append: '/' | relative_url }}">
+{% endif %}
+{% if prev_href != '' %}
+<link rel="prefetch" href="{{ prev_href | relative_url }}">
+{% endif %}
+{% if next_href != '' %}
+<link rel="prefetch" href="{{ next_href | relative_url }}">
+{% endif %}
+
+<script>
+(function () {
+  var form = document.querySelector('.pcm-uam-scan-nav .pcm-uam-page-jump');
+  if (!form || form.dataset.pcmScanJumpInit) return;
+  form.dataset.pcmScanJumpInit = '1';
+  var input = form.querySelector('.pcm-uam-page-jump__input');
+  var prefix = form.getAttribute('data-jump-prefix') || '';
+  var suffix = form.getAttribute('data-jump-suffix') || '/';
+  var min = parseInt(form.getAttribute('data-jump-min'), 10);
+  var max = parseInt(form.getAttribute('data-jump-max'), 10);
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var n = parseInt(input.value, 10);
+    if (isNaN(n)) return;
+    if (!isNaN(min) && n < min) n = min;
+    if (!isNaN(max) && n > max) n = max;
+    window.location.href = prefix + n + suffix;
+  });
+})();
+</script>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 140" role="img" aria-labelledby="p9-exampleT">
+  <title id="p9-exampleT">The chain CH3-CH2-CH2 is marked physical properties. The carboxyl group, carbon with a double bond up to oxygen and OH beside it, is marked chemical properties.</title>
+  <g fill="none" stroke="#1e40af" stroke-width="2.15" stroke-linecap="butt" stroke-linejoin="round">
+    <path d="M50.0 64.0 L78.0 64.0"/>
+    <path d="M128.0 64.0 L156.0 64.0"/>
+    <path d="M206.0 64.0 L228.0 64.0"/>
+    <path d="M237.8 36.0 L237.8 54.0"/>
+    <path d="M244.2 36.0 L244.2 54.0"/>
+    <path d="M252.0 64.0 L274.0 64.0"/>
+    <path d="M10 90 C10 104 200 104 200 90"/>
+    <path d="M310.0 62.0 L356.0 46.0"/>
+    <path d="M346.0 40.0 L358.0 46.0"/>
+    <path d="M348.0 52.0 L358.0 46.0"/>
+  </g>
+  <g fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif" font-size="17">
+    <text x="6" y="70" font-size="17">CH<tspan font-size="12" dy="4">3</tspan></text>
+    <text x="84" y="70" font-size="17">CH<tspan font-size="12" dy="4">2</tspan></text>
+    <text x="162" y="70" font-size="17">CH<tspan font-size="12" dy="4">2</tspan></text>
+    <text x="234" y="70" font-size="17">C</text>
+    <text x="234" y="28" font-size="17">O</text>
+    <text x="278" y="70" font-size="17">OH</text>
+    <text x="28" y="124" font-size="15">Physical properties</text>
+    <text x="364" y="42" font-size="15">Chemical</text>
+    <text x="364" y="60" font-size="15">properties</text>
+  </g>
+</svg>

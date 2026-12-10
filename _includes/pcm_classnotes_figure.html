@@ -1,0 +1,36 @@
+{% comment %}
+  Class-notes figure from bbox scan crop (primary) or SVG fallback.
+  Usage: {% include pcm_classnotes_figure.html file="page-5-rutherford-atomic-model.png" alt="..." %}
+         {% include pcm_classnotes_figure.html page=8 slug="stop" alt="..." %}
+{% endcomment %}
+{% assign alt = include.alt | default: "Class notes diagram" %}
+{% assign crop_base = '/pcm_content_adv_2/class11/modulus/chemistry/phase1/class-notes/atomic-structure/scans/figure_bboxes/crops' %}
+
+<div markdown="0">
+<figure class="pcm-classnotes-figure">
+{% if include.file %}
+  <img
+    class="pcm-classnotes-fig-primary pcm-classnotes-fig-crop"
+    src="{{ crop_base }}/{{ include.file }}"
+    alt="{{ alt }}"
+    {% if include.width %}style="width: {{ include.width }}%; max-width: {{ include.width }}%;"{% endif %}
+    loading="lazy"
+    decoding="async"
+  />
+{% else %}
+  {% assign pg = include.page | plus: 0 %}
+  {% assign pg2 = pg | prepend: '0' | slice: -2, 2 %}
+  {% assign slug = include.slug %}
+  {% assign img_base = '/pcm_content_adv_2/class11/modulus/chemistry/phase1/class-notes/atomic-structure/images' %}
+  {% assign svg = img_base | append: '/fig-' | append: pg2 | append: '-' | append: slug | append: '.svg' %}
+  <img
+    class="pcm-classnotes-fig-primary pcm-classnotes-fig-svg"
+    src="{{ svg }}"
+    alt="{{ alt }}"
+    {% if include.width %}style="width: {{ include.width }}%; max-width: {{ include.width }}%;"{% endif %}
+    loading="lazy"
+    decoding="async"
+  />
+{% endif %}
+</figure>
+</div>

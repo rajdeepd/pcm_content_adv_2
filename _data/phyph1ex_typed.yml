@@ -1,0 +1,163 @@
+# Typed solution pages for the Phys Ph-1 exercise book (scan ↔ worked solutions)
+
+pages:
+  - scan: 50
+    book: 48
+    day: 16
+    slug: "day-16/page-48"
+    url: "/class11/modulus/physics/phase1/physics-ph1-ex/typed/day-16/page-48/"
+    title: "Day 16 · Level-2 Q1–7 (p. 48)"
+  - scan: 51
+    book: 49
+    day: 16
+    slug: "day-16/page-49"
+    url: "/class11/modulus/physics/phase1/physics-ph1-ex/typed/day-16/page-49/"
+    title: "Day 16 · Level-2 Q8–10 (p. 49)"
+  - scan: 52
+    book: 50
+    day: 17
+    slug: "day-17/page-50"
+    url: "/class11/modulus/physics/phase1/physics-ph1-ex/typed/day-17/page-50/"
+    title: "Day 17 · Level-1 Q1–10 (p. 50)"
+  - scan: 53
+    book: 51
+    day: 17
+    slug: "day-17/page-51"
+    url: "/class11/modulus/physics/phase1/physics-ph1-ex/typed/day-17/page-51/"
+    title: "Day 17 · Level-2 Q1–6 (p. 51)"
+  - scan: 54
+    book: 52
+    day: 17
+    slug: "day-17/page-52"
+    url: "/class11/modulus/physics/phase1/physics-ph1-ex/typed/day-17/page-52/"
+    title: "Day 17 · Level-2 Q7–13 (p. 52)"
+  - scan: 56
+    book: 54
+    day: 18
+    slug: "day-18/page-54"
+    url: "/class11/modulus/physics/phase1/physics-ph1-ex/typed/day-18/page-54/"
+    title: "Day 18 · Level-1 Q1–10 (p. 54)"
+    embed: true
+  - scan: 57
+    book: 55
+    day: 18
+    slug: "day-18/page-55"
+    url: "/class11/modulus/physics/phase1/physics-ph1-ex/typed/day-18/page-55/"
+    title: "Day 18 · Level-2 Q1–5 (p. 55)"
+    embed: true
+  - scan: 58
+    book: 56
+    day: 18
+    slug: "day-18/page-56"
+    url: "/class11/modulus/physics/phase1/physics-ph1-ex/typed/day-18/page-56/"
+    title: "Day 18 · Level-2 Q6–10 (p. 56)"
+    embed: true
+  - scan: 60
+    book: 58
+    day: 19
+    slug: "day-19/page-58"
+    url: "/class11/modulus/physics/phase1/physics-ph1-ex/typed/day-19/page-58/"
+    title: "Day 19 · Level-1 Q1–10 (p. 58)"
+  - scan: 61
+    book: 59
+    day: 19
+    slug: "day-19/page-59"
+    url: "/class11/modulus/physics/phase1/physics-ph1-ex/typed/day-19/page-59/"
+    title: "Day 19 · Level-1 Q11–15 & Level-2 Q1–3 (p. 59)"
+  - scan: 62
+    book: 60
+    day: 19
+    slug: "day-19/page-60"
+    url: "/class11/modulus/physics/phase1/physics-ph1-ex/typed/day-19/page-60/"
+    title: "Day 19 · Level-2 Q4–9 (p. 60)"
+  - scan: 63
+    book: 61
+    day: 19
+    slug: "day-19/page-61"
+    url: "/class11/modulus/physics/phase1/physics-ph1-ex/typed/day-19/page-61/"
+    title: "Day 19 · Level-2 Q10 & Key (p. 61)"
+  - scan: 64
+    book: 62
+    day: 20
+    slug: "day-20/page-62"
+    url: "/class11/modulus/physics/phase1/physics-ph1-ex/typed/day-20/page-62/"
+    title: "Day 20 · Level-1 Q1–11 (p. 62)"
+  - scan: 65
+    book: 63
+    day: 20
+    slug: "day-20/page-63"
+    url: "/class11/modulus/physics/phase1/physics-ph1-ex/typed/day-20/page-63/"
+    title: "Day 20 · Level-1 Q12–15 & Level-2 Q1–5 (p. 63)"
+  - scan: 66
+    book: 64
+    day: 20
+    slug: "day-20/page-64"
+    url: "/class11/modulus/physics/phase1/physics-ph1-ex/typed/day-20/page-64/"
+    title: "Day 20 · Level-2 Q6–10 (p. 64)"
+  - scan: 104
+    book: 102
+    day: 29
+    slug: "day-29/page-102"
+    url: "/class11/modulus/physics/phase1/physics-ph1-ex/typed/day-29/page-102/"
+    title: "Day 29 · Level-2 Q3–6 (p. 102)"
+    embed: true
+  - scan: 112
+    book: 110
+    day: 31
+    slug: "day-31/page-110"
+    url: "/class11/modulus/physics/phase1/physics-ph1-ex/typed/day-31/page-110/"
+    title: "Day 31 · Level-1 Q1–4 (p. 110)"
+  - scan: 113
+    book: 111
+    day: 31
+    slug: "day-31/page-111"
+    url: "/class11/modulus/physics/phase1/physics-ph1-ex/typed/day-31/page-111/"
+    title: "Day 31 · Level-1 Q5–8 (p. 111)"
+  - scan: 114
+    book: 112
+    day: 31
+    slug: "day-31/page-112"
+    url: "/class11/modulus/physics/phase1/physics-ph1-ex/typed/day-31/page-112/"
+    title: "Day 31 · Level-1 Q9–10 & Level-2 Q1–2 (p. 112)"
+  - scan: 115
+    book: 113
+    day: 31
+    slug: "day-31/page-113"
+    url: "/class11/modulus/physics/phase1/physics-ph1-ex/typed/day-31/page-113/"
+    title: "Day 31 · Level-2 Q3–7 (p. 113)"
+  - scan: 116
+    book: 114
+    day: 31
+    slug: "day-31/page-114"
+    url: "/class11/modulus/physics/phase1/physics-ph1-ex/typed/day-31/page-114/"
+    title: "Day 31 · Level-2 Q8–10 & Key (p. 114)"
+  - scan: 117
+    book: 115
+    day: 32
+    slug: "day-32/page-115"
+    url: "/class11/modulus/physics/phase1/physics-ph1-ex/typed/day-32/page-115/"
+    title: "Day 32 · Level-1 Q1–3 (p. 115)"
+  - scan: 118
+    book: 116
+    day: 32
+    slug: "day-32/page-116"
+    url: "/class11/modulus/physics/phase1/physics-ph1-ex/typed/day-32/page-116/"
+    title: "Day 32 · Level-1 Q4–8 (p. 116)"
+  - scan: 119
+    book: 117
+    day: 32
+    slug: "day-32/page-117"
+    url: "/class11/modulus/physics/phase1/physics-ph1-ex/typed/day-32/page-117/"
+    title: "Day 32 · Level-1 Q9–10 & Level-2 Q1–4 (p. 117)"
+  - scan: 120
+    book: 118
+    day: 32
+    slug: "day-32/page-118"
+    url: "/class11/modulus/physics/phase1/physics-ph1-ex/typed/day-32/page-118/"
+    title: "Day 32 · Level-2 Q5–9 (p. 118)"
+  - scan: 121
+    book: 119
+    day: 32
+    slug: "day-32/page-119"
+    url: "/class11/modulus/physics/phase1/physics-ph1-ex/typed/day-32/page-119/"
+    title: "Day 32 · Level-2 Q10 & Key (p. 119)"

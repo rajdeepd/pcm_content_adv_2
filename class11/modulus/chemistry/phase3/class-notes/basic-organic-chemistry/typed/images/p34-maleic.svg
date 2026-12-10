@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 130" role="img" aria-labelledby="p34maleicT">
+  <title id="p34maleicT">Maleic acid: a vertical C=C double bond with COOH going right from both carbons, on the same side</title>
+  <g fill="none" stroke="#1e40af" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M40.0 34.0 L40.0 96.0"/>
+    <path d="M46.5 45.2 L46.5 84.8"/>
+    <path d="M40.0 34.0 L82.0 22.0"/>
+    <path d="M40.0 96.0 L82.0 110.0"/>
+  </g>
+  <g fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">
+    <text x="86.0" y="27.0" font-size="16" xml:space="preserve">COOH</text>
+    <text x="86.0" y="116.0" font-size="16" xml:space="preserve">COOH</text>
+  </g>
+</svg>

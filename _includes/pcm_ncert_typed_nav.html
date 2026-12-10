@@ -1,0 +1,96 @@
+{% comment %}
+  Phasebook-style nav for NCERT typed pages: typed page is primary, with an
+  expandable "Original scan" embedded at the top (open/closed state persisted),
+  plus prev/next typed navigation and a "go to page" jump.
+  NCERT typed pages are flat and sequential 1:1 with scans (typed-page-N ↔ scan-page-N),
+  and scan images use un-padded filenames (scans/page-N.png).
+  Usage:
+    {% include pcm_ncert_typed_nav.html page=16 total=53 base="/class11/ncert/chemistry/chemical-equilibrium" title="Equilibrium (NCERT Unit 6)" %}
+{% endcomment %}
+{% assign p = include.page | plus: 0 %}
+{% assign total = include.total | plus: 0 %}
+{% assign base = include.base %}
+{% assign title = include.title | default: "NCERT chapter" %}
+{% assign typed_root = base | append: '/typed/typed-page-' %}
+{% assign scan_root = base | append: '/scan/scan-page-' %}
+{% assign img_root = '/pcm_content_adv_2' | append: base | append: '/scans/page-' %}
+{% assign prev_page = p | minus: 1 %}
+{% assign next_page = p | plus: 1 %}
+{% assign jump_prefix = typed_root | relative_url %}
+
+<div class="pcm-uam-typed-nav" data-scan="{{ p }}" data-jump-prefix="{{ jump_prefix }}" data-jump-suffix="/" data-jump-min="1" data-jump-max="{{ total }}">
+  <nav class="pcm-uam-scan-nav" aria-label="Typed page navigation">
+    {% if p > 1 %}
+    <a class="pcm-uam-scan-nav-btn" href="{{ typed_root | append: prev_page | append: '/' | relative_url }}" rel="prev">← Typed p.&nbsp;{{ prev_page }}</a>
+    {% else %}
+    <span class="pcm-uam-scan-nav-btn pcm-uam-scan-nav-btn--disabled" aria-hidden="true">←</span>
+    {% endif %}
+    <span class="pcm-uam-scan-nav-label">{{ title }} <span class="pcm-uam-scan-meta">· typed p.&nbsp;{{ p }}/{{ total }}</span></span>
+    <form class="pcm-uam-page-jump" role="search" aria-label="Go to typed page">
+      <label class="pcm-uam-page-jump__label" for="pcm-page-jump-input">Go to p.</label>
+      <input class="pcm-uam-page-jump__input" id="pcm-page-jump-input" type="number" inputmode="numeric" min="1" max="{{ total }}" step="1" placeholder="{{ p }}" aria-label="Typed page number" />
+      <button class="pcm-uam-page-jump__go" type="submit">Go</button>
+    </form>
+    {% if p < total %}
+    <a class="pcm-uam-scan-nav-btn" href="{{ typed_root | append: next_page | append: '/' | relative_url }}" rel="next">Typed p.&nbsp;{{ next_page }} →</a>
+    {% else %}
+    <span class="pcm-uam-scan-nav-btn pcm-uam-scan-nav-btn--disabled" aria-hidden="true">→</span>
+    {% endif %}
+  </nav>
+  <p class="pcm-uam-typed-toggle">
+    <a href="{{ scan_root | append: p | append: '/' | relative_url }}">Open scan p.&nbsp;{{ p }}</a>
+    · <a href="{{ base | append: '/typed/' | relative_url }}">All typed</a>
+    · <a href="{{ base | append: '/scan/' | relative_url }}">All scans</a>
+    · <a href="{{ base | append: '/' | relative_url }}">Chapter hub</a>
+    · arrow keys ← → to turn pages
+  </p>
+</div>
+
+<details class="pcm-classnotes-scan-embed pcm-chemph2-scan-embed" id="pcm-scan-embed">
+  <summary>Original scan — p.&nbsp;{{ p }}</summary>
+  <figure class="pcm-uam-scan-figure">
+    <a href="{{ scan_root | append: p | append: '/' | relative_url }}">
+      <img
+        class="pcm-uam-scan-img"
+        src="{{ img_root }}{{ p }}.png"
+        alt="{{ title }} — scan page {{ p }}"
+        loading="lazy"
+        decoding="async"
+      />
+    </a>
+  </figure>
+</details>
+<script>
+(function(){
+  var K='pcm-scan-embed-open', el=document.getElementById('pcm-scan-embed');
+  if(el){
+    var stored=localStorage.getItem(K);
+    if(stored==='1') el.setAttribute('open','');
+    else el.removeAttribute('open');
+    el.addEventListener('toggle',function(){
+      localStorage.setItem(K, el.open?'1':'0');
+    });
+  }
+  var jumpForm=document.querySelector('.pcm-uam-typed-nav .pcm-uam-page-jump');
+  if(jumpForm){
+    var wrap=jumpForm.closest('.pcm-uam-typed-nav');
+    var input=jumpForm.querySelector('.pcm-uam-page-jump__input');
+    var prefix=wrap && wrap.getAttribute('data-jump-prefix') || '';
+    var suffix=wrap && wrap.getAttribute('data-jump-suffix') || '/';
+    var min=parseInt(wrap && wrap.getAttribute('data-jump-min'),10);
+    var max=parseInt(wrap && wrap.getAttribute('data-jump-max'),10);
+    jumpForm.addEventListener('submit', function(e){
+      e.preventDefault();
+      var n=parseInt(input.value,10);
+      if(isNaN(n)) return;
+      if(!isNaN(min) && n<min) n=min;
+      if(!isNaN(max) && n>max) n=max;
+      window.location.href=prefix+n+suffix;
+    });
+  }
+  var typedRoot=(function(){
+    var a=document.querySelector('.pcm-uam-typed-nav');
+    return a ? a.getAttribute('data-jump-prefix') : '';
+  })();
+})();
+</script>

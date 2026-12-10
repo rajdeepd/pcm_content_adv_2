@@ -1,0 +1,81 @@
+{% comment %}
+  Phys Ph-2 phase-book figure: scan crop (default) + optional redrawn SVG, with toggle.
+  Usage:
+    {% include pcm_phyph2_figure.html scan="fig02-relative-angular-velocity-crop.png" drawn="fig02-relative-angular-velocity.svg" alt="..." folder="p6-4" width=85 %}
+  Toggle script: pcm_phyph2_typed_nav.html
+{% endcomment %}
+{% assign alt = include.alt | default: "Phase-book diagram" %}
+{% assign folder = include.folder | default: "p6-1" %}
+{% assign width = include.width | default: 85 %}
+{% assign scan_label = include.scan_label | default: "Scan crop" %}
+{% assign drawn_label = include.drawn_label | default: "Redrawn" %}
+{% if include.img_base %}
+  {% assign img_base = include.img_base %}
+{% else %}
+  {% capture img_base %}/pcm_content_adv_2/class11/modulus/physics/phase2/phase-book/images/{{ folder }}{% endcapture %}
+{% endif %}
+
+<div class="pcm-classnotes-visual"{% if include.local %} data-pcm-fig-local data-store="{{ include.store | default: 'pcm-phys-fig-local' }}"{% else %} data-pcm-fig-toggle{% endif %} markdown="0">
+  {% if include.drawn %}
+  <div class="pcm-classnotes-visual-bar" role="group" aria-label="Figure source">
+    {% if include.local %}
+    <button type="button" class="pcm-classnotes-visual-btn is-active" data-mode="drawn">{{ drawn_label }}</button>
+    <button type="button" class="pcm-classnotes-visual-btn" data-mode="scan">{{ scan_label }}</button>
+    {% else %}
+    <button type="button" class="pcm-classnotes-visual-btn" data-mode="scan">{{ scan_label }}</button>
+    <button type="button" class="pcm-classnotes-visual-btn is-active" data-mode="drawn">{{ drawn_label }}</button>
+    {% endif %}
+  </div>
+  {% endif %}
+  <figure class="pcm-classnotes-figure pcm-classnotes-visual-panel" data-panel="scan"{% if include.drawn %} hidden{% endif %}>
+    <img
+      class="pcm-classnotes-fig-primary pcm-classnotes-fig-crop"
+      src="{{ img_base }}/{{ include.scan }}"
+      alt="{{ alt }}{% if include.local %} ({{ scan_label }}){% else %} (from scan){% endif %}"
+      style="width: {{ width }}%; max-width: {{ width }}%;"
+      loading="lazy"
+      decoding="async"
+    />
+  </figure>
+  {% if include.drawn %}
+  <figure class="pcm-classnotes-figure pcm-classnotes-visual-panel" data-panel="drawn">
+    <img
+      class="pcm-classnotes-fig-primary pcm-classnotes-fig-svg"
+      src="{{ img_base }}/{{ include.drawn }}"
+      alt="{{ alt }}{% if include.local %} ({{ drawn_label }}){% else %} (redrawn){% endif %}"
+      style="width: {{ width }}%; max-width: {{ width }}%;"
+      loading="lazy"
+      decoding="async"
+    />
+  </figure>
+  {% endif %}
+{% if include.local %}
+<script>
+(function () {
+  var root = document.currentScript.parentElement;
+  if (!root) return;
+  var key = root.getAttribute('data-store') || 'pcm-phys-fig-local';
+  function apply(mode) {
+    root.querySelectorAll('.pcm-classnotes-visual-btn').forEach(function (b) {
+      b.classList.toggle('is-active', b.getAttribute('data-mode') === mode);
+    });
+    root.querySelectorAll('.pcm-classnotes-visual-panel').forEach(function (p) {
+      if (p.getAttribute('data-panel') === mode) p.removeAttribute('hidden');
+      else p.setAttribute('hidden', '');
+    });
+  }
+  var saved = 'drawn';
+  try { saved = localStorage.getItem(key) || 'drawn'; } catch (e) {}
+  if (!root.querySelector('[data-mode="' + saved + '"]')) saved = 'drawn';
+  apply(saved);
+  root.querySelectorAll('.pcm-classnotes-visual-btn').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var mode = btn.getAttribute('data-mode');
+      try { localStorage.setItem(key, mode); } catch (e) {}
+      apply(mode);
+    });
+  });
+})();
+</script>
+{% endif %}
+</div>

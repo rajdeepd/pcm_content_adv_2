@@ -1,0 +1,68 @@
+- name: "Impulse and the line of impact"
+  start: 1
+  end: 3
+  slug: "impulse-line"
+- name: "Moment of inertia of a parabolic lamina"
+  start: 4
+  end: 5
+  slug: "parabola-lamina"
+- name: "Parallel-axis theorem"
+  start: 6
+  end: 7
+  slug: "parallel-axis"
+- name: "Oblique collisions — revision and Day 17-A"
+  start: 8
+  end: 10
+  slug: "oblique-collisions"
+- name: "Hinge, cylinder, chord and pulley"
+  start: 11
+  end: 16
+  slug: "hinge-pulley"
+- name: "Rotational KE, work–energy and power"
+  start: 17
+  end: 19
+  slug: "rotational-energy"
+- name: "Falling rod and triangular frame"
+  start: 20
+  end: 23
+  slug: "rod-frame"
+- name: "Vertical circle, disc, ring and rod on a surface (13 Nov)"
+  start: 24
+  end: 29
+  slug: "13-nov"
+- name: "Angular momentum and angular impulse (16 Nov)"
+  start: 30
+  end: 31
+  slug: "angular-impulse"
+- name: "Angular momentum in translation and of a rigid body"
+  start: 32
+  end: 33
+  slug: "rigid-body-L"
+- name: "Angular momentum of a projectile"
+  start: 34
+  end: 34
+  slug: "projectile-L"
+- name: "Conical pendulum"
+  start: 35
+  end: 36
+  slug: "conical-pendulum"
+- name: "Particle systems and reduced mass"
+  start: 37
+  end: 38
+  slug: "reduced-mass"
+- name: "Angular impulse on a rotating rod"
+  start: 39
+  end: 39
+  slug: "rod-impulse"
+- name: "Block on a fixed-axis cylinder"
+  start: 40
+  end: 40
+  slug: "block-cylinder"
+- name: "Platform, coaxial disks and a running boy"
+  start: 41
+  end: 43
+  slug: "platform-disks"
+- name: "Collision with a hinged rod"
+  start: 44
+  end: 46
+  slug: "hinged-rod"

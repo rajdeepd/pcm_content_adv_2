@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 108" role="img" aria-labelledby="p4eT">
+  <title id="p4eT">CH3-O-CH3 with both carbons marked primary</title>
+  <g fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif" font-size="18">
+    <text x="8" y="36">CH<tspan font-size="13" dy="5">3</tspan></text>
+    <text x="78" y="36">O</text>
+    <text x="118" y="36">CH<tspan font-size="13" dy="5">3</tspan></text>
+  </g>
+  <g fill="none" stroke="#1e40af" stroke-width="1.8" stroke-linecap="round">
+    <path d="M52 30 L74 30"/>
+    <path d="M96 30 L114 30"/>
+  </g>
+  <g fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif" font-size="15">
+    <text x="8" y="96">1&#176;C</text>
+    <text x="124" y="96">1&#176;C</text>
+  </g>
+  <g fill="none" stroke="#1e40af" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M24 76 L24 52"/>
+    <path d="M20 60 L24 52 L28 60"/>
+    <path d="M140 76 L140 52"/>
+    <path d="M136 60 L140 52 L144 60"/>
+  </g>
+</svg>

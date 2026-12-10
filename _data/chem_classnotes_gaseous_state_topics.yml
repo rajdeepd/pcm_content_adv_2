@@ -1,0 +1,25 @@
+# Gaseous State Class Notes — topic map (site pages 1–15 = book 6–20).
+- name: "States of matter, volume, $T$/$P$, Boyle"
+  start: 1
+  end: 2
+  slug: "states-volume"
+- name: "Charles, Gay-Lussac, Avogadro"
+  start: 3
+  end: 4
+  slug: "charles-gaylussac"
+- name: "Ideal gas equation and graphs"
+  start: 5
+  end: 7
+  slug: "ideal-gas"
+- name: "Numericals, density, containers"
+  start: 8
+  end: 11
+  slug: "containers-numericals"
+- name: "Dalton's law and mixtures"
+  start: 12
+  end: 13
+  slug: "dalton"
+- name: "Bubble, flask and molar-mass numericals"
+  start: 14
+  end: 15
+  slug: "dalton-numericals"

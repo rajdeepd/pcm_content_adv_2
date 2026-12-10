@@ -1,0 +1,209 @@
+{% comment %}
+  One-hop knowledge-graph rail for Circular Motion class-notes typed pages.
+  Usage: {% include pcm_phys_circular_motion_kg_rail.html page=3 %}
+{% endcomment %}
+{% assign kg = site.data.phys_circular_motion_kg %}
+{% assign kg_page = include.page | plus: 0 %}
+{% assign seeds = nil %}
+{% for row in kg.pages %}
+  {% assign row_page = row.page | plus: 0 %}
+  {% if row_page == kg_page %}
+    {% assign seeds = row.nodes %}
+  {% endif %}
+{% endfor %}
+{% if seeds %}
+{% assign neigh_csv = "" %}
+{% for link in kg.links %}
+  {% assign add_id = nil %}
+  {% for seed in seeds %}
+    {% if link.s == seed %}
+      {% assign add_id = link.t %}
+    {% elsif link.t == seed %}
+      {% assign add_id = link.s %}
+    {% endif %}
+  {% endfor %}
+  {% if add_id %}
+    {% assign is_seed = false %}
+    {% for seed in seeds %}
+      {% if seed == add_id %}{% assign is_seed = true %}{% endif %}
+    {% endfor %}
+    {% unless is_seed %}
+      {% assign probe = "," | append: add_id | append: "," %}
+      {% assign hay = "," | append: neigh_csv | append: "," %}
+      {% unless hay contains probe %}
+        {% if neigh_csv == "" %}
+          {% assign neigh_csv = add_id %}
+        {% else %}
+          {% assign neigh_csv = neigh_csv | append: "," | append: add_id %}
+        {% endif %}
+      {% endunless %}
+    {% endunless %}
+  {% endif %}
+{% endfor %}
+{% assign neighbors = neigh_csv | split: "," %}
+{% assign graph_href = kg.graph | relative_url %}
+
+<style>
+  aside.pcm-kg-rail {
+    position: fixed !important;
+    top: 4.6rem;
+    right: 2.5rem;
+    left: auto;
+    bottom: 9.6rem;
+    width: 16rem !important;
+    float: none !important;
+    margin: 0 !important;
+    z-index: 40;
+    display: flex;
+    flex-direction: column;
+    border: 1px solid #c5d4e4;
+    border-radius: 10px;
+    background: #f7fbff;
+    padding: 0;
+    max-height: none;
+    overflow: hidden;
+    box-shadow: 0 4px 22px rgba(26, 35, 50, 0.1);
+  }
+  body.header-collapsed aside.pcm-kg-rail { top: 0.85rem; }
+  aside.pcm-kg-rail.is-collapsed {
+    width: 1.85rem !important;
+    bottom: auto;
+    height: 8.4rem;
+    top: 40%;
+  }
+  .pcm-kg-rail__toggle {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.35rem;
+    width: 100%;
+    margin: 0;
+    padding: 0.45rem 0.55rem;
+    border: 0;
+    border-bottom: 1px solid #d5e4f0;
+    background: #e8f4fc;
+    color: #075985;
+    font: 700 0.72rem/1.2 ui-sans-serif, system-ui, sans-serif;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    cursor: pointer;
+  }
+  .pcm-kg-rail__toggle:hover { background: #d7ecf8; }
+  .pcm-kg-rail__toggle-icon { font-size: 0.95rem; letter-spacing: 0; }
+  aside.pcm-kg-rail.is-collapsed .pcm-kg-rail__toggle {
+    flex-direction: column;
+    justify-content: center;
+    gap: 0.55rem;
+    height: 100%;
+    border-bottom: 0;
+    padding: 0.55rem 0.15rem;
+  }
+  aside.pcm-kg-rail.is-collapsed .pcm-kg-rail__toggle-label {
+    writing-mode: vertical-rl;
+    transform: rotate(180deg);
+  }
+  .pcm-kg-rail__body {
+    flex: 1 1 auto;
+    overflow-y: auto;
+    padding: 0.55rem 0.7rem 0.65rem;
+  }
+  aside.pcm-kg-rail.is-collapsed .pcm-kg-rail__body { display: none; }
+  @media print {
+    aside.pcm-kg-rail { display: none !important; }
+  }
+</style>
+<aside class="pcm-kg-rail" id="pcm-kg-rail" aria-label="Related graph nodes, one hop">
+  <button type="button" class="pcm-kg-rail__toggle" aria-expanded="true" aria-controls="pcm-kg-rail-body" title="Collapse graph rail">
+    <span class="pcm-kg-rail__toggle-label">Graph</span>
+    <span class="pcm-kg-rail__toggle-icon" aria-hidden="true">›</span>
+  </button>
+  <div class="pcm-kg-rail__body" id="pcm-kg-rail-body">
+  <p class="pcm-kg-rail__title">On this page</p>
+  <ul class="pcm-kg-rail__list">
+    {% for node in kg.nodes %}
+      {% assign is_seed = false %}
+      {% for seed in seeds %}
+        {% if seed == node.id %}{% assign is_seed = true %}{% endif %}
+      {% endfor %}
+      {% if is_seed %}
+      <li class="pcm-kg-rail__item is-here pcm-kg-rail__item--{{ node.cluster }}">
+        <a href="{{ graph_href }}#note-{{ node.id }}">
+          <span class="pcm-kg-rail__name">{{ node.label }}</span>
+          <span class="pcm-kg-rail__blurb">{{ node.blurb }}</span>
+        </a>
+      </li>
+      {% endif %}
+    {% endfor %}
+  </ul>
+  {% if neigh_csv != "" %}
+  <p class="pcm-kg-rail__title pcm-kg-rail__title--hop">One hop out</p>
+  <ul class="pcm-kg-rail__list">
+    {% for node in kg.nodes %}
+      {% assign is_hop = false %}
+      {% for nid in neighbors %}
+        {% if nid == node.id %}{% assign is_hop = true %}{% endif %}
+      {% endfor %}
+      {% if is_hop %}
+        {% assign hop_notes = "/class11/modulus/physics/phase2/class-notes/circular-motion/typed/typed-page-" | append: node.page | append: "/" %}
+      <li class="pcm-kg-rail__item pcm-kg-rail__item--{{ node.cluster }}">
+        <a href="{{ hop_notes | relative_url }}">
+          <span class="pcm-kg-rail__name">{{ node.label }}</span>
+          <span class="pcm-kg-rail__blurb">{{ node.blurb }}</span>
+        </a>
+      </li>
+      {% endif %}
+    {% endfor %}
+  </ul>
+  {% endif %}
+  <p class="pcm-kg-rail__foot"><a href="{{ graph_href }}">Full graph →</a></p>
+  </div>
+</aside>
+<script>
+(function(){
+  var KEY='pcm-phys-cm-kg-rail-collapsed';
+  var rail=document.getElementById('pcm-kg-rail');
+  if(!rail) return;
+  var btn=rail.querySelector('.pcm-kg-rail__toggle');
+  var icon=rail.querySelector('.pcm-kg-rail__toggle-icon');
+  function place(){
+    var main=document.querySelector('.main') || document.querySelector('.main-content');
+    var gap=12;
+    var rightMargin=24;
+    var w=rail.offsetWidth || (rail.classList.contains('is-collapsed') ? 30 : 256);
+    var fs=document.documentElement.classList.contains('pcm-claude-fs');
+    if(fs && main){
+      var box=main.getBoundingClientRect();
+      var left=Math.round(box.right - w - 8);
+      if(left < box.left + 6) left=Math.round(box.left + 6);
+      rail.style.left=left+'px';
+      rail.style.right='auto';
+      rail.style.zIndex='10036';
+      return;
+    }
+    var left=main ? Math.round(main.getBoundingClientRect().right + gap) : (window.innerWidth - w - rightMargin);
+    var maxLeft=window.innerWidth - w - rightMargin;
+    if(left > maxLeft) left=maxLeft;
+    if(left < 8) left=8;
+    rail.style.left=left+'px';
+    rail.style.right='auto';
+  }
+  function apply(collapsed){
+    rail.classList.toggle('is-collapsed', collapsed);
+    btn.setAttribute('aria-expanded', collapsed ? 'false' : 'true');
+    btn.title = collapsed ? 'Expand graph rail' : 'Collapse graph rail';
+    if(icon) icon.textContent = collapsed ? '‹' : '›';
+    requestAnimationFrame(place);
+  }
+  var saved=null;
+  try { saved=localStorage.getItem(KEY); } catch(e){}
+  var collapsed = saved === '1' || (saved === null && window.matchMedia('(max-width: 1200px)').matches);
+  apply(collapsed);
+  btn.addEventListener('click', function(){
+    var next=!rail.classList.contains('is-collapsed');
+    apply(next);
+    try { localStorage.setItem(KEY, next ? '1' : '0'); } catch(e){}
+  });
+  window.addEventListener('resize', place);
+})();
+</script>
+{% endif %}

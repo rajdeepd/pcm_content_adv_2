@@ -1,0 +1,95 @@
+- name: "1. Impulse and oblique impact"
+  book: "1–3"
+  start: 1
+  end: 3
+  sections:
+    - name: "Line of impact and the wedge"
+      book: "1–3"
+      start: 1
+      end: 3
+- name: "2. Moment of inertia"
+  book: "4–7"
+  start: 4
+  end: 7
+  sections:
+    - name: "Parabolic lamina"
+      book: "4–5"
+      start: 4
+      end: 5
+    - name: "Parallel-axis theorem"
+      book: "6–7"
+      start: 6
+      end: 7
+- name: "3. Oblique collisions"
+  book: "8–10"
+  start: 8
+  end: 10
+  sections:
+    - name: "Revision and Day 17-A"
+      book: "8–10"
+      start: 8
+      end: 10
+- name: "4. Rotation problems"
+  book: "11–16"
+  start: 11
+  end: 16
+  sections:
+    - name: "Hinge force"
+      book: "11–12"
+      start: 11
+      end: 12
+    - name: "Cylinder, chord and pulley"
+      book: "13–16"
+      start: 13
+      end: 16
+- name: "5. Energy of rotation"
+  book: "17–23"
+  start: 17
+  end: 23
+  sections:
+    - name: "KE, work–energy and power"
+      book: "17–19"
+      start: 17
+      end: 19
+    - name: "Falling rod and triangular frame"
+      book: "20–23"
+      start: 20
+      end: 23
+- name: "6. 13 November"
+  book: "24–29"
+  start: 24
+  end: 29
+  sections:
+    - name: "Rod in a vertical circle"
+      book: "24–25"
+      start: 24
+      end: 25
+    - name: "Disc, ring and rod on a surface"
+      book: "26–29"
+      start: 26
+      end: 29
+- name: "7. Angular momentum problems"
+  book: "37–46"
+  start: 37
+  end: 46
+  sections:
+    - name: "Particle systems and reduced mass"
+      book: "37–38"
+      start: 37
+      end: 38
+    - name: "Angular impulse on a rod"
+      book: "39"
+      start: 39
+      end: 39
+    - name: "Block on a cylinder"
+      book: "40"
+      start: 40
+      end: 40
+    - name: "Platform, disks and a running boy"
+      book: "41–43"
+      start: 41
+      end: 43
+    - name: "Hinged rod collision"
+      book: "44–46"
+      start: 44
+      end: 46

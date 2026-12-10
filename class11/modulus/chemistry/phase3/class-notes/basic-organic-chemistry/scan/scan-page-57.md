@@ -1,0 +1,19 @@
+---
+layout: default
+title: "Scan p. 57"
+description: "Basic Organic Chemistry Class Notes — page 57 (scan 57/63) — Newman to Fischer and Fischer to sawhorse"
+parent: Book scans
+grand_parent: Basic Organic Chemistry Class Notes
+mathjax: false
+nav_exclude: true
+---
+
+# Class notes — page 57
+
+<span class="badge badge-modulus">Modulus</span> <span class="tag tag-medium">Scan 57/63</span> <span class="tag tag-medium">31 Oct 2026 — conformations</span>
+
+{% include pcm_chem_notes_scan.html page=57 total=63 title="31 Oct 2026 — conformations" base="/class11/modulus/chemistry/phase3/class-notes/basic-organic-chemistry" topics="chem_classnotes_basic_organic_topics" show_typed=true img_file="page-57(oct 31 conformations).png" %}
+
+---
+
+[Notes hub]({{ '/class11/modulus/chemistry/phase3/class-notes/basic-organic-chemistry/' | relative_url }}) · [← p.&nbsp;56]({{ '/class11/modulus/chemistry/phase3/class-notes/basic-organic-chemistry/scan/scan-page-56/' | relative_url }}) · [p.&nbsp;58 →]({{ '/class11/modulus/chemistry/phase3/class-notes/basic-organic-chemistry/scan/scan-page-58/' | relative_url }})

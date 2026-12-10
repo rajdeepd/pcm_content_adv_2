@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 470 158" role="img" aria-labelledby="p3propT">
+  <title id="p3propT">Two bond-line drawings of propane, each two strokes for three carbons: a horizontal stroke turning down to the right, and a horizontal stroke turning up to the right</title>
+  <path d="M10 22 L84 22 L112 66" fill="none" stroke="#1e40af" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="130" y="42" font-family="Georgia, 'Times New Roman', serif" font-size="16" fill="#1e3a8a">means 3 carbons</text>
+  <text x="8" y="104" font-family="Georgia, 'Times New Roman', serif" font-size="16" fill="#1e3a8a">(or)</text>
+  <path d="M62 124 L128 124 L184 78" fill="none" stroke="#1e40af" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M214 16 C236 16 236 72 252 72 C236 72 236 140 214 140" fill="none" stroke="#1e40af" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M252 72 L272 72" fill="none" stroke="#1e40af" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M264 66 L274 72 L264 78" fill="none" stroke="#1e40af" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="284" y="68" font-family="Georgia, 'Times New Roman', serif" font-size="16" fill="#1e3a8a">Bond-line</text>
+  <text x="284" y="90" font-family="Georgia, 'Times New Roman', serif" font-size="16" fill="#1e3a8a">formula</text>
+</svg>

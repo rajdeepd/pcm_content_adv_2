@@ -1,0 +1,22 @@
+{% comment %}
+  Prominent worked-solutions link below a Math Ph-1 scan page.
+  Usage: {% include pcm_mathph1_solution_link.html book_page="2.5" %}
+{% endcomment %}
+{% assign book_str = include.book_page | append: '' %}
+{% assign typed = '/class11/modulus/maths/phase1/mathematics-ph1/typed/' %}
+
+{% if book_str == '1.6' %}
+<p class="pcm-exbook-verify pcm-exbook-verify--scan-links">
+<a href="{{ typed | append: 'intext-1-solutions/' | relative_url }}"><strong>Worked solutions — Intext 1 (Ch 1) →</strong></a>
+</p>
+{% else %}
+{% assign pyq_study_pages = "1.32,1.33,1.34,1.36" | split: "," %}
+{% if pyq_study_pages contains book_str %}
+{% include pcm_mathph1_pyq_study_links.html book_page=book_str %}
+{% elsif book_str == '2.5' %}
+<p class="pcm-exbook-verify pcm-exbook-verify--scan-links">
+<a href="{{ typed | append: 'intext-1-solutions-ch2/' | relative_url }}"><strong>Worked solutions — Intext 1 (Ch 2, Q1–10) →</strong></a>
+ · <a href="{{ '/class11/modulus/maths/phase1/mathematics-ph1/typed/page-2.26/' | relative_url }}">Answer key (p.&nbsp;2.26)</a>
+</p>
+{% endif %}
+{% endif %}

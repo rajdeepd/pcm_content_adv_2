@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 130" role="img" aria-labelledby="p34anhydridebT">
+  <title id="p34anhydridebT">Alkanoic acid and a second alkanoic acid: H from the first and HO from the second are boxed and lost, giving an alkanoic (alkanoic) prime anhydride</title>
+  <defs><marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#1e40af"/></marker></defs>
+  <rect x="85" y="50" width="69" height="27" fill="none" stroke="#1e40af" stroke-width="1.6"/>
+  <g fill="none" stroke="#1e40af" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M21.0 64.5 L35.0 64.5"/>
+    <path d="M40.8 55.0 L40.8 34.0"/>
+    <path d="M47.2 55.0 L47.2 34.0"/>
+    <path d="M53.0 64.5 L67.0 64.5"/>
+    <path d="M158.0 64.5 L169.0 64.5"/>
+    <path d="M174.8 55.0 L174.8 34.0"/>
+    <path d="M181.2 55.0 L181.2 34.0"/>
+    <path d="M187.0 64.5 L201.0 64.5"/>
+    <path d="M240 64 L304 64" marker-end="url(#ahb)"/>
+    <path d="M339.0 64.5 L353.0 64.5"/>
+    <path d="M358.8 55.0 L358.8 34.0"/>
+    <path d="M365.2 55.0 L365.2 34.0"/>
+    <path d="M371.0 64.5 L385.0 64.5"/>
+    <path d="M403.0 64.5 L417.0 64.5"/>
+    <path d="M422.8 55.0 L422.8 34.0"/>
+    <path d="M429.2 55.0 L429.2 34.0"/>
+    <path d="M435.0 64.5 L449.0 64.5"/>
+  </g>
+  <g fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">
+    <text x="12.0" y="70.0" font-size="16" text-anchor="middle" xml:space="preserve">R</text>
+    <text x="44.0" y="70.0" font-size="16" text-anchor="middle" xml:space="preserve">C</text>
+    <text x="44.0" y="30.0" font-size="16" text-anchor="middle" xml:space="preserve">O</text>
+    <text x="76.0" y="70.0" font-size="16" text-anchor="middle" xml:space="preserve">O</text>
+    <text x="94.0" y="70.0" font-size="16" text-anchor="middle" xml:space="preserve">H</text>
+    <text x="112.0" y="70.0" font-size="16" text-anchor="middle" xml:space="preserve">+</text>
+    <text x="136.0" y="70.0" font-size="16" text-anchor="middle" xml:space="preserve">HO</text>
+    <text x="178.0" y="70.0" font-size="16" text-anchor="middle" xml:space="preserve">C</text>
+    <text x="178.0" y="30.0" font-size="16" text-anchor="middle" xml:space="preserve">O</text>
+    <text x="213.0" y="70.0" font-size="16" text-anchor="middle" xml:space="preserve">R&#8242;</text>
+    <text x="330.0" y="70.0" font-size="16" text-anchor="middle" xml:space="preserve">R</text>
+    <text x="362.0" y="70.0" font-size="16" text-anchor="middle" xml:space="preserve">C</text>
+    <text x="362.0" y="30.0" font-size="16" text-anchor="middle" xml:space="preserve">O</text>
+    <text x="394.0" y="70.0" font-size="16" text-anchor="middle" xml:space="preserve">O</text>
+    <text x="426.0" y="70.0" font-size="16" text-anchor="middle" xml:space="preserve">C</text>
+    <text x="426.0" y="30.0" font-size="16" text-anchor="middle" xml:space="preserve">O</text>
+    <text x="461.0" y="70.0" font-size="16" text-anchor="middle" xml:space="preserve">R&#8242;</text>
+    <text x="36.0" y="100.0" font-size="13" text-anchor="middle" font-style="italic" xml:space="preserve">Alkanoic</text>
+    <text x="36.0" y="117.0" font-size="13" text-anchor="middle" font-style="italic" xml:space="preserve">acid</text>
+    <text x="189.0" y="100.0" font-size="13" text-anchor="middle" font-style="italic" xml:space="preserve">(Alkanoic)&#8242;</text>
+    <text x="189.0" y="117.0" font-size="13" text-anchor="middle" font-style="italic" xml:space="preserve">acid</text>
+    <text x="396.0" y="100.0" font-size="13" text-anchor="middle" font-style="italic" xml:space="preserve">Alkanoic (Alkanoic)&#8242; anhydride</text>
+  </g>
+</svg>

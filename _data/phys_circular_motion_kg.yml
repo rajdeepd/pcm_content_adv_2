@@ -1,0 +1,121 @@
+# Circular Motion class-notes knowledge graph — nodes, one-hop links, and page seeds.
+# Used by pcm_phys_circular_motion_kg_rail.html on typed pp. 1–21.
+
+graph: /class11/modulus/physics/phase2/class-notes/circular-motion/knowledge-graph/
+
+nodes:
+  - { id: cm, label: "Circular motion", cluster: kine, page: 1, blurb: "Fixed R; state is θ. Kinematics, then F_t / F_n, then set-ups." }
+  - { id: theta, label: "θ", cluster: kine, page: 1, blurb: "Polar angle. Arc s = Rθ (radians)." }
+  - { id: dth, label: "dθ vs Δθ", cluster: kine, page: 1, blurb: "dθ is a vector (RHR). Finite Δθ is not." }
+  - { id: omega, label: "ω", cluster: kine, page: 2, blurb: "ω = dθ/dt. Constant ω is UCM." }
+  - { id: alpha, label: "α", cluster: kine, page: 2, blurb: "α = dω/dt. Constant α is uniformly accelerated CM." }
+  - { id: constA, label: "Constant-α trio", cluster: kine, page: 3, blurb: "ω = ω₀ + αt, Δθ = ω₀t + ½αt², ω² = ω₀² + 2αΔθ." }
+  - { id: polar, label: "ê_r, ê_θ", cluster: kine, page: 3, blurb: "ê_r outward; ê_θ tangent. r = R ê_r, v = Rω ê_θ." }
+  - { id: vwr, label: "v = ωR", cluster: kine, page: 3, blurb: "Speed on the circle. Always tangent; v ⊥ r." }
+  - { id: vxr, label: "v = ω × r", cluster: kine, page: 4, blurb: "Vector form: encodes v = ωR and the RHR sense of ω." }
+  - { id: at, label: "a_t", cluster: accel, page: 3, blurb: "a_t = dv/dt = Rα along the tangent. Zero in UCM." }
+  - { id: an, label: "a_n", cluster: accel, page: 3, blurb: "a_n = v²/R = ω²R toward the centre." }
+  - { id: a, label: "Net a", cluster: accel, page: 4, blurb: "a = √(a_t² + a_n²) = R√(α² + ω⁴)." }
+  - { id: ucm, label: "UCM", cluster: accel, page: 2, blurb: "Constant ω. a_t = 0, a = a_n = v²/R." }
+  - { id: nucm, label: "Non-uniform", cluster: accel, page: 3, blurb: "Speed changes: both a_t and a_n live." }
+  - { id: qvat, label: "Q: v = at", cluster: q, page: 5, blurb: "After n revs, a_total = a√(1 + 16π²n²)." }
+  - { id: qeq, label: "Q: |a_t| = |a_n|", cluster: q, page: 6, blurb: "Slowing: v = uR/(R + ut) and v = u e^(−s/R)." }
+  - { id: ft, label: "F_t", cluster: dyn, page: 7, blurb: "F_t = ma_t = mRα. Needed when speed changes." }
+  - { id: fn, label: "F_n", cluster: dyn, page: 7, blurb: "F_n = −mv²/R. Tension, N, friction, or a mix." }
+  - { id: string, label: "String T", cluster: dyn, page: 8, blurb: "Horizontal string: T = mω²ℓ." }
+  - { id: twomass, label: "Two masses", cluster: dyn, page: 10, blurb: "Inner + outer ℓ. T₁/T₂ = 2/3." }
+  - { id: bank, label: "Banking", cluster: apps, page: 8, blurb: "Smooth bank: tanθ = v²/(Rg). Same tanθ as conical." }
+  - { id: cone, label: "Cone", cluster: apps, page: 9, blurb: "Circle on a smooth cone: h = v²/g." }
+  - { id: crest, label: "Crest / trough", cluster: apps, page: 15, blurb: "Crest N = mg − mv²/R; trough N = mg + mv²/R." }
+  - { id: hangcir, label: "Hang + circle", cluster: apps, page: 16, blurb: "Hanging mass supplies T: ω = √(g/ℓ)." }
+  - { id: conical, label: "Conical pendulum", cluster: apps, page: 17, blurb: "T = mω²ℓ, ω = √(g/(ℓ cosθ))." }
+  - { id: vcirc, label: "Vertical circle", cluster: apps, page: 18, blurb: "θ from the top: v² = u² − 2gR(1+cosθ)." }
+  - { id: strup, label: "String, upper half", cluster: dyn, page: 18, blurb: "T + mg cosθ = mv²/R. Stay on if v² ≥ gR cosθ." }
+  - { id: umin, label: "Least u", cluster: q, page: 19, blurb: "u² ≥ gR(3cosθ + 2). Top: u² ≥ 5gR." }
+  - { id: pendmin, label: "Pendulum v_min", cluster: q, page: 19, blurb: "Drop from the horizontal: v_min = √(2gℓ)." }
+  - { id: pendT, label: "T at π/3", cluster: q, page: 21, blurb: "v₀ = √(2gℓ) at the bottom → T = 3mg/2 at θ = π/3." }
+  - { id: cfuge, label: "Centrifugal", cluster: frame, page: 11, blurb: "F_cf = mv²/r outward in a rotating frame." }
+  - { id: geff, label: "g_eff", cluster: frame, page: 11, blurb: "Equator: N = mg − mω²R. Latitude λ: g(1 − ω²R cos²λ/g)." }
+  - { id: rotF, label: "Rotating-frame F", cluster: frame, page: 12, blurb: "F_rot = F_in + 2m v_rel × ω + m(ω × r) × ω." }
+  - { id: bead, label: "Bead in groove", cluster: q, page: 12, blurb: "Released at r = R/2: v = ω√(r² − R²/4)." }
+  - { id: table, label: "Spinning table", cluster: q, page: 14, blurb: "Friction supplies both a_t and a_n: √(a_t² + a_n²) ≤ μg." }
+  - { id: hang, label: "Hanging μ", cluster: q, page: 15, blurb: "μmg ≥ mω²L so ω ≤ √(μg/L)." }
+  - { id: box, label: "Rotating box", cluster: q, page: 16, blurb: "Two blocks at R: a = (m₂ − m₁)ω²R/(m₁ + m₂)." }
+
+links:
+  - { s: cm, t: theta }
+  - { s: theta, t: dth }
+  - { s: dth, t: omega }
+  - { s: omega, t: alpha }
+  - { s: omega, t: ucm }
+  - { s: alpha, t: constA }
+  - { s: theta, t: polar }
+  - { s: polar, t: vwr }
+  - { s: omega, t: vwr }
+  - { s: vwr, t: vxr }
+  - { s: vwr, t: an }
+  - { s: alpha, t: at }
+  - { s: at, t: a }
+  - { s: an, t: a }
+  - { s: ucm, t: an }
+  - { s: ucm, t: cm }
+  - { s: nucm, t: a }
+  - { s: nucm, t: at }
+  - { s: qvat, t: a }
+  - { s: qvat, t: at }
+  - { s: qeq, t: nucm }
+  - { s: qeq, t: an }
+  - { s: ft, t: at }
+  - { s: fn, t: an }
+  - { s: fn, t: ucm }
+  - { s: ft, t: nucm }
+  - { s: string, t: fn }
+  - { s: twomass, t: string }
+  - { s: bank, t: fn }
+  - { s: bank, t: conical }
+  - { s: cone, t: fn }
+  - { s: cone, t: bank }
+  - { s: cfuge, t: fn }
+  - { s: geff, t: cfuge }
+  - { s: rotF, t: cfuge }
+  - { s: bead, t: rotF }
+  - { s: bead, t: cfuge }
+  - { s: table, t: ft }
+  - { s: table, t: fn }
+  - { s: hang, t: cfuge }
+  - { s: crest, t: fn }
+  - { s: box, t: cfuge }
+  - { s: hangcir, t: string }
+  - { s: hangcir, t: conical }
+  - { s: conical, t: fn }
+  - { s: vcirc, t: an }
+  - { s: vcirc, t: fn }
+  - { s: strup, t: vcirc }
+  - { s: strup, t: string }
+  - { s: umin, t: strup }
+  - { s: pendmin, t: vcirc }
+  - { s: pendT, t: pendmin }
+  - { s: pendT, t: fn }
+
+pages:
+  - { page: 1, nodes: [cm, theta, dth] }
+  - { page: 2, nodes: [omega, alpha, ucm] }
+  - { page: 3, nodes: [constA, polar, vwr, at, an] }
+  - { page: 4, nodes: [vxr, a, at, an] }
+  - { page: 5, nodes: [qvat, a] }
+  - { page: 6, nodes: [qeq, nucm] }
+  - { page: 7, nodes: [ft, fn, a] }
+  - { page: 8, nodes: [string, bank] }
+  - { page: 9, nodes: [cone] }
+  - { page: 10, nodes: [twomass] }
+  - { page: 11, nodes: [cfuge, geff] }
+  - { page: 12, nodes: [rotF, bead] }
+  - { page: 13, nodes: [bead] }
+  - { page: 14, nodes: [table] }
+  - { page: 15, nodes: [hang, crest] }
+  - { page: 16, nodes: [box, hangcir] }
+  - { page: 17, nodes: [conical] }
+  - { page: 18, nodes: [vcirc, strup] }
+  - { page: 19, nodes: [umin, pendmin] }
+  - { page: 20, nodes: [pendT, pendmin] }
+  - { page: 21, nodes: [pendT] }

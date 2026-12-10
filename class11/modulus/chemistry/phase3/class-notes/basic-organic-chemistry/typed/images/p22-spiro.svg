@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 110" role="img" aria-labelledby="p22spiroT">
+  <title id="p22spiroT">Spiro: a triangle sharing one corner with a four-membered ring, and two four-membered rings sharing one corner</title>
+  <g fill="none" stroke="#1e40af" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M28.0 20.0 L28.0 88.0 L80.0 54.0 Z"/>
+    <path d="M80.0 54.0 L114.0 20.0 L148.0 54.0 L114.0 88.0 Z"/>
+    <path d="M262.0 54.0 L296.0 20.0 L330.0 54.0 L296.0 88.0 Z"/>
+    <path d="M330.0 54.0 L364.0 20.0 L398.0 54.0 L364.0 88.0 Z"/>
+  </g>
+  <g fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">
+    <text x="214.0" y="62.0" font-size="18" xml:space="preserve">,</text>
+  </g>
+</svg>

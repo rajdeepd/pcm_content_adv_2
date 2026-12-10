@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 170" role="img">
+<title>A branched chain whose longest continuous chain has 7 carbons</title>
+<g fill="none" stroke="#1a1a1a" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round">
+<!-- main row: CH3 — C — CH2 — CH2 — CH3 -->
+<line x1="52" y1="78" x2="78" y2="78"/>
+<line x1="108" y1="78" x2="138" y2="78"/>
+<line x1="178" y1="78" x2="208" y2="78"/>
+<line x1="248" y1="78" x2="272" y2="78"/>
+<!-- CH2 up from C -->
+<line x1="92" y1="62" x2="92" y2="40"/>
+<!-- lower row from C: CH2 — CH2 — CH3 to the right -->
+<line x1="92" y1="94" x2="92" y2="118"/>
+<line x1="110" y1="128" x2="138" y2="128"/>
+<line x1="178" y1="128" x2="208" y2="128"/>
+</g>
+<g fill="#1a1a1a" font-family="Times New Roman, Times, serif">
+<text x="92" y="30" font-size="15" text-anchor="middle">CH<tspan baseline-shift="sub" font-size="11">2</tspan></text>
+<text x="36" y="83" font-size="15" text-anchor="middle">CH<tspan baseline-shift="sub" font-size="11">3</tspan></text>
+<text x="92" y="83" font-size="16" text-anchor="middle">C</text>
+<text x="86" y="70" font-size="13" text-anchor="end">4</text>
+<text x="158" y="83" font-size="15" text-anchor="middle">CH<tspan baseline-shift="sub" font-size="11">2</tspan></text>
+<text x="158" y="66" font-size="13" text-anchor="middle">5</text>
+<text x="228" y="83" font-size="15" text-anchor="middle">CH<tspan baseline-shift="sub" font-size="11">2</tspan></text>
+<text x="228" y="66" font-size="13" text-anchor="middle">6</text>
+<text x="292" y="83" font-size="15" text-anchor="middle">CH<tspan baseline-shift="sub" font-size="11">3</tspan></text>
+<text x="292" y="66" font-size="13" text-anchor="middle">7</text>
+<text x="92" y="134" font-size="15" text-anchor="middle">CH<tspan baseline-shift="sub" font-size="11">2</tspan></text>
+<text x="80" y="122" font-size="13" text-anchor="end">3</text>
+<text x="158" y="134" font-size="15" text-anchor="middle">CH<tspan baseline-shift="sub" font-size="11">2</tspan></text>
+<text x="158" y="118" font-size="13" text-anchor="middle">2</text>
+<text x="228" y="134" font-size="15" text-anchor="middle">CH<tspan baseline-shift="sub" font-size="11">3</tspan></text>
+<text x="228" y="118" font-size="13" text-anchor="middle">1</text>
+</g>
+</svg>

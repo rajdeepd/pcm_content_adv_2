@@ -1,0 +1,86 @@
+{% comment %}
+  Prev/next and scan embed for Physics Phase 3 phase-book typed pages.
+  Scans 7–50 are printed pages 9.1–9.44 (minor = scan − 6) and all have typed
+  stubs or finished pages, so arrows inside that range go to typed neighbours.
+  Outside 7–50 the arrow opens the scan (front matter / end of book).
+  Usage: {% include pcm_phyph3_typed_nav.html scan=14 book_page="9.8" chapter="Rotational Dynamics · Theory" %}
+  Optional overrides: prev_typed / next_typed force typed; prev_scan / next_scan force scan.
+{% endcomment %}
+{% assign scan = include.scan | plus: 0 %}
+{% assign book_page = include.book_page | append: '' %}
+{% assign chapter = include.chapter | default: 'Phase Book' %}
+{% assign typed_root = '/class11/modulus/physics/phase3/phase-book/typed/typed-page-' %}
+{% assign scan_root = '/class11/modulus/physics/phase3/phase-book/scan/scan-page-' %}
+{% assign img_root = 'https://pcm-content-adv-2.s3.us-east-1.amazonaws.com/class11/physics/phase3/phase-book/page-' %}
+{% assign prev_page = scan | minus: 1 %}
+{% assign next_page = scan | plus: 1 %}
+{% assign img_name = scan | prepend: '000' | slice: -3, 3 %}
+{% assign prev_label = '' %}
+{% assign next_label = '' %}
+{% if prev_page >= 7 %}
+  {% assign prev_minor = prev_page | minus: 6 %}
+  {% assign prev_label = '9.' | append: prev_minor %}
+{% else %}
+  {% assign prev_label = prev_page %}
+{% endif %}
+{% if next_page >= 7 %}
+  {% assign next_minor = next_page | minus: 6 %}
+  {% assign next_label = '9.' | append: next_minor %}
+{% else %}
+  {% assign next_label = next_page %}
+{% endif %}
+{% assign prev_is_typed = false %}
+{% assign next_is_typed = false %}
+{% if prev_page >= 7 and prev_page <= 50 %}{% assign prev_is_typed = true %}{% endif %}
+{% if next_page >= 7 and next_page <= 50 %}{% assign next_is_typed = true %}{% endif %}
+{% if include.prev_typed %}{% assign prev_is_typed = true %}{% endif %}
+{% if include.next_typed %}{% assign next_is_typed = true %}{% endif %}
+{% if include.prev_scan %}{% assign prev_is_typed = false %}{% endif %}
+{% if include.next_scan %}{% assign next_is_typed = false %}{% endif %}
+
+<div class="pcm-uam-scan-layout pcm-ipe-scan-layout">
+{% include pcm_notes_ipe_toc.html toc_key="phyph3_toc" page=scan scan_root=scan_root book="phys-ph3" %}
+<div class="pcm-ipe-typed-main">
+<div class="pcm-uam-typed-nav pcm-ipe-scan" data-scan="{{ scan }}">
+  <nav class="pcm-uam-scan-nav" aria-label="Typed page navigation">
+    {% if prev_page > 0 %}
+      {% if prev_is_typed %}
+      <a class="pcm-uam-scan-nav-btn" href="{{ typed_root | append: prev_page | append: '/' | relative_url }}" rel="prev">← {{ prev_label }}</a>
+      {% else %}
+      <a class="pcm-uam-scan-nav-btn" href="{{ scan_root | append: prev_page | append: '/' | relative_url }}" rel="prev">← {{ prev_label }}</a>
+      {% endif %}
+    {% else %}
+    <span class="pcm-uam-scan-nav-btn pcm-uam-scan-nav-btn--disabled" aria-hidden="true">←</span>
+    {% endif %}
+    <span class="pcm-uam-scan-nav-label">Typed {{ book_page }} <span class="pcm-uam-scan-meta">· {{ chapter }}</span></span>
+    {% if next_page <= 50 %}
+      {% if next_is_typed %}
+      <a class="pcm-uam-scan-nav-btn" href="{{ typed_root | append: next_page | append: '/' | relative_url }}" rel="next">{{ next_label }} →</a>
+      {% else %}
+      <a class="pcm-uam-scan-nav-btn" href="{{ scan_root | append: next_page | append: '/' | relative_url }}" rel="next">{{ next_label }} →</a>
+      {% endif %}
+    {% else %}
+    <span class="pcm-uam-scan-nav-btn pcm-uam-scan-nav-btn--disabled" aria-hidden="true">→</span>
+    {% endif %}
+  </nav>
+  <p class="pcm-uam-typed-toggle">
+    <a href="{{ scan_root | append: scan | append: '/' | relative_url }}">Open scan {{ scan }}</a>
+    · <a href="{{ '/class11/modulus/physics/phase3/phase-book/typed/' | relative_url }}">All typed pages</a>
+    · <a href="{{ '/class11/modulus/physics/phase3/phase-book/' | relative_url }}">Phase Book</a>
+  </p>
+</div>
+
+<details class="pcm-classnotes-scan-embed" id="pcm-scan-embed">
+  <summary>Original scan — {{ book_page }} (scan {{ scan }})</summary>
+  <figure class="pcm-uam-scan-figure">
+    <a href="{{ scan_root | append: scan | append: '/' | relative_url }}">
+      <img
+        class="pcm-uam-scan-img"
+        src="{{ img_root }}{{ img_name }}.png"
+        alt="Phase Book — {{ book_page }} (scan {{ scan }})"
+        loading="lazy"
+        decoding="async"
+      />
+    </a>
+  </figure>
+</details>

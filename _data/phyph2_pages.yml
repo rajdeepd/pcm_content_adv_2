@@ -1,0 +1,31 @@
+# Phys Ph-2 phase-book: printed page CH.N ↔ scan number.
+# scan = N + offset. Front matter is scans 1–6; back matter is 165–166.
+
+- chapter: 5
+  short: Friction
+  offset: 6
+  book_start: 1
+  book_end: 32
+  scan_start: 7
+  scan_end: 38
+- chapter: 6
+  short: Circular Motion
+  offset: 38
+  book_start: 1
+  book_end: 30
+  scan_start: 39
+  scan_end: 68
+- chapter: 7
+  short: Work, Power & Energy
+  offset: 68
+  book_start: 1
+  book_end: 50
+  scan_start: 69
+  scan_end: 118
+- chapter: 8
+  short: Centre of Mass & CLM
+  offset: 118
+  book_start: 1
+  book_end: 46
+  scan_start: 119
+  scan_end: 164

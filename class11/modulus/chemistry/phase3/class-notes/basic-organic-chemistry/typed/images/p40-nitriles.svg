@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-2 35 776 133" width="776" height="133">
+<rect x="-2" y="35" width="776" height="133" fill="#ffffff"/>
+<line x1="40.0" y1="100.0" x2="67.7" y2="84.0" stroke="#1e40af" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="67.7" y1="84.0" x2="87.6" y2="95.5" stroke="#1e40af" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="220.0" y1="100.0" x2="247.7" y2="84.0" stroke="#1e40af" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="247.7" y1="84.0" x2="267.6" y2="95.5" stroke="#1e40af" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="380.0" y1="105.0" x2="407.7" y2="89.0" stroke="#1e40af" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="407.7" y1="89.0" x2="435.4" y2="105.0" stroke="#1e40af" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="435.4" y1="105.0" x2="463.1" y2="89.0" stroke="#1e40af" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="463.1" y1="89.0" x2="483.1" y2="100.5" stroke="#1e40af" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="407.7" y1="89.0" x2="407.7" y2="67.0" stroke="#1e40af" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="623.5" y1="103.0" x2="647.7" y2="89.0" stroke="#1e40af" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="647.7" y1="89.0" x2="675.4" y2="105.0" stroke="#1e40af" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="675.4" y1="105.0" x2="695.3" y2="93.5" stroke="#1e40af" stroke-width="2.2" stroke-linecap="round"/>
+<rect x="87.4" y="90.0" width="22.6" height="20" fill="#ffffff"/>
+<text x="89.4" y="105.6" font-family="Georgia, 'Times New Roman', serif" font-size="16" fill="#1e3a8a" text-anchor="start" font-weight="normal">CN</text>
+<text x="75.0" y="140.0" font-family="Georgia, 'Times New Roman', serif" font-size="15" fill="#1e293b" text-anchor="middle" font-weight="normal">propane nitrile</text>
+<rect x="267.4" y="90.0" width="22.6" height="20" fill="#ffffff"/>
+<text x="269.4" y="105.6" font-family="Georgia, 'Times New Roman', serif" font-size="16" fill="#1e3a8a" text-anchor="start" font-weight="normal">NC</text>
+<text x="255.0" y="140.0" font-family="Georgia, 'Times New Roman', serif" font-size="15" fill="#1e293b" text-anchor="middle" font-weight="normal">ethane iso nitrile</text>
+<rect x="482.9" y="95.0" width="41.1" height="20" fill="#ffffff"/>
+<text x="484.9" y="110.6" font-family="Georgia, 'Times New Roman', serif" font-size="16" fill="#1e3a8a" text-anchor="start" font-weight="normal">COOH</text>
+<text x="407.7" y="62.0" font-family="Georgia, 'Times New Roman', serif" font-size="16" fill="#1e3a8a" text-anchor="middle" font-weight="normal">CN</text>
+<text x="440.0" y="150.0" font-family="Georgia, 'Times New Roman', serif" font-size="15" fill="#1e293b" text-anchor="middle" font-weight="normal">4-cyano pentanoic acid</text>
+<rect x="605.4" y="95.0" width="22.6" height="20" fill="#ffffff"/>
+<text x="626.0" y="110.6" font-family="Georgia, 'Times New Roman', serif" font-size="16" fill="#1e3a8a" text-anchor="end" font-weight="normal">NC</text>
+<rect x="695.1" y="79.0" width="41.1" height="20" fill="#ffffff"/>
+<text x="697.1" y="94.6" font-family="Georgia, 'Times New Roman', serif" font-size="16" fill="#1e3a8a" text-anchor="start" font-weight="normal">COOH</text>
+<text x="670.0" y="150.0" font-family="Georgia, 'Times New Roman', serif" font-size="15" fill="#1e293b" text-anchor="middle" font-weight="normal">3-cyano propanoic acid</text>
+</svg>

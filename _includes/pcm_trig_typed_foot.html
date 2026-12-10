@@ -1,0 +1,25 @@
+{% comment %}
+  Footer navigation for typed trigonometric functions pages.
+  Usage: {% include pcm_trig_typed_foot.html book_page=17 %}
+{% endcomment %}
+{% assign book = include.book_page | plus: 0 %}
+{% assign prev_book = book | minus: 1 %}
+{% assign next_book = book | plus: 1 %}
+{% assign first_book = 3 %}
+{% assign last_book = 94 %}
+
+<div class="pcm-uam-typed-foot">
+  <nav aria-label="Page navigation">
+    {% if book > first_book %}
+    <a href="{{ '/class11/modulus/maths/phase1/archive/2-trignometric-functions/typed/typed-page-' | append: prev_book | append: '/' | relative_url }}">← Typed p.&nbsp;{{ prev_book }}</a>
+    {% else %}
+    <span class="disabled">←</span>
+    {% endif %}
+    · <a href="{{ '/class11/modulus/maths/phase1/archive/2-trignometric-functions/' | relative_url }}">Chapter hub</a> ·
+    {% if book < last_book %}
+    <a href="{{ '/class11/modulus/maths/phase1/archive/2-trignometric-functions/typed/typed-page-' | append: next_book | append: '/' | relative_url }}">Typed p.&nbsp;{{ next_book }} →</a>
+    {% else %}
+    <span class="disabled">→</span>
+    {% endif %}
+  </nav>
+</div>

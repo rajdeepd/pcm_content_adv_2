@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 86 44" role="img">
+<title>C=N</title>
+<g fill="none" stroke="#1a1a1a" stroke-width="1.6" stroke-linecap="round">
+<line x1="30" y1="20" x2="50" y2="20"/>
+<line x1="30" y1="25" x2="50" y2="25"/>
+<line x1="16" y1="18" x2="6" y2="8"/>
+<line x1="16" y1="27" x2="6" y2="37"/>
+<line x1="70" y1="22" x2="80" y2="22"/>
+</g><g fill="#1a1a1a" font-family="Times New Roman, Times, serif" font-size="16" text-anchor="middle">
+<text x="22" y="27">C</text>
+<text x="62" y="27">N</text>
+</g></svg>

@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 470" role="img" aria-labelledby="p8sT">
+  <title id="p8sT">Four structures with the sigma and pi counts written in the notes</title>
+  <g fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">
+    <text x="4" y="18" font-size="16">(i)</text>
+    <text x="330" y="18" font-size="16">(ii)</text>
+    <text x="4" y="250" font-size="16">(iii)</text>
+    <text x="330" y="250" font-size="16">(iv)</text>
+  </g>
+
+  <!-- (i) six-membered ring, circle, Kekule double bond, Ph, C&#8801;N -->
+  <g fill="none" stroke="#1e40af" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M118 40 L158 64 L158 108 L118 132 L78 108 L78 64 Z"/>
+    <circle cx="118" cy="86" r="15"/>
+    <path d="M152 70 L152 102"/>
+    <path d="M158 64 L186 48"/>
+    <path d="M118 40 L118 22"/>
+    <path d="M78 64 L56 50"/>
+    <path d="M78 108 L56 124"/>
+    <path d="M158 108 L180 124"/>
+    <path d="M118 132 L118 148"/>
+    <path d="M114.6 164 L114.6 180"/>
+    <path d="M118 164 L118 180"/>
+    <path d="M121.4 164 L121.4 180"/>
+  </g>
+  <g fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif" font-size="15">
+    <text x="190" y="46">Ph</text>
+    <text x="110" y="18">H</text>
+    <text x="38" y="48">H</text>
+    <text x="38" y="132">H</text>
+    <text x="184" y="132">H</text>
+    <text x="111" y="162">C</text>
+    <text x="111" y="198">N</text>
+    <text x="210" y="96">&#960; bond: 8</text>
+    <text x="210" y="122">&#963; bond = 24</text>
+  </g>
+
+  <!-- (ii) H2C=CH-CH=CH-CH3; no H on the second peak -->
+  <g fill="none" stroke="#1e40af" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M360 118 L408 70 L458 118 L508 70 L556 118"/>
+    <path d="M366 106 L400 74"/>
+    <path d="M464 106 L498 74"/>
+    <path d="M360 118 L336 104"/>
+    <path d="M360 118 L348 142"/>
+    <path d="M408 70 L408 48"/>
+    <path d="M458 118 L458 142"/>
+    <path d="M556 118 L580 104"/>
+    <path d="M556 118 L580 130"/>
+    <path d="M556 118 L556 144"/>
+  </g>
+  <g fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif" font-size="14">
+    <text x="318" y="102">H</text>
+    <text x="336" y="158">H</text>
+    <text x="402" y="44">H</text>
+    <text x="450" y="158">H</text>
+    <text x="584" y="102">H</text>
+    <text x="584" y="136">H</text>
+    <text x="548" y="160">H</text>
+    <text x="400" y="196">&#960; = 2</text>
+    <text x="500" y="196">&#963; = 12</text>
+  </g>
+
+  <!-- (iii) fused hexagons: aromatic left, saturated right -->
+  <g fill="none" stroke="#1e40af" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M100 286 L132 304 L132 340 L100 358 L68 340 L68 304 Z"/>
+    <circle cx="100" cy="322" r="13"/>
+    <path d="M132 304 L164 286 L196 304 L196 340 L164 358 L132 340"/>
+    <path d="M100 286 L100 268"/>
+    <path d="M68 304 L48 290"/>
+    <path d="M68 340 L48 354"/>
+    <path d="M100 358 L100 376"/>
+    <path d="M164 286 L154 268"/>
+    <path d="M164 286 L176 268"/>
+    <path d="M196 304 L216 292"/>
+    <path d="M196 304 L218 312"/>
+    <path d="M196 340 L218 332"/>
+    <path d="M196 340 L216 354"/>
+    <path d="M164 358 L154 376"/>
+    <path d="M164 358 L176 376"/>
+  </g>
+  <g fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif" font-size="14">
+    <text x="94" y="264">H</text>
+    <text x="30" y="288">H</text>
+    <text x="30" y="362">H</text>
+    <text x="94" y="392">H</text>
+    <text x="140" y="264">H</text>
+    <text x="176" y="264">H</text>
+    <text x="220" y="290">H</text>
+    <text x="222" y="318">H</text>
+    <text x="222" y="338">H</text>
+    <text x="220" y="362">H</text>
+    <text x="140" y="392">H</text>
+    <text x="176" y="392">H</text>
+    <text x="40" y="424">&#960; = 3</text>
+    <text x="140" y="424">&#963; = 23</text>
+  </g>
+
+  <!-- (iv) six-membered ring, circle, H on each carbon -->
+  <g fill="none" stroke="#1e40af" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M430 286 L466 304 L466 340 L430 358 L394 340 L394 304 Z"/>
+    <circle cx="430" cy="322" r="14"/>
+    <path d="M430 286 L430 268"/>
+    <path d="M466 304 L486 290"/>
+    <path d="M466 340 L486 354"/>
+    <path d="M430 358 L430 376"/>
+    <path d="M394 340 L374 354"/>
+    <path d="M394 304 L374 290"/>
+  </g>
+  <g fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif" font-size="14">
+    <text x="424" y="264">H</text>
+    <text x="488" y="288">H</text>
+    <text x="488" y="362">H</text>
+    <text x="424" y="392">H</text>
+    <text x="356" y="362">H</text>
+    <text x="356" y="288">H</text>
+    <text x="400" y="430">&#960; = 3</text>
+    <text x="490" y="430">&#963; = 12</text>
+  </g>
+</svg>

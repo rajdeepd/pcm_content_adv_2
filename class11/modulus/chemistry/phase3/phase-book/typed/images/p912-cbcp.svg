@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 230 104" role="img">
+<title>Cyclobutane and cyclopentene</title>
+<g fill="none" stroke="#1a1a1a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+<line x1="36.0" y1="28.0" x2="64.0" y2="28.0"/>
+<line x1="64.0" y1="28.0" x2="64.0" y2="56.0"/>
+<line x1="64.0" y1="56.0" x2="36.0" y2="56.0"/>
+<line x1="36.0" y1="56.0" x2="36.0" y2="28.0"/>
+<line x1="160.0" y1="14.0" x2="186.6" y2="33.3"/>
+<line x1="186.6" y1="33.3" x2="176.5" y2="64.7"/>
+<line x1="176.5" y1="64.7" x2="143.5" y2="64.7"/>
+<line x1="143.5" y1="64.7" x2="133.4" y2="33.3"/>
+<line x1="133.4" y1="33.3" x2="160.0" y2="14.0"/>
+<line x1="160.8" y1="12.9" x2="187.4" y2="32.3"/>
+<line x1="159.2" y1="15.1" x2="185.9" y2="34.4"/>
+</g>
+<g fill="#1a1a1a" font-family="Times New Roman, Times, serif" text-anchor="middle">
+<text x="50.0" y="88.0" font-size="12" text-anchor="middle">Cyclobutane</text>
+<text x="160.0" y="88.0" font-size="12" text-anchor="middle">Cyclopentene</text>
+</g>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 470 168" role="img" aria-labelledby="p95hexT">
+  <title id="p95hexT">3-Isopropyl-2-methylhexane, carbons 1 to 6, methyl on carbon 2, isopropyl on carbon 3</title>
+  <g fill="none" stroke="#1a1a1a" stroke-width="1.35" stroke-linecap="round">
+    <path d="M62 58 H86"/>
+    <path d="M130 58 H154"/>
+    <path d="M198 58 H236"/>
+    <path d="M292 58 H322"/>
+    <path d="M370 58 H398"/>
+    <path d="M108 70 V92"/>
+    <path d="M176 70 V96"/>
+    <path d="M196 108 H226"/>
+    <path d="M176 120 V142"/>
+  </g>
+  <g fill="#1a1a1a" font-family="Times New Roman, Times, serif" text-anchor="middle">
+    <text x="40" y="22" font-size="12">1</text>
+    <text x="108" y="22" font-size="12">2</text>
+    <text x="176" y="22" font-size="12">3</text>
+    <text x="264" y="22" font-size="12">4</text>
+    <text x="346" y="22" font-size="12">5</text>
+    <text x="422" y="22" font-size="12">6</text>
+    <text x="40" y="64" font-size="16">CH<tspan font-size="11" baseline-shift="sub">3</tspan></text>
+    <text x="108" y="64" font-size="16">CH</text>
+    <text x="176" y="64" font-size="16">CH</text>
+    <text x="264" y="64" font-size="16">CH<tspan font-size="11" baseline-shift="sub">2</tspan></text>
+    <text x="346" y="64" font-size="16">CH<tspan font-size="11" baseline-shift="sub">2</tspan></text>
+    <text x="422" y="64" font-size="16">CH<tspan font-size="11" baseline-shift="sub">3</tspan></text>
+    <text x="108" y="114" font-size="16">CH<tspan font-size="11" baseline-shift="sub">3</tspan></text>
+    <text x="176" y="114" font-size="16">CH</text>
+    <text x="252" y="114" font-size="16">CH<tspan font-size="11" baseline-shift="sub">3</tspan></text>
+    <text x="176" y="160" font-size="16">CH<tspan font-size="11" baseline-shift="sub">3</tspan></text>
+  </g>
+</svg>

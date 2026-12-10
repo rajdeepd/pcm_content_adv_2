@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 100" role="img" aria-labelledby="p32ylideneT">
+  <title id="p32ylideneT">Boxed PC joined by a vertical double bond down to CH-CH3, labelled ethylene / ethylidine</title>
+  <rect x="20.0" y="12.0" width="29.9" height="22" fill="none" stroke="#1e40af" stroke-width="1.8"/>
+  <g fill="none" stroke="#1e40af" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M56.0 80.5 L69.0 80.5"/>
+    <path d="M31.8 34.0 L31.8 68.0"/>
+    <path d="M38.2 34.0 L38.2 68.0"/>
+  </g>
+  <g fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">
+    <text x="35.0" y="28.0" font-size="14" text-anchor="middle" xml:space="preserve">PC</text>
+    <text x="29.5" y="86.0" font-size="16" xml:space="preserve">CH</text>
+    <text x="72.5" y="86.0" font-size="16" xml:space="preserve">CH<tspan dy="4" font-size="11">3</tspan><tspan dy="-4"></tspan></text>
+    <text x="150.0" y="64.0" font-size="15" font-style="italic" xml:space="preserve">Ethylene / Ethylidine</text>
+  </g>
+</svg>

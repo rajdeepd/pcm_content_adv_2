@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 110 42" role="img" aria-labelledby="p10-thiolT">
+  <title id="p10-thiolT">Thiol: R single-bonded to SH</title>
+  <g fill="none" stroke="#1e40af" stroke-width="2.15" stroke-linecap="butt" stroke-linejoin="round">
+    <path d="M22.0 22.0 L44.0 22.0"/>
+  </g>
+  <g fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif" font-size="17">
+    <text x="4" y="28" font-size="17">R</text>
+    <text x="48" y="28" font-size="17">SH</text>
+  </g>
+</svg>

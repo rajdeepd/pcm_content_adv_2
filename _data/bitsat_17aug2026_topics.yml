@@ -1,0 +1,16 @@
+# Topic jump-list for BITSAT (M28) exam paper — 17 Aug 2026, Set-A (16 pages, 130 MCQs)
+- name: "Instructions"
+  start: 1
+  end: 1
+- name: "Physics (Q1–30)"
+  start: 2
+  end: 5
+- name: "Chemistry (Q31–60)"
+  start: 5
+  end: 8
+- name: "English & Logical Reasoning (Q61–90)"
+  start: 8
+  end: 11
+- name: "Mathematics (Q91–130)"
+  start: 12
+  end: 16

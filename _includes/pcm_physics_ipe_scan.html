@@ -1,0 +1,275 @@
+{% comment %}
+  Physics IPE scan viewer. Images:
+  https://pcm-content-adv-2.s3.us-east-1.amazonaws.com/class11/IPE/physics/scans/page-NNN.jpg
+  Usage: {% include pcm_physics_ipe_scan.html page=12 total=515 %}
+{% endcomment %}
+{% assign p = include.page | plus: 0 %}
+{% assign n = include.total | plus: 0 %}
+{% assign prev = p | minus: 1 %}
+{% assign next = p | plus: 1 %}
+{% assign img_file = p | prepend: '000' | slice: -3, 3 | append: '.jpg' %}
+{% assign img = 'https://pcm-content-adv-2.s3.us-east-1.amazonaws.com/class11/IPE/physics/scans/page-' | append: img_file %}
+{% assign next_img_file = next | prepend: '000' | slice: -3, 3 | append: '.jpg' %}
+{% assign next_img = 'https://pcm-content-adv-2.s3.us-east-1.amazonaws.com/class11/IPE/physics/scans/page-' | append: next_img_file %}
+{% assign scan_root = '/class11/modulus/physics/IPE/scan/scan-page-' %}
+{% assign toc = site.data.physics_ipe_toc %}
+
+{% if toc %}
+<div class="pcm-uam-scan-layout pcm-ipe-scan-layout">
+<aside class="pcm-uam-scan-topicnav pcm-uam-scan-topicnav--dock pcm-ipe-toc" aria-label="Contents">
+  <details class="pcm-uam-scan-topics" id="pcm-ipe-toc" data-ipe-book="physics">
+    <summary class="pcm-uam-scan-topicnav-title">Contents</summary>
+    {% for ch in toc %}
+    {% assign ch_parts = ch.name | split: '. ' %}
+    {% assign has_num = false %}
+    {% if ch_parts.size > 1 %}
+      {% assign first_tok = ch_parts[0] %}
+      {% assign first_num = first_tok | plus: 0 %}
+      {% if first_num > 0 %}
+        {% assign has_num = true %}
+        {% assign ch_num = first_tok | append: '.' %}
+        {% assign ch_title = ch.name | remove_first: ch_num | strip %}
+      {% endif %}
+    {% endif %}
+    {% if ch.sections %}
+    <details class="pcm-ipe-toc-ch{% if p >= ch.start and p <= ch.end %} is-active{% endif %}"{% if p >= ch.start and p <= ch.end %} open{% endif %}>
+      <summary>
+        {% if has_num %}<span class="pcm-ipe-toc-ch-num">{{ ch_num }}</span><span class="pcm-ipe-toc-ch-name">{{ ch_title }}</span>{% else %}<span class="pcm-ipe-toc-ch-name pcm-ipe-toc-ch-name--full">{{ ch.name }}</span>{% endif %}
+        <span class="pcm-ipe-toc-pg">{{ ch.book }}</span>
+      </summary>
+      <ol class="pcm-ipe-toc-sec">
+        {% for s in ch.sections %}
+        <li{% if p >= s.start and p <= s.end %} class="is-active"{% endif %}>
+          <a href="{{ scan_root | append: s.start | append: '/' | relative_url }}">
+            <span class="pcm-ipe-toc-sec-name">{{ s.name }}</span>
+            <span class="pcm-ipe-toc-pg">{{ s.book }}</span>
+          </a>
+        </li>
+        {% endfor %}
+      </ol>
+    </details>
+    {% else %}
+    <div class="pcm-ipe-toc-ch{% if p >= ch.start and p <= ch.end %} is-active{% endif %}">
+      <a class="pcm-ipe-toc-ch-link" href="{{ scan_root | append: ch.start | append: '/' | relative_url }}">
+        {% if has_num %}<span class="pcm-ipe-toc-ch-num">{{ ch_num }}</span><span class="pcm-ipe-toc-ch-name">{{ ch_title }}</span>{% else %}<span class="pcm-ipe-toc-ch-name pcm-ipe-toc-ch-name--full">{{ ch.name }}</span>{% endif %}
+        <span class="pcm-ipe-toc-pg">{{ ch.book }}</span>
+      </a>
+    </div>
+    {% endif %}
+    {% endfor %}
+  </details>
+</aside>
+{% endif %}
+<div class="pcm-uam-scan pcm-ipe-scan">
+  <nav class="pcm-uam-scan-nav" aria-label="Physics IPE scan pages">
+    {% if p > 1 %}
+    <a class="pcm-uam-scan-nav-btn" rel="prev" href="{{ scan_root | append: prev | append: '/' | relative_url }}">← {{ prev }}</a>
+    {% else %}
+    <span class="pcm-uam-scan-nav-btn pcm-uam-scan-nav-btn--disabled">←</span>
+    {% endif %}
+    <span class="pcm-uam-scan-nav-label">Scan {{ p }} <span class="pcm-uam-scan-meta">of {{ n }}</span></span>
+    <form class="pcm-uam-page-jump" id="pcm-phys-ipe-jump-{{ p }}" data-total="{{ n }}" data-base="{{ scan_root | relative_url }}" action="#">
+      <label class="pcm-uam-page-jump__label" for="pcm-phys-ipe-jump-input-{{ p }}">Page</label>
+      <input class="pcm-uam-page-jump__input" id="pcm-phys-ipe-jump-input-{{ p }}" type="number" min="1" max="{{ n }}" value="{{ p }}" inputmode="numeric" aria-label="Jump to scan page">
+      <button class="pcm-uam-page-jump__go" type="submit">Go</button>
+    </form>
+    {% if p < n %}
+    <a class="pcm-uam-scan-nav-btn" rel="next" href="{{ scan_root | append: next | append: '/' | relative_url }}">{{ next }} →</a>
+    {% else %}
+    <span class="pcm-uam-scan-nav-btn pcm-uam-scan-nav-btn--disabled">→</span>
+    {% endif %}
+  </nav>
+  <figure class="pcm-uam-scan-figure">
+    <img class="pcm-uam-scan-img" src="{{ img }}" alt="Physics IPE scan page {{ p }}" width="1454" height="2118" loading="eager" decoding="async">
+  </figure>
+  <p class="pcm-uam-scan-foot">Intermediate First Year Physics · Telangana Board · ← → arrow keys turn the page · <a href="{{ '/class11/modulus/physics/IPE/scan/' | relative_url }}">All scans</a></p>
+</div>
+{% if toc %}
+<style>
+  body:has(.pcm-ipe-scan) .main-content-wrap { padding-top: 0.35rem !important; }
+  body:has(.pcm-ipe-scan) .breadcrumb-nav { margin-top: 0 !important; }
+  body:has(.pcm-ipe-scan) .breadcrumb-nav-list { margin-bottom: 0.25rem; }
+  .main-content:has(.pcm-ipe-scan) > main > h3 {
+    margin: 0 0 0.15rem; padding: 0; border: 0;
+    font-size: 1.05rem; font-weight: 650; line-height: 1.25;
+  }
+  .main-content:has(.pcm-ipe-scan) > main > h3 + p { margin: 0 0 0.2rem; }
+  .pcm-uam-scan.pcm-ipe-scan { margin-top: 0.35rem; }
+  .pcm-ipe-scan-layout > .pcm-uam-scan.pcm-ipe-scan { margin-top: 0; }
+  @media (min-width: 66.5rem) {
+    body:has(.pcm-ipe-scan-layout) .side-bar {
+      width: max(14.5rem, calc((100% - 66.5rem) / 2 + 11.25rem));
+    }
+    body:has(.pcm-ipe-scan-layout) .side-bar + .main {
+      margin-left: max(14.5rem, calc((100% - 66.5rem) / 2 + 11.25rem)) !important;
+      margin-right: 3rem;
+    }
+    body.sidebar-collapsed:has(.pcm-ipe-scan-layout) .main,
+    html.pcm-sidebar-start-collapsed:has(.pcm-ipe-scan-layout) .main {
+      margin-left: max(3.5rem, min(max(14.5rem, calc((100% - 66.5rem) / 2 + 11.25rem)), calc(100% - 50rem - 13.8rem))) !important;
+      margin-right: 3rem;
+    }
+    body:has(#pcm-ipe-toc[open]) .side-bar + .main,
+    body.sidebar-collapsed:has(#pcm-ipe-toc[open]) .main,
+    html.pcm-sidebar-start-collapsed:has(#pcm-ipe-toc[open]) .main {
+      margin-right: 13.8rem;
+    }
+  }
+  @media (min-width: 50rem) and (max-width: 66.49rem) {
+    body:has(.pcm-ipe-scan-layout) .side-bar + .main {
+      margin-left: 15.5rem !important;
+    }
+    body.sidebar-collapsed:has(.pcm-ipe-scan-layout) .main,
+    html.pcm-sidebar-start-collapsed:has(.pcm-ipe-scan-layout) .main {
+      margin-left: 3.5rem !important;
+    }
+    body:has(#pcm-ipe-toc[open]) .side-bar + .main,
+    body.sidebar-collapsed:has(#pcm-ipe-toc[open]) .main,
+    html.pcm-sidebar-start-collapsed:has(#pcm-ipe-toc[open]) .main {
+      margin-right: 13.8rem;
+    }
+  }
+  @media (max-width: 49.99rem) {
+    body.sidebar-collapsed:has(.pcm-ipe-scan-layout) .main,
+    html.pcm-sidebar-start-collapsed:has(.pcm-ipe-scan-layout) .main {
+      margin-left: 3rem !important;
+      margin-right: 2.5rem;
+    }
+    body:has(#pcm-ipe-toc[open]) .main,
+    body.sidebar-collapsed:has(#pcm-ipe-toc[open]) .main,
+    html.pcm-sidebar-start-collapsed:has(#pcm-ipe-toc[open]) .main {
+      margin-right: 13.2rem;
+    }
+  }
+  body:has(#pcm-ipe-toc[open]) .pcm-layout-controls.is-collapsed {
+    right: 0.35rem;
+  }
+  @media (min-width: 50rem) {
+    body:has(.pcm-ipe-scan-layout) #search-button {
+      display: none !important;
+    }
+  }
+  .pcm-ipe-scan-layout {
+    display: block; position: relative; overflow: visible; margin-top: 0.15rem;
+  }
+  .pcm-ipe-scan-layout > .pcm-uam-scan {
+    width: 100%; max-width: none; flex: none; min-width: 0;
+  }
+  .pcm-ipe-toc.pcm-uam-scan-topicnav {
+    position: absolute !important; top: 0; bottom: 0;
+    left: calc(100% + 0.45rem) !important; right: auto !important;
+    width: 0 !important; height: auto; flex: none !important;
+    margin: 0 !important; padding: 0 !important; border: 0 !important;
+    background: transparent !important; overflow: visible !important;
+    max-height: none !important; box-shadow: none !important; z-index: 8;
+  }
+  .pcm-ipe-toc > .pcm-uam-scan-topics {
+    position: sticky; top: 0.75rem; transform: none;
+    width: 1.9rem; max-height: calc(100vh - 6rem); overflow: auto;
+    scrollbar-width: none; -ms-overflow-style: none; margin: 0;
+    background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px;
+    padding: 0.35rem 0.12rem; box-shadow: 0 6px 16px rgba(15, 23, 42, 0.1);
+  }
+  .pcm-ipe-toc > .pcm-uam-scan-topics::-webkit-scrollbar { width: 0; height: 0; display: none; }
+  .pcm-ipe-toc > .pcm-uam-scan-topics[open] { width: 12.2rem; padding: 0 0.35rem 0.35rem; }
+  .pcm-ipe-toc .pcm-uam-scan-topicnav-title { font-size: 0.62rem; letter-spacing: 0.04em; margin: 0; }
+  .pcm-ipe-toc.pcm-uam-scan-topicnav--dock > .pcm-uam-scan-topics[open] > summary {
+    position: sticky; top: 0; z-index: 2;
+    background: #f8fafc; padding: 0.4rem 0.35rem 0.32rem;
+    margin: 0 -0.35rem; border-bottom: 1px solid #cbd5e1;
+  }
+  .pcm-ipe-toc > .pcm-uam-scan-topics[open] > summary + .pcm-ipe-toc-ch { border-top: 0; }
+  .pcm-ipe-toc.pcm-uam-scan-topicnav--dock > .pcm-uam-scan-topics:not([open]) > summary {
+    writing-mode: vertical-rl; transform: rotate(180deg); text-align: center; font-size: 0.62rem;
+  }
+  .pcm-ipe-toc a, .pcm-ipe-toc summary {
+    overflow: visible !important; text-overflow: unset !important; white-space: normal !important;
+  }
+  .pcm-ipe-toc-ch { border-top: 1px solid #e2e8f0; margin: 0; }
+  .pcm-ipe-toc-ch > summary {
+    display: grid; grid-template-columns: auto 1.05rem minmax(0, 1fr) 2.6rem;
+    align-items: baseline; column-gap: 0.14rem;
+    cursor: pointer; list-style: none; font-size: 0.65rem; font-weight: 700;
+    line-height: 1.24; padding: 0.24rem 0.32rem; color: #0f172a;
+  }
+  .pcm-ipe-toc-ch > summary::-webkit-details-marker { display: none; }
+  .pcm-ipe-toc-ch > summary::before { content: "▸"; color: #64748b; font-weight: 600; }
+  .pcm-ipe-toc-ch[open] > summary::before { content: "▾"; }
+  .pcm-ipe-toc-ch.is-active > summary { color: #0369a1; }
+  a.pcm-ipe-toc-ch-link {
+    display: grid; grid-template-columns: 1.05rem minmax(0, 1fr) 2.6rem;
+    align-items: baseline; column-gap: 0.14rem;
+    text-decoration: none; color: #0f172a; font-size: 0.65rem; font-weight: 700;
+    line-height: 1.24; padding: 0.24rem 0.32rem; border-radius: 5px;
+  }
+  a.pcm-ipe-toc-ch-link:hover { background: #e2e8f0; text-decoration: none; }
+  .pcm-ipe-toc-ch.is-active > a.pcm-ipe-toc-ch-link { background: #0ea5e9; color: #fff; }
+  .pcm-ipe-toc-ch.is-active > a.pcm-ipe-toc-ch-link .pcm-ipe-toc-pg { color: #e0f2fe; }
+  .pcm-ipe-toc-ch-num { font-variant-numeric: tabular-nums; text-align: left; }
+  .pcm-ipe-toc-ch-name { min-width: 0; text-align: left; }
+  .pcm-ipe-toc-ch-name--full { grid-column: 1 / 3; }
+  .pcm-ipe-toc-ch > summary > .pcm-ipe-toc-ch-name--full { grid-column: 2 / 4; }
+  .pcm-ipe-toc-sec { list-style: none; margin: 0 0 0.2rem; padding: 0 0 0.1rem 0.45rem; }
+  .pcm-ipe-toc-sec a {
+    display: flex; align-items: baseline; justify-content: space-between; gap: 0.28rem;
+    text-decoration: none; color: #334155; font-size: 0.62rem; line-height: 1.25;
+    padding: 0.14rem 0.28rem; border-radius: 4px;
+  }
+  .pcm-ipe-toc-sec a:hover { background: #e2e8f0; }
+  .pcm-ipe-toc-sec li.is-active a { background: #0ea5e9; color: #fff; }
+  .pcm-ipe-toc-sec-name { flex: 1 1 auto; min-width: 0; text-align: left; }
+  .pcm-ipe-toc-pg {
+    flex: 0 0 auto; font-variant-numeric: tabular-nums; font-weight: 700;
+    font-size: 0.58rem; color: #64748b; text-align: right; white-space: nowrap;
+  }
+  .pcm-ipe-toc-sec li.is-active .pcm-ipe-toc-pg,
+  .pcm-ipe-toc-ch.is-active > summary .pcm-ipe-toc-pg { color: #0369a1; }
+  .pcm-ipe-toc-sec li.is-active .pcm-ipe-toc-pg { color: #e0f2fe; }
+</style>
+</div>
+{% endif %}
+{% if p < n %}
+<link rel="prefetch" href="{{ next_img }}" as="image">
+{% endif %}
+<script>
+(function () {
+  var form = document.getElementById('pcm-phys-ipe-jump-{{ p }}');
+  if (!form || form.dataset.pcmScanJumpInit) return;
+  form.dataset.pcmScanJumpInit = '1';
+  var input = form.querySelector('input');
+  var total = parseInt(form.getAttribute('data-total'), 10);
+  var base = form.getAttribute('data-base');
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var page = parseInt(input.value, 10);
+    if (!page || page < 1 || page > total) {
+      form.classList.add('is-invalid');
+      input.focus();
+      return;
+    }
+    window.location.href = base + page + '/';
+  });
+})();
+(function () {
+  var det = document.getElementById('pcm-ipe-toc');
+  if (!det || det.dataset.pcmIpeInit) return;
+  det.dataset.pcmIpeInit = '1';
+  var key = 'pcm-ipe-physics-toc-open';
+  try {
+    var stored = localStorage.getItem(key);
+    if (stored === '0') det.open = false;
+    else if (stored === '1') det.open = true;
+  } catch (e) {}
+  det.addEventListener('toggle', function () {
+    try { localStorage.setItem(key, det.open ? '1' : '0'); } catch (e) {}
+  });
+  var active = det.querySelector('.pcm-ipe-toc-sec li.is-active, .pcm-ipe-toc-ch.is-active');
+  if (active && det.open && det.scrollHeight > det.clientHeight + 4) {
+    var aRect = det.getBoundingClientRect();
+    var r = active.getBoundingClientRect();
+    if (r.top < aRect.top + 36 || r.bottom > aRect.bottom - 12) {
+      det.scrollTop += (r.top - aRect.top) - Math.max(48, Math.floor((det.clientHeight - r.height) / 2));
+    }
+  }
+})();
+</script>

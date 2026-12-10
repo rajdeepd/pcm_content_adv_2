@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="23 13 491 245" role="img" aria-labelledby="t">
+  <title id="t">Dextro and laevo rotation of plane-polarized light</title>
+  <rect x="23" y="13" width="491" height="245" fill="#fff"/>
+  <circle cx="80" cy="70" r="42" fill="none" stroke="#1e3a8a" stroke-width="2"/>
+  <line x1="80" y1="36" x2="80" y2="104" stroke="#0f172a" stroke-width="1.8" stroke-dasharray="4 3" stroke-linecap="round"/>
+  <line x1="60.5" y1="97.9" x2="99.5" y2="42.1" stroke="#0f172a" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M 80,42 A 28 28 0 0 1 96.0,47.2" fill="none" stroke="#64748b" stroke-width="1.4"/>
+  <text x="98.0" y="52.0" text-anchor="middle" font-size="14" fill="#475569" font-family="Georgia, 'Times New Roman', serif">&#952;</text>
+  <text x="150.0" y="55.0" text-anchor="start" font-size="14" fill="#334155" font-family="Georgia, 'Times New Roman', serif">Plane polarized light</text>
+  <text x="150.0" y="75.0" text-anchor="start" font-size="14" fill="#334155" font-family="Georgia, 'Times New Roman', serif">rotated clockwise</text>
+  <text x="150.0" y="95.0" text-anchor="start" font-size="14" fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">dextro-rotatory (d) or (+)</text>
+  <circle cx="80" cy="200" r="42" fill="none" stroke="#1e3a8a" stroke-width="2"/>
+  <line x1="80" y1="166" x2="80" y2="234" stroke="#0f172a" stroke-width="1.8" stroke-dasharray="4 3" stroke-linecap="round"/>
+  <line x1="99.5" y1="227.9" x2="60.5" y2="172.1" stroke="#0f172a" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M 80,172 A 28 28 0 0 0 64.0,177.2" fill="none" stroke="#64748b" stroke-width="1.4"/>
+  <text x="62.0" y="182.0" text-anchor="middle" font-size="14" fill="#475569" font-family="Georgia, 'Times New Roman', serif">&#952;</text>
+  <text x="150.0" y="185.0" text-anchor="start" font-size="14" fill="#334155" font-family="Georgia, 'Times New Roman', serif">Plane polarized light</text>
+  <text x="150.0" y="205.0" text-anchor="start" font-size="14" fill="#334155" font-family="Georgia, 'Times New Roman', serif">rotated anticlockwise</text>
+  <text x="150.0" y="225.0" text-anchor="start" font-size="14" fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">laevo-rotatory (l) or (&#8722;)</text>
+  <path d="M420,40 C440,40 445,70 445,135 C445,200 440,230 420,230" fill="none" stroke="#1e3a8a" stroke-width="2"/>
+  <text x="470.0" y="125.0" text-anchor="middle" font-size="14" fill="#334155" font-family="Georgia, 'Times New Roman', serif">Optically</text>
+  <text x="470.0" y="145.0" text-anchor="middle" font-size="14" fill="#334155" font-family="Georgia, 'Times New Roman', serif">active</text>
+</svg>

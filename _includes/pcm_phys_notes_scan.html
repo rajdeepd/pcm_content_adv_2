@@ -1,0 +1,214 @@
+{% comment %}
+  Physics Phase 2 class-notes scan — prev/next nav, topic jump-list,
+  collapsible scan + typed notes below (chemistry class-notes style).
+  Usage:
+    {% include pcm_phys_notes_scan.html page=1 total=7 title="..." base="..." topics="..." show_typed=true inline_typed=true %}
+    Hub typed-first: add default_view="typed" (scan stays collapsed).
+{% endcomment %}
+{% assign page = include.page | plus: 0 %}
+{% assign total = include.total | plus: 0 %}
+{% assign title = include.title | default: "Physics Class Notes" %}
+{% assign base = include.base | default: '/class11/modulus/physics/phase2/class-notes/work-power-energy' %}
+{% assign scan_root = base | append: '/scan/scan-page-' %}
+{% assign typed_root = base | append: '/typed/typed-page-' %}
+{% comment %} Bases listed in site.s3_scan_bases load their page images from S3 (same path); the PNGs are excluded from the Pages build. {% endcomment %}
+{% if site.s3_scan_bases contains base %}
+{% assign img_host = site.s3_scan_host %}
+{% else %}
+{% assign img_host = '/pcm_content_adv_2' %}
+{% endif %}
+{% assign img_root = img_host | append: base | append: '/scans/page-' %}
+{% assign scan_img = img_root | append: page | append: '.png' %}
+{% assign raw_img = '' %}
+{% if include.cleaned == true or include.cleaned == 'true' %}
+{% assign scan_img = img_host | append: base | append: '/scans-cleaned/page-' | append: page | append: '.png' %}
+{% assign raw_img = img_root | append: page | append: '.png' %}
+{% comment %} cleaned_pages="1,2,5": only these pages have a cleaned sheet; the rest show the raw photo alone. {% endcomment %}
+{% if include.cleaned_pages %}
+{% assign cleaned_list = include.cleaned_pages | split: ',' %}
+{% assign page_str = page | append: '' %}
+{% unless cleaned_list contains page_str %}
+{% assign scan_img = raw_img %}
+{% assign raw_img = '' %}
+{% endunless %}
+{% endif %}
+{% endif %}
+{% assign prev_page = page | minus: 1 %}
+{% assign next_page = page | plus: 1 %}
+{% assign prev_href = include.prev_href | default: '' %}
+{% assign next_href = include.next_href | default: '' %}
+{% assign prev_label = include.prev_label | default: '←' %}
+{% assign next_label = include.next_label | default: '→' %}
+{% assign default_typed = false %}
+{% if include.default_view == 'typed' %}
+  {% assign default_typed = true %}
+{% endif %}
+{% if default_typed %}
+  {% assign nav_root = typed_root %}
+  {% assign jump_label = 'Go to typed page' %}
+  {% assign nav_kind = 'typed' %}
+{% else %}
+  {% assign nav_root = scan_root %}
+  {% assign jump_label = 'Go to scan page' %}
+  {% assign nav_kind = 'scan' %}
+{% endif %}
+{% if include.src_offset %}
+  {% assign src_page = page | plus: include.src_offset %}
+{% endif %}
+{% if include.topics %}
+{% assign topics = site.data[include.topics] %}
+{% else %}
+{% assign topics = nil %}
+{% endif %}
+{% assign dock_toc = false %}
+{% if include.dock_toc == true or include.dock_toc == 'true' %}
+{% assign dock_toc = true %}
+{% endif %}
+{% if include.show_typed == false or include.show_typed == 'false' %}
+{% assign show_typed = false %}
+{% else %}
+{% assign show_typed = true %}
+{% endif %}
+
+{% if dock_toc %}
+<div class="pcm-uam-scan-layout pcm-ipe-scan-layout">
+{% include pcm_notes_ipe_toc.html toc_key=include.toc page=page scan_root=nav_root book=include.toc_book %}
+<div class="pcm-uam-scan pcm-cpp-scan pcm-ipe-scan" data-book-page="{{ page }}" data-pdf-page="{{ page }}" data-jump-max="{{ total }}">
+{% else %}
+<div class="pcm-uam-scan-layout">
+<div class="pcm-uam-scan pcm-cpp-scan" data-book-page="{{ page }}" data-pdf-page="{{ page }}" data-jump-max="{{ total }}">
+{% endif %}
+  <nav class="pcm-uam-scan-nav" aria-label="Scan page navigation">
+    {% if prev_href != '' %}
+    <a class="pcm-uam-scan-nav-btn" href="{{ prev_href | relative_url }}" rel="prev">{{ prev_label }}</a>
+    {% elsif page > 1 %}
+    <a class="pcm-uam-scan-nav-btn" href="{{ nav_root | append: prev_page | append: '/' | relative_url }}" rel="prev">← p.&nbsp;{{ prev_page }}</a>
+    {% else %}
+    <span class="pcm-uam-scan-nav-btn pcm-uam-scan-nav-btn--disabled" aria-hidden="true">←</span>
+    {% endif %}
+    <span class="pcm-uam-scan-nav-label">{{ title }} <span class="pcm-uam-scan-meta">· {% if default_typed %}typed {% endif %}p.&nbsp;{{ page }}/{{ total }}</span></span>
+    <form class="pcm-uam-page-jump" role="search" aria-label="{{ jump_label }}" data-jump-prefix="{{ nav_root | relative_url }}" data-jump-suffix="/" data-jump-min="1" data-jump-max="{{ total }}">
+      <label class="pcm-uam-page-jump__label" for="pcm-scan-jump-input">Go to p.</label>
+      <input class="pcm-uam-page-jump__input" id="pcm-scan-jump-input" type="number" inputmode="numeric" min="1" max="{{ total }}" step="1" placeholder="{{ page }}" aria-label="{{ nav_kind }} page number" />
+      <button class="pcm-uam-page-jump__go" type="submit">Go</button>
+    </form>
+    {% if next_href != '' %}
+    <a class="pcm-uam-scan-nav-btn" href="{{ next_href | relative_url }}" rel="next">{{ next_label }}</a>
+    {% elsif page < total %}
+    <a class="pcm-uam-scan-nav-btn" href="{{ nav_root | append: next_page | append: '/' | relative_url }}" rel="next">p.&nbsp;{{ next_page }} →</a>
+    {% else %}
+    <span class="pcm-uam-scan-nav-btn pcm-uam-scan-nav-btn--disabled" aria-hidden="true">→</span>
+    {% endif %}
+  </nav>
+  {% if default_typed %}
+  {% assign hub_typed_url = typed_root | append: page | append: '/' %}
+  <div class="pcm-scan-typed-embed pcm-scan-typed-embed--hub">
+    <div class="pcm-scan-typed-embed-summary">
+      <span style="font-weight:700;font-size:0.88rem;display:flex;align-items:center;gap:0.4rem;font-family:system-ui,-apple-system,sans-serif;">Typed notes — p.&nbsp;{{ page }}</span>
+      <a href="{{ hub_typed_url | relative_url }}" class="pcm-uam-scan-nav-btn" style="background:#0284c7;color:white !important;padding:0.35rem 0.85rem;border-radius:6px;text-decoration:none;font-weight:700;font-size:0.82rem;border:none;margin:0;display:inline-block;">Open full page →</a>
+    </div>
+    <iframe class="pcm-scan-typed-iframe" src="{{ hub_typed_url | append: '?embed=1' | relative_url }}" title="Typed p. {{ page }} · {{ title }}" loading="eager" scrolling="yes"></iframe>
+  </div>
+  <details class="pcm-uam-scan-collapse">
+    <summary class="pcm-uam-scan-collapse-summary">Book scan <span class="pcm-uam-scan-collapse-hint">(click to expand)</span></summary>
+    {% assign scan_alt = title | append: ' — page ' | append: page | append: ' (scan)' %}
+    {% if raw_img != '' %}
+    {% include pcm_chem_scan_source.html scan_img=scan_img raw_img=raw_img alt=scan_alt loading='lazy' %}
+    {% else %}
+    {% include pcm_chem_scan_source.html scan_img=scan_img alt=scan_alt loading='lazy' %}
+    {% endif %}
+  </details>
+  {% elsif include.inline_typed == true or include.inline_typed == 'true' %}
+  <details class="pcm-uam-scan-collapse" open>
+    <summary class="pcm-uam-scan-collapse-summary">Book scan <span class="pcm-uam-scan-collapse-hint">(click to minimise)</span></summary>
+    {% assign scan_alt = title | append: ' — page ' | append: page %}
+    {% if raw_img != '' %}
+    {% include pcm_chem_scan_source.html scan_img=scan_img raw_img=raw_img alt=scan_alt loading='eager' %}
+    {% else %}
+    {% include pcm_chem_scan_source.html scan_img=scan_img alt=scan_alt loading='eager' %}
+    {% endif %}
+  </details>
+  {% else %}
+  {% assign scan_alt = title | append: ' — page ' | append: page %}
+  {% if raw_img != '' %}
+  {% include pcm_chem_scan_source.html scan_img=scan_img raw_img=raw_img alt=scan_alt loading='eager' %}
+  {% else %}
+  {% include pcm_chem_scan_source.html scan_img=scan_img alt=scan_alt loading='eager' %}
+  {% endif %}
+  {% endif %}
+  <p class="pcm-uam-scan-foot">
+    {% if default_typed %}
+    <a href="{{ typed_root | append: page | append: '/' | relative_url }}">Typed p.&nbsp;{{ page }}</a>
+    · <a href="{{ base | append: '/typed/' | relative_url }}">All typed</a>
+    · <a href="{{ scan_root | append: page | append: '/' | relative_url }}">Scan p.&nbsp;{{ page }}</a>
+    ·
+    {% elsif show_typed %}
+    <a href="{{ typed_root | append: page | append: '/' | relative_url }}">Typed p.&nbsp;{{ page }}</a>
+    · <a href="{{ base | append: '/typed/' | relative_url }}">All typed</a>
+    ·
+    {% endif %}
+    {% if topics %}<a href="{{ base | append: '/topic-map/' | relative_url }}">Topic map</a> · {% endif %}
+    <a href="{{ base | append: '/scan/' | relative_url }}">All scans</a>
+    ·     <a href="{{ base | append: '/' | relative_url }}">Notes hub</a>
+    · <a href="?kindle=1" class="pcm-kindle-enter" title="Two-page reading mode (K)">Kindle mode</a>
+    · arrow keys ← → to turn pages
+  </p>
+  {% if src_page and include.src_dir %}
+  {% assign src_pad = src_page | prepend: '00' | slice: -2, 2 %}
+  <p class="pcm-uam-scan-srcref">
+    Original: <a href="{{ '/pcm_content_adv_2/' | append: include.src_dir | append: '/page-' | append: src_pad | append: '.png' }}" target="_blank" rel="noopener">{{ include.src_label | default: 'source scan' }} — p.&nbsp;{{ src_page }}</a>
+  </p>
+  {% endif %}
+  {% if show_typed and default_typed != true %}
+  {% assign typed_url = typed_root | append: page | append: '/' %}
+  {% assign typed_label = 'Typed p. ' | append: page | append: ' · ' | append: title %}
+  {% if include.inline_typed == true or include.inline_typed == 'true' %}
+  <div class="pcm-scan-typed-embed">
+    <div class="pcm-scan-typed-embed-summary">
+      <span style="font-weight:700;font-size:0.88rem;display:flex;align-items:center;gap:0.4rem;font-family:system-ui,-apple-system,sans-serif;">✏️ Typed notes — {{ typed_label }}</span>
+      <a href="{{ typed_url | relative_url }}" target="_blank" rel="noopener" class="pcm-uam-scan-nav-btn" style="background:#0284c7;color:white !important;padding:0.35rem 0.85rem;border-radius:6px;text-decoration:none;font-weight:700;font-size:0.82rem;border:none;margin:0;display:inline-block;">Open in new tab →</a>
+    </div>
+    <iframe class="pcm-scan-typed-iframe" src="{{ typed_url | append: '?embed=1' | relative_url }}" title="{{ typed_label }}" loading="lazy" scrolling="no"></iframe>
+  </div>
+  {% else %}
+  {% include pcm_exbook_typed_embed.html url=typed_url label=typed_label %}
+  {% endif %}
+  {% endif %}
+</div>
+{% if topics and dock_toc != true %}
+<aside class="pcm-uam-scan-topicnav" aria-label="Jump to topic">
+  <p class="pcm-uam-scan-topicnav-title">Topics</p>
+  <ol class="pcm-uam-scan-topicnav-list">
+    {% for t in topics %}
+    <li{% if page >= t.start and page <= t.end %} class="is-active"{% endif %}>
+      <a href="{{ nav_root | append: t.start | append: '/' | relative_url }}">
+        <span class="pcm-uam-scan-topicnav-range">p.&nbsp;{{ t.start }}{% if t.end != t.start %}–{{ t.end }}{% endif %}</span>
+        <span class="pcm-uam-scan-topicnav-name">{{ t.name }}</span>
+      </a>
+    </li>
+    {% endfor %}
+  </ol>
+</aside>
+{% endif %}
+</div>
+
+<script>
+(function () {
+  var form = document.querySelector('.pcm-uam-scan-nav .pcm-uam-page-jump');
+  if (!form || form.dataset.pcmScanJumpInit) return;
+  form.dataset.pcmScanJumpInit = '1';
+  var input = form.querySelector('.pcm-uam-page-jump__input');
+  var prefix = form.getAttribute('data-jump-prefix') || '';
+  var suffix = form.getAttribute('data-jump-suffix') || '/';
+  var min = parseInt(form.getAttribute('data-jump-min'), 10);
+  var max = parseInt(form.getAttribute('data-jump-max'), 10);
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var n = parseInt(input.value, 10);
+    if (isNaN(n)) return;
+    if (!isNaN(min) && n < min) n = min;
+    if (!isNaN(max) && n > max) n = max;
+    window.location.href = prefix + n + suffix;
+  });
+})();
+</script>

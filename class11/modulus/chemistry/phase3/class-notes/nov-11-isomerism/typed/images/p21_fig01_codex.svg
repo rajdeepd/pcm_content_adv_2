@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" role="img" aria-labelledby="t">
+  <title id="t">Aldehyde + phenylhydrazine to anti and syn phenylhydrazones</title>
+  <rect width="600" height="360" fill="#fff"/>
+  <g transform="translate(95 -5)">
+    <line x1="102" y1="79" x2="71" y2="54" stroke="#1e3a8a" stroke-width="2.25" stroke-linecap="round"/>
+    <line x1="102" y1="97" x2="71" y2="122" stroke="#1e3a8a" stroke-width="2.25" stroke-linecap="round"/>
+    <text x="65" y="52" font-size="22" text-anchor="end" fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">R</text>
+    <text x="65" y="133" font-size="22" text-anchor="end" fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">H</text>
+    <text x="114" y="94" font-size="22" text-anchor="middle" fill="#0f172a" font-family="Georgia, 'Times New Roman', serif" font-weight="700">C</text>
+    <text x="114" y="46" font-size="22" text-anchor="middle" fill="#0f172a" font-family="Georgia, 'Times New Roman', serif" font-weight="700">O</text>
+    <line x1="110" y1="51" x2="110" y2="75" stroke="#0f172a" stroke-width="2.25" stroke-linecap="round"/>
+    <line x1="118" y1="51" x2="118" y2="75" stroke="#0f172a" stroke-width="2.25" stroke-linecap="round"/>
+    <text x="157" y="94" font-size="24" text-anchor="middle" fill="#0f172a" font-family="Georgia, 'Times New Roman', serif">+</text>
+    <text x="227" y="94" font-size="22" text-anchor="middle" fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">H₂N–NHPh</text>
+    <text x="227" y="118" font-size="19" text-anchor="middle" fill="#334155" font-family="Georgia, 'Times New Roman', serif">Phenylhydrazine</text>
+  </g>
+  <text x="307" y="147" font-size="19" fill="#334155" font-family="Georgia, serif">−H₂O, Δ</text>
+  <path d="M 285,127 V 169" stroke="#334155" stroke-width="2.5"/>
+  <path d="M 278,164 L 285,174 L 292,164 Z" fill="#334155"/>
+  <g transform="translate(-340 160)">
+    <line x1="471" y1="79" x2="440" y2="54" stroke="#1e3a8a" stroke-width="2.25" stroke-linecap="round"/>
+    <line x1="471" y1="97" x2="440" y2="122" stroke="#1e3a8a" stroke-width="2.25" stroke-linecap="round"/>
+    <text x="434" y="52" font-size="22" text-anchor="end" fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">R</text>
+    <text x="434" y="133" font-size="22" text-anchor="end" fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">H</text>
+    <text x="483" y="94" font-size="22" text-anchor="middle" fill="#0f172a" font-family="Georgia, 'Times New Roman', serif" font-weight="700">C</text>
+    <text x="546" y="94" font-size="22" text-anchor="middle" fill="#0f172a" font-family="Georgia, 'Times New Roman', serif" font-weight="700">N</text>
+    <line x1="496" y1="84" x2="533" y2="84" stroke="#0f172a" stroke-width="2.25" stroke-linecap="round"/>
+    <line x1="496" y1="92" x2="533" y2="92" stroke="#0f172a" stroke-width="2.25" stroke-linecap="round"/>
+    <line x1="558" y1="79" x2="586" y2="56" stroke="#1e3a8a" stroke-width="2.25" stroke-linecap="round"/>
+    <text x="594" y="59" font-size="22" text-anchor="start" fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">NHPh</text>
+    <circle cx="574" cy="118" r="1.7" fill="#1e3a8a"/>
+    <circle cx="580" cy="118" r="1.7" fill="#1e3a8a"/>
+    <text x="492" y="164" font-size="19" text-anchor="middle" fill="#334155" font-family="Georgia, 'Times New Roman', serif">Anti aldehyde<tspan x="492" dy="22">phenylhydrazone</tspan></text>
+  </g>
+  <g transform="translate(-325 160)">
+    <line x1="738" y1="79" x2="707" y2="54" stroke="#1e3a8a" stroke-width="2.25" stroke-linecap="round"/>
+    <line x1="738" y1="97" x2="707" y2="122" stroke="#1e3a8a" stroke-width="2.25" stroke-linecap="round"/>
+    <text x="701" y="52" font-size="22" text-anchor="end" fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">R</text>
+    <text x="701" y="133" font-size="22" text-anchor="end" fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">H</text>
+    <text x="750" y="94" font-size="22" text-anchor="middle" fill="#0f172a" font-family="Georgia, 'Times New Roman', serif" font-weight="700">C</text>
+    <text x="813" y="94" font-size="22" text-anchor="middle" fill="#0f172a" font-family="Georgia, 'Times New Roman', serif" font-weight="700">N</text>
+    <line x1="763" y1="84" x2="800" y2="84" stroke="#0f172a" stroke-width="2.25" stroke-linecap="round"/>
+    <line x1="763" y1="92" x2="800" y2="92" stroke="#0f172a" stroke-width="2.25" stroke-linecap="round"/>
+    <line x1="825" y1="97" x2="853" y2="120" stroke="#1e3a8a" stroke-width="2.25" stroke-linecap="round"/>
+    <text x="861" y="127" font-size="22" text-anchor="start" fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">NHPh</text>
+    <circle cx="841" cy="58" r="1.7" fill="#1e3a8a"/>
+    <circle cx="847" cy="58" r="1.7" fill="#1e3a8a"/>
+    <text x="759" y="164" font-size="19" text-anchor="middle" fill="#334155" font-family="Georgia, 'Times New Roman', serif">Syn aldehyde<tspan x="759" dy="22">phenylhydrazone</tspan></text>
+  </g>
+  <g transform="translate(-333 160)">
+    <text x="619" y="94" font-size="24" text-anchor="middle" fill="#0f172a" font-family="Georgia, 'Times New Roman', serif">+</text>
+  </g>
+</svg>

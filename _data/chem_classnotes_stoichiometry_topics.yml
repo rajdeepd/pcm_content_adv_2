@@ -1,0 +1,21 @@
+# Stoichiometry Class Notes — topic map (scan page ranges).
+- name: "Basic Mole Concept & Laws"
+  start: 1
+  end: 25
+  slug: "basic-mole-concept-laws"
+- name: "Empirical & Molecular Formulas"
+  start: 26
+  end: 51
+  slug: "empirical-molecular-formulas"
+- name: "Stoichiometry & Limiting Reagents"
+  start: 52
+  end: 76
+  slug: "stoichiometry-limiting-reagents"
+- name: "Concentration Terms"
+  start: 77
+  end: 101
+  slug: "concentration-terms"
+- name: "Equivalent Concept & Titrations"
+  start: 102
+  end: 130
+  slug: "equivalent-concept-titrations"

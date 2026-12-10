@@ -1,0 +1,40 @@
+# Straight Lines Class Notes — topic map (page ranges) for the right-side scan navigator.
+- name: "Coordinate Basics & Triangle Centres I"
+  start: 76
+  end: 91
+- name: "Triangle Formulas (Incentre, Cosine Rule)"
+  start: 98
+  end: 104
+- name: "Triangle Centres (Orthocentre, Circumcentre)"
+  start: 105
+  end: 116
+- name: "Slope, Inclination & Equation of a Line"
+  start: 117
+  end: 126
+- name: "Transformation of Axes (Shift & Rotation)"
+  start: 127
+  end: 131
+- name: "Concyclic Points & Triangle-Centre Ratios"
+  start: 132
+  end: 133
+- name: "Locus of a Point"
+  start: 134
+  end: 142
+- name: "Forms of the Equation of a Line"
+  start: 143
+  end: 149
+- name: "Mixed Practice (Locus, Forms & Intercepts)"
+  start: 150
+  end: 165
+- name: "Line–Line Relations, Distance & Angle Bisectors"
+  start: 166
+  end: 186
+- name: "Concurrency, Ceva & Path Optimisation"
+  start: 187
+  end: 192
+- name: "Pair of Straight Lines"
+  start: 193
+  end: 205
+- name: "Homogenisation & Angle of a Chord"
+  start: 206
+  end: 208

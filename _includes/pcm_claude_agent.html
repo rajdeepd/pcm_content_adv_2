@@ -1,0 +1,103 @@
+<script>
+(function () {
+  try {
+    if (localStorage.getItem("pcm-claude-open") === "1" && localStorage.getItem("pcm-claude-fs") === "1") {
+      document.documentElement.classList.add("pcm-claude-fs");
+      var w = parseFloat(localStorage.getItem("pcm-claude-split-w") || "");
+      if (w > 160) document.documentElement.style.setProperty("--pcm-claude-page-w", w + "px");
+    }
+  } catch (e) {}
+})();
+</script>
+<div class="pcm-claude-agent no-print" id="pcmClaudeAgent"
+  data-katex-js="{{ '/assets/katex/katex.min.js' | relative_url }}"
+  data-katex-css="{{ '/assets/katex/katex.min.css' | relative_url }}"
+  data-katex-mhchem="{{ '/assets/katex/mhchem.min.js' | relative_url }}"
+  data-search="{{ '/assets/js/search-data.json' | relative_url }}"
+  data-base="{{ site.baseurl }}/">
+  <button type="button" class="pcm-claude-fab" id="pcmClaudeFab" aria-expanded="false" aria-controls="pcmClaudePanel" title="Claude tutor. Select a line or heading, then ⌘L (⌘⇧L if the browser takes ⌘L).">
+    <span class="pcm-claude-fab-dot" id="pcmClaudeFabDot" hidden></span>
+    Claude
+  </button>
+  <section class="pcm-claude-panel" id="pcmClaudePanel" hidden>
+    <header class="pcm-claude-head">
+      <div>
+        <p class="pcm-claude-kicker">Anthropic cloud · this laptop</p>
+        <p class="pcm-claude-here" id="pcmClaudeHere">Showing this page…</p>
+        <h2>Claude</h2>
+      </div>
+      <div class="pcm-claude-head-actions">
+        <button type="button" class="pcm-claude-iconbtn" id="pcmClaudeFsBtn" title="Full screen — page as side pane">Full</button>
+        <button type="button" class="pcm-claude-iconbtn" id="pcmClaudeHistBtn" title="Saved chats on this laptop">Chats</button>
+        <button type="button" class="pcm-claude-iconbtn" id="pcmClaudeSettingsBtn" title="API key and model">Key</button>
+        <button type="button" class="pcm-claude-iconbtn" id="pcmClaudeClearBtn" title="Start a new chat (current one stays in Chats)">New</button>
+        <button type="button" class="pcm-claude-iconbtn" id="pcmClaudeResetBtn" title="Reset this chat — stop the reply and delete this thread">Reset</button>
+        <button type="button" class="pcm-claude-iconbtn" id="pcmClaudeCopyMdBtn" title="Copy last reply as Markdown. Shift-click copies the whole chat.">Copy md</button>
+        <button type="button" class="pcm-claude-iconbtn" id="pcmClaudeCloseBtn" title="Close">Close</button>
+      </div>
+    </header>
+    <div class="pcm-claude-settings" id="pcmClaudeSettings">
+      <p>This is <strong>Anthropic Claude in the cloud</strong> — the same Messages API as claude.ai — called from <em>this browser</em>. It is not a Cursor Cloud Agent and not a local model. The API key stays in <code>localStorage</code> on this laptop and is reused on every page. Requests go to <code>api.anthropic.com</code>.</p>
+      <p>Replies render as <strong>Markdown</strong>, <strong>LaTeX</strong> (<code>$...$</code> / <code>$$...$$</code>), and <strong>inline SVG</strong>. Use <strong>Copy md</strong> on a reply (or in the header) to copy the raw Markdown — including <code>$...$</code> and fenced SVG — so you can paste it into a typed page. Shift-click the header button to copy the whole chat. On <code>localhost</code> a figure’s <strong>Replace</strong> button writes over the matching SVG in the page’s <code>images/</code> folder (Chrome / Edge). Pick that folder once; later replaces reuse it. This is hidden on GitHub Pages. Chats and Claude mode (open / full screen / pane width) stay on this laptop when you change typed or scan pages. Drag the blue bar to resize the notes pane. On a typed page the one-hop <strong>knowledge-graph rail</strong> stays on the notes side of that bar. On the full graph page Claude sits beside the graph instead of hiding. You can <strong>paste or attach</strong> a photo of a scan or notebook; optionally send the page’s own scan/figures too. On a typed or scan page, <strong>Page → Add</strong> (or writing “page 12” in the message) pulls that page’s notes and scan into the reply. Asking to open another page on this site — a phasebook scan, a booklet page such as 7.11, or a link already on the page — fetches that page, and a scan image when the page is a scan. For a question, Claude first searches <em>this site</em> and reads the matching pages, then answers from those notes.</p>
+      <label for="pcmClaudeKey">API key</label>
+      <input id="pcmClaudeKey" type="password" autocomplete="off" spellcheck="false" placeholder="sk-ant-…" />
+      <label for="pcmClaudeModel">Model</label>
+      <select id="pcmClaudeModel">
+        <option value="claude-sonnet-4-6">Claude Sonnet 4.6</option>
+        <option value="claude-haiku-4-5">Claude Haiku 4.5</option>
+        <option value="claude-opus-4-6">Claude Opus 4.6</option>
+      </select>
+      <p>Select a line, or click in a heading, and press <kbd>⌘L</kbd> (Ctrl+L, or <kbd>⌘⇧L</kbd> if the browser opens the address bar). That passage is attached to the next question. A heading attaches the whole section under it. The same button appears next to a selection.</p>
+      <label class="pcm-claude-check">
+        <input type="checkbox" id="pcmClaudeUsePage" checked />
+        Send the current page text as context
+      </label>
+      <label class="pcm-claude-check">
+        <input type="checkbox" id="pcmClaudeUseScan" checked />
+        Include this page’s scan / figures
+      </label>
+      <label class="pcm-claude-check">
+        <input type="checkbox" id="pcmClaudeUseSite" checked />
+        Search this site first and read the matching pages
+      </label>
+      <div class="pcm-claude-settings-actions">
+        <button type="button" class="pcm-claude-btn" id="pcmClaudeSaveKey">Save key</button>
+        <button type="button" class="pcm-claude-btn pcm-claude-btn--ghost" id="pcmClaudeForgetKey">Remove key</button>
+      </div>
+      <p class="pcm-claude-status" id="pcmClaudeKeyStatus"></p>
+    </div>
+    <div class="pcm-claude-history" id="pcmClaudeHistory" hidden>
+      <div class="pcm-claude-history-bar">
+        <strong>Saved chats</strong>
+        <span class="pcm-claude-history-actions">
+          <button type="button" class="pcm-claude-iconbtn" id="pcmClaudeNewBtn" title="Start a new chat (current one stays in Chats)">New</button>
+          <button type="button" class="pcm-claude-iconbtn" id="pcmClaudeResetAllBtn" title="Delete every saved chat on this laptop">Reset all</button>
+        </span>
+      </div>
+      <div class="pcm-claude-history-list" id="pcmClaudeHistoryList"></div>
+    </div>
+    <div class="pcm-claude-log" id="pcmClaudeLog" aria-live="polite"></div>
+    <form class="pcm-claude-form" id="pcmClaudeForm">
+      <div class="pcm-claude-pending" id="pcmClaudePending" hidden></div>
+      <div class="pcm-claude-quotes" id="pcmClaudeQuotes" hidden></div>
+      <div class="pcm-claude-refbar" id="pcmClaudeRefbar">
+        <label for="pcmClaudePageNum">Page</label>
+        <input id="pcmClaudePageNum" type="text" inputmode="decimal" placeholder="3.6" aria-label="Book page or scan number in this book" />
+        <button type="button" class="pcm-claude-iconbtn" id="pcmClaudeAddPage" title="Attach that page’s notes and scan to the next reply">Add</button>
+        <div class="pcm-claude-refs" id="pcmClaudeRefs" hidden></div>
+      </div>
+      <textarea id="pcmClaudeInput" rows="2" placeholder="Ask a question — Claude looks up this site first…"></textarea>
+      <div class="pcm-claude-form-actions">
+        <input id="pcmClaudeFile" type="file" accept="image/png,image/jpeg,image/webp,image/gif" multiple hidden />
+        <button type="button" class="pcm-claude-iconbtn" id="pcmClaudeAttachBtn" title="Attach image">Image</button>
+        <button type="submit" class="pcm-claude-btn" id="pcmClaudeSend">Send</button>
+        <button type="button" class="pcm-claude-btn pcm-claude-btn--stop" id="pcmClaudeStop" hidden>Stop</button>
+      </div>
+    </form>
+  </section>
+  <div class="pcm-claude-split" id="pcmClaudeSplit" role="slider" tabindex="0" aria-orientation="vertical" aria-label="Resize page and Claude" aria-valuemin="220" aria-valuemax="1200"></div>
+</div>
+
+<link rel="stylesheet" href="{{ '/assets/css/pcm-claude-agent.css' | relative_url }}">
+
+<script src="{{ '/assets/js/pcm-claude-agent.js' | relative_url }}?v=5"></script>

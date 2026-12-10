@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 210" role="img" aria-labelledby="p3dblT">
+  <title id="p3dblT">Expanded formula of a five-membered ring with two double bonds and oxygen, beside its bond-line drawing</title>
+  <g font-family="Georgia, 'Times New Roman', serif" font-size="18" fill="#1e3a8a">
+    <text x="4" y="38">CH</text>
+    <text x="86" y="38">CH</text>
+    <text x="4" y="100">CH</text>
+    <text x="86" y="100">CH</text>
+    <text x="50" y="168">O</text>
+  </g>
+  <path d="M40 30 L82 30" fill="none" stroke="#1e40af" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M18 48 L18 78" fill="none" stroke="#1e40af" stroke-width="1.7" stroke-linecap="round"/>
+  <path d="M27 48 L27 78" fill="none" stroke="#1e40af" stroke-width="1.7" stroke-linecap="round"/>
+  <path d="M100 48 L100 78" fill="none" stroke="#1e40af" stroke-width="1.7" stroke-linecap="round"/>
+  <path d="M109 48 L109 78" fill="none" stroke="#1e40af" stroke-width="1.7" stroke-linecap="round"/>
+  <path d="M24 108 L52 146" fill="none" stroke="#1e40af" stroke-width="1.7" stroke-linecap="round"/>
+  <path d="M104 108 L68 146" fill="none" stroke="#1e40af" stroke-width="1.7" stroke-linecap="round"/>
+  <path d="M250 46 L370 46 L418 124 L310 190 L202 124 Z" fill="none" stroke="#1e40af" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M246 64 L214 116" fill="none" stroke="#1e40af" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M374 64 L406 116" fill="none" stroke="#1e40af" stroke-width="2.2" stroke-linecap="round"/>
+  <circle cx="310" cy="190" r="14" fill="#fff" stroke="#1e40af" stroke-width="2"/>
+  <text x="303" y="196" font-family="Georgia, 'Times New Roman', serif" font-size="16" fill="#1e3a8a">O</text>
+  <text x="436" y="120" font-family="Georgia, 'Times New Roman', serif" font-size="16" fill="#1e3a8a">(Double bonds)</text>
+</svg>

@@ -1,0 +1,334 @@
+# Phase and Ex Book — contents for the right-edge dock on scan pages.
+# start/end are scan numbers (printed page = scan − 2). Day starts come from the DAY-N banners;
+# a day that shares a page with the previous day's answer key starts on that shared page.
+- name: "Front matter"
+  book: "1–4"
+  start: 1
+  end: 4
+- name: "1. Centre of Mass"
+  book: "5–106"
+  start: 5
+  end: 106
+  sections:
+    - name: "Theory"
+      book: "5–12"
+      start: 5
+      end: 12
+    - name: "Day 1"
+      book: "13–14"
+      start: 13
+      end: 14
+    - name: "Day 2"
+      book: "15–16"
+      start: 15
+      end: 16
+    - name: "Day 3"
+      book: "17–19"
+      start: 17
+      end: 19
+    - name: "Day 4"
+      book: "20–24"
+      start: 20
+      end: 24
+    - name: "Day 5"
+      book: "25–30"
+      start: 25
+      end: 30
+    - name: "Day 6"
+      book: "31–32"
+      start: 31
+      end: 32
+    - name: "Day 7"
+      book: "33–35"
+      start: 33
+      end: 35
+    - name: "Day 8"
+      book: "36–39"
+      start: 36
+      end: 39
+    - name: "Day 9"
+      book: "40–45"
+      start: 40
+      end: 45
+    - name: "Day 10"
+      book: "46–49"
+      start: 46
+      end: 49
+    - name: "Day 11"
+      book: "50–53"
+      start: 50
+      end: 53
+    - name: "Day 12"
+      book: "54–67"
+      start: 54
+      end: 67
+    - name: "Day 13"
+      book: "68–71"
+      start: 68
+      end: 71
+    - name: "Day 14"
+      book: "72–74"
+      start: 72
+      end: 74
+    - name: "Day 15"
+      book: "75–81"
+      start: 75
+      end: 81
+    - name: "Day 16"
+      book: "82–84"
+      start: 82
+      end: 84
+    - name: "Day 17 · Collisions"
+      book: "85–88"
+      start: 85
+      end: 88
+    - name: "Impulse"
+      book: "89–91"
+      start: 89
+      end: 91
+    - name: "Day 17 · Mains"
+      book: "92–99"
+      start: 92
+      end: 99
+    - name: "Day 17 · Advanced key"
+      book: "100"
+      start: 100
+      end: 100
+    - name: "Variable mass"
+      book: "101–102"
+      start: 101
+      end: 102
+    - name: "Day 18"
+      book: "103–106"
+      start: 103
+      end: 106
+- name: "2. Rotational Mechanics"
+  book: "107–278"
+  start: 107
+  end: 278
+  sections:
+    - name: "Theory"
+      book: "107–113"
+      start: 107
+      end: 113
+    - name: "Day 1"
+      book: "114–119"
+      start: 114
+      end: 119
+    - name: "Day 2"
+      book: "120–129"
+      start: 120
+      end: 129
+    - name: "Day 3"
+      book: "130–132"
+      start: 130
+      end: 132
+    - name: "Day 4"
+      book: "133"
+      start: 133
+      end: 133
+    - name: "Day 5"
+      book: "134"
+      start: 134
+      end: 134
+    - name: "Day 6"
+      book: "135"
+      start: 135
+      end: 135
+    - name: "Day 7"
+      book: "136–139"
+      start: 136
+      end: 139
+    - name: "Day 8"
+      book: "140–141"
+      start: 140
+      end: 141
+    - name: "Day 9"
+      book: "142–143"
+      start: 142
+      end: 143
+    - name: "Day 10"
+      book: "144–154"
+      start: 144
+      end: 154
+    - name: "Day 11"
+      book: "155–159"
+      start: 155
+      end: 159
+    - name: "Day 12"
+      book: "160–162"
+      start: 160
+      end: 162
+    - name: "Day 13"
+      book: "163–167"
+      start: 163
+      end: 167
+    - name: "Day 14"
+      book: "168–171"
+      start: 168
+      end: 171
+    - name: "Day 15"
+      book: "172–173"
+      start: 172
+      end: 173
+    - name: "Day 16"
+      book: "174–176"
+      start: 174
+      end: 176
+    - name: "Day 17"
+      book: "177–179"
+      start: 177
+      end: 179
+    - name: "Day 18"
+      book: "180–183"
+      start: 180
+      end: 183
+    - name: "Day 19"
+      book: "184–187"
+      start: 184
+      end: 187
+    - name: "Day 20"
+      book: "188–190"
+      start: 188
+      end: 190
+    - name: "Day 21"
+      book: "191–195"
+      start: 191
+      end: 195
+    - name: "Day 22"
+      book: "196–203"
+      start: 196
+      end: 203
+    - name: "Day 23"
+      book: "204–206"
+      start: 204
+      end: 206
+    - name: "Day 24"
+      book: "207–214"
+      start: 207
+      end: 214
+    - name: "Day 25"
+      book: "215–218"
+      start: 215
+      end: 218
+    - name: "Day 26"
+      book: "219–220"
+      start: 219
+      end: 220
+    - name: "Day 27"
+      book: "221–227"
+      start: 221
+      end: 227
+    - name: "Day 28"
+      book: "228–252"
+      start: 228
+      end: 252
+    - name: "Day 29"
+      book: "253–256"
+      start: 253
+      end: 256
+    - name: "Day 30"
+      book: "257"
+      start: 257
+      end: 257
+    - name: "Day 31"
+      book: "258–261"
+      start: 258
+      end: 261
+    - name: "Day 32"
+      book: "262–263"
+      start: 262
+      end: 263
+    - name: "Day 33"
+      book: "264–265"
+      start: 264
+      end: 265
+    - name: "Day 34"
+      book: "266–268"
+      start: 266
+      end: 268
+    - name: "Day 35"
+      book: "269–270"
+      start: 269
+      end: 270
+    - name: "Day 36"
+      book: "271–273"
+      start: 271
+      end: 273
+    - name: "Day 37"
+      book: "274–275"
+      start: 274
+      end: 275
+    - name: "Day 38"
+      book: "276–277"
+      start: 276
+      end: 277
+    - name: "Day 39"
+      book: "278"
+      start: 278
+      end: 278
+- name: "3. Gravitation"
+  book: "279–362"
+  start: 279
+  end: 362
+  sections:
+    - name: "Theory"
+      book: "279–280"
+      start: 279
+      end: 280
+    - name: "Day 1"
+      book: "281–290"
+      start: 281
+      end: 290
+    - name: "Day 2"
+      book: "291–293"
+      start: 291
+      end: 293
+    - name: "Day 3"
+      book: "294–298"
+      start: 294
+      end: 298
+    - name: "Day 4"
+      book: "299–303"
+      start: 299
+      end: 303
+    - name: "Day 5"
+      book: "304–306"
+      start: 304
+      end: 306
+    - name: "Day 6"
+      book: "307–322"
+      start: 307
+      end: 322
+    - name: "Day 7"
+      book: "323–327"
+      start: 323
+      end: 327
+    - name: "Day 8"
+      book: "328–330"
+      start: 328
+      end: 330
+    - name: "Day 9"
+      book: "331–344"
+      start: 331
+      end: 344
+    - name: "Day 10"
+      book: "345–349"
+      start: 345
+      end: 349
+    - name: "Day 11"
+      book: "350–353"
+      start: 350
+      end: 353
+    - name: "Day 12"
+      book: "354–359"
+      start: 354
+      end: 359
+    - name: "Day 13"
+      book: "360–362"
+      start: 360
+      end: 362
+- name: "Back matter"
+  book: "363–364"
+  start: 363
+  end: 364

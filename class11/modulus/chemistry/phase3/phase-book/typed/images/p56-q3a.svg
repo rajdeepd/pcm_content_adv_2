@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 184 60" role="img">
+<title>Pentan-3-one and pentanal</title>
+<rect width="184" height="60" fill="#ffffff"/>
+<g fill="none" stroke="#1a1a1a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+<line x1="8.0" y1="26.0" x2="23.6" y2="17.0"/>
+<line x1="23.6" y1="17.0" x2="39.2" y2="26.0"/>
+<line x1="39.2" y1="26.0" x2="54.8" y2="17.0"/>
+<line x1="54.8" y1="17.0" x2="70.4" y2="26.0"/>
+<line x1="37.3" y1="26.0" x2="37.3" y2="39.0"/>
+<line x1="41.1" y1="26.0" x2="41.1" y2="39.0"/>
+<text x="39.2" y="51.5" font-size="13" text-anchor="middle" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none">O</text>
+<line x1="96.0" y1="26.0" x2="111.6" y2="17.0"/>
+<line x1="111.6" y1="17.0" x2="127.2" y2="26.0"/>
+<line x1="127.2" y1="26.0" x2="142.8" y2="17.0"/>
+<line x1="142.8" y1="17.0" x2="154.8" y2="24.0"/>
+<text x="155.8" y="31.6" font-size="13" text-anchor="start" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none">CHO</text>
+</g>
+</svg>

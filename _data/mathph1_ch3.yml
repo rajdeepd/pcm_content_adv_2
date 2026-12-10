@@ -1,0 +1,111 @@
+# Math Ph-1 — Chapter 3, Inverse Trigonometric Functions.
+# Book pages 3.1–3.34 are scans 71–104; only the transcribed ones are listed.
+pages:
+  - slug: "3.1"
+    scan: 71
+    label: "3.1"
+    footer: "Inverse Trigonometric Functions"
+  - slug: "3.2"
+    scan: 72
+    label: "3.2"
+    footer: "Mathematics"
+  - slug: "3.3"
+    scan: 73
+    label: "3.3"
+    footer: "Inverse Trigonometric Functions"
+  - slug: "3.4"
+    scan: 74
+    label: "3.4"
+    footer: "Mathematics"
+  - slug: "3.5"
+    scan: 75
+    label: "3.5"
+    footer: "Inverse Trigonometric Functions"
+  - slug: "3.6"
+    scan: 76
+    label: "3.6"
+    footer: "Mathematics"
+  - slug: "3.7"
+    scan: 77
+    label: "3.7"
+    footer: "Inverse Trigonometric Functions"
+  - slug: "3.8"
+    scan: 78
+    label: "3.8"
+    footer: "Mathematics"
+  - slug: "3.9"
+    scan: 79
+    label: "3.9"
+    footer: "Inverse Trigonometric Functions"
+  - slug: "3.10"
+    scan: 80
+    label: "3.10"
+    footer: "Mathematics"
+  - slug: "3.11"
+    scan: 81
+    label: "3.11"
+    footer: "Inverse Trigonometric Functions"
+  - slug: "3.12"
+    scan: 82
+    label: "3.12"
+    footer: "Mathematics"
+  - slug: "3.13"
+    scan: 83
+    label: "3.13"
+    footer: "Inverse Trigonometric Functions"
+  - slug: "3.14"
+    scan: 84
+    label: "3.14"
+    footer: "Mathematics"
+  - slug: "3.15"
+    scan: 85
+    label: "3.15"
+    footer: "Inverse Trigonometric Functions"
+  - slug: "3.16"
+    scan: 86
+    label: "3.16"
+    footer: "Mathematics"
+  - slug: "3.17"
+    scan: 87
+    label: "3.17"
+    footer: "Inverse Trigonometric Functions"
+  - slug: "3.18"
+    scan: 88
+    label: "3.18"
+    footer: "Mathematics"
+  - slug: "3.19"
+    scan: 89
+    label: "3.19"
+    footer: "Inverse Trigonometric Functions"
+  - slug: "3.20"
+    scan: 90
+    label: "3.20"
+    footer: "Mathematics"
+  - slug: "3.21"
+    scan: 91
+    label: "3.21"
+    footer: "Inverse Trigonometric Functions"
+  - slug: "3.22"
+    scan: 92
+    label: "3.22"
+    footer: "Mathematics"
+  - slug: "3.23"
+    scan: 93
+    label: "3.23"
+    footer: "Inverse Trigonometric Functions"
+  - slug: "3.24"
+    scan: 94
+    label: "3.24"
+    footer: "Mathematics"
+  - slug: "3.25"
+    scan: 95
+    label: "3.25"
+    footer: "Inverse Trigonometric Functions"
+  - slug: "3.26"
+    scan: 96
+    label: "3.26"
+    footer: "Mathematics"
+  - slug: "3.27"
+    scan: 97
+    label: "3.27"
+    footer: "Inverse Trigonometric Functions"

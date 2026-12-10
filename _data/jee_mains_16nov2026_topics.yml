@@ -1,0 +1,13 @@
+# Topic jump-list — JEE Mains Modulus paper, 16 Nov 2026, Set-B (12 pages, 75 Qs)
+- name: "Mathematics (Q1–25)"
+  start: 1
+  end: 3
+- name: "Physics (Q26–50)"
+  start: 4
+  end: 7
+- name: "Chemistry (Q51–75)"
+  start: 7
+  end: 11
+- name: "Answer key"
+  start: 12
+  end: 12

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220" role="img">
+<title>Same chain with a second methyl, so methyls sit at carbons 2 and 3</title>
+<g fill="none" stroke="#1a1a1a" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round">
+<line x1="48.0" y1="70.0" x2="70.0" y2="70.0"/>
+<line x1="100.0" y1="70.0" x2="116.0" y2="70.0"/>
+<line x1="148.0" y1="70.0" x2="168.0" y2="70.0"/>
+<line x1="198.0" y1="70.0" x2="216.0" y2="70.0"/>
+<line x1="182.0" y1="62.0" x2="182.0" y2="36.0"/>
+<line x1="132.0" y1="62.0" x2="132.0" y2="36.0"/>
+<line x1="132.0" y1="78.0" x2="132.0" y2="100.0"/>
+<line x1="148.0" y1="108.0" x2="172.0" y2="108.0"/>
+<line x1="202.0" y1="108.0" x2="224.0" y2="108.0"/>
+<line x1="252.0" y1="108.0" x2="272.0" y2="108.0"/>
+<line x1="132.0" y1="116.0" x2="132.0" y2="138.0"/>
+<line x1="132.0" y1="154.0" x2="132.0" y2="174.0"/>
+</g>
+<g fill="#1a1a1a" font-family="Times New Roman, Times, serif" text-anchor="middle">
+<text x="30.0" y="74.0" font-size="13" text-anchor="middle">CH<tspan baseline-shift="sub" font-size="10">3</tspan></text>
+<text x="86.0" y="74.0" font-size="13" text-anchor="middle">CH<tspan baseline-shift="sub" font-size="10">2</tspan></text>
+<text x="132.0" y="74.0" font-size="14" text-anchor="middle">C</text>
+<text x="182.0" y="74.0" font-size="13" text-anchor="middle">CH</text>
+<text x="232.0" y="74.0" font-size="13" text-anchor="middle">CH<tspan baseline-shift="sub" font-size="10">3</tspan></text>
+<text x="132.0" y="28.0" font-size="12" text-anchor="middle">CH<tspan baseline-shift="sub" font-size="10">3</tspan></text>
+<text x="182.0" y="28.0" font-size="12" text-anchor="middle">CH<tspan baseline-shift="sub" font-size="10">3</tspan></text>
+<text x="114.0" y="62.0" font-size="11" text-anchor="middle">3</text>
+<text x="198.0" y="62.0" font-size="11" text-anchor="middle">2</text>
+<text x="248.0" y="62.0" font-size="11" text-anchor="middle">1</text>
+<text x="132.0" y="116.0" font-size="12" text-anchor="middle">CH</text>
+<text x="114.0" y="104.0" font-size="11" text-anchor="middle">4</text>
+<text x="188.0" y="112.0" font-size="12" text-anchor="middle">CH<tspan baseline-shift="sub" font-size="10">2</tspan></text>
+<text x="188.0" y="98.0" font-size="11" text-anchor="middle">5</text>
+<text x="238.0" y="112.0" font-size="12" text-anchor="middle">CH<tspan baseline-shift="sub" font-size="10">2</tspan></text>
+<text x="238.0" y="98.0" font-size="11" text-anchor="middle">6</text>
+<text x="288.0" y="112.0" font-size="12" text-anchor="middle">CH<tspan baseline-shift="sub" font-size="10">3</tspan></text>
+<text x="288.0" y="98.0" font-size="11" text-anchor="middle">7</text>
+<text x="156.0" y="150.0" font-size="12" text-anchor="start">CH<tspan baseline-shift="sub" font-size="10">2</tspan></text>
+<text x="156.0" y="182.0" font-size="12" text-anchor="start">CH<tspan baseline-shift="sub" font-size="10">2</tspan></text>
+<text x="156.0" y="206.0" font-size="12" text-anchor="start">CH<tspan baseline-shift="sub" font-size="10">3</tspan></text>
+</g>
+</svg>

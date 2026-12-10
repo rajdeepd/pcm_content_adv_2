@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 110" role="img" aria-labelledby="p22bicyclicT">
+  <title id="p22bicyclicT">Bicyclic: two six-membered rings fused along an edge, and a bridged ring system with a one-carbon bridge between the top and bottom carbons</title>
+  <g fill="none" stroke="#1e40af" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M60.0 22.0 L89.4 39.0 L89.4 73.0 L60.0 90.0 L30.6 73.0 L30.6 39.0 Z"/>
+    <path d="M118.9 22.0 L148.3 39.0 L148.3 73.0 L118.9 90.0 L89.4 73.0 L89.4 39.0 Z"/>
+    <path d="M320.0 14.0 L370.0 44.0 L354.0 94.0 L320.0 94.0 L276.0 94.0 L274.0 34.0 Z"/>
+    <path d="M320.0 14.0 L296.0 62.0 L320.0 94.0"/>
+  </g>
+  <g fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">
+    <text x="214.0" y="64.0" font-size="18" xml:space="preserve">,</text>
+  </g>
+</svg>

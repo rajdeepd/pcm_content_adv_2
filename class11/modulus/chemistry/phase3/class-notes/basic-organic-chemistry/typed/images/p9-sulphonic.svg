@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 334 141" role="img" aria-labelledby="p9sulT">
+  <title id="p9sulT">Sulphonic acid. Sulfur with oxygen double-bonded above, oxygen double-bonded below, and OH to the right. The methyl example is the same shape.</title>
+  <g fill="none" stroke="#1e40af" stroke-width="2.15" stroke-linecap="butt" stroke-linejoin="round">
+    <path d="M32.0 69.0 L50.0 69.0"/>
+    <path d="M59.7 31.0 L59.7 58.0"/>
+    <path d="M66.3 31.0 L66.3 58.0"/>
+    <path d="M59.7 83.0 L59.7 110.0"/>
+    <path d="M66.3 83.0 L66.3 110.0"/>
+    <path d="M76.0 69.0 L94.0 69.0"/>
+    <path d="M225.0 69.0 L243.0 69.0"/>
+    <path d="M252.7 31.0 L252.7 58.0"/>
+    <path d="M259.3 31.0 L259.3 58.0"/>
+    <path d="M252.7 83.0 L252.7 110.0"/>
+    <path d="M259.3 83.0 L259.3 110.0"/>
+    <path d="M269.0 69.0 L287.0 69.0"/>
+  </g>
+  <g fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">
+    <text x="12.0" y="76.0" font-size="17">R</text>
+    <text x="58.0" y="76.0" font-size="17">S</text>
+    <text x="56.5" y="24.0" font-size="17">O</text>
+    <text x="56.5" y="128.0" font-size="17">O</text>
+    <text x="102.0" y="76.0" font-size="17">OH</text>
+    <text x="185.0" y="76.0" font-size="17">CH</text>
+    <text x="210.0" y="80.0" font-size="12">3</text>
+    <text x="251.0" y="76.0" font-size="17">S</text>
+    <text x="249.5" y="24.0" font-size="17">O</text>
+    <text x="249.5" y="128.0" font-size="17">O</text>
+    <text x="295.0" y="76.0" font-size="17">OH</text>
+  </g>
+</svg>

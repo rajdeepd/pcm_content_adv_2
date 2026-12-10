@@ -1,0 +1,104 @@
+{% comment %}
+  Prominent worked-solutions link below a Phys Ph-1 scan page.
+  Usage: {% include pcm_phyph1_solution_link.html book_page="1.17" %}
+{% endcomment %}
+{% assign book_str = include.book_page | append: '' %}
+{% assign typed = '/class11/modulus/physics/phase1/physics-ph1/typed/' %}
+
+{% if book_str == '1.17' or book_str == '1.18' %}
+<p class="pcm-exbook-verify pcm-exbook-verify--scan-links">
+<a href="{{ typed | append: 'intext-4-solutions-1.17/' | relative_url }}"><strong>Worked solutions — Intext 4 (Q31–40) →</strong></a>
+{% if book_str == '1.17' %}
+ · <a href="{{ '/class11/modulus/physics/phase1/physics-ph1/scan/scan-page-24/' | relative_url }}">Book scan p.&nbsp;1.18 (Q38–40)</a>
+{% else %}
+ · <a href="{{ '/class11/modulus/physics/phase1/physics-ph1/scan/scan-page-23/' | relative_url }}">Book scan p.&nbsp;1.17 (Q31–37)</a>
+{% endif %}
+</p>
+{% elsif book_str == '2.4' %}
+<p class="pcm-exbook-verify pcm-exbook-verify--scan-links">
+<a href="{{ typed | append: 'intext-1-solutions-2.4/' | relative_url }}"><strong>Worked solutions — Intext 1 (Q1–10) →</strong></a>
+</p>
+{% elsif book_str == '2.14' %}
+<p class="pcm-exbook-verify pcm-exbook-verify--scan-links">
+<a href="{{ typed | append: 'intext-3-solutions-2.14/' | relative_url }}"><strong>Worked solutions — Intext 3 (Q21–30) →</strong></a>
+</p>
+{% elsif book_str == '2.9' or book_str == '2.10' %}
+<p class="pcm-exbook-verify pcm-exbook-verify--scan-links">
+<a href="{{ typed | append: 'intext-2-solutions-2.9/' | relative_url }}"><strong>Worked solutions — Intext 2 (Q11–20) →</strong></a>
+{% if book_str == '2.9' %}
+ · <a href="{{ '/class11/modulus/physics/phase1/physics-ph1/scan/scan-page-56/' | relative_url }}">Book scan p.&nbsp;2.10</a>
+{% else %}
+ · <a href="{{ '/class11/modulus/physics/phase1/physics-ph1/scan/scan-page-55/' | relative_url }}">Book scan p.&nbsp;2.9</a>
+{% endif %}
+</p>
+{% elsif book_str == '3.3' or book_str == '3.4' %}
+<p class="pcm-exbook-verify pcm-exbook-verify--scan-links">
+<a href="{{ typed | append: 'intext-1-solutions-3.3/' | relative_url }}"><strong>Worked solutions — Intext 1 (Q1–10) →</strong></a>
+{% if book_str == '3.3' %}
+ · <a href="{{ '/class11/modulus/physics/phase1/physics-ph1/scan/scan-page-96/' | relative_url }}">Book scan p.&nbsp;3.4</a>
+{% else %}
+ · <a href="{{ '/class11/modulus/physics/phase1/physics-ph1/scan/scan-page-95/' | relative_url }}">Book scan p.&nbsp;3.3</a>
+{% endif %}
+</p>
+{% elsif book_str == '3.5' %}
+<p class="pcm-exbook-verify pcm-exbook-verify--scan-links">
+<a href="{{ typed | append: 'intext-2-solutions-3.5/' | relative_url }}"><strong>Worked solutions — Intext 2 (Q11–20) →</strong></a>
+</p>
+{% elsif book_str == '3.8' %}
+<p class="pcm-exbook-verify pcm-exbook-verify--scan-links">
+<a href="{{ typed | append: 'intext-3-solutions-3.8/' | relative_url }}"><strong>Worked solutions — Intext 3 (Q21–30) →</strong></a>
+</p>
+{% elsif book_str == '3.10' %}
+<p class="pcm-exbook-verify pcm-exbook-verify--scan-links">
+<a href="{{ typed | append: 'intext-4-solutions-3.10/' | relative_url }}"><strong>Worked solutions — Intext 4 (Q31–40) →</strong></a>
+</p>
+{% elsif book_str == '3.26' %}
+<p class="pcm-exbook-verify pcm-exbook-verify--scan-links">
+<a href="{{ typed | append: 'exercise-1-solutions-3.26/' | relative_url }}"><strong>Worked solutions — Exercise 1 (Q1–12) →</strong></a>
+ · <a href="{{ '/class11/modulus/physics/phase1/physics-ph1/scan/scan-page-119/' | relative_url }}">Book scan p.&nbsp;3.27</a>
+ · <a href="{{ '/class11/modulus/physics/phase1/physics-ph1/scan/scan-page-120/' | relative_url }}">Book scan p.&nbsp;3.28</a>
+</p>
+{% elsif book_str == '3.27' %}
+<p class="pcm-exbook-verify pcm-exbook-verify--scan-links">
+<a href="{{ typed | append: 'exercise-1-solutions-3.27/' | relative_url }}"><strong>Worked solutions — Exercise 1 (Q13–21) →</strong></a>
+ · <a href="{{ '/class11/modulus/physics/phase1/physics-ph1/scan/scan-page-118/' | relative_url }}">Book scan p.&nbsp;3.26</a>
+ · <a href="{{ '/class11/modulus/physics/phase1/physics-ph1/scan/scan-page-120/' | relative_url }}">Book scan p.&nbsp;3.28</a>
+</p>
+{% elsif book_str == '3.28' %}
+<p class="pcm-exbook-verify pcm-exbook-verify--scan-links">
+<a href="{{ typed | append: 'exercise-1-solutions-3.28/' | relative_url }}"><strong>Worked solutions — Exercise 1 (Q22–30) →</strong></a>
+ · <a href="{{ '/class11/modulus/physics/phase1/physics-ph1/scan/scan-page-118/' | relative_url }}">Book scan p.&nbsp;3.26</a>
+ · <a href="{{ '/class11/modulus/physics/phase1/physics-ph1/scan/scan-page-119/' | relative_url }}">Book scan p.&nbsp;3.27</a>
+</p>
+{% elsif book_str == '3.33' %}
+<p class="pcm-exbook-verify pcm-exbook-verify--scan-links">
+<a href="{{ typed | append: 'exercise-2-solutions-3.33/' | relative_url }}"><strong>Worked solutions — Exercise 2 (Q19–27) →</strong></a>
+ · <a href="{{ '/class11/modulus/physics/phase1/physics-ph1/scan/scan-page-126/' | relative_url }}">Book scan p.&nbsp;3.34</a>
+</p>
+{% elsif book_str == '3.34' %}
+<p class="pcm-exbook-verify pcm-exbook-verify--scan-links">
+<a href="{{ typed | append: 'exercise-2-solutions-3.34/' | relative_url }}"><strong>Worked solutions — Exercise 2 (Q28–34) →</strong></a>
+ · <a href="{{ '/class11/modulus/physics/phase1/physics-ph1/scan/scan-page-125/' | relative_url }}">Book scan p.&nbsp;3.33</a>
+ · <a href="{{ '/class11/modulus/physics/phase1/physics-ph1/scan/scan-page-127/' | relative_url }}">Book scan p.&nbsp;3.35</a>
+</p>
+{% elsif book_str == '3.35' %}
+<p class="pcm-exbook-verify pcm-exbook-verify--scan-links">
+<a href="{{ typed | append: 'exercise-2-solutions-3.35/' | relative_url }}"><strong>Worked solutions — Exercise 2 (Q35–47) →</strong></a>
+ · <a href="{{ '/class11/modulus/physics/phase1/physics-ph1/scan/scan-page-126/' | relative_url }}">Book scan p.&nbsp;3.34</a>
+</p>
+{% else %}
+{% assign jee_pyq_ch3 = "3.52,3.53,3.54,3.55,3.56,3.57,3.58,3.59,3.60,3.61,3.62,3.63,3.64,3.65" | split: "," %}
+{% if jee_pyq_ch3 contains book_str %}
+{% assign jee_slug = book_str | replace: '.', '-' | prepend: 'jee-main-solutions-' %}
+<p class="pcm-exbook-verify pcm-exbook-verify--scan-links">
+<a href="{{ typed | append: jee_slug | append: '/' | relative_url }}"><strong>Worked solutions — JEE Main PYQ (p.&nbsp;{{ book_str }}) →</strong></a>
+ · <a href="{{ '/class11/modulus/physics/phase1/physics-ph1/scan/scan-page-162/' | relative_url }}">Answer key p.&nbsp;3.70</a>
+</p>
+{% elsif book_str == '3.66' or book_str == '3.67' %}
+{% assign jee_slug = book_str | replace: '.', '-' | prepend: 'jee-advanced-solutions-' %}
+<p class="pcm-exbook-verify pcm-exbook-verify--scan-links">
+<a href="{{ typed | append: jee_slug | append: '/' | relative_url }}"><strong>Worked solutions — JEE Advanced PYQ (p.&nbsp;{{ book_str }}) →</strong></a>
+ · <a href="{{ '/class11/modulus/physics/phase1/physics-ph1/scan/scan-page-162/' | relative_url }}">Answer key p.&nbsp;3.70</a>
+</p>
+{% endif %}
+{% endif %}

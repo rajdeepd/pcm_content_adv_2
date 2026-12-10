@@ -1,0 +1,53 @@
+{% comment %}
+  Prev/next navigation for Harmonic Progression typed worksheet pages.
+  Usage: {% include pcm_hp_typed_nav.html page=1 total=2 title="Level 1" solutions=false %}
+{% endcomment %}
+{% assign page = include.page | plus: 0 %}
+{% assign total = include.total | plus: 0 %}
+{% assign title = include.title | default: "Harmonic Progression" %}
+{% assign is_sol = include.solutions | default: false %}
+{% assign base = '/class11/modulus/maths/bridge-course/progressions/harmonic-progression' %}
+{% if is_sol %}
+{% assign typed_prefix = 'typed-solutions-page-' %}
+{% assign other_prefix = 'typed-page-' %}
+{% assign mode_label = 'Solutions' %}
+{% assign other_label = 'questions' %}
+{% else %}
+{% assign typed_prefix = 'typed-page-' %}
+{% assign other_prefix = 'typed-solutions-page-' %}
+{% assign mode_label = 'Questions' %}
+{% assign other_label = 'solutions' %}
+{% endif %}
+{% assign typed_root = base | append: '/typed/' | append: typed_prefix %}
+{% assign other_root = base | append: '/typed/' | append: other_prefix %}
+{% assign scan_root = base | append: '/scan/scan-page-' %}
+{% assign prev_page = page | minus: 1 %}
+{% assign next_page = page | plus: 1 %}
+
+<div class="pcm-uam-typed-nav" data-book-page="{{ page }}">
+  <nav class="pcm-uam-scan-nav" aria-label="Typed page navigation">
+    {% if page > 1 %}
+    <a class="pcm-uam-scan-nav-btn" href="{{ typed_root | append: prev_page | append: '/' | relative_url }}" rel="prev">← Level&nbsp;{{ prev_page }}</a>
+    {% else %}
+    <span class="pcm-uam-scan-nav-btn pcm-uam-scan-nav-btn--disabled" aria-hidden="true">←</span>
+    {% endif %}
+    <span class="pcm-uam-scan-nav-label">{{ title }} <span class="pcm-uam-scan-meta">· {{ mode_label }}</span></span>
+    {% if page < total %}
+    <a class="pcm-uam-scan-nav-btn" href="{{ typed_root | append: next_page | append: '/' | relative_url }}" rel="next">Level&nbsp;{{ next_page }} →</a>
+    {% else %}
+    <span class="pcm-uam-scan-nav-btn pcm-uam-scan-nav-btn--disabled" aria-hidden="true">→</span>
+    {% endif %}
+  </nav>
+  <p class="pcm-uam-typed-toggle">
+    <a href="{{ other_root | append: page | append: '/' | relative_url }}">View {{ other_label }}</a>
+    {% if page == 1 %}
+    · <a href="{{ scan_root | append: '80/' | relative_url }}">Scan p.&nbsp;80</a>
+    · <a href="{{ scan_root | append: '81/' | relative_url }}">Scan p.&nbsp;81</a>
+    {% else %}
+    · <a href="{{ scan_root | append: '81/' | relative_url }}">Scan p.&nbsp;81</a>
+    · <a href="{{ scan_root | append: '82/' | relative_url }}">Answer key p.&nbsp;82</a>
+    {% endif %}
+    · <a href="{{ base | append: '/typed/solutions-index/' | relative_url }}">All solutions</a>
+    · <a href="{{ base | append: '/' | relative_url }}">HP hub</a>
+  </p>
+</div>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="19 51 419 65" role="img" aria-labelledby="t">
+  <title id="t">Hexa-2,4-diene with two GI centres</title>
+  <rect x="19" y="51" width="419" height="65" fill="#fff"/>
+  <text x="48.0" y="78.0" text-anchor="middle" font-size="17" fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">CH<tspan baseline-shift="sub" font-size="11">3</tspan></text>
+  <text x="120.0" y="78.0" text-anchor="middle" font-size="17" fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">CH</text>
+  <text x="120.0" y="108.0" text-anchor="middle" font-size="20" fill="#b91c1c" font-family="Georgia, 'Times New Roman', serif">*</text>
+  <text x="192.0" y="78.0" text-anchor="middle" font-size="17" fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">CH</text>
+  <text x="264.0" y="78.0" text-anchor="middle" font-size="17" fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">CH</text>
+  <text x="264.0" y="108.0" text-anchor="middle" font-size="20" fill="#b91c1c" font-family="Georgia, 'Times New Roman', serif">*</text>
+  <text x="336.0" y="78.0" text-anchor="middle" font-size="17" fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">CH</text>
+  <text x="408.0" y="78.0" text-anchor="middle" font-size="17" fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">CH<tspan baseline-shift="sub" font-size="11">3</tspan></text>
+  <line x1="76.0" y1="72.0" x2="92.0" y2="72.0" stroke="#1e3a8a" stroke-width="2.0" stroke-linecap="round"/>
+  <line x1="148.0" y1="73.4" x2="164.0" y2="73.4" stroke="#0f172a" stroke-width="2.0" stroke-linecap="round"/>
+  <line x1="148.0" y1="70.6" x2="164.0" y2="70.6" stroke="#0f172a" stroke-width="2.0" stroke-linecap="round"/>
+  <line x1="220.0" y1="72.0" x2="236.0" y2="72.0" stroke="#1e3a8a" stroke-width="2.0" stroke-linecap="round"/>
+  <line x1="292.0" y1="73.4" x2="308.0" y2="73.4" stroke="#0f172a" stroke-width="2.0" stroke-linecap="round"/>
+  <line x1="292.0" y1="70.6" x2="308.0" y2="70.6" stroke="#0f172a" stroke-width="2.0" stroke-linecap="round"/>
+  <line x1="364.0" y1="72.0" x2="380.0" y2="72.0" stroke="#1e3a8a" stroke-width="2.0" stroke-linecap="round"/>
+</svg>

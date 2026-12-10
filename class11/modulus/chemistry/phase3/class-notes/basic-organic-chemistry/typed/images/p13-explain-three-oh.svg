@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="230" viewBox="0 0 300 164" role="img" aria-labelledby="p13explainthreeohT">
+  <title id="p13explainthreeohT">The page 13 chain with locants: left CH2OH is 1 degree, middle CHOH is 2 degree, right C(OH)CH3 is 3 degree</title>
+  <g fill="none" stroke="#1e40af" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M48 118 L104 70 L180 70 L236 70"/>
+    <path d="M104 70 L104 28"/>
+    <path d="M180 70 L180 28"/>
+    <path d="M236 70 L268 104"/>
+  </g>
+  <g fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">
+    <text x="20" y="126" font-size="13">OH</text>
+    <text x="94" y="18" font-size="13">OH</text>
+    <text x="170" y="18" font-size="13">OH</text>
+    <text x="272" y="110" font-size="13">CH&#8323;</text>
+    <text x="14" y="150" font-size="12">1&#176; alcohol</text>
+    <text x="112" y="88" font-size="12">2&#176;</text>
+    <text x="192" y="50" font-size="12">3&#176; alcohol</text>
+  </g>
+</svg>

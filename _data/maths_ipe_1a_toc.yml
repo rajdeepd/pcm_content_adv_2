@@ -1,0 +1,414 @@
+# Maths IPE 1A contents (printed pages on scans 15–17).
+# start/end are scan numbers. book is the printed page.
+- name: "1. Sets and Relations"
+  book: "1–24"
+  start: 19
+  end: 40
+  sections:
+    - name: "Introduction"
+      book: "1"
+      start: 19
+      end: 18
+    - name: "1.1 Sets and their representation"
+      book: "1"
+      start: 19
+      end: 21
+    - name: "1.2 The Empty set"
+      book: "4"
+      start: 22
+      end: 21
+    - name: "1.3 Finite and Infinite sets"
+      book: "4"
+      start: 22
+      end: 22
+    - name: "1.4 Equal sets"
+      book: "5"
+      start: 23
+      end: 23
+    - name: "1.5 Subsets"
+      book: "6"
+      start: 24
+      end: 23
+    - name: "1.6 Intervals as subsets of R"
+      book: "6"
+      start: 24
+      end: 27
+    - name: "1.7 Venn Diagrams"
+      book: "10"
+      start: 28
+      end: 27
+    - name: "1.8 Operations on sets"
+      book: "10"
+      start: 28
+      end: 27
+    - name: "1.9 Complement of a set"
+      book: "11"
+      start: 28
+      end: 29
+    - name: "1.10 Cartesian product of sets"
+      book: "14"
+      start: 30
+      end: 32
+    - name: "1.11 Relations"
+      book: "17"
+      start: 33
+      end: 34
+    - name: "1.12 Types of Relations"
+      book: "19"
+      start: 35
+      end: 35
+    - name: "1.13 Equivalence Relation"
+      book: "20"
+      start: 36
+      end: 40
+- name: "2. Functions"
+  book: "25–60"
+  start: 41
+  end: 76
+  sections:
+    - name: "Introduction"
+      book: "25"
+      start: 41
+      end: 41
+    - name: "2.0 Ordered pairs"
+      book: "26"
+      start: 42
+      end: 42
+    - name: "2.1 Types of Functions — Definitions"
+      book: "27"
+      start: 43
+      end: 52
+    - name: "2.2 Inverse Functions and Theorems"
+      book: "37"
+      start: 53
+      end: 60
+    - name: "2.3 Real valued functions (Domain, Range and Inverse)"
+      book: "45"
+      start: 61
+      end: 76
+- name: "3. Sequences and Series"
+  book: "61–80"
+  start: 77
+  end: 96
+  sections:
+    - name: "Introduction"
+      book: "61"
+      start: 77
+      end: 76
+    - name: "3.1 Sequences"
+      book: "61"
+      start: 77
+      end: 78
+    - name: "3.2 Series"
+      book: "63"
+      start: 79
+      end: 78
+    - name: "3.3 Arithmetic Progression (A.P.)"
+      book: "63"
+      start: 79
+      end: 83
+    - name: "3.4 Geometric Progression (G.P.)"
+      book: "68"
+      start: 84
+      end: 90
+    - name: "3.5 Relation between A.M. and G.M."
+      book: "75"
+      start: 91
+      end: 96
+- name: "4. Mathematical Induction"
+  book: "81–96"
+  start: 97
+  end: 112
+  sections:
+    - name: "Introduction"
+      book: "81"
+      start: 97
+      end: 97
+    - name: "4.1 Principles of mathematical induction & Theorems"
+      book: "82"
+      start: 98
+      end: 100
+    - name: "4.2 Applications of mathematical induction"
+      book: "85"
+      start: 101
+      end: 105
+    - name: "4.3 Problems on divisibility"
+      book: "90"
+      start: 106
+      end: 112
+- name: "5. Matrices"
+  book: "97–164"
+  start: 113
+  end: 181
+  sections:
+    - name: "Introduction"
+      book: "97"
+      start: 113
+      end: 117
+    - name: "5.1 Types of matrices"
+      book: "102"
+      start: 118
+      end: 130
+    - name: "5.2 Scalar multiple of a matrix and multiplication of matrices"
+      book: "115"
+      start: 131
+      end: 135
+    - name: "5.3 Transpose of a matrix"
+      book: "120"
+      start: 136
+      end: 151
+    - name: "5.4 Determinants"
+      book: "135"
+      start: 152
+      end: 156
+    - name: "5.5 Adjoint and inverse of a matrix"
+      book: "140"
+      start: 157
+      end: 167
+    - name: "5.6 Consistency and Inconsistency of system of Simultaneous Equations — Rank of a matrix"
+      book: "151"
+      start: 168
+      end: 167
+    - name: "5.7 Solution of Simultaneous Linear Equations"
+      book: "151"
+      start: 168
+      end: 181
+- name: "6. Addition of Vectors"
+  book: "165–196"
+  start: 182
+  end: 213
+  sections:
+    - name: "Introduction"
+      book: "165"
+      start: 182
+      end: 182
+    - name: "6.1 Vectors as a triad of real numbers, some basic concepts"
+      book: "166"
+      start: 183
+      end: 185
+    - name: "6.2 Classification (Types) of vectors"
+      book: "169"
+      start: 186
+      end: 186
+    - name: "6.3 Sum (Addition) of vectors"
+      book: "170"
+      start: 187
+      end: 189
+    - name: "6.4 Scalar Multiplication of a vector"
+      book: "173"
+      start: 190
+      end: 191
+    - name: "6.5 Angle between two non-zero vectors"
+      book: "175"
+      start: 192
+      end: 195
+    - name: "6.6 Linear Combination of Vectors"
+      book: "179"
+      start: 196
+      end: 196
+    - name: "6.7 Components of a vector in Three Dimensions"
+      book: "180"
+      start: 197
+      end: 203
+    - name: "6.8 Vector Equations of Line and Plane"
+      book: "187"
+      start: 204
+      end: 213
+- name: "7. Product of Vectors"
+  book: "197–248"
+  start: 214
+  end: 265
+  sections:
+    - name: "Introduction"
+      book: "197"
+      start: 214
+      end: 214
+    - name: "7.1 Scalar or dot product of two vectors — Geometrical interpretation — Orthogonal Projections"
+      book: "198"
+      start: 215
+      end: 217
+    - name: "7.2 Properties of dot product"
+      book: "201"
+      start: 218
+      end: 218
+    - name: "7.3 Expression for scalar (dot) product, Angle between two vectors"
+      book: "202"
+      start: 219
+      end: 219
+    - name: "7.4 Geometrical Vector methods"
+      book: "203"
+      start: 220
+      end: 222
+    - name: "7.5 Vector equation of a plane — normal form"
+      book: "206"
+      start: 223
+      end: 223
+    - name: "7.6 Angle between two planes"
+      book: "207"
+      start: 224
+      end: 229
+    - name: "7.7 Vector product (cross product) of two vectors and properties"
+      book: "213"
+      start: 230
+      end: 233
+    - name: "7.8 Vector product in (i, j, k) system"
+      book: "217"
+      start: 234
+      end: 234
+    - name: "7.9 Vector Areas"
+      book: "218"
+      start: 235
+      end: 241
+    - name: "7.10 Scalar triple product"
+      book: "225"
+      start: 242
+      end: 246
+    - name: "7.11 Vector equation of a plane — different forms, skew lines, shortest distance"
+      book: "230"
+      start: 247
+      end: 252
+    - name: "7.12 Vector triple product — results"
+      book: "236"
+      start: 253
+      end: 265
+- name: "8. Trigonometric Ratios and Transformations"
+  book: "249–310"
+  start: 266
+  end: 327
+  sections:
+    - name: "Introduction"
+      book: "249"
+      start: 266
+      end: 267
+    - name: "8.1 Trigonometric ratios — variation — Graphs and periodicity"
+      book: "251"
+      start: 268
+      end: 286
+    - name: "8.2 Trigonometric ratios of compound angles"
+      book: "270"
+      start: 287
+      end: 298
+    - name: "8.3 Trigonometric ratios of multiple and sub-multiple angles"
+      book: "282"
+      start: 299
+      end: 309
+    - name: "8.4 Sum and product transformations"
+      book: "293"
+      start: 310
+      end: 327
+- name: "9. Trigonometric Equations"
+  book: "311–320"
+  start: 328
+  end: 337
+  sections:
+    - name: "Introduction"
+      book: "311"
+      start: 328
+      end: 327
+    - name: "9.1 General solutions of trigonometric equations"
+      book: "311"
+      start: 328
+      end: 337
+- name: "10. Inverse Trigonometric Functions"
+  book: "321–342"
+  start: 338
+  end: 359
+  sections:
+    - name: "Introduction"
+      book: "321"
+      start: 338
+      end: 338
+    - name: "10.1 To reduce a trigonometric function into a bijective function"
+      book: "322"
+      start: 339
+      end: 340
+    - name: "10.2 Graphs of Inverse trigonometric functions"
+      book: "324"
+      start: 341
+      end: 341
+    - name: "10.3 Properties of inverse trigonometric functions"
+      book: "325"
+      start: 342
+      end: 359
+- name: "11. Hyperbolic Functions"
+  book: "343–358"
+  start: 360
+  end: 375
+  sections:
+    - name: "Introduction"
+      book: "343"
+      start: 360
+      end: 360
+    - name: "11.1 Definitions of Hyperbolic functions, graphs"
+      book: "344"
+      start: 361
+      end: 365
+    - name: "11.2 Definition of Inverse hyperbolic functions and graphs"
+      book: "349"
+      start: 366
+      end: 367
+    - name: "11.3 Addition formula of Hyperbolic functions"
+      book: "351"
+      start: 368
+      end: 375
+- name: "12. Properties of Triangles"
+  book: "359–384"
+  start: 376
+  end: 401
+  sections:
+    - name: "Introduction"
+      book: "359"
+      start: 376
+      end: 376
+    - name: "12.1 Relation between the sides and angles of a triangle"
+      book: "360"
+      start: 377
+      end: 376
+    - name: "12.2 Sine, Cosine and Tangent Rules — Projection Rules"
+      book: "360"
+      start: 377
+      end: 380
+    - name: "12.3 Half angle formulae and area of a triangle"
+      book: "364"
+      start: 381
+      end: 390
+    - name: "12.4 Incircle and excircles of a triangle"
+      book: "374"
+      start: 391
+      end: 401
+- name: "Reference Books"
+  book: "385"
+  start: 402
+  end: 402
+  sections:
+    - name: "Reference Books"
+      book: "385"
+      start: 402
+      end: 402
+- name: "Syllabus"
+  book: "386–389"
+  start: 403
+  end: 406
+  sections:
+    - name: "Syllabus"
+      book: "386"
+      start: 403
+      end: 406
+- name: "Model Question Paper"
+  book: "390–392"
+  start: 407
+  end: 409
+  sections:
+    - name: "Model Question Paper"
+      book: "390"
+      start: 407
+      end: 409
+- name: "Mathematical Activity"
+  book: "393–396"
+  start: 410
+  end: 413
+  sections:
+    - name: "Mathematical Activity"
+      book: "393"
+      start: 410
+      end: 413

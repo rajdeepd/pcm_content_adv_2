@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 164 98" role="img">
+<title>Imine, amino group down</title>
+<g fill="none" stroke="#1a1a1a" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round">
+<line x1="58.0" y1="45.4" x2="82.0" y2="45.4"/><line x1="58.0" y1="42.6" x2="82.0" y2="42.6"/>
+<line x1="45.8" y1="37.2" x2="38.3" y2="25.3"/>
+<line x1="45.8" y1="50.8" x2="38.3" y2="62.7"/>
+<ellipse cx="100.3" cy="29.3" rx="8" ry="5" transform="rotate(-55.0 100.3 29.3)"/>
+<line x1="94.8" y1="51.6" x2="102.2" y2="63.5"/>
+</g><g fill="#1a1a1a" stroke="none" font-family="Times New Roman, Times, serif">
+<text x="50.0" y="48.0" font-size="13" text-anchor="middle">C</text>
+<text x="90.0" y="48.0" font-size="13" text-anchor="middle">N</text>
+<text x="32.5" y="19.9" font-size="12" text-anchor="middle">CH3</text>
+<text x="32.5" y="75.8" font-size="12" text-anchor="middle">C2H5</text>
+<circle cx="102.1" cy="30.5" r="1.25"/>
+<circle cx="98.5" cy="28.0" r="1.25"/>
+<text x="108.0" y="76.7" font-size="12" text-anchor="middle">NH2</text>
+</g></svg>

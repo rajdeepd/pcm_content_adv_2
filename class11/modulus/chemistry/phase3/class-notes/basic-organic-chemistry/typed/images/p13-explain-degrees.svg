@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 168" role="img" aria-labelledby="p13explaindegreesT">
+  <title id="p13explaindegreesT">1 degree alcohol CH3CH2OH, 2 degree alcohol CH3CHOHCH3, 3 degree alcohol C(OH)(CH3)3</title>
+  <g fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">
+    <text x="8" y="22" font-size="14" font-weight="700">1&#176;  CH&#8323;&#8211;CH&#8322;&#8211;OH</text>
+    <text x="8" y="42" font-size="12">OH on CH&#8322;: one other C</text>
+    <text x="8" y="78" font-size="14" font-weight="700">2&#176;  CH&#8323;&#8211;CH(OH)&#8211;CH&#8323;</text>
+    <text x="8" y="98" font-size="12">OH on CH: two other C</text>
+    <text x="8" y="134" font-size="14" font-weight="700">3&#176;  (CH&#8323;)&#8323;C&#8211;OH</text>
+    <text x="8" y="154" font-size="12">OH on C: three other C</text>
+  </g>
+  <g stroke="#cbd5e1" stroke-width="1" fill="none">
+    <path d="M8 54 H332"/>
+    <path d="M8 110 H332"/>
+  </g>
+</svg>

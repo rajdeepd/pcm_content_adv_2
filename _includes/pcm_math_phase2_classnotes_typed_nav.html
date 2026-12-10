@@ -1,0 +1,121 @@
+{% comment %}
+  Prev/next navigation + collapsible original-scan embed for Maths Phase 2
+  Class Notes (Trigonometric Equations) typed pages. Clean phase-2 version:
+  no phase-1 straight-lines redirect logic.
+  Usage:
+    {% include pcm_math_phase2_classnotes_typed_nav.html page=1 total=28 first=1 title="Trigonometric Equations — Class Notes" %}
+{% endcomment %}
+{% assign page = include.page | plus: 0 %}
+{% assign total = include.total | plus: 0 %}
+{% assign first = include.first | default: 1 | plus: 0 %}
+{% assign title = include.title | default: "Trigonometric Equations — Class Notes" %}
+{% assign base = include.base | default: '/class11/modulus/maths/phase2/class-notes' %}
+{% assign typed_root = base | append: '/typed/typed-page-' %}
+{% assign scan_root = base | append: '/scan/scan-page-' %}
+{% assign prev_page = page | minus: 1 %}
+{% assign next_page = page | plus: 1 %}
+{% if include.img_root %}
+{% assign img_root = include.img_root %}
+{% else %}
+{% assign img_root = '/pcm_content_adv_2' | append: base | append: '/pdf/scans/page-' %}
+{% endif %}
+{% assign jump_prefix = typed_root | relative_url %}
+{% assign kg_fn = false %}
+{% if base == '/class11/modulus/maths/phase2/class-notes/functions' %}
+{% assign kg_fn = true %}
+{% endif %}
+{% comment %}Optional: show the class date and topic for this page, from the section's topic map.{% endcomment %}
+{% assign pnum = include.page | plus: 0 %}
+{% assign page_date = '' %}
+{% assign page_topic = '' %}
+{% if include.topics %}
+  {% assign nav_topics = site.data[include.topics] %}
+  {% for t in nav_topics %}
+    {% assign t_start = t.start | plus: 0 %}
+    {% assign t_end = t.end | plus: 0 %}
+    {% if pnum >= t_start and pnum <= t_end %}
+      {% assign page_date = t.date %}
+      {% assign page_topic = t.name %}
+    {% endif %}
+  {% endfor %}
+{% endif %}
+
+<div class="pcm-uam-typed-nav" data-book-page="{{ page }}" data-jump-prefix="{{ jump_prefix }}" data-jump-suffix="/" data-jump-min="{{ first }}" data-jump-max="{{ total }}">
+  <nav class="pcm-uam-scan-nav" aria-label="Typed notes navigation">
+    {% if page > first %}
+    <a class="pcm-uam-scan-nav-btn" href="{{ typed_root | append: prev_page | append: '/' | relative_url }}" rel="prev">← p.&nbsp;{{ prev_page }}</a>
+    {% else %}
+    <span class="pcm-uam-scan-nav-btn pcm-uam-scan-nav-btn--disabled" aria-hidden="true">←</span>
+    {% endif %}
+    <span class="pcm-uam-scan-nav-label">{{ title }} <span class="pcm-uam-scan-meta">· typed p.&nbsp;{{ page }}/{{ total }}</span>{% if page_date != '' %}<span class="pcm-classnotes-datechip" title="Class date, from the notebook heading">{{ page_date }}</span>{% endif %}{% if page_topic != '' %}<span class="pcm-classnotes-topicline">{{ page_topic }}</span>{% endif %}</span>
+
+    <form class="pcm-uam-page-jump" role="search" aria-label="Go to typed page">
+      <label class="pcm-uam-page-jump__label" for="pcm-page-jump-input">Go to p.</label>
+      <input class="pcm-uam-page-jump__input" id="pcm-page-jump-input" type="number" inputmode="numeric" min="{{ first }}" max="{{ total }}" step="1" placeholder="{{ page }}" aria-label="Typed page number" />
+      <button class="pcm-uam-page-jump__go" type="submit">Go</button>
+    </form>
+
+    {% if page < total %}
+    <a class="pcm-uam-scan-nav-btn" href="{{ typed_root | append: next_page | append: '/' | relative_url }}" rel="next">p.&nbsp;{{ next_page }} →</a>
+    {% else %}
+    <span class="pcm-uam-scan-nav-btn pcm-uam-scan-nav-btn--disabled" aria-hidden="true">→</span>
+    {% endif %}
+  </nav>
+  <p class="pcm-uam-typed-toggle">
+    <a href="{{ scan_root | append: page | append: '/' | relative_url }}">View scan p.&nbsp;{{ page }}</a>
+    · <a href="{{ base | append: '/typed/' | relative_url }}">All typed</a>
+    · <a href="{{ base | append: '/' | relative_url }}">Notes hub</a>
+    {% if kg_fn %}
+    · <a href="{{ base | append: '/knowledge-graph/' | relative_url }}">Graph</a>
+    {% endif %}
+    · <a href="?kindle=1" class="pcm-kindle-enter" title="Page-only reading mode (K)">Kindle mode</a>
+  </p>
+</div>
+
+<details class="pcm-classnotes-scan-embed" id="pcm-scan-embed">
+  <summary>Original scan — p.&nbsp;{{ page }}</summary>
+  {% assign img_num = page | prepend: '000' | slice: -3, 3 %}
+  {% assign scan_img = img_root | append: img_num | append: '.png' %}
+  {% assign raw_img = '' %}
+  {% if include.cleaned == true or include.cleaned == 'true' %}
+  {% assign raw_img = scan_img %}
+  {% assign scan_img = img_root | replace: '/scans-raw/page-', '/scans-cleaned/page-' | replace: '/scans/page-', '/scans-cleaned/page-' | append: img_num | append: '.png' %}
+  {% endif %}
+  {% capture scan_alt %}{{ title }} — page {{ page }} (scan){% endcapture %}
+  {% capture scan_href %}{{ scan_root | append: page | append: '/' | relative_url }}{% endcapture %}
+  {% include pcm_chem_scan_source.html scan_img=scan_img raw_img=raw_img alt=scan_alt href=scan_href %}
+</details>
+<script>
+(function(){
+  var K='pcm-scan-embed-open', el=document.getElementById('pcm-scan-embed');
+  if(el){
+    var stored=localStorage.getItem(K);
+    if(stored==='0') el.removeAttribute('open');
+    else el.setAttribute('open','');
+    el.addEventListener('toggle',function(){
+      localStorage.setItem(K, el.open?'1':'0');
+    });
+  }
+
+  var jumpForm=document.querySelector('.pcm-uam-page-jump');
+  if(jumpForm){
+    var wrap=jumpForm.closest('.pcm-uam-typed-nav');
+    var input=jumpForm.querySelector('.pcm-uam-page-jump__input');
+    var prefix=wrap && wrap.getAttribute('data-jump-prefix') || '';
+    var suffix=wrap && wrap.getAttribute('data-jump-suffix') || '/';
+    var min=parseInt(wrap && wrap.getAttribute('data-jump-min'),10);
+    var max=parseInt(wrap && wrap.getAttribute('data-jump-max'),10);
+    jumpForm.addEventListener('submit', function(e){
+      e.preventDefault();
+      var n=parseInt(input.value,10);
+      if(isNaN(n)) return;
+      if(!isNaN(min) && n<min) n=min;
+      if(!isNaN(max) && n>max) n=max;
+      window.location.href = prefix + n + suffix;
+    });
+  }
+})();
+</script>
+{% if kg_fn %}
+{% include pcm_math_functions_kg_rail.html page=page %}
+{% endif %}

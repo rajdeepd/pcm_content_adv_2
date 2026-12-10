@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 349 129" role="img" aria-labelledby="p10ketT">
+  <title id="p10ketT">Ketone. Carbon with oxygen double-bonded above it, between R and R prime. Beside it, a bond-line V with oxygen above the point, and a zigzag with oxygen double-bonded below one carbon.</title>
+  <g fill="none" stroke="#1e40af" stroke-width="2.15" stroke-linecap="butt" stroke-linejoin="round">
+    <path d="M32.0 65.0 L48.0 65.0"/>
+    <path d="M75.0 65.0 L91.0 65.0"/>
+    <path d="M58.2 29.0 L58.2 55.0"/>
+    <path d="M64.8 29.0 L64.8 55.0"/>
+    <path d="M137.0 99.0 L167.0 65.0"/>
+    <path d="M167.0 65.0 L197.0 99.0"/>
+    <path d="M163.7 30.0 L163.7 62.0"/>
+    <path d="M170.3 30.0 L170.3 62.0"/>
+    <path d="M241.0 71.0 L273.0 41.0"/>
+    <path d="M273.0 41.0 L305.0 71.0"/>
+    <path d="M305.0 71.0 L337.0 41.0"/>
+    <path d="M301.7 77.0 L301.7 98.0"/>
+    <path d="M308.3 77.0 L308.3 98.0"/>
+  </g>
+  <g fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">
+    <text x="12.0" y="72.0" font-size="17">R</text>
+    <text x="56.0" y="72.0" font-size="17">C</text>
+    <text x="55.0" y="24.0" font-size="17">O</text>
+    <text x="99.0" y="72.0" font-size="17">R'</text>
+    <text x="160.5" y="25.0" font-size="17">O</text>
+    <text x="298.5" y="115.0" font-size="17">O</text>
+  </g>
+</svg>

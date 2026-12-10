@@ -1,0 +1,52 @@
+{% comment %}
+  Prev/next navigation for Modulus CPP typed worksheet pages.
+  Usage: {% include pcm_cpp_typed_nav.html worksheet="progressions-1" page=1 total=2 title="Progressions-1" %}
+         {% include pcm_cpp_typed_nav.html worksheet="progressions-1" page=1 total=2 title="Progressions-1" solutions=true %}
+{% endcomment %}
+{% assign page = include.page | plus: 0 %}
+{% assign total = include.total | plus: 0 %}
+{% assign title = include.title | default: "CPP Worksheet" %}
+{% assign slug = include.worksheet %}
+{% assign is_sol = include.solutions | default: false %}
+{% if include.site_base %}
+{% assign base = include.site_base %}
+{% else %}
+{% assign base = '/class11/modulus/maths/phase1/0-worksheets/' | append: slug %}
+{% endif %}
+{% if is_sol %}
+{% assign typed_prefix = 'typed-solutions-page-' %}
+{% assign other_prefix = 'typed-page-' %}
+{% assign mode_label = 'Solutions' %}
+{% assign other_label = 'questions' %}
+{% else %}
+{% assign typed_prefix = 'typed-page-' %}
+{% assign other_prefix = 'typed-solutions-page-' %}
+{% assign mode_label = 'Questions' %}
+{% assign other_label = 'solutions' %}
+{% endif %}
+{% assign typed_root = base | append: '/typed/' | append: typed_prefix %}
+{% assign other_root = base | append: '/typed/' | append: other_prefix %}
+{% assign scan_root = base | append: '/scan/scan-page-' %}
+{% assign prev_page = page | minus: 1 %}
+{% assign next_page = page | plus: 1 %}
+
+<div class="pcm-uam-typed-nav" data-book-page="{{ page }}">
+  <nav class="pcm-uam-scan-nav" aria-label="Typed page navigation">
+    {% if page > 1 %}
+    <a class="pcm-uam-scan-nav-btn" href="{{ typed_root | append: prev_page | append: '/' | relative_url }}" rel="prev">← p.&nbsp;{{ prev_page }}</a>
+    {% else %}
+    <span class="pcm-uam-scan-nav-btn pcm-uam-scan-nav-btn--disabled" aria-hidden="true">←</span>
+    {% endif %}
+    <span class="pcm-uam-scan-nav-label">{{ title }} <span class="pcm-uam-scan-meta">· {{ mode_label }} p.&nbsp;{{ page }}</span></span>
+    {% if page < total %}
+    <a class="pcm-uam-scan-nav-btn" href="{{ typed_root | append: next_page | append: '/' | relative_url }}" rel="next">p.&nbsp;{{ next_page }} →</a>
+    {% else %}
+    <span class="pcm-uam-scan-nav-btn pcm-uam-scan-nav-btn--disabled" aria-hidden="true">→</span>
+    {% endif %}
+  </nav>
+  <p class="pcm-uam-typed-toggle">
+    <a href="{{ other_root | append: page | append: '/' | relative_url }}">View {{ other_label }} p.&nbsp;{{ page }}</a>
+    · <a href="{{ scan_root | append: page | append: '/' | relative_url }}">Scan p.&nbsp;{{ page }}</a>
+    · <a href="{{ base | append: '/typed/' | relative_url }}">All pages</a>
+  </p>
+</div>

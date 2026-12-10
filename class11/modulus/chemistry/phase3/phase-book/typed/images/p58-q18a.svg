@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 77 40" role="img">
+<title>Benzaldehyde</title>
+<rect width="77" height="40" fill="#ffffff"/>
+<g fill="none" stroke="#1a1a1a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+<text x="4.0" y="34.5" font-size="13" text-anchor="start" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none">C<tspan font-size="9" dy="3.5">6</tspan><tspan dy="-3.5">H</tspan><tspan font-size="9" dy="3.5">5</tspan></text>
+<line x1="32.8" y1="30.0" x2="41.8" y2="30.0"/>
+<text x="43.3" y="34.5" font-size="13" text-anchor="start" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none">C</text>
+<line x1="53.5" y1="30.0" x2="62.5" y2="30.0"/>
+<text x="64.0" y="34.5" font-size="13" text-anchor="start" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none">H</text>
+<line x1="49.5" y1="23.0" x2="49.5" y2="13.0"/>
+<line x1="45.8" y1="23.0" x2="45.8" y2="13.0"/>
+<text x="47.6" y="10.6" font-size="13" text-anchor="middle" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none">O</text>
+</g>
+</svg>

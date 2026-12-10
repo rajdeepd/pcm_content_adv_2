@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 168 92" role="img">
+<title>Azomethane, cis</title>
+<g fill="none" stroke="#1a1a1a" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round">
+<line x1="64.0" y1="41.4" x2="92.0" y2="41.4"/><line x1="64.0" y1="38.6" x2="92.0" y2="38.6"/>
+<line x1="51.5" y1="47.8" x2="44.5" y2="59.9"/>
+<ellipse cx="65.0" cy="24.4" rx="8" ry="5" transform="rotate(-60.0 65.0 24.4)"/>
+<line x1="104.5" y1="47.8" x2="111.5" y2="59.9"/>
+<ellipse cx="91.0" cy="24.4" rx="8" ry="5" transform="rotate(-120.0 91.0 24.4)"/>
+</g><g fill="#1a1a1a" stroke="none" font-family="Times New Roman, Times, serif">
+<text x="56.0" y="44.0" font-size="13" text-anchor="middle">N</text>
+<text x="100.0" y="44.0" font-size="13" text-anchor="middle">N</text>
+<text x="39.0" y="73.3" font-size="12" text-anchor="middle">CH3</text>
+<circle cx="66.9" cy="25.5" r="1.25"/>
+<circle cx="63.1" cy="23.3" r="1.25"/>
+<text x="117.0" y="73.3" font-size="12" text-anchor="middle">CH3</text>
+<circle cx="92.9" cy="23.3" r="1.25"/>
+<circle cx="89.1" cy="25.5" r="1.25"/>
+</g></svg>

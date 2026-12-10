@@ -1,0 +1,13 @@
+# Topic jump-list for Maths Tuition (Phase 2) — Trigonometric Equations (Ravi Gyana notes, 13 Aug 2026)
+- name: "General solutions — standard forms (sin/cos/tan θ = sin/cos/tan α)"
+  start: 1
+  end: 1
+- name: "Special-value solutions (sin/cos/tan θ = 0, ±1)"
+  start: 2
+  end: 2
+- name: "Solved TS/AP PYQ — objective questions (2019–2025)"
+  start: 3
+  end: 22
+- name: "Solved PYQ — worked longhand solutions"
+  start: 23
+  end: 29

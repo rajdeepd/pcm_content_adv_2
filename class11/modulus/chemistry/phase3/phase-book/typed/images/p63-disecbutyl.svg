@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 262 124" role="img">
+<title>cis-(1R,2S)-Di-sec-butylcyclobutane in 3D</title>
+<rect width="262" height="124" fill="#ffffff"/>
+<g fill="none" stroke="#1a1a1a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+<polygon points="115.0,95.0 192.5,92.5 232.5,120.0 150.0,120.0"/>
+<line x1="112.5" y1="70.5" x2="115.0" y2="95.0"/>
+<line x1="190.0" y1="30.5" x2="192.5" y2="92.5"/>
+<text x="112.5" y="67.0" font-size="13" text-anchor="middle" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none">C</text>
+<text x="190.0" y="27.1" font-size="13" text-anchor="middle" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none">C</text>
+<line x1="107.5" y1="57.5" x2="94.5" y2="46.5" stroke-dasharray="2 1.6" stroke-width="1.1"/>
+<text x="94.5" y="47.0" font-size="13" text-anchor="end" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none"><tspan dy="0.0">H</tspan><tspan dy="3.5" font-size="9">3</tspan><tspan dy="-3.5">C</tspan></text>
+<line x1="117.5" y1="57.5" x2="127.5" y2="48.5"/>
+<text x="132.5" y="48.0" font-size="13" text-anchor="middle" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none">H</text>
+<polygon points="107.5,67.5 93.3,74.8 95.7,78.2" fill="#1a1a1a"/>
+<text x="93.5" y="85.0" font-size="13" text-anchor="end" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none"><tspan dy="0.0">H</tspan><tspan dy="3.5" font-size="9">5</tspan><tspan dy="-3.5">C</tspan><tspan dy="3.5" font-size="9">2</tspan></text>
+<line x1="185.0" y1="17.5" x2="175.0" y2="8.5"/>
+<text x="170.0" y="8.1" font-size="13" text-anchor="middle" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none">H</text>
+<line x1="195.0" y1="17.5" x2="208.0" y2="6.5" stroke-dasharray="2 1.6" stroke-width="1.1"/>
+<text x="208.0" y="7.0" font-size="13" text-anchor="start" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none"><tspan dy="0.0">CH</tspan><tspan dy="3.5" font-size="9">3</tspan></text>
+<polygon points="195.0,27.5 206.7,39.2 209.3,35.8" fill="#1a1a1a"/>
+<text x="209.0" y="46.0" font-size="13" text-anchor="start" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none"><tspan dy="0.0">C</tspan><tspan dy="3.5" font-size="9">2</tspan><tspan dy="-3.5">H</tspan><tspan dy="3.5" font-size="9">5</tspan></text>
+</g>
+</svg>

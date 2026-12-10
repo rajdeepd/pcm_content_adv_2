@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 140" role="img" aria-labelledby="p13alcoholexampleT">
+  <title id="p13alcoholexampleT">Bond-line chain carrying three OH groups: one on the end carbon, one on a CH in the middle, and one on a carbon that also carries a methyl branch</title>
+  <g fill="none" stroke="#1e40af" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M56 108 L100 62 L168 62 L214 100"/>
+    <path d="M100 62 L100 22"/>
+    <path d="M168 62 L198 22"/>
+  </g>
+  <g fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">
+    <text x="32" y="118" font-size="15">OH</text>
+    <text x="90" y="16" font-size="15">OH</text>
+    <text x="200" y="18" font-size="15">OH</text>
+  </g>
+</svg>

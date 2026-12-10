@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 262 84" role="img">
+<title>trans-But-2-ene has a centre of symmetry; replacing one H by Cl removes it</title>
+<rect width="262" height="84" fill="#ffffff"/>
+<g fill="none" stroke="#1a1a1a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+<text x="46.0" y="34.5" font-size="13" text-anchor="middle" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none">C</text>
+<text x="70.0" y="34.5" font-size="13" text-anchor="middle" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none">C</text>
+<line x1="52.0" y1="28.1" x2="64.0" y2="28.1"/>
+<line x1="52.0" y1="31.9" x2="64.0" y2="31.9"/>
+<line x1="41.0" y1="25.0" x2="31.0" y2="17.0"/>
+<text x="31.0" y="16.6" font-size="13" text-anchor="end" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none"><tspan dy="0.0">H</tspan></text>
+<line x1="75.0" y1="25.0" x2="85.0" y2="17.0"/>
+<text x="85.0" y="16.6" font-size="13" text-anchor="start" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none"><tspan dy="0.0">CH</tspan><tspan dy="3.5" font-size="9">3</tspan></text>
+<line x1="41.0" y1="35.0" x2="31.0" y2="43.0"/>
+<text x="31.0" y="52.5" font-size="13" text-anchor="end" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none"><tspan dy="0.0">CH</tspan><tspan dy="3.5" font-size="9">3</tspan></text>
+<line x1="75.0" y1="35.0" x2="85.0" y2="43.0"/>
+<text x="85.0" y="52.5" font-size="13" text-anchor="start" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none"><tspan dy="0.0">H</tspan></text>
+<line x1="28.0" y1="8.0" x2="88.0" y2="52.0" stroke-dasharray="2 1.6" stroke-width="0.9"/>
+<line x1="88.0" y1="8.0" x2="28.0" y2="52.0" stroke-dasharray="2 1.6" stroke-width="0.9"/>
+<line x1="58.0" y1="52.0" x2="58.0" y2="34.0" stroke-width="1"/>
+<polygon points="58.0,34.0 60.2,38.0 55.8,38.0" fill="#1a1a1a" stroke-width="0.6"/>
+<text x="58.0" y="67.8" font-size="11" text-anchor="middle" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none"><tspan dy="0.0">centre</tspan></text>
+<text x="58.0" y="80.8" font-size="11" text-anchor="middle" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none"><tspan dy="0.0">of symmetry</tspan></text>
+<text x="184.0" y="34.5" font-size="13" text-anchor="middle" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none">C</text>
+<text x="208.0" y="34.5" font-size="13" text-anchor="middle" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none">C</text>
+<line x1="190.0" y1="28.1" x2="202.0" y2="28.1"/>
+<line x1="190.0" y1="31.9" x2="202.0" y2="31.9"/>
+<line x1="179.0" y1="25.0" x2="169.0" y2="17.0"/>
+<text x="169.0" y="16.6" font-size="13" text-anchor="end" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none"><tspan dy="0.0">H</tspan></text>
+<line x1="213.0" y1="25.0" x2="223.0" y2="17.0"/>
+<text x="223.0" y="16.6" font-size="13" text-anchor="start" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none"><tspan dy="0.0">CH</tspan><tspan dy="3.5" font-size="9">3</tspan></text>
+<line x1="179.0" y1="35.0" x2="169.0" y2="43.0"/>
+<text x="169.0" y="52.5" font-size="13" text-anchor="end" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none"><tspan dy="0.0">CH</tspan><tspan dy="3.5" font-size="9">3</tspan></text>
+<line x1="213.0" y1="35.0" x2="223.0" y2="43.0"/>
+<text x="223.0" y="52.5" font-size="13" text-anchor="start" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none"><tspan dy="0.0">Cl</tspan></text>
+<line x1="166.0" y1="8.0" x2="226.0" y2="52.0" stroke-dasharray="2 1.6" stroke-width="0.9"/>
+<line x1="226.0" y1="8.0" x2="166.0" y2="52.0" stroke-dasharray="2 1.6" stroke-width="0.9"/>
+<line x1="196.0" y1="52.0" x2="196.0" y2="34.0" stroke-width="1"/>
+<polygon points="196.0,34.0 198.2,38.0 193.8,38.0" fill="#1a1a1a" stroke-width="0.6"/>
+<text x="196.0" y="67.8" font-size="11" text-anchor="middle" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none"><tspan dy="0.0">centre</tspan></text>
+<text x="196.0" y="80.8" font-size="11" text-anchor="middle" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none"><tspan dy="0.0">of symmetry absent</tspan></text>
+</g>
+</svg>

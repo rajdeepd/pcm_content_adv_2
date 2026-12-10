@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 180" role="img" aria-labelledby="p34lT">
+  <title id="p34lT">Cyclohexane ring numbered 1 to 6 with COOH on C1, CH2-COOH on C2 and COOH on C3</title>
+  <g fill="none" stroke="#1e40af" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M70.0 36.0 L101.2 54.0 L101.2 90.0 L70.0 108.0 L38.8 90.0 L38.8 54.0 Z"/>
+    <path d="M101.2 54.0 L123.2 42.0"/>
+    <path d="M101.2 90.0 L125.2 90.0"/>
+    <path d="M70.0 108.0 L70.0 130.0"/>
+  </g>
+  <g fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">
+    <text x="70.0" y="52.7" font-size="12" text-anchor="middle" xml:space="preserve">6</text>
+    <text x="90.6" y="64.6" font-size="12" text-anchor="middle" xml:space="preserve">1</text>
+    <text x="90.6" y="88.4" font-size="12" text-anchor="middle" xml:space="preserve">2</text>
+    <text x="70.0" y="100.3" font-size="12" text-anchor="middle" xml:space="preserve">3</text>
+    <text x="49.4" y="88.4" font-size="12" text-anchor="middle" xml:space="preserve">4</text>
+    <text x="49.4" y="64.6" font-size="12" text-anchor="middle" xml:space="preserve">5</text>
+    <text x="126.2" y="45.0" font-size="16" xml:space="preserve">COOH</text>
+    <text x="129.2" y="95.5" font-size="16" xml:space="preserve">CH<tspan dy="4" font-size="11">2</tspan><tspan dy="-4">–COOH</tspan></text>
+    <text x="70.0" y="148.0" font-size="16" text-anchor="middle" xml:space="preserve">COOH</text>
+  </g>
+</svg>

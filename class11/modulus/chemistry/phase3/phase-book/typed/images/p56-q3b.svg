@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 70" role="img">
+<title>Cyclohexyl acetate and methyl cyclohexanecarboxylate</title>
+<rect width="200" height="70" fill="#ffffff"/>
+<g fill="none" stroke="#1a1a1a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+<polygon points="24.0,28.0 39.6,37.0 39.6,55.0 24.0,64.0 8.4,55.0 8.4,37.0"/>
+<line x1="39.6" y1="37.0" x2="50.0" y2="31.0"/>
+<text x="55.2" y="32.5" font-size="13" text-anchor="middle" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none">O</text>
+<line x1="60.4" y1="31.0" x2="70.8" y2="37.0"/>
+<line x1="70.8" y1="37.0" x2="86.4" y2="28.0"/>
+<line x1="68.9" y1="37.0" x2="68.9" y2="50.0"/>
+<line x1="72.7" y1="37.0" x2="72.7" y2="50.0"/>
+<text x="70.8" y="62.5" font-size="13" text-anchor="middle" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none">O</text>
+<polygon points="132.0,28.0 147.6,37.0 147.6,55.0 132.0,64.0 116.4,55.0 116.4,37.0"/>
+<line x1="147.6" y1="37.0" x2="163.2" y2="28.0"/>
+<line x1="163.2" y1="28.0" x2="173.6" y2="34.0"/>
+<text x="178.8" y="41.5" font-size="13" text-anchor="middle" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none">O</text>
+<line x1="184.0" y1="34.0" x2="194.4" y2="28.0"/>
+<line x1="165.1" y1="28.0" x2="165.1" y2="15.0"/>
+<line x1="161.3" y1="28.0" x2="161.3" y2="15.0"/>
+<text x="163.2" y="11.6" font-size="13" text-anchor="middle" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none">O</text>
+</g>
+</svg>

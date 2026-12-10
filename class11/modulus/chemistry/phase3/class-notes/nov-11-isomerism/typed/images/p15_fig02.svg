@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 220" role="img" aria-labelledby="t">
+  <title id="t">Cyclopropane SC=1</title>
+  <rect width="280" height="220" fill="#fff"/>
+  <path d="M80,50 L80,120 L150,85 Z" fill="none" stroke="#1e3a8a" stroke-width="2.4" stroke-linejoin="round"/><line x1="80" y1="50" x2="52" y2="22" stroke="#1e3a8a" stroke-width="2.1"/>
+<line x1="80" y1="50" x2="102" y2="20" stroke="#1e3a8a" stroke-width="2.1"/>
+<text x="40" y="20" text-anchor="middle" font-size="18" fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">H</text>
+<text x="108" y="16" text-anchor="middle" font-size="18" fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">Cl</text>
+<line x1="80" y1="120" x2="52" y2="148" stroke="#1e3a8a" stroke-width="2.1"/>
+<line x1="80" y1="120" x2="102" y2="150" stroke="#1e3a8a" stroke-width="2.1"/>
+<text x="40" y="160" text-anchor="middle" font-size="18" fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">H</text>
+<text x="108" y="164" text-anchor="middle" font-size="18" fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">Cl</text>
+<text x="100" y="140" font-size="16" fill="#b45309" font-family="Georgia, 'Times New Roman', serif">*</text>
+<text x="120" y="180" text-anchor="middle" font-size="18" fill="#0f172a" font-family="Georgia, 'Times New Roman', serif">SC = 1</text>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 150" role="img" aria-labelledby="p18leastlocantT">
+  <title id="p18leastlocantT">Seven-carbon zigzag chain with Br up on the second carbon, I down on the third and Cl down on the fifth. Numbers 1 to 7 left to right sit above the carbons; numbers 7 to 1 right to left sit below them</title>
+  <g fill="none" stroke="#1e40af" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M40.0 95.0 L100.0 50.0 L160.0 95.0 L220.0 50.0 L280.0 95.0 L340.0 50.0 L400.0 95.0"/>
+    <path d="M100.0 50.0 L100.0 30.0"/>
+    <path d="M160.0 95.0 L160.0 116.0"/>
+    <path d="M280.0 95.0 L280.0 116.0"/>
+  </g>
+  <g fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">
+    <text x="100.0" y="22.0" font-size="16" text-anchor="middle" xml:space="preserve">Br</text>
+    <text x="160.0" y="134.0" font-size="16" text-anchor="middle" xml:space="preserve">I</text>
+    <text x="280.0" y="134.0" font-size="16" text-anchor="middle" xml:space="preserve">Cl</text>
+    <text x="30.0" y="100.0" font-size="12" text-anchor="end" xml:space="preserve">1</text>
+    <text x="86.0" y="44.0" font-size="12" text-anchor="middle" xml:space="preserve">2</text>
+    <text x="160.0" y="82.0" font-size="12" text-anchor="middle" xml:space="preserve">3</text>
+    <text x="220.0" y="38.0" font-size="12" text-anchor="middle" xml:space="preserve">4</text>
+    <text x="280.0" y="82.0" font-size="12" text-anchor="middle" xml:space="preserve">5</text>
+    <text x="340.0" y="38.0" font-size="12" text-anchor="middle" xml:space="preserve">6</text>
+    <text x="410.0" y="100.0" font-size="12" xml:space="preserve">7</text>
+    <text x="40.0" y="114.0" font-size="12" text-anchor="middle" xml:space="preserve">7</text>
+    <text x="100.0" y="72.0" font-size="12" text-anchor="middle" xml:space="preserve">6</text>
+    <text x="172.0" y="118.0" font-size="12" xml:space="preserve">5</text>
+    <text x="220.0" y="72.0" font-size="12" text-anchor="middle" xml:space="preserve">4</text>
+    <text x="292.0" y="118.0" font-size="12" xml:space="preserve">3</text>
+    <text x="340.0" y="72.0" font-size="12" text-anchor="middle" xml:space="preserve">2</text>
+    <text x="400.0" y="114.0" font-size="12" text-anchor="middle" xml:space="preserve">1</text>
+  </g>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 88 58" role="img">
+<title>Naphthalene, two fused rings</title>
+<g fill="none" stroke="#1a1a1a" stroke-width="1.5" stroke-linejoin="round">
+  <polygon points="28,12 41.9,20 41.9,36 28,44 14.1,36 14.1,20"/>
+  <polygon points="55.7,12 69.6,20 69.6,36 55.7,44 41.9,36 41.9,20"/>
+  <circle cx="28" cy="28" r="7.2"/>
+  <circle cx="55.7" cy="28" r="7.2"/>
+</g>
+</svg>

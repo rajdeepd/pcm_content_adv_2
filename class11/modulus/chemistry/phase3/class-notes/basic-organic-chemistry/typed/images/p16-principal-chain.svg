@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 160" role="img" aria-labelledby="p16principalchainT">
+  <title id="p16principalchainT">Left: ten-carbon zigzag with C=O up on C2 and C=O down on C9, and a C(=O)CH3 branch hanging below C7. A loop encloses the whole ten-carbon horizontal chain; a second circle encloses the right-hand end with the branch. Right: the same ten-carbon chain redrawn without the branch, labelled is chosen coz longest</title>
+  <g fill="none" stroke="#1e40af" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M20.0 82.0 L48.0 56.0 L76.0 82.0 L104.0 56.0 L132.0 82.0 L160.0 56.0 L188.0 82.0 L216.0 56.0 L244.0 82.0 L272.0 56.0"/>
+    <path d="M44.8 56.0 L44.8 40.0"/>
+    <path d="M51.2 56.0 L51.2 40.0"/>
+    <path d="M188.0 82.0 L188.0 108.0"/>
+    <path d="M190.3 110.3 L180.4 120.2"/>
+    <path d="M185.7 105.7 L175.8 115.6"/>
+    <path d="M188.0 108.0 L206.0 126.0"/>
+    <path d="M240.8 82.0 L240.8 100.0"/>
+    <path d="M247.2 82.0 L247.2 100.0"/>
+    <path d="M10 74 C8 40 280 30 286 54 C292 80 20 104 10 74 Z" stroke-width="1.3"/>
+    <ellipse cx="216" cy="98" rx="58" ry="52" stroke-width="1.3"/>
+    <path d="M320.0 100.0 L342.0 74.0 L364.0 100.0 L386.0 74.0 L408.0 100.0 L430.0 74.0 L452.0 100.0 L474.0 74.0 L496.0 100.0 L518.0 74.0"/>
+    <path d="M338.8 74.0 L338.8 58.0"/>
+    <path d="M345.2 74.0 L345.2 58.0"/>
+    <path d="M492.8 100.0 L492.8 118.0"/>
+    <path d="M499.2 100.0 L499.2 118.0"/>
+  </g>
+  <g fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">
+    <text x="48.0" y="36.0" font-size="16" text-anchor="middle" xml:space="preserve">O</text>
+    <text x="171.7" y="129.8" font-size="16" text-anchor="middle" xml:space="preserve">O</text>
+    <text x="244.0" y="116.0" font-size="16" text-anchor="middle" xml:space="preserve">O</text>
+    <text x="342.0" y="54.0" font-size="16" text-anchor="middle" xml:space="preserve">O</text>
+    <text x="496.0" y="134.0" font-size="16" text-anchor="middle" xml:space="preserve">O</text>
+    <text x="410.0" y="152.0" font-size="13" text-anchor="middle" font-style="italic" xml:space="preserve">is chosen coz longest</text>
+  </g>
+</svg>

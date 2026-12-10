@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 150 86" role="img">
+<title>abC=Cde</title>
+<g fill="none" stroke="#1a1a1a" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round">
+<line x1="60.0" y1="41.4" x2="88.0" y2="41.4"/><line x1="60.0" y1="38.6" x2="88.0" y2="38.6"/>
+<line x1="47.1" y1="33.7" x2="38.5" y2="22.7"/>
+<line x1="47.1" y1="46.3" x2="38.5" y2="57.3"/>
+<line x1="100.9" y1="33.7" x2="109.5" y2="22.7"/>
+<line x1="100.9" y1="46.3" x2="109.5" y2="57.3"/>
+</g><g fill="#1a1a1a" stroke="none" font-family="Times New Roman, Times, serif">
+<text x="52.0" y="44.0" font-size="13" text-anchor="middle">C</text>
+<text x="96.0" y="44.0" font-size="13" text-anchor="middle">C</text>
+<text x="33.5" y="20.2" font-size="12" text-anchor="middle">a</text>
+<text x="33.5" y="67.5" font-size="12" text-anchor="middle">b</text>
+<text x="114.5" y="20.2" font-size="12" text-anchor="middle">d</text>
+<text x="114.5" y="67.5" font-size="12" text-anchor="middle">e</text>
+</g></svg>

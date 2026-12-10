@@ -1,0 +1,44 @@
+{% comment %}
+  Standard solution links below a scan page (Day 2–5 exercise content).
+  Usage: {% include pcm_exbook_scan_links.html day="4" %}
+         {% include pcm_exbook_scan_links.html day="3" anchor="#q24" %}
+{% endcomment %}
+{% assign base = '/class11/modulus/maths/phase1-ex-book' %}
+{% if include.day == '8' %}
+{% assign typed = base | append: '/typed/day-8/' %}
+{% assign questions = base | append: '/questions/day-8/' %}
+{% assign label = 'Day 8 (Transformations)' %}
+{% elsif include.day == '7' %}
+{% assign typed = base | append: '/typed/day-7/' %}
+{% assign questions = base | append: '/questions/day-7/' %}
+{% assign label = 'Day 7 (Multiple & Sub-multiple Angles)' %}
+{% elsif include.day == '6' %}
+{% assign typed = base | append: '/typed/day-6/' %}
+{% assign questions = base | append: '/questions/day-6/' %}
+{% assign label = 'Day 6 (Compound Angles cont.)' %}
+{% elsif include.day == '5' %}
+{% assign typed = base | append: '/typed/day-5/' %}
+{% assign questions = base | append: '/questions/day-5/' %}
+{% assign label = 'Day 5 (Compound Angles)' %}
+{% elsif include.day == '4' %}
+{% assign typed = base | append: '/typed/day-4/' %}
+{% assign questions = base | append: '/questions/day-4/' %}
+{% assign label = 'Day 4 (Triangle Ratios of Any Angle)' %}
+{% elsif include.day == '3' %}
+{% assign typed = base | append: '/typed/day-3/' %}
+{% assign questions = base | append: '/questions/day-3/' %}
+{% assign label = 'Day 3 (Standard Angles)' %}
+{% else %}
+{% assign typed = base | append: '/typed/day-2/' %}
+{% assign questions = base | append: '/questions/day-2/' %}
+{% assign label = 'Day 2 (Basic Trigonometry)' %}
+{% endif %}
+{% assign typed_url = typed | append: include.anchor %}
+{% assign questions_url = questions | append: include.questions_anchor %}
+
+<p class="pcm-exbook-verify pcm-exbook-verify--scan-links">
+<a href="{{ typed_url | relative_url }}"><strong>Worked solutions — {{ label }} →</strong></a> · <a href="{{ questions_url | relative_url }}">Questions only</a>
+</p>
+{% if include.book %}
+{% include pcm_exbook_day_scans.html day=include.day mode="scan_siblings" current_book=include.book %}
+{% endif %}

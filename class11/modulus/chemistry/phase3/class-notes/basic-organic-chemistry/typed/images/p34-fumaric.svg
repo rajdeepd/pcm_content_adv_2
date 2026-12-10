@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 190 130" role="img" aria-labelledby="p34fumaricT">
+  <title id="p34fumaricT">Fumaric acid: a C=C double bond with COOH up to the right on the top carbon and HOOC down to the left on the bottom carbon</title>
+  <g fill="none" stroke="#1e40af" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M100.0 36.0 L92.0 94.0"/>
+    <path d="M105.0 47.3 L99.9 84.4"/>
+    <path d="M100.0 36.0 L136.0 22.0"/>
+    <path d="M92.0 94.0 L58.0 108.0"/>
+  </g>
+  <g fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">
+    <text x="140.0" y="27.0" font-size="16" xml:space="preserve">COOH</text>
+    <text x="54.0" y="114.0" font-size="16" text-anchor="end" xml:space="preserve">HOOC</text>
+  </g>
+</svg>

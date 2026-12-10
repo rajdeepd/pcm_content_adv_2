@@ -1,0 +1,102 @@
+# Basic Organic Chemistry class notes — site pages 1–63.
+- name: "Vital force, Wöhler, isomerism"
+  start: 1
+  end: 2
+  slug: "history"
+- name: "Bond-line formulae"
+  start: 3
+  end: 3
+  slug: "bond-line"
+- name: "Types of carbon and hydrogen"
+  start: 4
+  end: 5
+  slug: "carbon-hydrogen"
+- name: "Saturation and degree of unsaturation"
+  start: 6
+  end: 8
+  slug: "dou"
+- name: "Functional groups"
+  start: 9
+  end: 13
+  slug: "functional-groups"
+- name: "Homologous series and classification"
+  start: 14
+  end: 15
+  slug: "classification"
+- name: "Principal chain and numbering"
+  start: 16
+  end: 18
+  slug: "principal-chain"
+- name: "Prefixes and word root"
+  start: 19
+  end: 22
+  slug: "prefixes"
+- name: "Primary and secondary suffix"
+  start: 23
+  end: 25
+  slug: "suffixes"
+- name: "Naming practice"
+  start: 26
+  end: 26
+  slug: "naming"
+- name: "Iso and neo"
+  start: 27
+  end: 28
+  slug: "common-names"
+- name: "Butyl, vinyl and allyl"
+  start: 29
+  end: 30
+  slug: "vinyl-allyl"
+- name: "Side chains and cyclic compounds"
+  start: 31
+  end: 32
+  slug: "side-chains"
+- name: "Acids and anhydrides"
+  start: 33
+  end: 35
+  slug: "acids"
+- name: "Esters, amides, the ring, and amines"
+  start: 36
+  end: 37
+  slug: "ester-amide"
+- name: "Ethers, epoxides, acid halides, nitriles, aldehydes"
+  start: 38
+  end: 40
+  slug: "ether-nitrile-aldehyde"
+- name: "Ketones and alcohols"
+  start: 41
+  end: 41
+  slug: "ketone-alcohol"
+- name: "Benzene, allene, and benzoyl compounds"
+  start: 42
+  end: 43
+  slug: "benzene"
+- name: "Spiro compounds"
+  start: 44
+  end: 44
+  slug: "spiro"
+- name: "Benzene derivatives: xylenes to picric acid"
+  start: 45
+  end: 47
+  slug: "benzene-derivatives"
+- name: "Isomerism: chain, positional, functional"
+  start: 48
+  end: 52
+  slug: "isomerism"
+- name: "29 Oct missed class — wedge, Fischer, isomers"
+  start: 53
+  end: 56
+  slug: "oct29"
+  no_typed: true
+- name: "31 Oct — Newman, Fischer, sawhorse"
+  start: 57
+  end: 59
+  slug: "oct31"
+- name: "Cyclohexane conformations — missed class"
+  start: 60
+  end: 63
+  slug: "cyclohexane"
+- name: "Conformations — ethane through cyclohexane"
+  range: "5 Nov"
+  href: "/class11/modulus/chemistry/phase3/class-notes/nov-5-conformations/scan/scan-page-1/"
+  typed_href: "/class11/modulus/chemistry/phase3/class-notes/nov-5-conformations/typed/typed-page-1/"

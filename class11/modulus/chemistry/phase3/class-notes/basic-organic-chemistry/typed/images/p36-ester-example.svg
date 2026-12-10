@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 96" role="img" aria-labelledby="p36esterexampleT">
+  <title id="p36esterexampleT">CH3-C(=O)-O-CH3 with the last CH3 circled, named methyl ethanoate. C2H5 written above at the left is struck through</title>
+  <ellipse cx="168.5" cy="72.5" rx="21.0" ry="13" fill="none" stroke="#1e40af" stroke-width="1.6"/>
+  <g fill="none" stroke="#1e40af" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M8.0 16.0 L46.0 16.0"/>
+    <path d="M73.5 72.5 L86.5 72.5"/>
+    <path d="M92.3 63.0 L92.3 42.0"/>
+    <path d="M98.7 63.0 L98.7 42.0"/>
+    <path d="M104.5 72.5 L117.5 72.5"/>
+    <path d="M137.0 72.5 L150.0 72.5"/>
+  </g>
+  <g fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">
+    <text x="10.0" y="22.0" font-size="15" xml:space="preserve">C<tspan dy="4" font-size="11">2</tspan><tspan dy="-4">H</tspan><tspan dy="4" font-size="11">5</tspan><tspan dy="-4"></tspan></text>
+    <text x="40.0" y="78.0" font-size="16" xml:space="preserve">CH<tspan dy="4" font-size="11">3</tspan><tspan dy="-4"></tspan></text>
+    <text x="90.0" y="78.0" font-size="16" xml:space="preserve">C</text>
+    <text x="95.5" y="38.0" font-size="16" text-anchor="middle" xml:space="preserve">O</text>
+    <text x="121.0" y="78.0" font-size="16" xml:space="preserve">O</text>
+    <text x="153.5" y="78.0" font-size="16" xml:space="preserve">CH<tspan dy="4" font-size="11">3</tspan><tspan dy="-4"></tspan></text>
+    <text x="213.5" y="78.0" font-size="15" font-style="italic" xml:space="preserve">methyl ethanoate</text>
+  </g>
+</svg>

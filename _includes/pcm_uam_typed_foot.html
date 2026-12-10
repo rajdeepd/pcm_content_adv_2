@@ -1,0 +1,23 @@
+{% comment %}
+  Footer links on typed booklet pages.
+  Usage: {% include pcm_uam_typed_foot.html book_page=17 %}
+{% endcomment %}
+{% assign book = include.book_page | plus: 0 %}
+{% assign scan_root = '/class11/modulus/physics/tuition/units-and-measurement/scan/scan-page-' %}
+{% assign hub = '/class11/modulus/physics/tuition/units-and-measurement/' %}
+{% assign prev_book = book | minus: 1 %}
+{% assign next_book = book | plus: 1 %}
+
+---
+
+{% if book > 13 %}
+[← Typed p.&nbsp;{{ prev_book }}]({{ '/class11/modulus/physics/tuition/units-and-measurement/typed/typed-page-' | append: prev_book | append: '/' | relative_url }})
+{% endif %}
+{% if book > 13 and book < 70 %} · {% endif %}
+[Chapter hub]({{ hub | relative_url }})
+{% if book < 70 %} · {% endif %}
+{% if book < 70 %}
+[Typed p.&nbsp;{{ next_book }} →]({{ '/class11/modulus/physics/tuition/units-and-measurement/typed/typed-page-' | append: next_book | append: '/' | relative_url }})
+{% endif %}
+
+<p class="pcm-passage">Compare with the <a href="{{ scan_root | append: book | append: '/' | relative_url }}">original scan (p.&nbsp;{{ book }})</a>. Text is transcribed from <code>md/page-{{ book }}.md</code>; binder-truncated lines are restored in the markdown source.</p>

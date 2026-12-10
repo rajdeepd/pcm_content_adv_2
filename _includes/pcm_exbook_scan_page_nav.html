@@ -1,0 +1,64 @@
+{% comment %}
+  Nav bar for 1:1 scan ↔ typed solutions pages (Math Ph-1 ex-book).
+  Usage:
+    {% include pcm_exbook_scan_page_nav.html book=34 scan=36 label="Q19–31" day="7" %}
+    {% include pcm_exbook_scan_page_nav.html book=34 scan=36 label="Q19–31" day="7" mode="arrows" %}
+{% endcomment %}
+{% assign base = '/class11/modulus/maths/phase1-ex-book' %}
+{% assign scan_url = base | append: '/scan/scan-page-' | append: include.scan | append: '/' %}
+{% assign day_url = base | append: '/typed/day-' | append: include.day | append: '/' %}
+{% assign typed_root = base | append: '/typed/' %}
+
+{% assign exbook_1to1_books = '34,38,39,40,50,51,52,69,70' | split: ',' %}
+{% assign exbook_1to1_slugs = 'book-p34,book-p38,book-p39,book-p40,book-p50,book-p51,book-p52,book-p69,book-p70' | split: ',' %}
+{% assign book_str = include.book | append: '' %}
+{% assign idx = -1 %}
+{% for bp in exbook_1to1_books %}
+  {% if bp == book_str %}
+    {% assign idx = forloop.index0 %}
+  {% endif %}
+{% endfor %}
+
+{% assign prev_book = '' %}
+{% assign next_book = '' %}
+{% assign prev_slug = '' %}
+{% assign next_slug = '' %}
+{% if idx > 0 %}
+  {% assign prev_idx = idx | minus: 1 %}
+  {% assign prev_book = exbook_1to1_books[prev_idx] %}
+  {% assign prev_slug = exbook_1to1_slugs[prev_idx] %}
+{% endif %}
+{% if idx >= 0 %}
+  {% assign last_idx = exbook_1to1_books.size | minus: 1 %}
+  {% if idx < last_idx %}
+    {% assign next_idx = idx | plus: 1 %}
+    {% assign next_book = exbook_1to1_books[next_idx] %}
+    {% assign next_slug = exbook_1to1_slugs[next_idx] %}
+  {% endif %}
+{% endif %}
+
+<div class="pcm-uam-typed-nav" data-book-page="{{ include.book }}">
+  <nav class="pcm-uam-scan-nav" aria-label="Solution page navigation">
+    {% if prev_slug != '' %}
+    <a class="pcm-uam-scan-nav-btn" href="{{ typed_root | append: prev_slug | append: '/' | relative_url }}" rel="prev">← p.&nbsp;{{ prev_book }}</a>
+    {% else %}
+    <span class="pcm-uam-scan-nav-btn pcm-uam-scan-nav-btn--disabled" aria-hidden="true">←</span>
+    {% endif %}
+    <span class="pcm-uam-scan-nav-label">Solutions p.&nbsp;{{ include.book }} <span class="pcm-uam-scan-meta">· {{ include.label }} · scan {{ include.scan }}</span></span>
+    {% if next_slug != '' %}
+    <a class="pcm-uam-scan-nav-btn" href="{{ typed_root | append: next_slug | append: '/' | relative_url }}" rel="next">p.&nbsp;{{ next_book }} →</a>
+    {% else %}
+    <span class="pcm-uam-scan-nav-btn pcm-uam-scan-nav-btn--disabled" aria-hidden="true">→</span>
+    {% endif %}
+  </nav>
+  {% unless include.mode == 'arrows' %}
+  <p class="pcm-uam-typed-toggle pcm-exbook-verify pcm-exbook-verify--scan-links">
+    <a href="{{ scan_url | relative_url }}"><strong>← Book scan p.&nbsp;{{ include.book }}</strong></a>
+    {% if include.day and include.day != '' %}
+    · <a href="{{ day_url | relative_url }}">Day {{ include.day }} (full)</a>
+    {% endif %}
+    · <a href="{{ base | append: '/typed/' | relative_url }}">All typed solutions</a>
+    · <a href="{{ base | append: '/scan/' | relative_url }}">All scans</a>
+  </p>
+  {% endunless %}
+</div>

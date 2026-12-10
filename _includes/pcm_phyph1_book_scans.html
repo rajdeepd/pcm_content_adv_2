@@ -1,0 +1,41 @@
+{% comment %}
+  Book scan links from a typed solutions page back to scan pages.
+  Usage: {% include pcm_phyph1_book_scans.html exercise="intext-4-ch1" %}
+{% endcomment %}
+{% assign scan_root = '/class11/modulus/physics/phase1/physics-ph1/scan/scan-page-' %}
+
+{% if include.exercise == 'intext-4-ch1' %}
+<p class="pcm-exbook-verify pcm-exbook-verify--scan-links">
+<strong>Book scans:</strong>
+<a href="{{ scan_root | append: '23/' | relative_url }}">p.&nbsp;1.17 (Q31–37)</a>
+ · <a href="{{ scan_root | append: '24/' | relative_url }}">p.&nbsp;1.18 (Q38–40)</a>
+</p>
+{% elsif include.exercise == 'intext-1-ch3' %}
+<p class="pcm-exbook-verify pcm-exbook-verify--scan-links">
+<strong>Book scans:</strong>
+<a href="{{ scan_root | append: '95/' | relative_url }}">p.&nbsp;3.3</a>
+ · <a href="{{ scan_root | append: '96/' | relative_url }}">p.&nbsp;3.4</a>
+</p>
+{% elsif include.exercise == 'intext-2-ch3' %}
+<p class="pcm-exbook-verify pcm-exbook-verify--scan-links">
+<strong>Book scans:</strong>
+<a href="{{ scan_root | append: '97/' | relative_url }}">p.&nbsp;3.5</a>
+</p>
+{% elsif include.exercise == 'intext-3-ch3' %}
+<p class="pcm-exbook-verify pcm-exbook-verify--scan-links">
+<strong>Book scans:</strong>
+<a href="{{ scan_root | append: '100/' | relative_url }}">p.&nbsp;3.8</a>
+</p>
+{% elsif include.exercise == 'intext-4-ch3' %}
+<p class="pcm-exbook-verify pcm-exbook-verify--scan-links">
+<strong>Book scans:</strong>
+<a href="{{ scan_root | append: '102/' | relative_url }}">p.&nbsp;3.10</a>
+</p>
+{% elsif include.exercise == 'exercise-1-ch3' %}
+<p class="pcm-exbook-verify pcm-exbook-verify--scan-links">
+<strong>Book scans:</strong>
+<a href="{{ scan_root | append: '118/' | relative_url }}">p.&nbsp;3.26</a>
+ · <a href="{{ scan_root | append: '119/' | relative_url }}">p.&nbsp;3.27</a>
+ · <a href="{{ scan_root | append: '120/' | relative_url }}">p.&nbsp;3.28</a>
+</p>
+{% endif %}

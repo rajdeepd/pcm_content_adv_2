@@ -1,0 +1,124 @@
+# Chemical Bonding Class Notes — topic map (scan page ranges).
+# Source: class-notes/Chem 20 July onwards/ (book pages 34-41, classes 29 Jul – 6 Aug 2026)
+- name: "Bond formation, bond energy & bond length"
+  start: 1
+  end: 2
+  slug: "bond-formation-energy-length"
+- name: "Covalency & maximum covalency"
+  start: 3
+  end: 4
+  slug: "covalency-maximum-covalency"
+- name: "Lewis–Kossel approach & ionic bond"
+  start: 5
+  end: 6
+  slug: "lewis-kossel-ionic-bond"
+- name: "Lattice energy — factors & applications"
+  start: 7
+  end: 8
+  slug: "lattice-energy"
+- name: "Hydration & solvation energy, hydrated radius, ionic mobility"
+  start: 9
+  end: 12
+  slug: "hydration-solvation"
+- name: "Electrical conductivity & Born–Haber cycle"
+  start: 13
+  end: 14
+  slug: "conductivity-born-haber"
+- name: "Energy terms & Born–Haber numericals (MX₃, MgCl₂, AlCl₃)"
+  start: 15
+  end: 18
+  slug: "energy-terms-born-haber-numericals"
+- name: "Fajan's rule, polarisation & polarising power"
+  start: 19
+  end: 25
+  slug: "fajans-rule-polarisation"
+- name: "Applications of Fajan's rule (covalent character, thermal stability, colour)"
+  start: 26
+  end: 27
+  slug: "fajans-applications"
+- name: "Melting point, solubility & properties of ionic compounds"
+  start: 28
+  end: 32
+  slug: "melting-point-solubility-properties"
+- name: "Covalent bond, Lewis octet theory, LDS & formal charge"
+  start: 33
+  end: 37
+  slug: "covalent-bond-lewis-lds-formal-charge"
+# --- 8 Aug 2026 onwards (v2 notebook, book pages 38-61) ---
+- name: "LDS examples; hypo-, hyper- & odd-e⁻ species; resonance"
+  start: 38
+  end: 40
+  slug: "lds-examples-octet-exceptions"
+- name: "Coordinate (dative) bond; drawbacks of Lewis theory; bond order"
+  start: 41
+  end: 42
+  slug: "coordinate-bond-bond-order"
+- name: "Valence Bond Theory & types of orbital overlapping"
+  start: 43
+  end: 46
+  slug: "vbt-overlapping"
+- name: "Overlapping along the internuclear axis; σ, π & δ bonds"
+  start: 47
+  end: 50
+  slug: "overlapping-sigma-pi-delta"
+- name: "Comparison of bond strength; O₂ vs S₈, CO₂ vs SiO₂"
+  start: 51
+  end: 52
+  slug: "bond-strength-comparison"
+- name: "Hybridisation — introduction, sp³, features & calculation"
+  start: 53
+  end: 57
+  slug: "hybridisation"
+- name: "Types of hybridisation & electron geometry"
+  start: 58
+  end: 60
+  slug: "hybridisation-types-geometry"
+- name: "VSEPR theory — postulates, repulsion order & geometry/shape table"
+  start: 61
+  end: 64
+  slug: "vsepr"
+- name: "VSEPR worked examples — hybridisation, shape & polarity"
+  start: 65
+  end: 65
+  slug: "vsepr-worked-examples"
+# --- 17 Aug 2026 onwards (book pages 66-69) ---
+- name: "Hybridisation of special species — allenes, odd-e⁻, ionic solids, pπ–dπ"
+  start: 66
+  end: 69
+  slug: "hybridisation-special-species"
+# --- 19 Aug 2026 onwards (book pages 70-82) ---
+- name: "Types of hybridisation (equivalent/non-equivalent) & Bent's rule"
+  start: 70
+  end: 72
+  slug: "hybridisation-types-bents-rule"
+- name: "Molecular Orbital Theory (MOT) — BMO/ABMO, gerade/ungerade, MO diagrams (N₂, O₂)"
+  start: 73
+  end: 82
+  slug: "molecular-orbital-theory"
+# --- 25 Aug 2026 onwards (book pages 83-92) ---
+- name: "Bond parameters — bond order, bond length & bond angle; Bent's & Drago's rules; non-existent molecules; H-bonding intro"
+  start: 83
+  end: 92
+  slug: "bond-parameters"
+- name: "Hydrogen bonding — representation, strength, extent, types & physical effects"
+  start: 93
+  end: 104
+  slug: "hydrogen-bonding"
+- name: "Bond energy & back bonding (BF₃, N(SiH₃)₃, Lewis acidity)"
+  start: 105
+  end: 110
+  slug: "bond-energy-back-bonding"
+# --- 3 Sept 2026 onwards (book pages 28-37 → site 111-119) ---
+- name: "Dipole moment — magnitude, Debye, bond dipoles, polarity, % ionic character"
+  start: 111
+  end: 117
+  slug: "dipole-moment"
+- name: "Bridge bonds — 3c–4e⁻ (Al₂Cl₆) & 3c–2e⁻ (B₂H₆), dimer conditions"
+  start: 118
+  end: 119
+  slug: "bridge-bonds"
+# --- 9 Sept 2026 (Book 19 Sep 2026 chemistry, book pages 1–5 → site 120–124) ---
+- name: "Intermolecular forces, van der Waals & metallic bonding"
+  start: 120
+  end: 124
+  slug: "imf-vdw-metallic"

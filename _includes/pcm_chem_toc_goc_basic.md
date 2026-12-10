@@ -1,0 +1,18 @@
+- [Substrate and reagent]({{ '/class11/modulus/chemistry/phase3/class-notes/nov-21-p-block/scan/scan-page-19/' | relative_url }})
+- [Homolysis and heterolysis]({{ '/class11/modulus/chemistry/phase3/class-notes/nov-21-p-block/scan/scan-page-20/' | relative_url }})
+- [Reaction intermediates]({{ '/class11/modulus/chemistry/phase3/class-notes/nov-21-p-block/scan/scan-page-22/' | relative_url }})
+- [Carbocation]({{ '/class11/modulus/chemistry/phase3/class-notes/nov-21-p-block/scan/scan-page-23/' | relative_url }})
+- [Carbanion]({{ '/class11/modulus/chemistry/phase3/class-notes/nov-21-p-block/scan/scan-page-26/' | relative_url }})
+- [Free radical]({{ '/class11/modulus/chemistry/phase3/class-notes/nov-21-p-block/scan/scan-page-28/' | relative_url }})
+- [Carbene]({{ '/class11/modulus/chemistry/phase3/class-notes/nov-21-p-block/scan/scan-page-29/' | relative_url }})
+- [Nitrene]({{ '/class11/modulus/chemistry/phase3/class-notes/nov-21-p-block/scan/scan-page-31/' | relative_url }})
+- [Benzyne]({{ '/class11/modulus/chemistry/phase3/class-notes/nov-21-p-block/scan/scan-page-33/' | relative_url }})
+- [Inductive effect]({{ '/class11/modulus/chemistry/phase3/class-notes/nov-21-p-block/scan/scan-page-34/' | relative_url }}) — −I and +I
+- [Stability of intermediates]({{ '/class11/modulus/chemistry/phase3/class-notes/nov-21-p-block/scan/scan-page-39/' | relative_url }}) — carbocation, carbanion, free radical
+- [Acidic and basic strength]({{ '/class11/modulus/chemistry/phase3/class-notes/nov-21-p-block/scan/scan-page-44/' | relative_url }})
+- [Basic strength of amines in water]({{ '/class11/modulus/chemistry/phase3/class-notes/nov-21-p-block/scan/scan-page-48/' | relative_url }})
+- [Resonance]({{ '/class11/modulus/chemistry/phase3/class-notes/nov-21-p-block/scan/scan-page-50/' | relative_url }}) — conditions, conjugation types, resonating structures, rules, contributor stability
+- [Mesomeric effect]({{ '/class11/modulus/chemistry/phase3/class-notes/nov-21-p-block/scan/scan-page-63/' | relative_url }}) — +M and −M groups, effect on benzene
+- [Stability of intermediates by resonance]({{ '/class11/modulus/chemistry/phase3/class-notes/nov-21-p-block/scan/scan-page-66/' | relative_url }}) — benzylic carbocations, carbanions, free radicals
+- [Bond order and bond length]({{ '/class11/modulus/chemistry/phase3/class-notes/nov-21-p-block/scan/scan-page-70/' | relative_url }})
+- [Acidic strength of phenols and basic strength of amines]({{ '/class11/modulus/chemistry/phase3/class-notes/nov-21-p-block/scan/scan-page-71/' | relative_url }})

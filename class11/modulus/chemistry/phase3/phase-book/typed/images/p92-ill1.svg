@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 120" role="img" aria-labelledby="p92i1T">
+  <title id="p92i1T">Branched chain labelled p, s, t and q</title>
+  <g fill="none" stroke="#1a1a1a" stroke-width="1.45" stroke-linecap="round">
+    <path d="M48 58 H68"/>
+    <path d="M98 58 H118"/>
+    <path d="M158 58 H178"/>
+    <path d="M218 58 H238"/>
+    <path d="M278 58 H298"/>
+    <path d="M84 46 V28"/>
+    <path d="M138 46 V28"/>
+    <path d="M84 70 V86"/>
+    <path d="M138 70 V86"/>
+    <path d="M258 70 V86 H298"/>
+  </g>
+  <g fill="#1a1a1a" font-family="Times New Roman, Times, serif" font-size="12">
+    <text x="28" y="62" text-anchor="middle"><tspan font-size="8">p</tspan>CH<tspan font-size="8" baseline-shift="sub">3</tspan></text>
+    <text x="84" y="62" text-anchor="middle"><tspan font-size="8">t</tspan>CH</text>
+    <text x="138" y="62" text-anchor="middle"><tspan font-size="8">q</tspan>C</text>
+    <text x="198" y="62" text-anchor="middle"><tspan font-size="8">s</tspan>CH<tspan font-size="8" baseline-shift="sub">2</tspan></text>
+    <text x="258" y="62" text-anchor="middle"><tspan font-size="8">t</tspan>CH</text>
+    <text x="328" y="62" text-anchor="middle"><tspan font-size="8">p</tspan>CH<tspan font-size="8" baseline-shift="sub">3</tspan></text>
+    <text x="84" y="22" text-anchor="middle"><tspan font-size="8">p</tspan>CH<tspan font-size="8" baseline-shift="sub">3</tspan></text>
+    <text x="138" y="22" text-anchor="middle"><tspan font-size="8">p</tspan>CH<tspan font-size="8" baseline-shift="sub">3</tspan></text>
+    <text x="84" y="102" text-anchor="middle"><tspan font-size="8">p</tspan>CH<tspan font-size="8" baseline-shift="sub">3</tspan></text>
+    <text x="138" y="102" text-anchor="middle"><tspan font-size="8">p</tspan>CH<tspan font-size="8" baseline-shift="sub">3</tspan></text>
+    <text x="258" y="102" text-anchor="middle"><tspan font-size="8">s</tspan>CH<tspan font-size="8" baseline-shift="sub">2</tspan></text>
+    <text x="328" y="102" text-anchor="middle"><tspan font-size="8">p</tspan>CH<tspan font-size="8" baseline-shift="sub">3</tspan></text>
+  </g>
+</svg>

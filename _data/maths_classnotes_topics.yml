@@ -1,0 +1,43 @@
+# Maths Class Notes — topic map (page ranges) for the right-side scan navigator.
+# Source: pdf/Book 3 Jul 2026 Maths notes 2.pdf (pages 1-104) +
+#         pdf/Book 11 Jul 2026 Maths notes july 6 to jul 11.pdf (pages 105-126) +
+#         ~/Downloads/Maths notes july 6 to jul 17 2026.pdf, pp.23-59 (pages 127-163)
+- name: "Cover / Index"
+  start: 1
+  end: 1
+- name: "Trigonometry — Angles, Ratios & Identities"
+  start: 2
+  end: 67
+- name: "Trigonometry — Graphs of Trig Functions"
+  start: 68
+  end: 75
+- name: "Straight Lines — Coordinate Basics & Triangle Centres I"
+  start: 76
+  end: 91
+- name: "Trigonometry — Periodic Functions"
+  start: 92
+  end: 97
+- name: "Straight Lines — Triangle Formulas (Incentre, Cosine Rule)"
+  start: 98
+  end: 104
+- name: "Straight Lines — Triangle Centres (Orthocentre, Circumcentre)"
+  start: 105
+  end: 116
+- name: "Straight Lines — Slope, Inclination & Equation of a Line"
+  start: 117
+  end: 126
+- name: "Straight Lines — Transformation of Axes (Shift & Rotation)"
+  start: 127
+  end: 131
+- name: "Straight Lines — Concyclic Points & Triangle-Centre Ratios"
+  start: 132
+  end: 133
+- name: "Straight Lines — Locus of a Point"
+  start: 134
+  end: 142
+- name: "Straight Lines — Forms of the Equation of a Line"
+  start: 143
+  end: 149
+- name: "Straight Lines — Mixed Practice (Locus, Forms & Intercepts)"
+  start: 150
+  end: 163

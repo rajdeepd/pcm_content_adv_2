@@ -1,0 +1,96 @@
+{% comment %}
+  Book-scan ↔ typed navigation for one exercise-book day.
+  Usage:
+    From typed/questions nav: {% include pcm_exbook_day_scans.html day="2" mode="to_scans" %}
+    From a scan page:         {% include pcm_exbook_day_scans.html day="2" mode="scan_siblings" current_book="11" %}
+    Resolve typed target:     {% include pcm_exbook_day_scans.html book="11" mode="resolve_typed" %}
+      → sets exbook_day, exbook_typed_anchor, exbook_typed_url
+{% endcomment %}
+{% assign base = '/class11/modulus/maths/phase1-ex-book' %}
+{% assign scan_root = base | append: '/scan/scan-page-' %}
+
+{% if include.day == 'SL-1' %}
+  {% assign book_pages = '71,72,73,74,75' | split: ',' %}
+  {% assign typed_anchors = ',,,,' | split: ',' %}
+{% elsif include.day == 'SL-2' %}
+  {% assign book_pages = '76,77,78,79' | split: ',' %}
+  {% assign typed_anchors = ',,,' | split: ',' %}
+{% elsif include.day == 'SL-3' %}
+  {% assign book_pages = '80,81,82,83' | split: ',' %}
+  {% assign typed_anchors = ',,,' | split: ',' %}
+{% elsif include.day == 'SL-4' %}
+  {% assign book_pages = '84,85,86' | split: ',' %}
+  {% assign typed_anchors = ',,' | split: ',' %}
+{% elsif include.day == 'SL-5' %}
+  {% assign book_pages = '87,88,89,90,91' | split: ',' %}
+  {% assign typed_anchors = ',,,,' | split: ',' %}
+{% elsif include.day == 'SL-6' %}
+  {% assign book_pages = '92,93,94,95' | split: ',' %}
+  {% assign typed_anchors = ',,,' | split: ',' %}
+{% elsif include.day == 'SL-7' %}
+  {% assign book_pages = '96,97,98,99' | split: ',' %}
+  {% assign typed_anchors = ',,,' | split: ',' %}
+{% elsif include.day == 'SL-8' %}
+  {% assign book_pages = '100,101,102' | split: ',' %}
+  {% assign typed_anchors = ',,' | split: ',' %}
+{% elsif include.day == 'SL-9' %}
+  {% assign book_pages = '103,104,105,106,107,108' | split: ',' %}
+  {% assign typed_anchors = ',,,,,' | split: ',' %}
+{% elsif include.day == '7' %}
+  {% assign book_pages = '28,29,30,31,32,33,34,35' | split: ',' %}
+  {% assign typed_anchors = '#q1,#q5,#q10,#q15,#sc-1,#sc-11,#sc-19,#q32' | split: ',' %}
+{% elsif include.day == '8' %}
+  {% assign book_pages = '36,37,38,39,40' | split: ',' %}
+  {% assign typed_anchors = '#q1-i,#q4,#q7,#q10,#q14' | split: ',' %}
+{% elsif include.day == '12' %}
+  {% assign book_pages = '50,51,52,53' | split: ',' %}
+  {% assign typed_anchors = '#q1-i,#sc-1,#sc-13,' | split: ',' %}
+{% elsif include.day == '6' %}
+  {% assign book_pages = '25,26,27' | split: ',' %}
+  {% assign typed_anchors = ',,' | split: ',' %}
+{% elsif include.day == '5' %}
+  {% assign book_pages = '21,22,23,24' | split: ',' %}
+  {% assign typed_anchors = ',,,' | split: ',' %}
+{% elsif include.day == '4' %}
+  {% assign book_pages = '16,17,18,19,20' | split: ',' %}
+  {% assign typed_anchors = ',,,,' | split: ',' %}
+{% elsif include.day == '3' %}
+  {% assign book_pages = '13,14,15' | split: ',' %}
+  {% assign typed_anchors = '#q1,#sc-single,#sc-6' | split: ',' %}
+{% else %}
+  {% assign book_pages = '7,8,9,10,11,12' | split: ',' %}
+  {% assign typed_anchors = ',,,,#sc-single,#mc-multi' | split: ',' %}
+{% endif %}
+
+{% if include.mode == 'to_scans' %}
+<p class="pcm-uam-typed-toggle pcm-exbook-verify">
+  <span class="pcm-exbook-verify-label">Book scans:</span>
+  {% for bp in book_pages %}
+    {% assign scan_n = bp | plus: 2 %}
+    <a href="{{ scan_root | append: scan_n | append: '/' | relative_url }}">p.&nbsp;{{ bp }}</a>{% unless forloop.last %} · {% endunless %}
+  {% endfor %}
+</p>
+{% elsif include.mode == 'scan_siblings' %}
+<p class="pcm-exbook-verify pcm-exbook-verify--scan">
+  <span class="pcm-exbook-verify-label">Day {{ include.day }} scans:</span>
+  {% for bp in book_pages %}
+    {% assign scan_n = bp | plus: 2 %}
+    {% if bp == include.current_book %}
+    <strong>p.&nbsp;{{ bp }}</strong>
+    {% else %}
+    <a href="{{ scan_root | append: scan_n | append: '/' | relative_url }}">p.&nbsp;{{ bp }}</a>
+    {% endif %}
+    {% unless forloop.last %} · {% endunless %}
+  {% endfor %}
+</p>
+{% elsif include.mode == 'resolve_typed' %}
+  {% assign exbook_day = include.day %}
+  {% assign exbook_typed_anchor = '' %}
+  {% assign bp = include.book | append: '' %}
+  {% for page in book_pages %}
+    {% if page == bp %}
+      {% assign exbook_typed_anchor = typed_anchors[forloop.index0] %}
+    {% endif %}
+  {% endfor %}
+  {% assign exbook_typed_url = base | append: '/typed/day-' | append: exbook_day | append: '/' | append: exbook_typed_anchor %}
+{% endif %}

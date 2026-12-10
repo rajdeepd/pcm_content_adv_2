@@ -1,0 +1,63 @@
+{% comment %}
+  Arihant Maths — Milestone 9 & 10 (Range & Periodicity of Trig Functions) scan viewer.
+  Usage: {% include pcm_arihant_range_scan.html page=5 %}
+    page = PDF page number (2..15) — drives navigation, image and typed-page link
+{% endcomment %}
+{% assign page = include.page | plus: 0 %}
+{% assign first_page = 2 %}
+{% assign last_page = 15 %}
+{% assign base = '/class11/modulus/maths/arihant' %}
+{% assign scan_root = base | append: '/scan/scan-page-' %}
+{% assign img_root = '/pcm_content_adv_2' | append: base | append: '/images/page-' %}
+{% assign prev_page = page | minus: 1 %}
+{% assign next_page = page | plus: 1 %}
+
+{% if page <= 9 %}
+  {% assign milestone = 'milestone-9' %}
+  {% assign milestone_label = 'Milestone 9 — Graphs &amp; Periodicity' %}
+{% else %}
+  {% assign milestone = 'milestone-10' %}
+  {% assign milestone_label = 'Milestone 10 — Range of Expressions' %}
+{% endif %}
+{% assign typed_root = base | append: '/typed/' | append: milestone | append: '/typed-page-' %}
+
+<div class="pcm-uam-scan pcm-cpp-scan" data-book-page="{{ page }}" data-pdf-page="{{ page }}">
+  <nav class="pcm-uam-scan-nav" aria-label="Scan page navigation">
+    {% if page > first_page %}
+    <a class="pcm-uam-scan-nav-btn" href="{{ scan_root | append: prev_page | append: '/' | relative_url }}" rel="prev">← p.&nbsp;{{ prev_page }}</a>
+    {% else %}
+    <span class="pcm-uam-scan-nav-btn pcm-uam-scan-nav-btn--disabled" aria-hidden="true">←</span>
+    {% endif %}
+    <span class="pcm-uam-scan-nav-label">{{ milestone_label }} <span class="pcm-uam-scan-meta">· p.&nbsp;{{ page }}/{{ last_page }}</span></span>
+    {% if page < last_page %}
+    <a class="pcm-uam-scan-nav-btn" href="{{ scan_root | append: next_page | append: '/' | relative_url }}" rel="next">p.&nbsp;{{ next_page }} →</a>
+    {% else %}
+    <span class="pcm-uam-scan-nav-btn pcm-uam-scan-nav-btn--disabled" aria-hidden="true">→</span>
+    {% endif %}
+  </nav>
+  <details class="pcm-uam-scan-collapse" open>
+    <summary class="pcm-uam-scan-collapse-summary">Book scan <span class="pcm-uam-scan-collapse-hint">(click to minimise)</span></summary>
+    <figure class="pcm-uam-scan-figure">
+      <img
+        class="pcm-uam-scan-img"
+        src="{{ img_root }}{{ page }}.jpg"
+        alt="Arihant Maths Milestone {% if page <= 9 %}9{% else %}10{% endif %} — page {{ page }}"
+        loading="lazy"
+        decoding="async"
+      />
+    </figure>
+  </details>
+  <p class="pcm-uam-scan-foot">
+    <a href="{{ typed_root | append: page | append: '/' | relative_url }}">Typed p.&nbsp;{{ page }} + solutions</a>
+    · <a href="{{ base | append: '/scan/' | relative_url }}">All scans</a>
+    · <a href="{{ base | append: '/typed/' | relative_url }}">All typed</a>
+    · <a href="{{ base | append: '/' | relative_url }}">Notes hub</a>
+    · arrow keys ← → to turn pages
+  </p>
+  {% comment %} Embed typed below scan when the typed leaf exists (Milestone 9 pp. 2–9 so far). {% endcomment %}
+  {% if page >= 2 and page <= 9 %}
+  {% assign typed_url = typed_root | append: page | append: '/' %}
+  {% assign typed_label = 'Typed p. ' | append: page | append: ' · ' | append: milestone_label %}
+  {% include pcm_exbook_typed_embed.html url=typed_url label=typed_label %}
+  {% endif %}
+</div>

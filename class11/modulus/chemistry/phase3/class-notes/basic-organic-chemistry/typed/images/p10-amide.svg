@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 74" role="img" aria-labelledby="p10-amideT">
+  <title id="p10-amideT">Amide: carbon double-bonded up to oxygen and single-bonded to NH2</title>
+  <g fill="none" stroke="#1e40af" stroke-width="2.15" stroke-linecap="butt" stroke-linejoin="round">
+    <path d="M22.0 50.0 L36.0 50.0"/>
+    <path d="M41.9 24.0 L41.9 40.0"/>
+    <path d="M48.1 24.0 L48.1 40.0"/>
+    <path d="M56.0 50.0 L74.0 50.0"/>
+    <path d="M228.0 50.0 L242.0 50.0"/>
+    <path d="M247.8 24.0 L247.8 40.0"/>
+    <path d="M254.2 24.0 L254.2 40.0"/>
+    <path d="M262.0 50.0 L280.0 50.0"/>
+  </g>
+  <g fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif" font-size="17">
+    <text x="4" y="56" font-size="17">R</text>
+    <text x="38" y="56" font-size="17">C</text>
+    <text x="38" y="16" font-size="17">O</text>
+    <text x="78" y="56" font-size="17">NH<tspan font-size="12" dy="4">2</tspan></text>
+    <text x="190" y="56" font-size="17">CH<tspan font-size="12" dy="4">3</tspan></text>
+    <text x="244" y="56" font-size="17">C</text>
+    <text x="244" y="16" font-size="17">O</text>
+    <text x="284" y="56" font-size="17">NH<tspan font-size="12" dy="4">2</tspan></text>
+  </g>
+</svg>

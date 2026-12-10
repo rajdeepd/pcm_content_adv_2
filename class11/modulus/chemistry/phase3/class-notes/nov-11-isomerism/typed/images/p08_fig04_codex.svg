@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-8 -14 272 286" role="img" aria-labelledby="t">
+  <title id="t">cis-Cyclooctene</title>
+  <rect x="-8" y="-14" width="272" height="286" fill="#fff"/>
+  <polygon points="58,102 108,56 162,94 205,56 242,102 204,151 158,121 106,155" fill="none" stroke="#1e3a8a" stroke-width="2.5" stroke-linejoin="round"/>
+  <line x1="69" y1="103" x2="110" y2="65" stroke="#1e3a8a" stroke-width="2.25" stroke-linecap="round"/>
+  <line x1="58" y1="102" x2="30" y2="81" stroke="#1e3a8a" stroke-width="2.25" stroke-linecap="round"/>
+  <line x1="108" y1="56" x2="119" y2="25" stroke="#1e3a8a" stroke-width="2.25" stroke-linecap="round"/>
+  <text x="19" y="79" font-size="18" text-anchor="middle" fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">H</text>
+  <text x="122" y="19" font-size="18" text-anchor="middle" fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">H</text>
+  <text x="151" y="247" font-size="18" text-anchor="middle" fill="#334155" font-family="Georgia, 'Times New Roman', serif">cis-Cyclooctene</text>
+</svg>

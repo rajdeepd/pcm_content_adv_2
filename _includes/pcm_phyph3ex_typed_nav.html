@@ -1,0 +1,89 @@
+{% comment %}
+  Prev/next and scan embed for Phase and Ex Book typed pages.
+  Scan N is printed page N−2 (scan 38 is p. 36). Range 1–364.
+  Usage: {% include pcm_phyph3ex_typed_nav.html scan=38 book_page="36" chapter="Centre of Mass · Day 8" prev_scan=37 next_scan=39 %}
+{% endcomment %}
+{% assign scan = include.scan | plus: 0 %}
+{% assign book_page = include.book_page | append: '' %}
+{% assign chapter = include.chapter | default: 'Phase and Ex Book' %}
+{% assign typed_root = '/class11/modulus/physics/phase3/exercise-book/typed/typed-page-' %}
+{% assign scan_root = '/class11/modulus/physics/phase3/exercise-book/scan/scan-page-' %}
+{% assign img_root = 'https://pcm-content-adv-2.s3.us-east-1.amazonaws.com/class11/physics/phase3/exercise-book/page-' %}
+{% assign typed_start = 1 %}
+{% assign typed_end = 364 %}
+{% assign jump_prefix = typed_root | relative_url %}
+{% assign img_name = scan | prepend: '000' | slice: -3, 3 %}
+
+<div class="pcm-uam-scan-layout pcm-ipe-scan-layout">
+{% include pcm_notes_ipe_toc.html toc_key="phyph3ex_toc" page=scan scan_root=typed_root book="phys-ph3-ex" %}
+<div class="pcm-ipe-typed-main">
+<div class="pcm-uam-typed-nav pcm-ipe-scan" data-scan="{{ scan }}" data-jump-prefix="{{ jump_prefix }}" data-jump-suffix="/" data-jump-min="{{ typed_start }}" data-jump-max="{{ typed_end }}">
+  <nav class="pcm-uam-scan-nav" aria-label="Typed page navigation">
+    {% if include.prev_scan %}
+    <a class="pcm-uam-scan-nav-btn" href="{{ typed_root | append: include.prev_scan | append: '/' | relative_url }}" rel="prev">← p.&nbsp;{{ include.prev_label | default: include.prev_scan }}</a>
+    {% else %}
+    <span class="pcm-uam-scan-nav-btn pcm-uam-scan-nav-btn--disabled" aria-hidden="true">←</span>
+    {% endif %}
+    <span class="pcm-uam-scan-nav-label">Typed p.&nbsp;{{ book_page }} <span class="pcm-uam-scan-meta">· {{ chapter }}</span></span>
+    <form class="pcm-uam-page-jump" role="search" aria-label="Go to typed page">
+      <label class="pcm-uam-page-jump__label" for="pcm-ph3ex-jump">Scan</label>
+      <input class="pcm-uam-page-jump__input" id="pcm-ph3ex-jump" type="number" inputmode="numeric" min="1" max="364" step="1" placeholder="{{ scan }}" aria-label="Scan number" />
+      <button class="pcm-uam-page-jump__go" type="submit">Go</button>
+    </form>
+    {% if include.next_scan %}
+    <a class="pcm-uam-scan-nav-btn" href="{{ typed_root | append: include.next_scan | append: '/' | relative_url }}" rel="next">p.&nbsp;{{ include.next_label | default: include.next_scan }} →</a>
+    {% else %}
+    <span class="pcm-uam-scan-nav-btn pcm-uam-scan-nav-btn--disabled" aria-hidden="true">→</span>
+    {% endif %}
+  </nav>
+  <p class="pcm-uam-typed-toggle">
+    <a href="{{ scan_root | append: scan | append: '/' | relative_url }}">Open scan {{ scan }}</a>
+    · <a href="{{ '/class11/modulus/physics/phase3/exercise-book/typed/' | relative_url }}">All typed pages</a>
+    · <a href="{{ '/class11/modulus/physics/phase3/exercise-book/' | relative_url }}">Phase and Ex Book</a>
+  </p>
+</div>
+
+<details class="pcm-classnotes-scan-embed" id="pcm-scan-embed">
+  <summary>Original scan — p.&nbsp;{{ book_page }} (scan {{ scan }})</summary>
+  <figure class="pcm-uam-scan-figure">
+    <a href="{{ scan_root | append: scan | append: '/' | relative_url }}">
+      <img
+        class="pcm-uam-scan-img"
+        src="{{ img_root }}{{ img_name }}.png"
+        alt="Phase and Ex Book — page {{ book_page }} (scan {{ scan }})"
+        loading="lazy"
+        decoding="async"
+      />
+    </a>
+  </figure>
+</details>
+<script>
+(function(){
+  var el=document.getElementById('pcm-scan-embed');
+  if(el){
+    var K='pcm-ph3ex-scan-embed-open';
+    var stored=localStorage.getItem(K);
+    if(stored==='1') el.setAttribute('open','');
+    else el.removeAttribute('open');
+    el.addEventListener('toggle',function(){
+      localStorage.setItem(K, el.open?'1':'0');
+    });
+  }
+  var jumpForm=document.querySelector('.pcm-uam-typed-nav .pcm-uam-page-jump');
+  if(!jumpForm) return;
+  var wrap=jumpForm.closest('.pcm-uam-typed-nav');
+  var input=jumpForm.querySelector('.pcm-uam-page-jump__input');
+  var prefix=wrap.getAttribute('data-jump-prefix')||'';
+  var suffix=wrap.getAttribute('data-jump-suffix')||'/';
+  var min=parseInt(wrap.getAttribute('data-jump-min'),10);
+  var max=parseInt(wrap.getAttribute('data-jump-max'),10);
+  jumpForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var n=parseInt(input.value,10);
+    if(isNaN(n)) return;
+    if(!isNaN(min) && n<min) n=min;
+    if(!isNaN(max) && n>max) n=max;
+    window.location.href=prefix+n+suffix;
+  });
+})();
+</script>

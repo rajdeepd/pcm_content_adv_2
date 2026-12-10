@@ -1,0 +1,55 @@
+<script>
+(function () {
+  var host = "https://pcm-content-adv-2.s3.us-east-1.amazonaws.com";
+  var localRoot = "{{ '/local-scans/' | relative_url }}";
+  var books = [
+    ["/class11/modulus/chemistry/phase2/phasebook/scans/", "chem-ph2-book"],
+    ["/class11/chem/phase3/phase-book/", "chem-ph3-book"],
+    ["/class11/physics/phase3/phase-book/", "phy-ph3-book"],
+    ["/class11/physics/phase3/exercise-book/", "phy-ph3-ex"],
+    ["/class11/maths/phase3/exercise-book/", "math-ph3-ex"],
+    ["/class11/modulus/maths/phase3/scans/", "math-ph3-book"],
+    ["/class11/chem/phase3-4/exercise-book/", "chem-ph34-ex"],
+    ["/class11/maths/phase4/phase-book/", "math-ph4-book"]
+  ];
+
+  function localUrl(src) {
+    if (!src || src.indexOf(host) !== 0) return null;
+    var path = src.slice(host.length).split("?")[0];
+    for (var i = 0; i < books.length; i++) {
+      if (path.indexOf(books[i][0]) === 0) {
+        return localRoot + books[i][1] + "/" + path.slice(books[i][0].length);
+      }
+    }
+    return null;
+  }
+
+  function useLocal(img) {
+    if (!img || img.dataset.localFallback) return;
+    var url = localUrl(img.getAttribute("src") || img.src);
+    if (!url) return;
+    img.dataset.localFallback = "1";
+    img.src = url;
+  }
+
+  document.addEventListener("error", function (event) {
+    var el = event.target;
+    if (el && el.tagName === "IMG") useLocal(el);
+  }, true);
+
+  var localHost = location.hostname === "127.0.0.1" || location.hostname === "localhost";
+  function preferLocal() {
+    if (!localHost) return;
+    document.querySelectorAll("img").forEach(useLocal);
+    document.querySelectorAll('link[rel="prefetch"][as="image"]').forEach(function (link) {
+      var url = localUrl(link.getAttribute("href") || "");
+      if (url) link.setAttribute("href", url);
+    });
+  }
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", preferLocal);
+  } else {
+    preferLocal();
+  }
+})();
+</script>

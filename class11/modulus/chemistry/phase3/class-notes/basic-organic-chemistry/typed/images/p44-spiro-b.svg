@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="19 23 493 141" width="493" height="141">
+<rect x="19" y="23" width="493" height="141" fill="#ffffff"/>
+<line x1="120.0" y1="80.0" x2="105.0" y2="106.0" stroke="#1e40af" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="105.0" y1="106.0" x2="75.0" y2="106.0" stroke="#1e40af" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="75.0" y1="106.0" x2="60.0" y2="80.0" stroke="#1e40af" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="60.0" y1="80.0" x2="75.0" y2="54.0" stroke="#1e40af" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="75.0" y1="54.0" x2="105.0" y2="54.0" stroke="#1e40af" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="105.0" y1="54.0" x2="120.0" y2="80.0" stroke="#1e40af" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="120.0" y1="80.0" x2="135.0" y2="54.0" stroke="#1e40af" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="135.0" y1="54.0" x2="165.0" y2="54.0" stroke="#1e40af" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="165.0" y1="54.0" x2="180.0" y2="80.0" stroke="#1e40af" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="180.0" y1="80.0" x2="165.0" y2="106.0" stroke="#1e40af" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="165.0" y1="106.0" x2="135.0" y2="106.0" stroke="#1e40af" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="135.0" y1="106.0" x2="120.0" y2="80.0" stroke="#1e40af" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="400.0" y1="80.0" x2="382.4" y2="104.3" stroke="#1e40af" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="382.4" y1="104.3" x2="353.9" y2="95.0" stroke="#1e40af" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="353.9" y1="95.0" x2="353.9" y2="65.0" stroke="#1e40af" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="353.9" y1="65.0" x2="382.4" y2="55.7" stroke="#1e40af" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="382.4" y1="55.7" x2="400.0" y2="80.0" stroke="#1e40af" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="360.4" y1="89.0" x2="360.4" y2="71.0" stroke="#1e40af" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="400.0" y1="80.0" x2="420.0" y2="60.0" stroke="#1e40af" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="420.0" y1="60.0" x2="440.0" y2="80.0" stroke="#1e40af" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="440.0" y1="80.0" x2="420.0" y2="100.0" stroke="#1e40af" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="420.0" y1="100.0" x2="400.0" y2="80.0" stroke="#1e40af" stroke-width="2.2" stroke-linecap="round"/>
+<circle cx="120.0" cy="80.0" r="3.5" stroke="#c81e1e" stroke-width="1" fill="#c81e1e"/>
+<text x="111.5" y="47.3" font-family="Georgia, 'Times New Roman', serif" font-size="13" fill="#c81e1e" text-anchor="middle" font-weight="normal">1</text>
+<text x="68.5" y="47.3" font-family="Georgia, 'Times New Roman', serif" font-size="13" fill="#c81e1e" text-anchor="middle" font-weight="normal">2</text>
+<text x="47.0" y="84.5" font-family="Georgia, 'Times New Roman', serif" font-size="13" fill="#c81e1e" text-anchor="middle" font-weight="normal">3</text>
+<text x="68.5" y="121.8" font-family="Georgia, 'Times New Roman', serif" font-size="13" fill="#c81e1e" text-anchor="middle" font-weight="normal">4</text>
+<text x="111.5" y="121.8" font-family="Georgia, 'Times New Roman', serif" font-size="13" fill="#c81e1e" text-anchor="middle" font-weight="normal">5</text>
+<text x="128.5" y="47.3" font-family="Georgia, 'Times New Roman', serif" font-size="13" fill="#c81e1e" text-anchor="middle" font-weight="normal">7</text>
+<text x="171.5" y="47.3" font-family="Georgia, 'Times New Roman', serif" font-size="13" fill="#c81e1e" text-anchor="middle" font-weight="normal">8</text>
+<text x="193.0" y="84.5" font-family="Georgia, 'Times New Roman', serif" font-size="13" fill="#c81e1e" text-anchor="middle" font-weight="normal">9</text>
+<text x="171.5" y="121.8" font-family="Georgia, 'Times New Roman', serif" font-size="13" fill="#c81e1e" text-anchor="middle" font-weight="normal">10</text>
+<text x="128.5" y="121.8" font-family="Georgia, 'Times New Roman', serif" font-size="13" fill="#c81e1e" text-anchor="middle" font-weight="normal">11</text>
+<text x="120.0" y="104.0" font-family="Georgia, 'Times New Roman', serif" font-size="12" fill="#c81e1e" text-anchor="middle" font-weight="normal">6</text>
+<text x="120.0" y="145.0" font-family="Georgia, 'Times New Roman', serif" font-size="15" fill="#1e293b" text-anchor="middle" font-weight="normal">spiro (5,5) undecane ✱</text>
+<circle cx="400.0" cy="80.0" r="3.5" stroke="#c81e1e" stroke-width="1" fill="#c81e1e"/>
+<text x="386.4" y="47.9" font-family="Georgia, 'Times New Roman', serif" font-size="13" fill="#c81e1e" text-anchor="middle" font-weight="normal">5</text>
+<text x="343.4" y="61.9" font-family="Georgia, 'Times New Roman', serif" font-size="13" fill="#c81e1e" text-anchor="middle" font-weight="normal">6</text>
+<text x="343.4" y="107.2" font-family="Georgia, 'Times New Roman', serif" font-size="13" fill="#c81e1e" text-anchor="middle" font-weight="normal">7</text>
+<text x="386.4" y="121.2" font-family="Georgia, 'Times New Roman', serif" font-size="13" fill="#c81e1e" text-anchor="middle" font-weight="normal">8</text>
+<text x="420.0" y="54.0" font-family="Georgia, 'Times New Roman', serif" font-size="12" fill="#c81e1e" text-anchor="middle" font-weight="normal">1</text>
+<text x="448.0" y="84.0" font-family="Georgia, 'Times New Roman', serif" font-size="12" fill="#c81e1e" text-anchor="middle" font-weight="normal">2</text>
+<text x="420.0" y="116.0" font-family="Georgia, 'Times New Roman', serif" font-size="12" fill="#c81e1e" text-anchor="middle" font-weight="normal">3</text>
+<text x="400.0" y="104.0" font-family="Georgia, 'Times New Roman', serif" font-size="12" fill="#c81e1e" text-anchor="middle" font-weight="normal">4</text>
+<text x="410.0" y="145.0" font-family="Georgia, 'Times New Roman', serif" font-size="15" fill="#1e293b" text-anchor="middle" font-weight="normal">spiro (3,4) oct-6-ene ✱</text>
+</svg>

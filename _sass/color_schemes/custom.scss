@@ -1,0 +1,96 @@
+// PCM Learning Hub - Custom Color Scheme
+
+$blue-000: #dbeafe;
+$blue-100: #bfdbfe;
+$blue-200: #93c5fd;
+$blue-300: #60a5fa;
+$blue-400: #3b82f6;
+$blue-500: #2563eb;
+$blue-600: #1d4ed8;
+$blue-700: #1e40af;
+$blue-800: #1e3a8a;
+$blue-900: #1e3059;
+
+$link-color: $blue-700;
+$btn-primary-color: $blue-700;
+$sidebar-color: #f8fafc;
+$body-background-color: #ffffff;
+$body-text-color: #1e293b;
+
+// Sidebar
+.side-bar {
+  background-color: $sidebar-color;
+  border-right: 1px solid #e2e8f0;
+}
+
+.nav-list .nav-list-item .nav-list-link {
+  color: #475569;
+  &:hover, &.active {
+    color: $blue-700;
+    background-color: $blue-000;
+  }
+}
+
+// Header
+.site-header {
+  background-color: $blue-800;
+  border-bottom: none;
+  .site-title {
+    color: #ffffff;
+    font-weight: 700;
+  }
+}
+
+// Main content
+.main-content {
+  h1 { color: $blue-800; border-bottom: 2px solid $blue-200; padding-bottom: 0.5rem; }
+  h2 { color: $blue-700; }
+  h3 { color: #334155; }
+}
+
+// Code blocks
+code { background: #f1f5f9; color: #0f172a; }
+pre.highlight { background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 6px; }
+
+// Tables
+table {
+  th { background: #f1f5f9; color: $blue-800; }
+  tr:hover { background: #f8fafc; }
+}
+
+// Blockquotes
+blockquote {
+  border-left: 4px solid $blue-400;
+  color: #475569;
+  background: #f8fafc;
+}
+
+// Breadcrumbs
+.breadcrumb-nav {
+  font-size: 0.875rem;
+  color: #64748b;
+}
+
+// Search
+.search-input {
+  border-color: $blue-300;
+  &:focus { border-color: $blue-500; box-shadow: 0 0 0 3px rgba(59,130,246,0.2); }
+}
+
+// Footer
+.site-footer {
+  color: #64748b;
+  border-top: 1px solid #e2e8f0;
+}
+
+// MathJax sizing
+.MathJax { font-size: 1.05em !important; }
+
+// HC Verma figures (chapter images)
+.main-content img[src*="hcverma/images/"] {
+  width: 50%;
+  max-width: 50%;
+  height: auto;
+  display: block;
+  margin: 1em auto;
+}

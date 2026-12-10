@@ -1,0 +1,228 @@
+# Functions class-notes knowledge graph — nodes, one-hop links, and page seeds.
+# Used by pcm_math_functions_kg_rail.html on typed pp. 1–104.
+
+graph: /class11/modulus/maths/phase2/class-notes/functions/knowledge-graph/
+
+nodes:
+  - { id: fn, label: "Functions", cluster: hub, section: fn, page: 1, blurb: "104-page notebook, 8–24 Sept. Definition through graphs." }
+  - { id: defn, label: "Definition", cluster: basics, section: fn, page: 1, blurb: "f : A → B is a function if every a ∈ A has a unique image." }
+  - { id: image, label: "Image / pre-image", cluster: basics, section: fn, page: 1, blurb: "f(a) = b: b is the image of a; a is a pre-image of b." }
+  - { id: domain, label: "Domain · range", cluster: basics, section: fn, page: 1, blurb: "A is domain, B is codomain, f(A) ⊆ B is the range." }
+  - { id: count, label: "n^m functions", cluster: basics, section: fn, page: 2, blurb: "n(A)=m, n(B)=n ⇒ n^m maps A → B." }
+  - { id: real, label: "Real-valued", cluster: basics, section: fn, page: 3, blurb: "Range ⊆ ℝ. Real variable when domain ⊆ ℝ as well." }
+  - { id: vlt, label: "Vertical line test", cluster: basics, section: fn, page: 3, blurb: "A vertical line meets the graph in exactly one point." }
+  - { id: algebra, label: "Algebra of f", cluster: basics, section: fn, page: 3, blurb: "f±g, f·g on D₁ ∩ D₂. Quotient needs g(x) ≠ 0." }
+  - { id: std, label: "Standard catalogue", cluster: cat, section: fn, page: 5, blurb: "Domain–range of trig, roots, |x|, [x], {x}, aˣ, log." }
+  - { id: const, label: "Constant", cluster: cat, section: fn, page: 9, blurb: "f(x) = c. Domain ℝ, range {c}." }
+  - { id: mod, label: "Modulus", cluster: cat, section: fn, page: 10, blurb: "|x| = x (x≥0), −x (x<0). Even. V-graph." }
+  - { id: gif, label: "[x]  GIF", cluster: cat, section: fn, page: 12, blurb: "Greatest integer ≤ x. [x] ≤ x < [x]+1." }
+  - { id: frac, label: "{x}  frac", cluster: cat, section: fn, page: 13, blurb: "{x} = x − [x] ∈ [0,1). Period 1." }
+  - { id: exp, label: "Exponential", cluster: cat, section: fn, page: 16, blurb: "aˣ, a>0, a≠1. Domain ℝ, range (0,∞)." }
+  - { id: log, label: "Logarithm", cluster: cat, section: fn, page: 17, blurb: "Inverse of aˣ. Domain (0,∞). log arg > 0." }
+  - { id: sgn, label: "Signum", cluster: cat, section: fn, page: 18, blurb: "sgn x = |x|/x (x≠0), 0 at 0. Range {−1,0,1}." }
+  - { id: rat, label: "Rational", cluster: cat, section: fn, page: 18, blurb: "p(x)/q(x). Domain: q(x) ≠ 0." }
+  - { id: oneone, label: "One–one", cluster: maps, section: fn, page: 19, blurb: "Distinct inputs, distinct images. Else many–one." }
+  - { id: hlt, label: "Horizontal line", cluster: maps, section: fn, page: 19, blurb: "Meets the graph in at most one point ⇔ injective." }
+  - { id: onto, label: "Onto", cluster: maps, section: fn, page: 22, blurb: "Range = codomain. Every b ∈ B has a pre-image." }
+  - { id: into, label: "Into", cluster: maps, section: fn, page: 23, blurb: "Not onto: range is a proper subset of B." }
+  - { id: bij, label: "Bijective", cluster: maps, section: fn, page: 25, blurb: "One–one and onto. Invertible. Finite: |A|=|B|." }
+  - { id: inv, label: "Inverse", cluster: maps, section: fn, page: 28, blurb: "f⁻¹ exists iff f is bijective. Graph across y=x." }
+  - { id: composite, label: "Composite domain", cluster: maps, section: fn, page: 30, blurb: "Worked domains of nested roots, logs, floors." }
+  - { id: itf, label: "Inverse trig", cluster: itf, section: fn, page: 35, blurb: "Principal branches. sin⁻¹ on [−π/2, π/2]." }
+  - { id: itfdom, label: "ITF domain/range", cluster: itf, section: fn, page: 40, blurb: "sin⁻¹ of an expression: argument in [−1,1]." }
+  - { id: ratrange, label: "Range of rationals", cluster: itf, section: fn, page: 45, blurb: "Set y = f(x), solve for x real. Quadratic over quadratic." }
+  - { id: even, label: "Even", cluster: props, section: fn, page: 48, blurb: "f(−x)=f(x). Symmetric about the y-axis." }
+  - { id: odd, label: "Odd", cluster: props, section: fn, page: 49, blurb: "f(−x)=−f(x). Symmetric about the origin." }
+  - { id: ident, label: "Identical", cluster: props, section: fn, page: 55, blurb: "Same domain and f(x)=g(x) for every x in it." }
+  - { id: period, label: "Periodic", cluster: props, section: fn, page: 59, blurb: "f(x+T)=f(x). Smallest T>0 is the fundamental period." }
+  - { id: lcm, label: "LCM of periods", cluster: props, section: fn, page: 62, blurb: "f±g, f·g: LCM(T₁,T₂) if it exists." }
+  - { id: feq, label: "Period equations", cluster: props, section: fn, page: 65, blurb: "Functional equations that force a period." }
+  - { id: gof, label: "g ∘ f", cluster: maps, section: fn, page: 72, blurb: "g(f(x)). Apply f first. Not commutative." }
+  - { id: gofpar, label: "Parity / period of g∘f", cluster: props, section: fn, page: 73, blurb: "Even f ⇒ g∘f even. Periodic f ⇒ g∘f periodic." }
+  - { id: gofmaps, label: "1–1 / onto of g∘f", cluster: maps, section: fn, page: 75, blurb: "Both 1–1 ⇒ g∘f 1–1. Converse fails for g. (g∘f)⁻¹ = f⁻¹∘g⁻¹." }
+  - { id: funceq, label: "Functional equations", cluster: props, section: fn, page: 77, blurb: "Cauchy f(x+y)=f(x)f(y) ⇒ aˣ. Catalogue of 10 standard forms." }
+  - { id: subst, label: "Substitution / pairing", cluster: props, section: fn, page: 81, blurb: "Replace x by 1/x, 1−x, or a 3-cycle. Pairing f(x)+f(1−x)." }
+  - { id: booklet, label: "Booklet problems", cluster: maps, section: fn, page: 87, blurb: "Parity with {x} and [x]. Involution f∘f = id. g∘g = x." }
+  - { id: graphs, label: "Graphing checklist", cluster: cat, section: fn, page: 91, blurb: "Domain, sign, asymptotes, f′, f″. Intersections of y=f and y=g." }
+  - { id: transform, label: "Graph transforms", cluster: cat, section: fn, page: 96, blurb: "Shifts, stretches, mirrors, |f|, f(|x|), |y|=f. Eight ln graphs." }
+
+links:
+  - { s: fn, t: defn }
+  - { s: fn, t: std }
+  - { s: fn, t: bij }
+  - { s: fn, t: period }
+  - { s: defn, t: image }
+  - { s: defn, t: domain }
+  - { s: defn, t: count }
+  - { s: defn, t: vlt }
+  - { s: domain, t: real }
+  - { s: domain, t: std }
+  - { s: vlt, t: real }
+  - { s: algebra, t: real }
+  - { s: algebra, t: std }
+  - { s: std, t: const }
+  - { s: std, t: mod }
+  - { s: std, t: gif }
+  - { s: std, t: frac }
+  - { s: std, t: exp }
+  - { s: std, t: log }
+  - { s: std, t: sgn }
+  - { s: std, t: rat }
+  - { s: gif, t: frac }
+  - { s: mod, t: sgn }
+  - { s: exp, t: log }
+  - { s: rat, t: ratrange }
+  - { s: defn, t: oneone }
+  - { s: oneone, t: hlt }
+  - { s: vlt, t: hlt }
+  - { s: oneone, t: onto }
+  - { s: onto, t: into }
+  - { s: count, t: onto }
+  - { s: oneone, t: bij }
+  - { s: onto, t: bij }
+  - { s: bij, t: inv }
+  - { s: inv, t: itf }
+  - { s: domain, t: composite }
+  - { s: std, t: composite }
+  - { s: itf, t: itfdom }
+  - { s: domain, t: itfdom }
+  - { s: gif, t: itfdom }
+  - { s: rat, t: ratrange }
+  - { s: even, t: odd }
+  - { s: even, t: mod }
+  - { s: odd, t: period }
+  - { s: ident, t: domain }
+  - { s: frac, t: period }
+  - { s: period, t: lcm }
+  - { s: period, t: feq }
+  - { s: even, t: ident }
+  - { s: fn, t: gof }
+  - { s: composite, t: gof }
+  - { s: gof, t: gofpar }
+  - { s: gof, t: gofmaps }
+  - { s: even, t: gofpar }
+  - { s: odd, t: gofpar }
+  - { s: period, t: gofpar }
+  - { s: oneone, t: gofmaps }
+  - { s: onto, t: gofmaps }
+  - { s: bij, t: gofmaps }
+  - { s: inv, t: gofmaps }
+  - { s: fn, t: funceq }
+  - { s: fn, t: graphs }
+  - { s: feq, t: funceq }
+  - { s: exp, t: funceq }
+  - { s: funceq, t: subst }
+  - { s: even, t: booklet }
+  - { s: gof, t: booklet }
+  - { s: booklet, t: graphs }
+  - { s: graphs, t: transform }
+  - { s: mod, t: transform }
+  - { s: even, t: transform }
+  - { s: log, t: transform }
+  - { s: rat, t: graphs }
+
+pages:
+  - { section: fn, page: 1, nodes: [fn, defn, image, domain] }
+  - { section: fn, page: 2, nodes: [defn, count] }
+  - { section: fn, page: 3, nodes: [real, vlt, algebra] }
+  - { section: fn, page: 4, nodes: [algebra] }
+  - { section: fn, page: 5, nodes: [std, domain] }
+  - { section: fn, page: 6, nodes: [std] }
+  - { section: fn, page: 7, nodes: [std, log] }
+  - { section: fn, page: 8, nodes: [std, gif, mod] }
+  - { section: fn, page: 9, nodes: [const] }
+  - { section: fn, page: 10, nodes: [mod] }
+  - { section: fn, page: 11, nodes: [mod, gif] }
+  - { section: fn, page: 12, nodes: [gif] }
+  - { section: fn, page: 13, nodes: [frac] }
+  - { section: fn, page: 14, nodes: [frac, gif] }
+  - { section: fn, page: 15, nodes: [frac, gif] }
+  - { section: fn, page: 16, nodes: [exp] }
+  - { section: fn, page: 17, nodes: [log] }
+  - { section: fn, page: 18, nodes: [sgn, rat] }
+  - { section: fn, page: 19, nodes: [oneone, hlt] }
+  - { section: fn, page: 20, nodes: [oneone] }
+  - { section: fn, page: 21, nodes: [oneone] }
+  - { section: fn, page: 22, nodes: [onto, count] }
+  - { section: fn, page: 23, nodes: [onto, into] }
+  - { section: fn, page: 24, nodes: [onto, into, count] }
+  - { section: fn, page: 25, nodes: [bij] }
+  - { section: fn, page: 26, nodes: [bij] }
+  - { section: fn, page: 27, nodes: [bij, inv] }
+  - { section: fn, page: 28, nodes: [inv] }
+  - { section: fn, page: 29, nodes: [inv] }
+  - { section: fn, page: 30, nodes: [composite] }
+  - { section: fn, page: 31, nodes: [composite] }
+  - { section: fn, page: 32, nodes: [composite] }
+  - { section: fn, page: 33, nodes: [composite] }
+  - { section: fn, page: 34, nodes: [composite] }
+  - { section: fn, page: 35, nodes: [itf, bij] }
+  - { section: fn, page: 36, nodes: [itf, itfdom] }
+  - { section: fn, page: 37, nodes: [itf] }
+  - { section: fn, page: 38, nodes: [itf] }
+  - { section: fn, page: 39, nodes: [itf] }
+  - { section: fn, page: 40, nodes: [itfdom, gif] }
+  - { section: fn, page: 41, nodes: [itfdom] }
+  - { section: fn, page: 42, nodes: [itfdom] }
+  - { section: fn, page: 43, nodes: [itfdom] }
+  - { section: fn, page: 44, nodes: [itfdom] }
+  - { section: fn, page: 45, nodes: [ratrange] }
+  - { section: fn, page: 46, nodes: [ratrange, rat] }
+  - { section: fn, page: 47, nodes: [ratrange] }
+  - { section: fn, page: 48, nodes: [even] }
+  - { section: fn, page: 49, nodes: [odd] }
+  - { section: fn, page: 50, nodes: [even, odd] }
+  - { section: fn, page: 51, nodes: [even, odd] }
+  - { section: fn, page: 52, nodes: [even, odd] }
+  - { section: fn, page: 53, nodes: [even, odd] }
+  - { section: fn, page: 54, nodes: [even, odd] }
+  - { section: fn, page: 55, nodes: [ident] }
+  - { section: fn, page: 56, nodes: [ident] }
+  - { section: fn, page: 57, nodes: [ident] }
+  - { section: fn, page: 58, nodes: [even, odd] }
+  - { section: fn, page: 59, nodes: [period] }
+  - { section: fn, page: 60, nodes: [period] }
+  - { section: fn, page: 61, nodes: [period, frac] }
+  - { section: fn, page: 62, nodes: [lcm, period] }
+  - { section: fn, page: 63, nodes: [period] }
+  - { section: fn, page: 64, nodes: [period] }
+  - { section: fn, page: 65, nodes: [feq, period] }
+  - { section: fn, page: 66, nodes: [feq] }
+  - { section: fn, page: 67, nodes: [feq] }
+  - { section: fn, page: 68, nodes: [feq] }
+  - { section: fn, page: 69, nodes: [feq] }
+  - { section: fn, page: 70, nodes: [feq] }
+  - { section: fn, page: 71, nodes: [feq] }
+  - { section: fn, page: 72, nodes: [gof] }
+  - { section: fn, page: 73, nodes: [gof, gofpar] }
+  - { section: fn, page: 74, nodes: [gofpar, period] }
+  - { section: fn, page: 75, nodes: [gofmaps, oneone] }
+  - { section: fn, page: 76, nodes: [gofmaps, bij, inv] }
+  - { section: fn, page: 77, nodes: [funceq, exp] }
+  - { section: fn, page: 78, nodes: [funceq] }
+  - { section: fn, page: 79, nodes: [funceq] }
+  - { section: fn, page: 80, nodes: [funceq] }
+  - { section: fn, page: 81, nodes: [subst, funceq] }
+  - { section: fn, page: 82, nodes: [subst] }
+  - { section: fn, page: 83, nodes: [subst] }
+  - { section: fn, page: 84, nodes: [subst] }
+  - { section: fn, page: 85, nodes: [subst] }
+  - { section: fn, page: 86, nodes: [subst] }
+  - { section: fn, page: 87, nodes: [booklet, even, odd] }
+  - { section: fn, page: 88, nodes: [booklet, funceq] }
+  - { section: fn, page: 89, nodes: [booklet] }
+  - { section: fn, page: 90, nodes: [booklet, gof] }
+  - { section: fn, page: 91, nodes: [graphs] }
+  - { section: fn, page: 92, nodes: [graphs, rat] }
+  - { section: fn, page: 93, nodes: [graphs] }
+  - { section: fn, page: 94, nodes: [graphs] }
+  - { section: fn, page: 95, nodes: [graphs, transform] }
+  - { section: fn, page: 96, nodes: [transform] }
+  - { section: fn, page: 97, nodes: [transform] }
+  - { section: fn, page: 98, nodes: [transform] }
+  - { section: fn, page: 99, nodes: [transform, even] }
+  - { section: fn, page: 100, nodes: [transform, mod] }
+  - { section: fn, page: 101, nodes: [transform, even] }
+  - { section: fn, page: 102, nodes: [transform, mod] }
+  - { section: fn, page: 103, nodes: [transform] }
+  - { section: fn, page: 104, nodes: [transform, log] }

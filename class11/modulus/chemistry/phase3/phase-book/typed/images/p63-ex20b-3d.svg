@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 350 114" role="img">
+<title>2-Chlorobutane (I), its mirror image (II) and II rotated by 180° (III), not identical to I</title>
+<rect width="350" height="114" fill="#ffffff"/>
+<g fill="none" stroke="#1a1a1a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+<text x="66.0" y="72.5" font-size="13" text-anchor="middle" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none">C</text>
+<line x1="73.0" y1="68.0" x2="79.0" y2="68.0"/>
+<text x="89.0" y="72.5" font-size="13" text-anchor="middle" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none">Cl</text>
+<line x1="68.4" y1="58.3" x2="67.0" y2="58.0" stroke-width="1"/>
+<line x1="69.5" y1="55.5" x2="67.4" y2="55.0" stroke-width="1"/>
+<line x1="70.5" y1="52.8" x2="67.8" y2="52.1" stroke-width="1"/>
+<line x1="71.5" y1="50.0" x2="68.2" y2="49.2" stroke-width="1"/>
+<line x1="72.6" y1="47.2" x2="68.6" y2="46.2" stroke-width="1"/>
+<line x1="73.6" y1="44.4" x2="69.0" y2="43.3" stroke-width="1"/>
+<line x1="74.6" y1="41.7" x2="69.4" y2="40.3" stroke-width="1"/>
+<text x="68.0" y="36.5" font-size="13" text-anchor="start" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none"><tspan dy="-5.0" font-size="9">b</tspan><tspan dy="5.0">C</tspan><tspan dy="3.5" font-size="9">2</tspan><tspan dy="-3.5">H</tspan><tspan dy="3.5" font-size="9">5</tspan></text>
+<polygon points="61.0,63.0 50.3,52.3 47.7,55.7" fill="#1a1a1a"/>
+<text x="48.0" y="54.5" font-size="13" text-anchor="end" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none"><tspan dy="-5.0" font-size="9">a</tspan><tspan dy="5.0">CH</tspan><tspan dy="3.5" font-size="9">3</tspan></text>
+<line x1="61.0" y1="73.0" x2="51.0" y2="81.0"/>
+<text x="46.0" y="89.5" font-size="13" text-anchor="middle" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none">H</text>
+<text x="66.0" y="102.5" font-size="13" text-anchor="middle" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none">I</text>
+<line x1="110.0" y1="20.0" x2="110.0" y2="98.0" stroke-dasharray="4 3" stroke-width="1"/>
+<text x="110.0" y="111.8" font-size="11" text-anchor="middle" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none">mirror</text>
+<line x1="170.0" y1="3.0" x2="170.0" y2="23.0"/>
+<ellipse cx="170" cy="12" rx="6" ry="2.6" stroke-width="1"/>
+<polygon points="176.0,11.0 172.0,8.0 172.5,13.5" fill="#1a1a1a" stroke-width="0.6"/>
+<text x="192.0" y="11.8" font-size="11" text-anchor="middle" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none">180°</text>
+<text x="144.0" y="72.5" font-size="13" text-anchor="middle" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none">Cl</text>
+<line x1="153.0" y1="68.0" x2="162.0" y2="68.0"/>
+<text x="170.0" y="72.5" font-size="13" text-anchor="middle" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none">C</text>
+<line x1="170.7" y1="58.6" x2="169.3" y2="58.6" stroke-width="1"/>
+<line x1="171.1" y1="56.1" x2="168.9" y2="56.1" stroke-width="1"/>
+<line x1="171.4" y1="53.7" x2="168.6" y2="53.7" stroke-width="1"/>
+<line x1="171.7" y1="51.3" x2="168.3" y2="51.3" stroke-width="1"/>
+<line x1="172.0" y1="48.9" x2="168.0" y2="48.9" stroke-width="1"/>
+<line x1="172.4" y1="46.4" x2="167.6" y2="46.4" stroke-width="1"/>
+<line x1="172.7" y1="44.0" x2="167.3" y2="44.0" stroke-width="1"/>
+<text x="164.0" y="39.5" font-size="13" text-anchor="start" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none"><tspan dy="0.0">C</tspan><tspan dy="3.5" font-size="9">2</tspan><tspan dy="-3.5">H</tspan><tspan dy="3.5" font-size="9">5</tspan><tspan dy="-8.5" font-size="9">b</tspan></text>
+<polygon points="175.0,63.0 190.0,56.8 188.0,53.2" fill="#1a1a1a"/>
+<text x="191.0" y="57.5" font-size="13" text-anchor="start" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none"><tspan dy="0.0">CH</tspan><tspan dy="3.5" font-size="9">3</tspan><tspan dy="-8.5" font-size="9">a</tspan></text>
+<line x1="175.0" y1="73.0" x2="185.0" y2="81.0"/>
+<text x="190.0" y="89.5" font-size="13" text-anchor="middle" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none">H</text>
+<text x="170.0" y="102.5" font-size="13" text-anchor="middle" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none">II</text>
+<polygon points="232,53 249,53 249,49 258,56 249,63 249,59 232,59" stroke-width="1.1"/>
+<text x="304.0" y="72.5" font-size="13" text-anchor="middle" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none">C</text>
+<line x1="311.0" y1="68.0" x2="317.0" y2="68.0"/>
+<text x="327.0" y="72.5" font-size="13" text-anchor="middle" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none">Cl</text>
+<line x1="304.7" y1="58.6" x2="303.3" y2="58.6" stroke-width="1"/>
+<line x1="305.1" y1="56.1" x2="302.9" y2="56.1" stroke-width="1"/>
+<line x1="305.4" y1="53.7" x2="302.6" y2="53.7" stroke-width="1"/>
+<line x1="305.7" y1="51.3" x2="302.3" y2="51.3" stroke-width="1"/>
+<line x1="306.0" y1="48.9" x2="302.0" y2="48.9" stroke-width="1"/>
+<line x1="306.4" y1="46.4" x2="301.6" y2="46.4" stroke-width="1"/>
+<line x1="306.7" y1="44.0" x2="301.3" y2="44.0" stroke-width="1"/>
+<text x="304.0" y="39.5" font-size="13" text-anchor="middle" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none"><tspan dy="0.0">CH</tspan><tspan dy="3.5" font-size="9">3</tspan></text>
+<text x="308.0" y="25.5" font-size="10" text-anchor="middle" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none">a</text>
+<polygon points="299.0,63.0 288.3,52.3 285.7,55.7" fill="#1a1a1a"/>
+<text x="286.0" y="55.5" font-size="13" text-anchor="end" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none"><tspan dy="-5.0" font-size="9">b</tspan><tspan dy="5.0">C</tspan><tspan dy="3.5" font-size="9">2</tspan><tspan dy="-3.5">H</tspan><tspan dy="3.5" font-size="9">5</tspan></text>
+<line x1="299.0" y1="73.0" x2="289.0" y2="81.0"/>
+<text x="284.0" y="89.5" font-size="13" text-anchor="middle" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none">H</text>
+<text x="318.0" y="98.5" font-size="13" text-anchor="middle" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none">III</text>
+</g>
+</svg>

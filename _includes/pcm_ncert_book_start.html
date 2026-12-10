@@ -1,0 +1,19 @@
+{% comment %}
+  Opens the NCERT textbook frame.
+  folio defaults to Unit 6 pagination: typed p.1 = book 168.
+{% endcomment %}
+{% assign ncert_page = include.page | plus: 0 %}
+{% assign ncert_offset = include.folio_offset | default: 167 %}
+{% if include.folio %}
+  {% assign ncert_folio = include.folio %}
+{% else %}
+  {% assign ncert_folio = ncert_page | plus: ncert_offset %}
+{% endif %}
+{% assign ncert_unit = include.unit | default: "EQUILIBRIUM" %}
+{% include pcm_ncert_book_styles.html %}
+<div class="pcm-ncert-book{% if include.chapter %} pcm-ncert-book--chapter{% endif %}">
+  <div class="pcm-ncert-running">
+    <span>{{ ncert_unit }}</span>
+    <span class="pcm-ncert-running__folio">{{ ncert_folio }}</span>
+  </div>
+  <div class="pcm-ncert-cols" markdown="1">

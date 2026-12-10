@@ -1,0 +1,287 @@
+{% comment %}
+  Prev/next + scan embed + page jump for Chemistry Ph-3 phase-book typed pages.
+  Scan N maps to typed-page-N. Full range 1–282 (placeholders until typed).
+  Usage: {% include pcm_chemph3_typed_nav.html scan=7 book_page="9.1" chapter="Ch 9: IUPAC Nomenclature" prev_scan=6 next_scan=8 %}
+{% endcomment %}
+{% assign scan = include.scan | plus: 0 %}
+{% assign book_page = include.book_page | append: '' %}
+{% assign chapter = include.chapter | default: 'Chem Ph-3 Phase Book' %}
+{% assign typed_root = '/class11/modulus/chemistry/phase3/phase-book/typed/typed-page-' %}
+{% assign scan_root = '/class11/modulus/chemistry/phase3/phase-book/scan/scan-page-' %}
+{% assign img_root = 'https://pcm-content-adv-2.s3.us-east-1.amazonaws.com/class11/chem/phase3/phase-book/' %}
+{% assign typed_start = include.typed_start | default: 1 | plus: 0 %}
+{% assign typed_end = include.typed_end | default: 282 | plus: 0 %}
+{% assign jump_prefix = typed_root | relative_url %}
+{% assign rec = nil %}
+{% for p in site.data.chemph3_phasebook_scans %}
+  {% if p.scan == scan %}{% assign rec = p %}{% endif %}
+{% endfor %}
+{% assign img_file = rec.file %}
+{% assign content_kind = nil %}
+{% for t in site.data.chemph3_phasebook_topics %}
+  {% if scan >= t.start %}
+    {% if scan <= t.end %}
+      {% if t.kind %}
+        {% assign content_kind = t.kind %}
+      {% endif %}
+    {% endif %}
+  {% endif %}
+{% endfor %}
+{% include pcm_chemph4_book_styles.html %}
+<style>
+  .booklet-page--chemph4 .booklet-full {
+    margin: 0.35rem var(--modulus-page-inset) 0.2rem;
+    overflow-x: hidden;
+  }
+  .booklet-page--chemph4 .booklet-col {
+    min-width: 0;
+    overflow-x: hidden;
+  }
+  .booklet-page--chemph4 .pcm-rxn {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 0.22rem;
+    margin: 0.12rem 0 0.38rem;
+    text-indent: 0;
+    font-size: 9pt;
+  }
+  .booklet-page--chemph4 .pcm-rxn-arrow {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    flex: 1 1 auto;
+    min-width: 0;
+    max-width: 46%;
+    line-height: 1.05;
+  }
+  .booklet-page--chemph4 .pcm-rxn-over,
+  .booklet-page--chemph4 .pcm-rxn-under {
+    font-size: 6.6pt;
+    white-space: nowrap;
+  }
+  .booklet-page--chemph4 .pcm-rxn-shaft {
+    display: block;
+    width: 100%;
+    height: 0;
+    margin: 0.04rem 0;
+    border-top: 1.15px solid #1a1a1a;
+    position: relative;
+  }
+  .booklet-page--chemph4 .pcm-rxn-shaft::after {
+    content: "";
+    position: absolute;
+    right: -1px;
+    top: -4px;
+    border: 4px solid transparent;
+    border-left: 6px solid #1a1a1a;
+    border-right: 0;
+  }
+  .booklet-page--chemph4 .pcm-residue-ex {
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-start;
+    gap: 0.28rem;
+    margin: 0.15rem 0 0.2rem;
+    text-indent: 0;
+    font-size: 9pt;
+  }
+  .booklet-page--chemph4 .pcm-residue-ex > div {
+    text-align: center;
+    min-width: 0;
+  }
+  .booklet-page--chemph4 .pcm-residue-ex .pcm-lab {
+    margin-top: 0.08rem;
+    border-top: 1px solid #1a1a1a;
+    font-size: 7.2pt;
+    line-height: 1.15;
+  }
+  .booklet-page--chemph4 .pcm-residue-ex .pcm-dash {
+    padding-top: 0.15rem;
+  }
+  .booklet-page--chemph4 .table-wrapper {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    overflow: visible !important;
+  }
+  .booklet-page--chemph4 .booklet-full table {
+    width: 100%;
+    max-width: 100%;
+    table-layout: fixed;
+    border-collapse: collapse;
+    font-size: 7pt !important;
+    line-height: 1.18;
+    margin: 0.2rem 0 0.35rem;
+  }
+  .booklet-page--chemph4 .booklet-full table th,
+  .booklet-page--chemph4 .booklet-full table td {
+    border: 1px solid #2a2826 !important;
+    padding: 0.08rem 0.1rem !important;
+    background: #fff !important;
+    color: var(--chemph4-ink);
+    text-align: left;
+    vertical-align: middle;
+    font-weight: 400;
+    min-width: 0 !important;
+    overflow-wrap: anywhere;
+    word-break: break-word;
+    font-size: 7pt !important;
+    line-height: 1.18;
+  }
+  .booklet-page--chemph4 .booklet-full table mjx-container {
+    font-size: 0.82em !important;
+  }
+  .booklet-page--chemph4 .booklet-struct {
+    display: block;
+    margin: 0.2rem auto 0.28rem;
+    max-width: 100%;
+    height: auto;
+  }
+  .booklet-page--chemph4 .booklet-struct--inline {
+    display: inline-block;
+    vertical-align: middle;
+    margin: 0.05rem 0.15rem;
+  }
+  .booklet-page--chemph4 .booklet-ill-box {
+    border: 1.15px solid #1f1d1b;
+    padding: 0.32rem 0.42rem 0.38rem;
+    margin: 0.32rem 0 0.42rem;
+    background: #fff;
+  }
+  .booklet-page--chemph4 .booklet-ill-box .booklet-ill-label {
+    font-weight: 700;
+    font-style: italic;
+    margin: 0 0 0.18rem;
+    text-indent: 0;
+  }
+  .booklet-page--chemph4 .booklet-ill-box p,
+  .booklet-page--chemph4 .booklet-ill-box .booklet-subhead {
+    text-indent: 0;
+  }
+  .booklet-page--chemph4 .booklet-ill-box .booklet-struct {
+    margin: 0.12rem auto 0.18rem;
+  }
+  /* 9.5 color scheme — formulas + headings on every Ph-3 typed page */
+  .booklet-page--chemph4 mjx-container,
+  .booklet-page--chemph4 mjx-container *,
+  .booklet-page--chemph4 mjx-math,
+  .booklet-page--chemph4 mjx-c {
+    color: #1d4ed8 !important;
+    -webkit-text-fill-color: #1d4ed8 !important;
+  }
+  .booklet-page--chemph4 .booklet-section {
+    color: #9a3412 !important;
+    border-bottom: 1.5px solid #f0c9a0;
+    display: inline-block;
+    padding-bottom: 0.05rem;
+  }
+  .booklet-page--chemph4 .booklet-subhead {
+    color: #b91c1c !important;
+    border-bottom: 1.5px solid #f0b4b4;
+    display: inline-block;
+    padding-bottom: 0.05rem;
+  }
+  .booklet-page--chemph4 .pcm-h1 {
+    color: #9a3412 !important;
+    font-weight: 700;
+    text-indent: 0;
+    margin: 0 0 0.2rem;
+    border-bottom: 1.5px solid #f0c9a0;
+    display: inline-block;
+    padding-bottom: 0.05rem;
+  }
+  .booklet-page--chemph4 .pcm-h2,
+  .booklet-page--chemph4 .booklet-subhead.pcm-ex-section {
+    color: #0f766e !important;
+    font-weight: 700;
+    text-indent: 0;
+    margin: 0.35rem 0 0.12rem;
+    border-bottom: 1.5px solid #99d5cf;
+    display: inline-block;
+    padding-bottom: 0.05rem;
+  }
+  .booklet-page--chemph4 .notebook-explain .booklet-subhead {
+    font-size: 11pt;
+    margin-top: 0.7rem !important;
+  }
+</style>
+
+<div class="pcm-uam-typed-nav" data-scan="{{ scan }}" data-book-page="{{ book_page }}" data-jump-prefix="{{ jump_prefix }}" data-jump-suffix="/" data-jump-min="{{ typed_start }}" data-jump-max="{{ typed_end }}">
+  <nav class="pcm-uam-scan-nav" aria-label="Typed page navigation">
+    {% if include.prev_scan %}
+    <a class="pcm-uam-scan-nav-btn" href="{{ typed_root | append: include.prev_scan | append: '/' | relative_url }}" rel="prev">← Typed</a>
+    {% else %}
+    <span class="pcm-uam-scan-nav-btn pcm-uam-scan-nav-btn--disabled" aria-hidden="true">←</span>
+    {% endif %}
+    <span class="pcm-uam-scan-nav-label">Typed p.&nbsp;{{ book_page }} <span class="pcm-uam-scan-meta">· {{ chapter }}{% if content_kind %} · {{ content_kind }}{% endif %}</span></span>
+    <form class="pcm-uam-page-jump" role="search" aria-label="Go to typed page">
+      <label class="pcm-uam-page-jump__label" for="pcm-page-jump-input">Go to</label>
+      <input class="pcm-uam-page-jump__input pcm-uam-page-jump__input--book" id="pcm-page-jump-input" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" placeholder="9.1" title="Book page (9.1, 10.3) or scan number" aria-label="Book page such as 9.1, or scan number" />
+      <button class="pcm-uam-page-jump__go" type="submit">Go</button>
+    </form>
+    {% if include.next_scan %}
+    <a class="pcm-uam-scan-nav-btn" href="{{ typed_root | append: include.next_scan | append: '/' | relative_url }}" rel="next">Typed →</a>
+    {% else %}
+    <span class="pcm-uam-scan-nav-btn pcm-uam-scan-nav-btn--disabled" aria-hidden="true">→</span>
+    {% endif %}
+  </nav>
+  <p class="pcm-uam-typed-toggle">
+    <a href="{{ scan_root | append: scan | append: '/' | relative_url }}">Open scan p.&nbsp;{{ book_page }}</a>
+    · <a href="{{ '/class11/modulus/chemistry/phase3/phase-book/typed/' | relative_url }}">All typed pages</a>
+    · <a href="{{ '/class11/modulus/chemistry/phase3/phase-book/' | relative_url }}">Phase-book hub</a>
+  </p>
+</div>
+
+<details class="pcm-classnotes-scan-embed pcm-chemph3-scan-embed" id="pcm-scan-embed">
+  <summary>Original scan — p.&nbsp;{{ book_page }} (scan {{ scan }})</summary>
+  <figure class="pcm-uam-scan-figure">
+    <a href="{{ scan_root | append: scan | append: '/' | relative_url }}">
+      <img
+        class="pcm-uam-scan-img"
+        src="{{ img_root }}{{ img_file }}"
+        alt="{{ chapter }} — page {{ book_page }} (scan {{ scan }})"
+        loading="lazy"
+        decoding="async"
+      />
+    </a>
+  </figure>
+</details>
+<script src="{{ '/assets/js/pcm-chemph3-pages.js' | relative_url }}"></script>
+{% include pcm_chemph3_page_jump.html %}
+<script>
+(function(){
+  var K='pcm-scan-embed-open', el=document.getElementById('pcm-scan-embed');
+  if(el){
+    var stored=localStorage.getItem(K);
+    if(stored==='1') el.setAttribute('open','');
+    else el.removeAttribute('open');
+    el.addEventListener('toggle',function(){
+      localStorage.setItem(K, el.open?'1':'0');
+    });
+  }
+
+  var jumpForm=document.querySelector('.pcm-uam-page-jump');
+  if(jumpForm){
+    var wrap=jumpForm.closest('.pcm-uam-typed-nav');
+    var input=jumpForm.querySelector('.pcm-uam-page-jump__input');
+    var prefix=wrap && wrap.getAttribute('data-jump-prefix') || '';
+    var suffix=wrap && wrap.getAttribute('data-jump-suffix') || '/';
+    var min=parseInt(wrap && wrap.getAttribute('data-jump-min'),10);
+    var max=parseInt(wrap && wrap.getAttribute('data-jump-max'),10);
+    input.addEventListener('input', function(){ input.setCustomValidity(''); });
+    jumpForm.addEventListener('submit', function(e){
+      e.preventDefault();
+      var n=window.pcmChemPh3ResolvePage(input.value);
+      if(n===null){
+        input.setCustomValidity('No such page. Try a book page like 9.30 or a scan number.');
+        input.reportValidity();
+        return;
+      }
+      if(!isNaN(min) && n<min) n=min;
+      if(!isNaN(max) && n>max) n=max;
+      window.location.href=prefix+n+suffix;
+    });
+  }
+})();
+</script>

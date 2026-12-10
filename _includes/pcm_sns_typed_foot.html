@@ -1,0 +1,23 @@
+{% comment %}
+  Footer links on Arihant S&S typed booklet pages.
+  Usage: {% include pcm_sns_typed_foot.html book_page=207 %}
+{% endcomment %}
+{% assign book = include.book_page | plus: 0 %}
+{% assign scan_root = '/class11/arihant/maths/sequence-and-series/scan/scan-page-' %}
+{% assign hub = '/class11/arihant/maths/sequence-and-series/' %}
+{% assign prev_book = book | minus: 1 %}
+{% assign next_book = book | plus: 1 %}
+
+---
+
+{% if book > 207 %}
+[← Typed p.&nbsp;{{ prev_book }}]({{ '/class11/arihant/maths/sequence-and-series/typed/typed-page-' | append: prev_book | append: '/' | relative_url }})
+{% endif %}
+{% if book > 207 and book < 299 %} · {% endif %}
+[Chapter hub]({{ hub | relative_url }})
+{% if book < 299 %} · {% endif %}
+{% if book < 299 %}
+[Typed p.&nbsp;{{ next_book }} →]({{ '/class11/arihant/maths/sequence-and-series/typed/typed-page-' | append: next_book | append: '/' | relative_url }})
+{% endif %}
+
+<p class="pcm-passage">Compare with the <a href="{{ scan_root | append: book | append: '/' | relative_url }}">original scan (p.&nbsp;{{ book }})</a>. Text is transcribed from <code>md/page-{{ book }}.md</code>.</p>

@@ -1,0 +1,373 @@
+# 21 Nov 2026 — 73 pages. Group 13 through the uses of boron, then printed stereochemistry and GOC (through resonance, mesomeric effect and acid–base strength).
+- name: "p-Block and the inert pair effect"
+  start: 1
+  end: 1
+  section: "p-block"
+  slug: "p-block"
+- name: "Band formation and group 13 oxidation states"
+  start: 2
+  end: 2
+  section: "p-block"
+  slug: "band-os"
+- name: "Stability of +3 and occurrence"
+  start: 3
+  end: 3
+  section: "p-block"
+  slug: "occurrence"
+- name: "Atomic and ionic radii; ionisation enthalpy"
+  start: 4
+  end: 4
+  section: "p-block"
+  slug: "radii-ie"
+- name: "Density, melting and boiling points, electronegativity"
+  start: 5
+  end: 5
+  section: "p-block"
+  slug: "physical"
+- name: "Oxidation potential"
+  start: 6
+  end: 6
+  section: "p-block"
+  slug: "oxidation-potential"
+- name: "Nature of bonding"
+  start: 7
+  end: 7
+  section: "p-block"
+  slug: "bonding"
+- name: "Reactivity towards air and water"
+  start: 8
+  end: 8
+  section: "p-block"
+  slug: "air-water"
+- name: "Water continued, and acids"
+  start: 9
+  end: 9
+  section: "p-block"
+  slug: "acids"
+- name: "Oxidising acids, bases and halogens"
+  start: 10
+  end: 10
+  section: "p-block"
+  slug: "bases-halogens"
+- name: "Preparation of boron"
+  start: 11
+  end: 11
+  section: "p-block"
+  slug: "preparation"
+- name: "Physical and chemical properties of boron"
+  start: 12
+  end: 12
+  section: "p-block"
+  slug: "properties"
+- name: "Uses of boron"
+  start: 13
+  end: 13
+  section: "p-block"
+  slug: "uses"
+- name: "D and L; erythro and threo"
+  start: 14
+  end: 14
+  section: "stereo"
+  slug: "dl-erythro"
+- name: "Erythro example and a prochiral molecule"
+  start: 15
+  end: 15
+  section: "stereo"
+  slug: "prochiral"
+- name: "Pseudo-chiral atom"
+  start: 16
+  end: 16
+  section: "stereo"
+  slug: "pseudochiral"
+- name: "R and S on wedge drawings"
+  start: 17
+  end: 17
+  section: "stereo"
+  slug: "rs-wedge"
+- name: "R and S examples"
+  start: 18
+  end: 18
+  section: "stereo"
+  slug: "rs-examples"
+- name: "Substrate and reagent"
+  start: 19
+  end: 19
+  section: "goc"
+  slug: "substrate"
+  typed: true
+- name: "Homolytic fission"
+  start: 20
+  end: 20
+  section: "goc"
+  slug: "homolysis"
+  typed: true
+- name: "Heterolysis"
+  start: 21
+  end: 21
+  section: "goc"
+  slug: "heterolysis"
+  typed: true
+- name: "Reaction intermediates"
+  start: 22
+  end: 22
+  section: "goc"
+  slug: "intermediates"
+  typed: true
+- name: "Carbocations"
+  start: 23
+  end: 23
+  section: "goc"
+  slug: "carbocations"
+  typed: true
+- name: "Ethyl, isopropyl, vinyl and allyl carbocations"
+  start: 24
+  end: 24
+  section: "goc"
+  slug: "carbocation-structures"
+  typed: true
+- name: "Phenyl and ethynyl carbocations"
+  start: 25
+  end: 25
+  section: "goc"
+  slug: "unsaturated-carbocations"
+  typed: true
+- name: "Carbanion"
+  start: 26
+  end: 26
+  section: "goc"
+  slug: "carbanion"
+- name: "Unsaturated carbanions"
+  start: 27
+  end: 27
+  section: "goc"
+  slug: "unsat-carbanion"
+- name: "Ethynyl carbanion and free radicals"
+  start: 28
+  end: 28
+  section: "goc"
+  slug: "ethynyl-fr"
+- name: "Carbene"
+  start: 29
+  end: 29
+  section: "goc"
+  slug: "carbene"
+- name: "Carbene stability and generation"
+  start: 30
+  end: 30
+  section: "goc"
+  slug: "carbene-gen"
+- name: "Carbene generation and nitrene"
+  start: 31
+  end: 31
+  section: "goc"
+  slug: "nitrene"
+- name: "Nitrene properties and generation"
+  start: 32
+  end: 32
+  section: "goc"
+  slug: "nitrene-gen"
+- name: "Benzyne and electronic effects"
+  start: 33
+  end: 33
+  section: "goc"
+  slug: "benzyne"
+- name: "Inductive effect"
+  start: 34
+  end: 34
+  section: "goc"
+  slug: "inductive"
+- name: "−I effect"
+  start: 35
+  end: 35
+  section: "goc"
+  slug: "minus-i"
+- name: "Relative strength of −I effect"
+  start: 36
+  end: 36
+  section: "goc"
+  slug: "minus-i-strength"
+- name: "−I comparisons and +I effect"
+  start: 37
+  end: 37
+  section: "goc"
+  slug: "plus-i"
+- name: "+I effect and its applications"
+  start: 38
+  end: 38
+  section: "goc"
+  slug: "plus-i-apps"
+- name: "Stability of carbocations"
+  start: 39
+  end: 39
+  section: "goc"
+  slug: "cplus-stab"
+- name: "Carbocation stability comparisons"
+  start: 40
+  end: 40
+  section: "goc"
+  slug: "cplus-compare"
+- name: "Carbocation stability and Bredt's rule"
+  start: 41
+  end: 41
+  section: "goc"
+  slug: "bredt"
+- name: "Carbanion stability"
+  start: 42
+  end: 42
+  section: "goc"
+  slug: "cminus-stab"
+- name: "Stability of free radicals"
+  start: 43
+  end: 43
+  section: "goc"
+  slug: "fr-stab"
+- name: "Inductive effect and acidic strength"
+  start: 44
+  end: 44
+  section: "goc"
+  slug: "acid-strength"
+- name: "Acidic strength of carboxylic acids"
+  start: 45
+  end: 45
+  section: "goc"
+  slug: "carboxylic"
+- name: "Acidic strength of alcohols"
+  start: 46
+  end: 46
+  section: "goc"
+  slug: "alcohol-acid"
+- name: "Alcohol acidity and amine basicity"
+  start: 47
+  end: 47
+  section: "goc"
+  slug: "amine-base"
+- name: "Amines in aqueous solution"
+  start: 48
+  end: 48
+  section: "goc"
+  slug: "amine-aq"
+- name: "Basic strength of amines in water"
+  start: 49
+  end: 49
+  section: "goc"
+  slug: "amine-aq-order"
+- name: "Resonance"
+  start: 50
+  end: 50
+  section: "goc"
+  slug: "resonance"
+- name: "Conditions for resonance; conjugated double bonds"
+  start: 51
+  end: 51
+  section: "goc"
+  slug: "resonance-conditions"
+- name: "Isolated and cumulated double bonds"
+  start: 52
+  end: 52
+  section: "goc"
+  slug: "isolated-cumulated"
+- name: "Types of conjugation — I"
+  start: 53
+  end: 53
+  section: "goc"
+  slug: "conjugation-1"
+- name: "Types of conjugation — II"
+  start: 54
+  end: 54
+  section: "goc"
+  slug: "conjugation-2"
+- name: "Types of conjugation — III"
+  start: 55
+  end: 55
+  section: "goc"
+  slug: "conjugation-3"
+- name: "Conjugation with vacant d orbitals"
+  start: 56
+  end: 56
+  section: "goc"
+  slug: "d-orbital-conjugation"
+- name: "Resonating structures"
+  start: 57
+  end: 57
+  section: "goc"
+  slug: "resonating-structures"
+- name: "Contribution and bond order"
+  start: 58
+  end: 58
+  section: "goc"
+  slug: "contribution-bo"
+- name: "Rules for valid resonance structures"
+  start: 59
+  end: 59
+  section: "goc"
+  slug: "resonance-rules"
+- name: "Stability of resonance contributors"
+  start: 60
+  end: 60
+  section: "goc"
+  slug: "contributor-stability"
+- name: "Electronegativity and stability; extended vs cross conjugation"
+  start: 61
+  end: 61
+  section: "goc"
+  slug: "en-stability"
+- name: "Resonance: stability practice"
+  start: 62
+  end: 62
+  section: "goc"
+  slug: "resonance-practice"
+- name: "Mesomeric effect"
+  start: 63
+  end: 63
+  section: "goc"
+  slug: "mesomeric"
+- name: "Mesomeric effect: groups and orders"
+  start: 64
+  end: 64
+  section: "goc"
+  slug: "mesomeric-groups"
+- name: "Mesomeric effect on benzene"
+  start: 65
+  end: 65
+  section: "goc"
+  slug: "mesomeric-benzene"
+- name: "Stability of benzylic carbocations"
+  start: 66
+  end: 66
+  section: "goc"
+  slug: "benzylic-cplus"
+- name: "Stability of carbanions"
+  start: 67
+  end: 67
+  section: "goc"
+  slug: "cminus-resonance"
+- name: "Stability of carbanions — continued"
+  start: 68
+  end: 68
+  section: "goc"
+  slug: "cminus-resonance-2"
+- name: "Stability of free radicals (resonance)"
+  start: 69
+  end: 69
+  section: "goc"
+  slug: "fr-resonance"
+- name: "Comparison of bond order and bond length"
+  start: 70
+  end: 70
+  section: "goc"
+  slug: "bo-bond-length"
+- name: "Bond length and acidic strength"
+  start: 71
+  end: 71
+  section: "goc"
+  slug: "bl-acid"
+- name: "Acidic strength of phenols"
+  start: 72
+  end: 72
+  section: "goc"
+  slug: "phenol-acid"
+- name: "Phenols and basic strength of amines"
+  start: 73
+  end: 73
+  section: "goc"
+  slug: "amine-basicity"

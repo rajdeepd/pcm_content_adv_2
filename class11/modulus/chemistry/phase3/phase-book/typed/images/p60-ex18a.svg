@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 244 100" role="img">
+<title>CH3CH=CCl2 drawn two ways; both drawings are the same compound</title>
+<rect width="244" height="100" fill="#ffffff"/>
+<g fill="none" stroke="#1a1a1a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+<text x="52.0" y="34.5" font-size="13" text-anchor="middle" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none">C</text>
+<text x="52.0" y="76.5" font-size="13" text-anchor="middle" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none">C</text>
+<line x1="50.1" y1="37.0" x2="50.1" y2="65.0"/>
+<line x1="53.9" y1="37.0" x2="53.9" y2="65.0"/>
+<line x1="47.0" y1="25.0" x2="35.0" y2="16.0"/>
+<text x="35.0" y="15.6" font-size="13" text-anchor="end" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none">CH<tspan font-size="9" dy="3.5">3</tspan></text>
+<line x1="57.0" y1="25.0" x2="69.0" y2="16.0"/>
+<text x="69.0" y="15.6" font-size="13" text-anchor="start" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none">H</text>
+<line x1="47.0" y1="77.0" x2="35.0" y2="86.0"/>
+<text x="35.0" y="95.5" font-size="13" text-anchor="end" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none">Cl</text>
+<line x1="57.0" y1="77.0" x2="69.0" y2="86.0"/>
+<text x="69.0" y="95.5" font-size="13" text-anchor="start" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none">Cl</text>
+<text x="122.0" y="55.5" font-size="13" text-anchor="middle" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none">&amp;</text>
+<text x="192.0" y="34.5" font-size="13" text-anchor="middle" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none">C</text>
+<text x="192.0" y="76.5" font-size="13" text-anchor="middle" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none">C</text>
+<line x1="190.1" y1="37.0" x2="190.1" y2="65.0"/>
+<line x1="193.9" y1="37.0" x2="193.9" y2="65.0"/>
+<line x1="187.0" y1="25.0" x2="175.0" y2="16.0"/>
+<text x="175.0" y="15.6" font-size="13" text-anchor="end" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none">H</text>
+<line x1="197.0" y1="25.0" x2="209.0" y2="16.0"/>
+<text x="209.0" y="15.6" font-size="13" text-anchor="start" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none">CH<tspan font-size="9" dy="3.5">3</tspan></text>
+<line x1="187.0" y1="77.0" x2="175.0" y2="86.0"/>
+<text x="175.0" y="95.5" font-size="13" text-anchor="end" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none">Cl</text>
+<line x1="197.0" y1="77.0" x2="209.0" y2="86.0"/>
+<text x="209.0" y="95.5" font-size="13" text-anchor="start" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none">Cl</text>
+</g>
+</svg>

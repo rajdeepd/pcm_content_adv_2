@@ -1,0 +1,67 @@
+{% comment %}
+  Prev/next navigation + expandable scan embed + "go to page" jump for
+  Chemistry Ph-1 Exercise Book typed (booklet-layout) pages.
+  Scans map 1:1: scan N ↔ typed-page-N, grouped under a Day hub.
+  Usage:
+    {% include pcm_chem_exbook_typed_nav.html scan=95 book_page="93" day="29" day_label="Day 29 · Fajans Rule" prev_scan=94 next_scan=96 typed_start=94 typed_end=97 %}
+{% endcomment %}
+{% assign scan = include.scan | plus: 0 %}
+{% assign book_page = include.book_page | append: '' %}
+{% assign day = include.day | append: '' %}
+{% assign day_label = include.day_label | default: 'Chemical Bonding' %}
+{% assign base = '/class11/modulus/chemistry/phase1/chemistry-ex-book' %}
+{% assign typed_root = base | append: '/typed/day-' | append: day | append: '/typed-page-' %}
+{% assign scan_root = base | append: '/scan/scan-page-' %}
+{% assign img_root = '/pcm_content_adv_2' | append: base | append: '/scans/page-' %}
+{% assign pad = scan | prepend: '000' | slice: -3, 3 %}
+{% assign typed_start = include.typed_start | default: scan | plus: 0 %}
+{% assign typed_end = include.typed_end | default: scan | plus: 0 %}
+{% assign jump_prefix = typed_root | relative_url %}
+
+<div class="pcm-uam-typed-nav" data-scan="{{ scan }}" data-book-page="{{ book_page }}" data-jump-prefix="{{ jump_prefix }}" data-jump-suffix="/" data-jump-min="{{ typed_start }}" data-jump-max="{{ typed_end }}">
+  <nav class="pcm-uam-scan-nav" aria-label="Typed page navigation">
+    {% if include.prev_scan %}
+    <a class="pcm-uam-scan-nav-btn" href="{{ typed_root | append: include.prev_scan | append: '/' | relative_url }}" rel="prev">← Typed</a>
+    {% else %}
+    <span class="pcm-uam-scan-nav-btn pcm-uam-scan-nav-btn--disabled" aria-hidden="true">←</span>
+    {% endif %}
+    <span class="pcm-uam-scan-nav-label">Typed p.&nbsp;{{ book_page }} <span class="pcm-uam-scan-meta">· {{ day_label }} · scan {{ scan }}</span></span>
+    <form class="pcm-uam-page-jump" role="search" aria-label="Go to typed page">
+      <label class="pcm-uam-page-jump__label" for="pcm-page-jump-input">Go to scan p.</label>
+      <input class="pcm-uam-page-jump__input" id="pcm-page-jump-input" type="number" inputmode="numeric" min="{{ typed_start }}" max="{{ typed_end }}" step="1" placeholder="{{ scan }}" aria-label="Typed page number" />
+      <button class="pcm-uam-page-jump__go" type="submit">Go</button>
+    </form>
+    {% if include.next_scan %}
+    <a class="pcm-uam-scan-nav-btn" href="{{ typed_root | append: include.next_scan | append: '/' | relative_url }}" rel="next">Typed →</a>
+    {% else %}
+    <span class="pcm-uam-scan-nav-btn pcm-uam-scan-nav-btn--disabled" aria-hidden="true">→</span>
+    {% endif %}
+  </nav>
+  <p class="pcm-uam-typed-toggle">
+    <a href="{{ scan_root | append: scan | append: '/' | relative_url }}">Open scan p.&nbsp;{{ book_page }}</a>
+    · <a href="{{ base | append: '/typed/day-' | append: day | append: '/' | relative_url }}">Day {{ day }} hub</a>
+    · <a href="{{ base | append: '/' | relative_url }}">Exercise book hub</a>
+  </p>
+</div>
+
+<script>
+(function(){
+  var jumpForm=document.querySelector('.pcm-uam-page-jump');
+  if(jumpForm){
+    var wrap=jumpForm.closest('.pcm-uam-typed-nav');
+    var input=jumpForm.querySelector('.pcm-uam-page-jump__input');
+    var prefix=wrap && wrap.getAttribute('data-jump-prefix') || '';
+    var suffix=wrap && wrap.getAttribute('data-jump-suffix') || '/';
+    var min=parseInt(wrap && wrap.getAttribute('data-jump-min'),10);
+    var max=parseInt(wrap && wrap.getAttribute('data-jump-max'),10);
+    jumpForm.addEventListener('submit', function(e){
+      e.preventDefault();
+      var n=parseInt(input.value,10);
+      if(isNaN(n)) return;
+      if(!isNaN(min) && n<min) n=min;
+      if(!isNaN(max) && n>max) n=max;
+      window.location.href=prefix+n+suffix;
+    });
+  }
+})();
+</script>

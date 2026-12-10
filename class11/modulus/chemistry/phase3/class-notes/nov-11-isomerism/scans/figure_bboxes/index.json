@@ -1,0 +1,207 @@
+{
+  "source": "/Users/rdua/work/github/rajdeepd/pcm_content_adv_2/class11/modulus/chemistry/phase3/class-notes/nov-11-isomerism/scans",
+  "columns": 1,
+  "total_pages": 33,
+  "total_figures_detected": 46,
+  "pages": {
+    "page-1.png": {
+      "book_page": "1",
+      "scan_num": null,
+      "figure_count": 0,
+      "json": "pages/page-1.json"
+    },
+    "page-10.png": {
+      "book_page": "10",
+      "scan_num": null,
+      "figure_count": 1,
+      "json": "pages/page-10.json"
+    },
+    "page-11.png": {
+      "book_page": "11",
+      "scan_num": null,
+      "figure_count": 3,
+      "json": "pages/page-11.json"
+    },
+    "page-12.png": {
+      "book_page": "12",
+      "scan_num": null,
+      "figure_count": 1,
+      "json": "pages/page-12.json"
+    },
+    "page-13.png": {
+      "book_page": "13",
+      "scan_num": null,
+      "figure_count": 1,
+      "json": "pages/page-13.json"
+    },
+    "page-14.png": {
+      "book_page": "14",
+      "scan_num": null,
+      "figure_count": 5,
+      "json": "pages/page-14.json"
+    },
+    "page-15.png": {
+      "book_page": "15",
+      "scan_num": null,
+      "figure_count": 6,
+      "json": "pages/page-15.json"
+    },
+    "page-16.png": {
+      "book_page": "16",
+      "scan_num": null,
+      "figure_count": 1,
+      "json": "pages/page-16.json"
+    },
+    "page-17.png": {
+      "book_page": "17",
+      "scan_num": null,
+      "figure_count": 1,
+      "json": "pages/page-17.json"
+    },
+    "page-18.png": {
+      "book_page": "18",
+      "scan_num": null,
+      "figure_count": 3,
+      "json": "pages/page-18.json"
+    },
+    "page-19.png": {
+      "book_page": "19",
+      "scan_num": null,
+      "figure_count": 3,
+      "json": "pages/page-19.json"
+    },
+    "page-2.png": {
+      "book_page": "2",
+      "scan_num": null,
+      "figure_count": 0,
+      "json": "pages/page-2.json"
+    },
+    "page-20.png": {
+      "book_page": "20",
+      "scan_num": null,
+      "figure_count": 2,
+      "json": "pages/page-20.json"
+    },
+    "page-21.png": {
+      "book_page": "21",
+      "scan_num": null,
+      "figure_count": 2,
+      "json": "pages/page-21.json"
+    },
+    "page-22.png": {
+      "book_page": "22",
+      "scan_num": null,
+      "figure_count": 1,
+      "json": "pages/page-22.json"
+    },
+    "page-23.png": {
+      "book_page": "23",
+      "scan_num": null,
+      "figure_count": 4,
+      "json": "pages/page-23.json"
+    },
+    "page-24.png": {
+      "book_page": "24",
+      "scan_num": null,
+      "figure_count": 5,
+      "json": "pages/page-24.json"
+    },
+    "page-25.png": {
+      "book_page": "25",
+      "scan_num": null,
+      "figure_count": 0,
+      "json": "pages/page-25.json"
+    },
+    "page-26.png": {
+      "book_page": "26",
+      "scan_num": null,
+      "figure_count": 0,
+      "json": "pages/page-26.json"
+    },
+    "page-27.png": {
+      "book_page": "27",
+      "scan_num": null,
+      "figure_count": 2,
+      "json": "pages/page-27.json"
+    },
+    "page-28.png": {
+      "book_page": "28",
+      "scan_num": null,
+      "figure_count": 0,
+      "json": "pages/page-28.json"
+    },
+    "page-29.png": {
+      "book_page": "29",
+      "scan_num": null,
+      "figure_count": 1,
+      "json": "pages/page-29.json"
+    },
+    "page-3.png": {
+      "book_page": "3",
+      "scan_num": null,
+      "figure_count": 0,
+      "json": "pages/page-3.json"
+    },
+    "page-30.png": {
+      "book_page": "30",
+      "scan_num": null,
+      "figure_count": 0,
+      "json": "pages/page-30.json"
+    },
+    "page-31.png": {
+      "book_page": "31",
+      "scan_num": null,
+      "figure_count": 1,
+      "json": "pages/page-31.json"
+    },
+    "page-32.png": {
+      "book_page": "32",
+      "scan_num": null,
+      "figure_count": 2,
+      "json": "pages/page-32.json"
+    },
+    "page-33.png": {
+      "book_page": "33",
+      "scan_num": null,
+      "figure_count": 1,
+      "json": "pages/page-33.json"
+    },
+    "page-4.png": {
+      "book_page": "4",
+      "scan_num": null,
+      "figure_count": 0,
+      "json": "pages/page-4.json"
+    },
+    "page-5.png": {
+      "book_page": "5",
+      "scan_num": null,
+      "figure_count": 0,
+      "json": "pages/page-5.json"
+    },
+    "page-6.png": {
+      "book_page": "6",
+      "scan_num": null,
+      "figure_count": 0,
+      "json": "pages/page-6.json"
+    },
+    "page-7.png": {
+      "book_page": "7",
+      "scan_num": null,
+      "figure_count": 0,
+      "json": "pages/page-7.json"
+    },
+    "page-8.png": {
+      "book_page": "8",
+      "scan_num": null,
+      "figure_count": 0,
+      "json": "pages/page-8.json"
+    },
+    "page-9.png": {
+      "book_page": "9",
+      "scan_num": null,
+      "figure_count": 0,
+      "json": "pages/page-9.json"
+    }
+  },
+  "mode": "empty"
+}

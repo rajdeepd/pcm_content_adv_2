@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 260" role="img" aria-labelledby="p93ringsT">
+  <title id="p93ringsT">Cyclohexane, tetrahydropyran, pyridine, phenol, naphthalene and 18-annulene</title>
+  <g fill="none" stroke="#1a1a1a" stroke-width="1.5" stroke-linejoin="round">
+    <!-- cyclohexane -->
+    <path d="M70 18 L94 32 L94 58 L70 72 L46 58 L46 32 Z"/>
+    <!-- THP -->
+    <path d="M70 98 L94 112 L94 138 L70 152 L46 138 L46 112 Z"/>
+    <!-- pyridine -->
+    <path d="M70 178 L94 192 L94 218 L70 232 L46 218 L46 192 Z"/>
+    <line x1="70" y1="178" x2="58" y2="205"/>
+    <line x1="94" y1="192" x2="70" y2="232"/>
+    <line x1="94" y1="218" x2="46" y2="192"/>
+    <!-- phenol -->
+    <path d="M210 40 L234 54 L234 80 L210 94 L186 80 L186 54 Z"/>
+    <line x1="210" y1="40" x2="198" y2="67"/>
+    <line x1="234" y1="54" x2="210" y2="94"/>
+    <line x1="234" y1="80" x2="186" y2="54"/>
+    <line x1="210" y1="40" x2="210" y2="22"/>
+    <!-- naphthalene -->
+    <path d="M186 140 L210 154 L210 180 L186 194 L162 180 L162 154 Z"/>
+    <path d="M210 154 L234 140 L258 154 L258 180 L234 194 L210 180"/>
+    <line x1="186" y1="140" x2="174" y2="167"/>
+    <line x1="210" y1="154" x2="186" y2="194"/>
+    <line x1="210" y1="180" x2="162" y2="154"/>
+    <line x1="234" y1="140" x2="222" y2="167"/>
+    <line x1="258" y1="154" x2="234" y2="194"/>
+    <line x1="258" y1="180" x2="210" y2="154"/>
+    <!-- [18]annulene simplified large ring -->
+    <path d="M330 40
+      L352 52 L368 72 L368 96 L352 116 L330 128
+      L308 116 L292 96 L292 72 L308 52 Z"/>
+  </g>
+  <g fill="#1a1a1a" font-family="Times New Roman, Times, serif" font-size="12">
+    <text x="70" y="146" text-anchor="middle">O</text>
+    <text x="70" y="250" text-anchor="middle">N</text>
+    <text x="210" y="18" text-anchor="middle">OH</text>
+  </g>
+</svg>

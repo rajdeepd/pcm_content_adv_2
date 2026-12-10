@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="14 -2 227 178" role="img" aria-labelledby="t">
+  <title id="t">Skeletal 2-methylpentane and pentan-1-amine</title>
+  <rect x="14" y="-2" width="227" height="178" fill="#fff"/>
+  <!-- 2-methylpentane -->
+  <polyline points="30,75 60,45 90,75 120,45 150,75" fill="none" stroke="#1e3a8a" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="120" y1="45" x2="120" y2="14" stroke="#1e3a8a" stroke-width="2.3" stroke-linecap="round"/>
+  <!-- pentan-1-amine -->
+  <polyline points="30,160 60,130 90,160 120,130 150,160 180,130" fill="none" stroke="#1e3a8a" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="186" y="132" font-size="20" fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">NH&#8322;</text>
+</svg>

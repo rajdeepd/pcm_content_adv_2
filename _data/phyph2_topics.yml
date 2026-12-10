@@ -1,0 +1,125 @@
+# Physics Phase 2 phase-book (166 scans) — page-wise topic map.
+#
+# One entry per chapter. `start`/`end` are SCAN page numbers; the scan viewer
+# picks the chapter whose range contains the page being viewed and renders its
+# `topics` list as a jump-list beside the scan.
+#
+# Topic ranges are non-overlapping so exactly one entry highlights on any page,
+# and each `start` is the page the section actually begins on. Sections in this
+# book often start half-way down a page, so a boundary page carries the tail of
+# one section and the head of the next; the entry names say so.
+#
+# `book` / `book_end` are the printed page numbers. Chapter 7: book page 7.N is
+# scan N + 68.
+
+- chapter: 7
+  short: "Work, Power & Energy"
+  start: 69
+  end: 118
+  map: "/class11/modulus/physics/phase2/phase-book/work-power-energy-topics/"
+  topics:
+    # ---- Theory, 7.1–7.17 ----
+    - name: "1. Calculation of work — constant force, sign of work, work by gravity"
+      book: "7.1"
+      book_end: "7.2"
+      start: 69
+      end: 70
+    - name: "Work by several forces · 1.2 Work done by a variable force, spring work"
+      book: "7.3"
+      book_end: "7.4"
+      start: 71
+      end: 72
+    - name: "1.3 Area under the force–displacement curve · Intext 1 from Q1"
+      book: "7.5"
+      start: 73
+      end: 73
+    - name: "Intext 1 Q9–10 · 2. Work–energy theorem"
+      book: "7.6"
+      start: 74
+      end: 74
+    - name: "Work done by friction, internal static & kinetic · Intext 2 from Q11"
+      book: "7.7"
+      start: 75
+      end: 75
+    - name: "Intext 2 Q17–20 · 3. Conservative forces & gravitational potential energy"
+      book: "7.8"
+      start: 76
+      end: 76
+    - name: "Elastic potential energy · 4. Conservation of mechanical energy"
+      book: "7.9"
+      start: 77
+      end: 77
+    - name: "Swinging load & sliding chain worked out · Intext 3 from Q21"
+      book: "7.10"
+      start: 78
+      end: 78
+    - name: "Intext 3 Q24–30 · 5. Vertical circular motion — minimum speed on a string"
+      book: "7.11"
+      start: 79
+      end: 79
+    - name: "Vertical circle — tension at the top, the √(5gl) condition"
+      book: "7.12"
+      start: 80
+      end: 80
+    - name: "Vertical circle — peg pendulum, inside a track, massless rod"
+      book: "7.13"
+      start: 81
+      end: 81
+    - name: "Vertical circle inside a tube · Intext 4 from Q31"
+      book: "7.14"
+      start: 82
+      end: 82
+    - name: "Intext 4 Q40 · 6. Potential energy diagrams — stable, unstable, neutral"
+      book: "7.15"
+      start: 83
+      end: 83
+    - name: "F = −dU/dx in three dimensions · 7. Power"
+      book: "7.16"
+      start: 84
+      end: 84
+    - name: "Intext 5 (Q41–50) — power, PE graphs, equilibrium"
+      book: "7.17"
+      start: 85
+      end: 85
+    # ---- Unsolved exercises, 7.18–7.35 ----
+    - name: "Exercise 1 Q1–35 — calculation of work, potential energy, work–energy theorem"
+      book: "7.18"
+      book_end: "7.20"
+      start: 86
+      end: 88
+    - name: "Exercise 1 Q36–45 — vertical circle & power · Exercise 2 from Q1"
+      book: "7.21"
+      book_end: "7.25"
+      start: 89
+      end: 93
+    - name: "Exercise 2 Q43–45 — power · Exercise 3 (integer type) from Q1"
+      book: "7.26"
+      book_end: "7.27"
+      start: 94
+      end: 95
+    - name: "Exercise 3 Q14–15 · Exercise 4 from Q1 — single & multiple option, numerical"
+      book: "7.28"
+      book_end: "7.34"
+      start: 96
+      end: 102
+    # ---- Previous year, 7.35–7.48 ----
+    - name: "Exercise 4 Q59–60 — matrix match · Previous year EAMCET from Q1"
+      book: "7.35"
+      book_end: "7.36"
+      start: 103
+      end: 104
+    - name: "EAMCET Q22–24 · Previous year JEE Main, Q1–119 (2020–2026)"
+      book: "7.37"
+      book_end: "7.46"
+      start: 105
+      end: 114
+    - name: "Previous year — JEE Advanced, Q1–16 (2002–2015)"
+      book: "7.47"
+      book_end: "7.48"
+      start: 115
+      end: 116
+    - name: "Answer key — intext, exercises 1–4 and previous year"
+      book: "7.49"
+      book_end: "7.50"
+      start: 117
+      end: 118

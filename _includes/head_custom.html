@@ -1,0 +1,46 @@
+<link rel="icon" href="{{ '/favicon.svg' | relative_url }}" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600;700&family=Inter:wght@200;300;400;500;600;700&family=Kalam:wght@300;400;700&family=Source+Code+Pro:wght@400;600&display=swap" rel="stylesheet">
+<script>
+(function () {
+  try {
+    if (/(?:\?|&)kindle=0(?:&|$)/.test(location.search)) {
+      localStorage.setItem('pcm-kindle-mode', 'false');
+    } else if (/(?:\?|&)kindle=1(?:&|$)/.test(location.search) || localStorage.getItem('pcm-kindle-mode') === 'true') {
+      document.documentElement.classList.add('pcm-kindle-mode');
+    }
+    if (localStorage.getItem('pcm-sidebar-collapsed') === 'true' || localStorage.getItem('pcm-focus-mode') === 'true') {
+      document.documentElement.classList.add('pcm-sidebar-start-collapsed');
+    }
+    /* Dark mode is parked: CSS invert fights SVG/table figures. Re-enable in pcm-dark-mode.js. */
+    document.documentElement.classList.remove('pcm-dark');
+    document.documentElement.style.colorScheme = 'light';
+    if (/\/class11\/modulus\/maths\/phase2\/class-notes\/functions(?:\/|$)/.test(location.pathname)) {
+      document.documentElement.classList.add('pcm-section-functions');
+    }
+  } catch (e) {}
+})();
+</script>
+
+<link rel="stylesheet" href="{{ '/assets/css/pcm-custom.css' | relative_url }}">
+
+{% if page.prerendered_math %}
+  {% include katex_css.html %}
+{% elsif page.mathjax %}
+  {% include mathjax.html %}
+{% endif %}
+
+<!-- Mermaid.js for concept graphs -->
+<script src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js"></script>
+<script src="{{ '/assets/js/pcm-head-lightbox.js' | relative_url }}"></script>
+
+<link rel="stylesheet" href="{{ '/assets/css/pcm-controls.css' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/css/pcm-dark-mode.css' | relative_url }}">
+<script src="{{ '/assets/js/pcm-dark-mode.js' | relative_url }}"></script>
+<script src="{{ '/assets/js/pcm-nav-dock.js' | relative_url }}"></script>
+{% include pcm_dark_mode.html %}
+
+<script src="{{ '/assets/js/pcm-head-ui.js' | relative_url }}"></script>
+{% include pcm_local_scan_fallback.html %}
+{% include pcm_claude_agent.html %}

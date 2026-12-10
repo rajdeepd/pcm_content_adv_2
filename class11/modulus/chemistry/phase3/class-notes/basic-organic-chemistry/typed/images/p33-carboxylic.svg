@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 130 74" role="img" aria-labelledby="p33carboxylicT">
+  <title id="p33carboxylicT">Carboxylic acid: R bonded to a carbon that is double-bonded up to oxygen and single-bonded to OH</title>
+  <g fill="none" stroke="#1e40af" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M22.0 58.5 L36.0 58.5"/>
+    <path d="M42.8 49.0 L42.8 26.0"/>
+    <path d="M49.2 49.0 L49.2 26.0"/>
+    <path d="M56.0 58.5 L70.0 58.5"/>
+  </g>
+  <g fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">
+    <text x="12.0" y="64.0" font-size="16" text-anchor="middle" xml:space="preserve">R</text>
+    <text x="46.0" y="64.0" font-size="16" text-anchor="middle" xml:space="preserve">C</text>
+    <text x="46.0" y="22.0" font-size="16" text-anchor="middle" xml:space="preserve">O</text>
+    <text x="73.0" y="64.0" font-size="16" xml:space="preserve">OH</text>
+  </g>
+</svg>

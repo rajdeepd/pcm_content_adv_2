@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 520" role="img">
+<title>Classification of amines from ammonia to quaternary ammonium</title>
+<g fill="none" stroke="#1a1a1a" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round">
+<line x1="150.0" y1="38.0" x2="150.0" y2="22.0"/>
+<line x1="150.0" y1="50.0" x2="150.0" y2="66.0"/>
+<line x1="142.0" y1="44.0" x2="118.0" y2="44.0"/>
+<line x1="150.0" y1="138.0" x2="150.0" y2="122.0"/>
+<line x1="150.0" y1="150.0" x2="150.0" y2="166.0"/>
+<line x1="142.0" y1="144.0" x2="118.0" y2="144.0"/>
+<line x1="150.0" y1="238.0" x2="150.0" y2="222.0"/>
+<line x1="150.0" y1="250.0" x2="150.0" y2="266.0"/>
+<line x1="142.0" y1="244.0" x2="118.0" y2="244.0"/>
+<line x1="150.0" y1="338.0" x2="150.0" y2="322.0"/>
+<line x1="150.0" y1="350.0" x2="150.0" y2="366.0"/>
+<line x1="142.0" y1="344.0" x2="118.0" y2="344.0"/>
+<line x1="150.0" y1="438.0" x2="150.0" y2="422.0"/>
+<line x1="150.0" y1="450.0" x2="150.0" y2="466.0"/>
+<line x1="142.0" y1="444.0" x2="118.0" y2="444.0"/>
+<line x1="160.0" y1="444.0" x2="182.0" y2="444.0"/>
+</g>
+<g fill="#1a1a1a" font-family="Times New Roman, Times, serif" text-anchor="middle">
+<text x="150.0" y="20.0" font-size="17" text-anchor="middle">H</text>
+<text x="150.0" y="84.0" font-size="17" text-anchor="middle">H</text>
+<text x="112.0" y="48.0" font-size="17" text-anchor="end">H</text>
+<text x="150.0" y="49.0" font-size="18" text-anchor="middle">N</text>
+<text x="240.0" y="36.0" font-size="16" text-anchor="start">0 carbons</text>
+<text x="240.0" y="54.0" font-size="17" text-anchor="start">Ammonia (unique)</text>
+<text x="150.0" y="116.0" font-size="17" text-anchor="middle">CH<tspan baseline-shift="sub" font-size="12">3</tspan></text>
+<text x="150.0" y="184.0" font-size="17" text-anchor="middle">H</text>
+<text x="112.0" y="148.0" font-size="17" text-anchor="end">H</text>
+<text x="150.0" y="149.0" font-size="18" text-anchor="middle">N</text>
+<text x="240.0" y="136.0" font-size="16" text-anchor="start">1 carbon directly attached</text>
+<text x="240.0" y="154.0" font-size="17" text-anchor="start">Primary (1&#176;) amine</text>
+<text x="150.0" y="216.0" font-size="17" text-anchor="middle">CH<tspan baseline-shift="sub" font-size="12">3</tspan></text>
+<text x="150.0" y="284.0" font-size="17" text-anchor="middle">H</text>
+<text x="112.0" y="248.0" font-size="17" text-anchor="end">CH<tspan baseline-shift="sub" font-size="12">3</tspan></text>
+<text x="150.0" y="249.0" font-size="18" text-anchor="middle">N</text>
+<text x="240.0" y="236.0" font-size="16" text-anchor="start">2 carbons directly attached</text>
+<text x="240.0" y="254.0" font-size="17" text-anchor="start">Secondary (2&#176;) amine</text>
+<text x="150.0" y="316.0" font-size="17" text-anchor="middle">CH<tspan baseline-shift="sub" font-size="12">3</tspan></text>
+<text x="150.0" y="384.0" font-size="17" text-anchor="middle">CH<tspan baseline-shift="sub" font-size="12">3</tspan></text>
+<text x="112.0" y="348.0" font-size="17" text-anchor="end">CH<tspan baseline-shift="sub" font-size="12">3</tspan></text>
+<text x="150.0" y="349.0" font-size="18" text-anchor="middle">N</text>
+<text x="240.0" y="336.0" font-size="16" text-anchor="start">3 carbons directly attached</text>
+<text x="240.0" y="354.0" font-size="17" text-anchor="start">Tertiary (3&#176;) amine</text>
+<text x="150.0" y="416.0" font-size="17" text-anchor="middle">CH<tspan baseline-shift="sub" font-size="12">3</tspan></text>
+<text x="150.0" y="484.0" font-size="17" text-anchor="middle">CH<tspan baseline-shift="sub" font-size="12">3</tspan></text>
+<text x="112.0" y="448.0" font-size="17" text-anchor="end">CH<tspan baseline-shift="sub" font-size="12">3</tspan></text>
+<text x="150.0" y="449.0" font-size="18" text-anchor="middle">N+</text>
+<text x="188.0" y="448.0" font-size="17" text-anchor="start">CH<tspan baseline-shift="sub" font-size="12">3</tspan></text>
+<text x="240.0" y="436.0" font-size="16" text-anchor="start">4 carbons directly attached</text>
+<text x="240.0" y="454.0" font-size="17" text-anchor="start">Quaternary (4&#176;) ammonium</text>
+</g>
+</svg>

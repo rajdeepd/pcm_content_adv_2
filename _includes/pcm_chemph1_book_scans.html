@@ -1,0 +1,37 @@
+{% comment %}
+  Book scan links from a Chem Ph-1 supplement / solutions page back to scan pages.
+  Usage: {% include pcm_chemph1_book_scans.html intext_id="3-2" %}
+         {% include pcm_chemph1_book_scans.html exercise_id="1-1" %}
+{% endcomment %}
+{% assign scan_root = '/class11/modulus/chemistry/phase1/chemistry-ph1/scan/scan-page-' %}
+{% assign typed_root = '/class11/modulus/chemistry/phase1/chemistry-ph1/typed/' %}
+{% assign matched = nil %}
+
+{% if include.intext_id %}
+  {% for item in site.data.chemph1_links.intext %}
+    {% if item.id == include.intext_id %}
+      {% assign matched = item %}
+    {% endif %}
+  {% endfor %}
+{% elsif include.exercise_id %}
+  {% for item in site.data.chemph1_links.exercises %}
+    {% if item.id == include.exercise_id %}
+      {% assign matched = item %}
+    {% endif %}
+  {% endfor %}
+{% endif %}
+
+{% if matched %}
+<p class="pcm-exbook-verify pcm-exbook-verify--scan-links">
+<strong>Book scans:</strong>
+{% for sp in matched.scan_pages %}
+<a href="{{ scan_root | append: sp.scan | append: '/' | relative_url }}">p.&nbsp;{{ sp.page }}{% if sp.note %} ({{ sp.note }}){% endif %}</a>{% unless forloop.last %} · {% endunless %}
+{% endfor %}
+{% if matched.typed %}
+ · <a href="{{ typed_root | append: 'page-' | append: matched.typed | append: '/' | relative_url }}">Typed p.&nbsp;{{ matched.typed }}</a>
+{% endif %}
+{% if matched.answer_scan %}
+ · <a href="{{ scan_root | append: matched.answer_scan | append: '/' | relative_url }}">Answer key (p.&nbsp;{{ matched.answer_key }})</a>
+{% endif %}
+</p>
+{% endif %}

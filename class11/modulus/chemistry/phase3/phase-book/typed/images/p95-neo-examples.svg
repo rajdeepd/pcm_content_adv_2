@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 268" role="img" aria-labelledby="p95neoExT">
+  <title id="p95neoExT">Neopentyl, neopentane and neohexane</title>
+  <g fill="none" stroke="#1a1a1a" stroke-width="1.35" stroke-linecap="round">
+    <path d="M78 30 V48"/>
+    <path d="M36 66 H62"/>
+    <path d="M94 66 H118"/>
+    <path d="M78 78 V96"/>
+    <path d="M292 30 V48"/>
+    <path d="M250 66 H276"/>
+    <path d="M308 66 H334"/>
+    <path d="M292 78 V96"/>
+    <path d="M168 168 V186"/>
+    <path d="M126 204 H152"/>
+    <path d="M184 204 H210"/>
+    <path d="M168 216 V234"/>
+  </g>
+  <g fill="#1a1a1a" font-family="Times New Roman, Times, serif" font-size="16" text-anchor="middle">
+    <text x="78" y="20">CH<tspan font-size="11" baseline-shift="sub">3</tspan></text>
+    <text x="16" y="72">CH<tspan font-size="11" baseline-shift="sub">3</tspan></text>
+    <text x="78" y="72">C</text>
+    <text x="148" y="72">CH<tspan font-size="11" baseline-shift="sub">2</tspan>&#8212;</text>
+    <text x="78" y="118">CH<tspan font-size="11" baseline-shift="sub">3</tspan></text>
+    <text x="78" y="146">Neopentyl</text>
+    <text x="292" y="20">CH<tspan font-size="11" baseline-shift="sub">3</tspan></text>
+    <text x="230" y="72">CH<tspan font-size="11" baseline-shift="sub">3</tspan></text>
+    <text x="292" y="72">C</text>
+    <text x="360" y="72">CH<tspan font-size="11" baseline-shift="sub">3</tspan></text>
+    <text x="292" y="118">CH<tspan font-size="11" baseline-shift="sub">3</tspan></text>
+    <text x="292" y="146">Neopentane</text>
+    <text x="168" y="158">CH<tspan font-size="11" baseline-shift="sub">3</tspan></text>
+    <text x="104" y="210">CH<tspan font-size="11" baseline-shift="sub">3</tspan></text>
+    <text x="168" y="210">C</text>
+    <text x="268" y="210">CH<tspan font-size="11" baseline-shift="sub">2</tspan>&#8212;CH<tspan font-size="11" baseline-shift="sub">3</tspan></text>
+    <text x="168" y="256">CH<tspan font-size="11" baseline-shift="sub">3</tspan></text>
+  </g>
+</svg>

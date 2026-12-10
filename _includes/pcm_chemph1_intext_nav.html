@@ -1,0 +1,57 @@
+{% comment %}
+  Nav bar for Chem Ph-1 intext / supplement solution pages.
+  Usage: {% include pcm_chemph1_intext_nav.html intext_id="3-1" %}
+         {% include pcm_chemph1_intext_nav.html book_page="3.7" scan="79" chapter="3" answer_scan="127" answer_page="3.55" %}
+{% endcomment %}
+{% assign scan_root = '/class11/modulus/chemistry/phase1/chemistry-ph1/scan/scan-page-' %}
+{% assign typed_root = '/class11/modulus/chemistry/phase1/chemistry-ph1/typed/' %}
+{% assign intext = nil %}
+
+{% if include.intext_id %}
+  {% for item in site.data.chemph1_links.intext %}
+    {% if item.id == include.intext_id %}
+      {% assign intext = item %}
+    {% endif %}
+  {% endfor %}
+{% endif %}
+
+{% if intext %}
+  {% assign prev_sol = nil %}
+  {% assign next_sol = nil %}
+  {% assign prev_num = intext.num | minus: 1 %}
+  {% assign next_num = intext.num | plus: 1 %}
+  {% for item in site.data.chemph1_links.intext %}
+    {% if item.chapter == intext.chapter and item.num == prev_num and item.solutions %}
+      {% assign prev_sol = item %}
+    {% endif %}
+    {% if item.chapter == intext.chapter and item.num == next_num and item.solutions %}
+      {% assign next_sol = item %}
+    {% endif %}
+  {% endfor %}
+<div class="pcm-uam-typed-nav pcm-uam-typed-nav--chemph1" data-intext-id="{{ include.intext_id }}" data-chapter="{{ intext.chapter }}">
+  {% if intext.chapter == 3 %}
+  {% include pcm_chemph1_ch3_intext_strip.html current=include.intext_id %}
+  {% endif %}
+  <p class="pcm-uam-typed-toggle">
+    {% for sp in intext.scan_pages %}
+    <a href="{{ scan_root | append: sp.scan | append: '/' | relative_url }}">{% if forloop.first %}← {% endif %}Book scan p.&nbsp;{{ sp.page }}{% if sp.note %} ({{ sp.note }}){% endif %}</a>{% unless forloop.last %} · {% endunless %}
+    {% endfor %}
+    · <a href="{{ '/class11/modulus/chemistry/phase1/chemistry-ph1/typed/' | relative_url }}">All typed pages</a>
+    · <a href="{{ scan_root | append: intext.answer_scan | append: '/' | relative_url }}">Answer key (p.&nbsp;{{ intext.answer_key }})</a>
+    {% if prev_sol %}
+    · <a href="{{ typed_root | append: prev_sol.solutions | append: '/' | relative_url }}">← {{ prev_sol.label }} solutions</a>
+    {% endif %}
+    {% if next_sol %}
+    · <a href="{{ typed_root | append: next_sol.solutions | append: '/' | relative_url }}">{{ next_sol.label }} solutions →</a>
+    {% endif %}
+  </p>
+</div>
+{% else %}
+<div class="pcm-uam-typed-nav pcm-uam-typed-nav--chemph1" data-book-page="{{ include.book_page }}" data-chapter="{{ include.chapter | default: '3' }}">
+  <p class="pcm-uam-typed-toggle">
+    <a href="{{ scan_root | append: include.scan | append: '/' | relative_url }}">← Book scan p.&nbsp;{{ include.book_page }}</a>
+    · <a href="{{ '/class11/modulus/chemistry/phase1/chemistry-ph1/typed/' | relative_url }}">All typed pages</a>
+    · <a href="{{ scan_root | append: include.answer_scan | append: '/' | relative_url }}">Answer key (p.&nbsp;{{ include.answer_page }})</a>
+  </p>
+</div>
+{% endif %}

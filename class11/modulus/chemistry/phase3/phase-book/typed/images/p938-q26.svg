@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 390" width="280" height="390" role="img">
+<title>Question 26 structures</title>
+<rect width="280" height="390" fill="#ffffff"/>
+<g fill="none" stroke="#1a1a1a" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round">
+<line x1="48.0" y1="28.0" x2="92.0" y2="28.0"/>
+<line x1="92.0" y1="28.0" x2="136.0" y2="28.0"/>
+<line x1="136.0" y1="28.0" x2="180.0" y2="28.0"/>
+<line x1="92.0" y1="28.0" x2="92.0" y2="50.0"/>
+<line x1="94.2" y1="28.0" x2="94.2" y2="50.0"/>
+<line x1="136.0" y1="28.0" x2="136.0" y2="48.0"/>
+<line x1="56.0" y1="110.0" x2="100.0" y2="110.0"/>
+<line x1="100.0" y1="110.0" x2="144.0" y2="110.0"/>
+<line x1="144.0" y1="110.0" x2="188.0" y2="110.0"/>
+<line x1="188.0" y1="110.0" x2="232.0" y2="110.0"/>
+<line x1="100.0" y1="110.0" x2="100.0" y2="132.0"/>
+<line x1="102.2" y1="110.0" x2="102.2" y2="132.0"/>
+<line x1="144.0" y1="110.0" x2="144.0" y2="132.0"/>
+<line x1="141.5" y1="134.5" x2="173.5" y2="152.5"/>
+<line x1="146.5" y1="129.5" x2="178.5" y2="147.5"/>
+<line x1="78.0" y1="204.0" x2="100.5" y2="217.0"/>
+<line x1="100.5" y1="217.0" x2="100.5" y2="243.0"/>
+<line x1="100.5" y1="243.0" x2="78.0" y2="256.0"/>
+<line x1="78.0" y1="256.0" x2="55.5" y2="243.0"/>
+<line x1="55.5" y1="243.0" x2="55.5" y2="217.0"/>
+<line x1="55.5" y1="217.0" x2="78.0" y2="204.0"/>
+<line x1="78.0" y1="204.0" x2="78.0" y2="188.0"/>
+<line x1="100.5" y1="217.0" x2="114.5" y2="207.0"/>
+<line x1="100.5" y1="243.0" x2="116.5" y2="255.0"/>
+<line x1="116.5" y1="255.0" x2="138.5" y2="267.0"/>
+<line x1="48.0" y1="330.0" x2="96.0" y2="330.0"/>
+<line x1="96.0" y1="330.0" x2="144.0" y2="330.0"/>
+<line x1="144.0" y1="330.0" x2="192.0" y2="330.0"/>
+<line x1="192.0" y1="330.0" x2="228.0" y2="330.0"/>
+<line x1="144.0" y1="330.0" x2="144.0" y2="352.0"/>
+<line x1="146.2" y1="330.0" x2="146.2" y2="352.0"/>
+<line x1="96.0" y1="330.0" x2="96.0" y2="350.0"/>
+<line x1="192.0" y1="330.0" x2="192.0" y2="350.0"/>
+</g>
+<g fill="#1a1a1a" font-family="Times New Roman, Times, serif" font-size="13">
+<text x="6.0" y="16.0" text-anchor="start" font-size="13">(a)</text>
+<text x="36.0" y="32.0" text-anchor="end" font-size="13">CH3</text>
+<text x="96.0" y="64.0" text-anchor="middle" font-size="13">O</text>
+<text x="136.0" y="64.0" text-anchor="middle" font-size="13">CH3</text>
+<text x="192.0" y="32.0" text-anchor="start" font-size="13">CH3</text>
+<text x="6.0" y="98.0" text-anchor="start" font-size="13">(b)</text>
+<text x="42.0" y="114.0" text-anchor="end" font-size="13">H3C</text>
+<text x="104.0" y="146.0" text-anchor="middle" font-size="13">O</text>
+<text x="184.0" y="166.0" text-anchor="start" font-size="13">CH2</text>
+<text x="244.0" y="114.0" text-anchor="start" font-size="13">CH3</text>
+<text x="6.0" y="210.0" text-anchor="start" font-size="13">(c)</text>
+<text x="78.0" y="184.0" text-anchor="middle" font-size="13">OH</text>
+<text x="120.5" y="209.0" text-anchor="start" font-size="13">CH3</text>
+<text x="142.5" y="271.0" text-anchor="start" font-size="13">CH2CH2NH2</text>
+<text x="6.0" y="318.0" text-anchor="start" font-size="13">(d)</text>
+<text x="36.0" y="334.0" text-anchor="end" font-size="13">CH3</text>
+<text x="96.0" y="366.0" text-anchor="middle" font-size="13">CH3</text>
+<text x="148.0" y="366.0" text-anchor="middle" font-size="13">O</text>
+<text x="192.0" y="366.0" text-anchor="middle" font-size="13">CH3</text>
+<text x="240.0" y="334.0" text-anchor="start" font-size="13">OH</text>
+</g>
+</svg>

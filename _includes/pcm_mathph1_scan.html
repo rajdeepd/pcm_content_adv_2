@@ -1,0 +1,227 @@
+{% comment %}
+  Embedded Math Phase 1 complete module scan with prev/next navigation.
+  Usage: {% include pcm_mathph1_scan.html book_page=1.1 %}
+         {% include pcm_mathph1_scan.html book_page=3.20 compact=true %}
+{% endcomment %}
+{% assign book_str = include.book_page | append: '' %}
+{% assign scan_root = '/class11/modulus/maths/phase1/mathematics-ph1/scan/scan-page-' %}
+{% assign img_root = 'https://pcm-content-adv-2.s3.us-east-1.amazonaws.com/class11/maths/phase1/scans/page-' %}
+{% assign compact = include.compact | default: 'false' %}
+
+{% comment %}Find scan number from book page - complete mapping{% endcomment %}
+{% assign scan_num = 0 %}
+{% if book_str == 'cover' %}{% assign scan_num = 1 %}
+{% elsif book_str == 'intro' %}{% assign scan_num = 3 %}
+{% elsif book_str == 'toc' %}{% assign scan_num = 5 %}
+{% elsif book_str == '1.1' %}{% assign scan_num = 7 %}
+{% elsif book_str == '1.2' %}{% assign scan_num = 8 %}
+{% elsif book_str == '1.3' %}{% assign scan_num = 9 %}
+{% elsif book_str == '1.4' %}{% assign scan_num = 10 %}
+{% elsif book_str == '1.5' %}{% assign scan_num = 11 %}
+{% elsif book_str == '1.6' %}{% assign scan_num = 12 %}
+{% elsif book_str == '1.7' %}{% assign scan_num = 13 %}
+{% elsif book_str == '1.8' %}{% assign scan_num = 14 %}
+{% elsif book_str == '1.9' %}{% assign scan_num = 15 %}
+{% elsif book_str == '1.10' %}{% assign scan_num = 16 %}
+{% elsif book_str == '1.11' %}{% assign scan_num = 17 %}
+{% elsif book_str == '1.12' %}{% assign scan_num = 18 %}
+{% elsif book_str == '1.13' %}{% assign scan_num = 19 %}
+{% elsif book_str == '1.14' %}{% assign scan_num = 20 %}
+{% elsif book_str == '1.15' %}{% assign scan_num = 21 %}
+{% elsif book_str == '1.16' %}{% assign scan_num = 22 %}
+{% elsif book_str == '1.17' %}{% assign scan_num = 23 %}
+{% elsif book_str == '1.18' %}{% assign scan_num = 24 %}
+{% elsif book_str == '1.19' %}{% assign scan_num = 25 %}
+{% elsif book_str == '1.20' %}{% assign scan_num = 26 %}
+{% elsif book_str == '1.21' %}{% assign scan_num = 27 %}
+{% elsif book_str == '1.22' %}{% assign scan_num = 28 %}
+{% elsif book_str == '1.23' %}{% assign scan_num = 29 %}
+{% elsif book_str == '1.24' %}{% assign scan_num = 30 %}
+{% elsif book_str == '1.25' %}{% assign scan_num = 31 %}
+{% elsif book_str == '1.26' %}{% assign scan_num = 32 %}
+{% elsif book_str == '1.27' %}{% assign scan_num = 33 %}
+{% elsif book_str == '1.28' %}{% assign scan_num = 34 %}
+{% elsif book_str == '1.29' %}{% assign scan_num = 35 %}
+{% elsif book_str == '1.30' %}{% assign scan_num = 36 %}
+{% elsif book_str == '1.31' %}{% assign scan_num = 37 %}
+{% elsif book_str == '1.32' %}{% assign scan_num = 38 %}
+{% elsif book_str == '1.33' %}{% assign scan_num = 39 %}
+{% elsif book_str == '1.34' %}{% assign scan_num = 40 %}
+{% elsif book_str == '1.35' %}{% assign scan_num = 41 %}
+{% elsif book_str == '1.36' %}{% assign scan_num = 42 %}
+{% elsif book_str == '1.37' %}{% assign scan_num = 43 %}
+{% elsif book_str == '1.38' %}{% assign scan_num = 44 %}
+{% elsif book_str == '2.1' %}{% assign scan_num = 45 %}
+{% elsif book_str == '2.2' %}{% assign scan_num = 46 %}
+{% elsif book_str == '2.3' %}{% assign scan_num = 47 %}
+{% elsif book_str == '2.4' %}{% assign scan_num = 48 %}
+{% elsif book_str == '2.5' %}{% assign scan_num = 49 %}
+{% elsif book_str == '2.6' %}{% assign scan_num = 50 %}
+{% elsif book_str == '2.7' %}{% assign scan_num = 51 %}
+{% elsif book_str == '2.8' %}{% assign scan_num = 52 %}
+{% elsif book_str == '2.9' %}{% assign scan_num = 53 %}
+{% elsif book_str == '2.10' %}{% assign scan_num = 54 %}
+{% elsif book_str == '2.11' %}{% assign scan_num = 55 %}
+{% elsif book_str == '2.12' %}{% assign scan_num = 56 %}
+{% elsif book_str == '2.13' %}{% assign scan_num = 57 %}
+{% elsif book_str == '2.14' %}{% assign scan_num = 58 %}
+{% elsif book_str == '2.15' %}{% assign scan_num = 59 %}
+{% elsif book_str == '2.16' %}{% assign scan_num = 60 %}
+{% elsif book_str == '2.17' %}{% assign scan_num = 61 %}
+{% elsif book_str == '2.18' %}{% assign scan_num = 62 %}
+{% elsif book_str == '2.19' %}{% assign scan_num = 63 %}
+{% elsif book_str == '2.20' %}{% assign scan_num = 64 %}
+{% elsif book_str == '2.21' %}{% assign scan_num = 65 %}
+{% elsif book_str == '2.22' %}{% assign scan_num = 66 %}
+{% elsif book_str == '2.23' %}{% assign scan_num = 67 %}
+{% elsif book_str == '2.24' %}{% assign scan_num = 68 %}
+{% elsif book_str == '2.25' %}{% assign scan_num = 69 %}
+{% elsif book_str == '2.26' %}{% assign scan_num = 70 %}
+{% elsif book_str == '3.1' %}{% assign scan_num = 71 %}
+{% elsif book_str == '3.2' %}{% assign scan_num = 72 %}
+{% elsif book_str == '3.3' %}{% assign scan_num = 73 %}
+{% elsif book_str == '3.4' %}{% assign scan_num = 74 %}
+{% elsif book_str == '3.5' %}{% assign scan_num = 75 %}
+{% elsif book_str == '3.6' %}{% assign scan_num = 76 %}
+{% elsif book_str == '3.7' %}{% assign scan_num = 77 %}
+{% elsif book_str == '3.8' %}{% assign scan_num = 78 %}
+{% elsif book_str == '3.9' %}{% assign scan_num = 79 %}
+{% elsif book_str == '3.10' %}{% assign scan_num = 80 %}
+{% elsif book_str == '3.11' %}{% assign scan_num = 81 %}
+{% elsif book_str == '3.12' %}{% assign scan_num = 82 %}
+{% elsif book_str == '3.13' %}{% assign scan_num = 83 %}
+{% elsif book_str == '3.14' %}{% assign scan_num = 84 %}
+{% elsif book_str == '3.15' %}{% assign scan_num = 85 %}
+{% elsif book_str == '3.16' %}{% assign scan_num = 86 %}
+{% elsif book_str == '3.17' %}{% assign scan_num = 87 %}
+{% elsif book_str == '3.18' %}{% assign scan_num = 88 %}
+{% elsif book_str == '3.19' %}{% assign scan_num = 89 %}
+{% elsif book_str == '3.20' %}{% assign scan_num = 90 %}
+{% elsif book_str == '3.21' %}{% assign scan_num = 91 %}
+{% elsif book_str == '3.22' %}{% assign scan_num = 92 %}
+{% elsif book_str == '3.23' %}{% assign scan_num = 93 %}
+{% elsif book_str == '3.24' %}{% assign scan_num = 94 %}
+{% elsif book_str == '3.25' %}{% assign scan_num = 95 %}
+{% elsif book_str == '3.26' %}{% assign scan_num = 96 %}
+{% elsif book_str == '3.27' %}{% assign scan_num = 97 %}
+{% elsif book_str == '3.28' %}{% assign scan_num = 98 %}
+{% elsif book_str == '3.29' %}{% assign scan_num = 99 %}
+{% elsif book_str == '3.30' %}{% assign scan_num = 100 %}
+{% elsif book_str == '3.31' %}{% assign scan_num = 101 %}
+{% elsif book_str == '3.32' %}{% assign scan_num = 102 %}
+{% elsif book_str == '3.33' %}{% assign scan_num = 103 %}
+{% elsif book_str == '3.34' %}{% assign scan_num = 104 %}
+{% elsif book_str == '4.3' %}{% assign scan_num = 105 %}
+{% elsif book_str == '4.4' %}{% assign scan_num = 106 %}
+{% elsif book_str == '4.5' %}{% assign scan_num = 107 %}
+{% elsif book_str == '4.6' %}{% assign scan_num = 108 %}
+{% elsif book_str == '4.7' %}{% assign scan_num = 109 %}
+{% elsif book_str == '4.8' %}{% assign scan_num = 110 %}
+{% elsif book_str == '4.9' %}{% assign scan_num = 111 %}
+{% elsif book_str == '4.10' %}{% assign scan_num = 112 %}
+{% elsif book_str == '4.11' %}{% assign scan_num = 113 %}
+{% elsif book_str == '4.12' %}{% assign scan_num = 114 %}
+{% elsif book_str == '4.13' %}{% assign scan_num = 115 %}
+{% elsif book_str == '4.14' %}{% assign scan_num = 116 %}
+{% elsif book_str == '4.15' %}{% assign scan_num = 117 %}
+{% elsif book_str == '4.16' %}{% assign scan_num = 118 %}
+{% elsif book_str == '4.17' %}{% assign scan_num = 119 %}
+{% elsif book_str == '4.20' %}{% assign scan_num = 120 %}
+{% elsif book_str == '4.21' %}{% assign scan_num = 121 %}
+{% elsif book_str == '4.22' %}{% assign scan_num = 122 %}
+{% elsif book_str == '4.23' %}{% assign scan_num = 123 %}
+{% elsif book_str == '4.24' %}{% assign scan_num = 124 %}
+{% elsif book_str == '4.25' %}{% assign scan_num = 125 %}
+{% elsif book_str == '4.26' %}{% assign scan_num = 126 %}
+{% elsif book_str == '4.27' %}{% assign scan_num = 127 %}
+{% elsif book_str == '4.28' %}{% assign scan_num = 128 %}
+{% elsif book_str == '4.29' %}{% assign scan_num = 129 %}
+{% elsif book_str == '5.1' %}{% assign scan_num = 131 %}
+{% elsif book_str == '5.2' %}{% assign scan_num = 132 %}
+{% elsif book_str == '5.3' %}{% assign scan_num = 133 %}
+{% elsif book_str == '5.4' %}{% assign scan_num = 134 %}
+{% elsif book_str == '5.5' %}{% assign scan_num = 135 %}
+{% elsif book_str == '5.6' %}{% assign scan_num = 136 %}
+{% elsif book_str == '5.9' %}{% assign scan_num = 137 %}
+{% elsif book_str == '5.10' %}{% assign scan_num = 138 %}
+{% elsif book_str == 'ad' %}{% assign scan_num = 140 %}
+{% else %}{% assign scan_num = 7 %}
+{% endif %}
+
+<div class="pcm-uam-scan{% if compact == 'true' %} pcm-uam-scan--compact{% endif %}" data-book-page="{{ book_str }}" data-scan="{{ scan_num }}">
+  <nav class="pcm-uam-scan-nav" aria-label="Scan page navigation">
+    {% if scan_num > 1 %}
+    {% assign prev_scan = scan_num | minus: 1 %}
+    <a class="pcm-uam-scan-nav-btn" href="{{ scan_root | append: prev_scan | append: '/' | relative_url }}" rel="prev">← prev</a>
+    {% else %}
+    <span class="pcm-uam-scan-nav-btn pcm-uam-scan-nav-btn--disabled" aria-hidden="true">←</span>
+    {% endif %}
+    <span class="pcm-uam-scan-nav-label">Page {{ book_str }} <span class="pcm-uam-scan-meta">· scan {{ scan_num }}/140</span></span>
+    {% if scan_num < 140 %}
+    {% assign next_scan = scan_num | plus: 1 %}
+    <a class="pcm-uam-scan-nav-btn" href="{{ scan_root | append: next_scan | append: '/' | relative_url }}" rel="next">next →</a>
+    {% else %}
+    <span class="pcm-uam-scan-nav-btn pcm-uam-scan-nav-btn--disabled" aria-hidden="true">→</span>
+    {% endif %}
+  </nav>
+  <figure class="pcm-uam-scan-figure">
+    <img
+      class="pcm-uam-scan-img"
+      src="{{ img_root }}{{ scan_num | prepend: '000' | slice: -3, 3 }}-{{ book_str }}.png"
+      alt="Mathematics Phase 1 — page {{ book_str }}"
+      loading="lazy"
+      decoding="async"
+    />
+  </figure>
+  <p class="pcm-uam-scan-foot">
+    <a href="{{ '/class11/modulus/maths/phase1/mathematics-ph1/scan/' | relative_url }}">All scans</a>
+    {% assign typed_slug = '' %}
+    {% assign typed_chapter = 1 %}
+    {% assign ad_slug = '' %}
+    {% assign ad_label = 'Additional info' %}
+    {% for p in site.data.mathph1_ch1.pages %}
+      {% if p.scan == scan_num %}
+        {% assign typed_slug = p.slug %}
+        {% assign typed_chapter = 1 %}
+        {% if p.ad_slug %}{% assign ad_slug = p.ad_slug %}{% endif %}
+        {% if p.ad_label %}{% assign ad_label = p.ad_label %}{% endif %}
+      {% endif %}
+    {% endfor %}
+    {% if typed_slug == '' %}
+    {% for p in site.data.mathph1_ch2.pages %}
+      {% if p.scan == scan_num %}
+        {% assign typed_slug = p.slug %}
+        {% assign typed_chapter = 2 %}
+        {% if p.ad_slug %}{% assign ad_slug = p.ad_slug %}{% endif %}
+        {% if p.ad_label %}{% assign ad_label = p.ad_label %}{% endif %}
+      {% endif %}
+    {% endfor %}
+    {% endif %}
+    {% if typed_slug == '' %}
+    {% for p in site.data.mathph1_ch3.pages %}
+      {% if p.scan == scan_num %}
+        {% assign typed_slug = p.slug %}
+        {% assign typed_chapter = 3 %}
+      {% endif %}
+    {% endfor %}
+    {% endif %}
+    {% if typed_slug != '' %}
+    · <a href="{{ '/class11/modulus/maths/phase1/mathematics-ph1/typed/page-' | append: typed_slug | append: '/' | relative_url }}">Typed p.&nbsp;{{ book_str }}{% if typed_slug == '1.36-cont' %} (cont.){% endif %}</a>
+    {% endif %}
+    {% if ad_slug != '' %}
+    · <a href="{{ '/class11/modulus/maths/phase1/mathematics-ph1/typed/page-' | append: ad_slug | append: '/' | relative_url }}">{{ ad_label }}</a>
+    {% endif %}
+    {% if book_str == '1.6' %}
+    · <a href="{{ '/class11/modulus/maths/phase1/mathematics-ph1/typed/intext-1-solutions/' | relative_url }}">Intext 1 solutions</a>
+    {% elsif book_str == '2.5' %}
+    · <a href="{{ '/class11/modulus/maths/phase1/mathematics-ph1/typed/intext-1-solutions-ch2/' | relative_url }}">Intext 1 solutions</a>
+    {% else %}
+    {% assign pyq_study_pages = "1.32,1.33,1.34,1.36" | split: "," %}
+    {% if pyq_study_pages contains book_str %}
+    · <a href="{{ '/class11/modulus/maths/phase1/mathematics-ph1/questions/page-' | append: book_str | append: '/' | relative_url }}">Concepts &amp; hints</a>
+    · <a href="{{ '/class11/modulus/maths/phase1/mathematics-ph1/typed/solutions-page-' | append: book_str | append: '/' | relative_url }}">Full solutions</a>
+    {% endif %}
+    {% endif %}
+    · arrow keys ← → to turn pages
+  </p>
+</div>

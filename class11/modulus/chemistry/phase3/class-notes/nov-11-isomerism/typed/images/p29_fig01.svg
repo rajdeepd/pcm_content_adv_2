@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 230" role="img" aria-labelledby="t">
+  <title id="t">Biot's Law</title>
+  <rect width="520" height="230" fill="#fff"/>
+  <text x="40.0" y="32.0" text-anchor="start" font-size="18" fill="#1e3a8a" font-weight="700" font-family="Georgia, 'Times New Roman', serif">Biot's Law</text>
+  <text x="214.0" y="78.0" text-anchor="middle" font-size="22" fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">&#952;</text>
+  <text x="242.0" y="78.0" text-anchor="middle" font-size="22" fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">=</text>
+  <text x="278.0" y="78.0" text-anchor="middle" font-size="22" fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">[&#945;]</text>
+  <text x="318.0" y="78.0" text-anchor="middle" font-size="22" fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">&#183;</text>
+  <text x="338.0" y="78.0" text-anchor="middle" font-size="22" fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">l</text>
+  <text x="358.0" y="78.0" text-anchor="middle" font-size="22" fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">&#215;</text>
+  <text x="380.0" y="78.0" text-anchor="middle" font-size="22" fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">c</text>
+  <line x1="214.0" y1="90.0" x2="214.0" y2="120.0" stroke="#1e3a8a" stroke-width="1.6" stroke-linecap="round"/>
+  <line x1="214.0" y1="120.0" x2="210.0" y2="113.0" stroke="#1e3a8a" stroke-width="1.6" stroke-linecap="round"/>
+  <line x1="214.0" y1="120.0" x2="218.0" y2="113.0" stroke="#1e3a8a" stroke-width="1.6" stroke-linecap="round"/>
+  <line x1="338.0" y1="90.0" x2="338.0" y2="120.0" stroke="#1e3a8a" stroke-width="1.6" stroke-linecap="round"/>
+  <line x1="338.0" y1="120.0" x2="334.0" y2="113.0" stroke="#1e3a8a" stroke-width="1.6" stroke-linecap="round"/>
+  <line x1="338.0" y1="120.0" x2="342.0" y2="113.0" stroke="#1e3a8a" stroke-width="1.6" stroke-linecap="round"/>
+  <line x1="380.0" y1="90.0" x2="380.0" y2="120.0" stroke="#1e3a8a" stroke-width="1.6" stroke-linecap="round"/>
+  <line x1="380.0" y1="120.0" x2="376.0" y2="113.0" stroke="#1e3a8a" stroke-width="1.6" stroke-linecap="round"/>
+  <line x1="380.0" y1="120.0" x2="384.0" y2="113.0" stroke="#1e3a8a" stroke-width="1.6" stroke-linecap="round"/>
+  <text x="214.0" y="140.0" text-anchor="middle" font-size="13" fill="#64748b" font-family="Georgia, 'Times New Roman', serif">observed angle</text>
+  <text x="214.0" y="156.0" text-anchor="middle" font-size="13" fill="#64748b" font-family="Georgia, 'Times New Roman', serif">of rotation</text>
+  <text x="338.0" y="140.0" text-anchor="middle" font-size="13" fill="#64748b" font-family="Georgia, 'Times New Roman', serif">length of</text>
+  <text x="338.0" y="156.0" text-anchor="middle" font-size="13" fill="#64748b" font-family="Georgia, 'Times New Roman', serif">polarimeter</text>
+  <text x="380.0" y="140.0" text-anchor="middle" font-size="13" fill="#64748b" font-family="Georgia, 'Times New Roman', serif">concentration</text>
+  <text x="40.0" y="200.0" text-anchor="start" font-size="15" fill="#334155" font-family="Georgia, 'Times New Roman', serif">[&#945;] &#8594; proportionality constant</text>
+</svg>

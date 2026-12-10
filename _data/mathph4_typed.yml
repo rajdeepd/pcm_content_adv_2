@@ -1,0 +1,604 @@
+# Math Ph-4 phase-book typed pages.
+# Jump accepts printed book page (15.4) or scan number (33).
+
+pages:
+  - slug: functions-15.1
+    series: functions
+    book: "15.1"
+    scan: 30
+    label: "15.1"
+    title: "Definition of a Function"
+  - slug: functions-15.2
+    series: functions
+    book: "15.2"
+    scan: 31
+    label: "15.2"
+    title: "Domain, Co-domain and Range"
+  - slug: functions-15.3
+    series: functions
+    book: "15.3"
+    scan: 32
+    label: "15.3"
+    title: "Rational, Irrational and Trigonometric Functions"
+  - slug: functions-15.4
+    series: functions
+    book: "15.4"
+    scan: 33
+    label: "15.4"
+    title: "Inverse Trig, Exponential, Logarithmic, Constant and Identity"
+  - slug: functions-15.5
+    series: functions
+    book: "15.5"
+    scan: 34
+    label: "15.5"
+    title: "Modulus, Integer, Fractional, Signum and Reciprocal"
+  - slug: functions-15.6
+    series: functions
+    book: "15.6"
+    scan: 35
+    label: "15.6"
+    title: "Standard Table, MVP, and Graph Transformations"
+  - slug: functions-15.7
+    series: functions
+    book: "15.7"
+    scan: 36
+    label: "15.7"
+    title: "More Graph Transformations and Illustration 3"
+  - slug: functions-15.8
+    series: functions
+    book: "15.8"
+    scan: 37
+    label: "15.8"
+    title: "Illustrations 4–7 and Algebra of Functions"
+  - slug: functions-15.9
+    series: functions
+    book: "15.9"
+    scan: 38
+    label: "15.9"
+    title: "Domain and Range Illustrations 8–10; Intext Exercise 1"
+  - slug: functions-15.10
+    series: functions
+    book: "15.10"
+    scan: 39
+    label: "15.10"
+    title: "Intext Exercise 1 (Q5–20) and Illustration 11"
+  - slug: functions-15.11
+    series: functions
+    book: "15.11"
+    scan: 40
+    label: "15.11"
+    title: "Range methods and one-one functions"
+  - slug: functions-15.12
+    series: functions
+    book: "15.12"
+    scan: 41
+    label: "15.12"
+    title: "Injections, many-one, onto, into and bijection"
+  - slug: functions-15.13
+    series: functions
+    book: "15.13"
+    scan: 42
+    label: "15.13"
+    title: "Bijections and Illustrations 16–18"
+  - slug: functions-15.14
+    series: functions
+    book: "15.14"
+    scan: 43
+    label: "15.14"
+    title: "Illustration 19, Intext Exercise 2, homogeneous functions"
+  - slug: functions-15.15
+    series: functions
+    book: "15.15"
+    scan: 44
+    label: "15.15"
+    title: "Homogeneous, bounded, implicit and composites"
+  - slug: functions-15.16
+    series: functions
+    book: "15.16"
+    scan: 45
+    label: "15.16"
+    title: "Composite illustrations 24–26; Intext 3"
+  - slug: functions-15.17
+    series: functions
+    book: "15.17"
+    scan: 46
+    label: "15.17"
+    title: "Intext 3 (Q36–40) and odd / even functions"
+  - slug: functions-15.18
+    series: functions
+    book: "15.18"
+    scan: 47
+    label: "15.18"
+    title: "Odd / even illustrations 28–29 and periodic functions"
+  - slug: functions-15.19
+    series: functions
+    book: "15.19"
+    scan: 48
+    label: "15.19"
+    title: "Period illustrations 31–32; Intext 4"
+  - slug: functions-15.20
+    series: functions
+    book: "15.20"
+    scan: 49
+    label: "15.20"
+    title: "Intext 4 (Q43–50) and inverse of a function"
+  - slug: functions-15.21
+    series: functions
+    book: "15.21"
+    scan: 50
+    label: "15.21"
+    title: "Inverse illustrations 33–34 and miscellaneous"
+  - slug: functions-15.22
+    series: functions
+    book: "15.22"
+    scan: 51
+    label: "15.22"
+    title: "Illustration 35 wrap and Intext 5"
+  - slug: functions-15.23
+    series: functions
+    book: "15.23"
+    scan: 52
+    label: "15.23"
+    title: "Unsolved Exercise 1"
+  - slug: limits-16.1
+    series: limits
+    book: "16.1"
+    scan: 82
+    label: "16.1"
+    title: "Concept of a Limit"
+  - slug: limits-16.2
+    series: limits
+    book: "16.2"
+    scan: 83
+    label: "16.2"
+    title: "Neighbourhoods and Indeterminate Forms"
+  - slug: limits-16.3
+    series: limits
+    book: "16.3"
+    scan: 84
+    label: "16.3"
+    title: "Limit versus Value"
+  - slug: limits-16.4
+    series: limits
+    book: "16.4"
+    scan: 85
+    label: "16.4"
+    title: "Algebra of Limits"
+  - slug: limits-16.5
+    series: limits
+    book: "16.5"
+    scan: 86
+    label: "16.5"
+    title: "Sandwich Theorem"
+  - slug: limits-16.6
+    series: limits
+    book: "16.6"
+    scan: 87
+    label: "16.6"
+    title: "Standard Expansions"
+  - slug: limits-16.7
+    series: limits
+    book: "16.7"
+    scan: 88
+    label: "16.7"
+    title: "Intext Exercise 1 and Algebraic Limits"
+  - slug: limits-16.8
+    series: limits
+    book: "16.8"
+    scan: 89
+    label: "16.8"
+    title: "Algebraic limits — Illustration 12"
+  - slug: limits-16.9
+    series: limits
+    book: "16.9"
+    scan: 90
+    label: "16.9"
+    title: "Rationalisation — Illustrations 18–19"
+  - slug: limits-16.10
+    series: limits
+    book: "16.10"
+    scan: 91
+    label: "16.10"
+    title: "Algebraic limits (continued)"
+  - slug: limits-16.11
+    series: limits
+    book: "16.11"
+    scan: 92
+    label: "16.11"
+    title: "Algebraic limits (continued)"
+  - slug: limits-16.12
+    series: limits
+    book: "16.12"
+    scan: 93
+    label: "16.12"
+    title: "Exponential and logarithmic limits"
+  - slug: limits-16.13
+    series: limits
+    book: "16.13"
+    scan: 94
+    label: "16.13"
+    title: "Exponential and logarithmic limits (continued)"
+  - slug: limits-16.14
+    series: limits
+    book: "16.14"
+    scan: 95
+    label: "16.14"
+    title: "Exponential and logarithmic limits (continued)"
+  - slug: limits-16.15
+    series: limits
+    book: "16.15"
+    scan: 96
+    label: "16.15"
+    title: "Intext Exercise 2"
+  - slug: limits-16.16
+    series: limits
+    book: "16.16"
+    scan: 97
+    label: "16.16"
+    title: "Continuity in an interval"
+  - slug: limits-16.17
+    series: limits
+    book: "16.17"
+    scan: 98
+    label: "16.17"
+    title: "Second kind of discontinuity"
+  - slug: limits-16.18
+    series: limits
+    book: "16.18"
+    scan: 99
+    label: "16.18"
+    title: "Illustrations 48–52"
+  - slug: limits-16.19
+    series: limits
+    book: "16.19"
+    scan: 100
+    label: "16.19"
+    title: "Continuity (continued)"
+  - slug: limits-16.20
+    series: limits
+    book: "16.20"
+    scan: 101
+    label: "16.20"
+    title: "Intext 3 (Q21–30) and differentiability"
+  - slug: limits-16.21
+    series: limits
+    book: "16.21"
+    scan: 102
+    label: "16.21"
+    title: "Left-hand derivative and differentiability"
+  - slug: limits-16.22
+    series: limits
+    book: "16.22"
+    scan: 103
+    label: "16.22"
+    title: "Differentiability (continued)"
+  - slug: limits-16.23
+    series: limits
+    book: "16.23"
+    scan: 104
+    label: "16.23"
+    title: "Differentiability (continued)"
+  - slug: limits-16.24
+    series: limits
+    book: "16.24"
+    scan: 105
+    label: "16.24"
+    title: "Differentiability — graphs"
+  - slug: limits-16.25
+    series: limits
+    book: "16.25"
+    scan: 106
+    label: "16.25"
+    title: "Differentiability (continued)"
+  - slug: limits-16.26
+    series: limits
+    book: "16.26"
+    scan: 107
+    label: "16.26"
+    title: "Intext — continuity and differentiability"
+  - slug: limits-16.27
+    series: limits
+    book: "16.27"
+    scan: 108
+    label: "16.27"
+    title: "Exercise 1 (start)"
+  - slug: limits-16.28
+    series: limits
+    book: "16.28"
+    scan: 109
+    label: "16.28"
+    title: "Exercise 1 (continued)"
+  - slug: limits-16.29
+    series: limits
+    book: "16.29"
+    scan: 110
+    label: "16.29"
+    title: "Exercise 1 (continued)"
+  - slug: limits-16.30
+    series: limits
+    book: "16.30"
+    scan: 111
+    label: "16.30"
+    title: "Exercise 1 (continued)"
+  - slug: limits-16.31
+    series: limits
+    book: "16.31"
+    scan: 112
+    label: "16.31"
+    title: "Exercise 1 (continued)"
+  - slug: limits-16.32
+    series: limits
+    book: "16.32"
+    scan: 113
+    label: "16.32"
+    title: "Exercise 1 (end)"
+  - slug: limits-16.33
+    series: limits
+    book: "16.33"
+    scan: 114
+    label: "16.33"
+    title: "Exercise 2 (Q1–14) with solutions"
+  - slug: limits-16.34
+    series: limits
+    book: "16.34"
+    scan: 115
+    label: "16.34"
+    title: "Exercise 2 (Q15–29) with solutions"
+  - slug: limits-16.35
+    series: limits
+    book: "16.35"
+    scan: 116
+    label: "16.35"
+    title: "Exercise 2 (Q30–)"
+  - slug: limits-16.36
+    series: limits
+    book: "16.36"
+    scan: 117
+    label: "16.36"
+    title: "Exercise 2 (continued)"
+  - slug: limits-16.37
+    series: limits
+    book: "16.37"
+    scan: 118
+    label: "16.37"
+    title: "Exercise 2 (continued)"
+  - slug: limits-16.38
+    series: limits
+    book: "16.38"
+    scan: 119
+    label: "16.38"
+    title: "Exercise 2 (end)"
+  - slug: limits-16.39
+    series: limits
+    book: "16.39"
+    scan: 120
+    label: "16.39"
+    title: "Exercise 3 (integer, Q1–15) and Exercise 4 start"
+  - slug: limits-16.40
+    series: limits
+    book: "16.40"
+    scan: 121
+    label: "16.40"
+    title: "Exercise 3 (continued)"
+  - slug: limits-16.41
+    series: limits
+    book: "16.41"
+    scan: 122
+    label: "16.41"
+    title: "Exercise 3 (end)"
+  - slug: limits-16.42
+    series: limits
+    book: "16.42"
+    scan: 123
+    label: "16.42"
+    title: "Exercise 4 (start)"
+  - slug: limits-16.43
+    series: limits
+    book: "16.43"
+    scan: 124
+    label: "16.43"
+    title: "Exercise 4 (continued)"
+  - slug: limits-16.44
+    series: limits
+    book: "16.44"
+    scan: 125
+    label: "16.44"
+    title: "Exercise 4 (continued)"
+  - slug: limits-16.45
+    series: limits
+    book: "16.45"
+    scan: 126
+    label: "16.45"
+    title: "Exercise 4 (continued)"
+  - slug: limits-16.46
+    series: limits
+    book: "16.46"
+    scan: 127
+    label: "16.46"
+    title: "PYQ — EAMCET / Exercise 4 wrap"
+  - slug: limits-16.47
+    series: limits
+    book: "16.47"
+    scan: 128
+    label: "16.47"
+    title: "State PYQ Q13–24 and JEE Main 2020 Q1"
+  - slug: limits-16.48
+    series: limits
+    book: "16.48"
+    scan: 129
+    label: "16.48"
+    title: "JEE Main 2020 Q2–Q19"
+  - slug: limits-16.49
+    series: limits
+    book: "16.49"
+    scan: 130
+    label: "16.49"
+    title: "JEE Main 2020 Q20–21 and 2021 Q22–34"
+  - slug: limits-16.50
+    series: limits
+    book: "16.50"
+    scan: 131
+    label: "16.50"
+    title: "PYQ — JEE Main (continued)"
+  - slug: limits-16.51
+    series: limits
+    book: "16.51"
+    scan: 132
+    label: "16.51"
+    title: "PYQ — JEE Main (continued)"
+  - slug: limits-16.52
+    series: limits
+    book: "16.52"
+    scan: 133
+    label: "16.52"
+    title: "PYQ — JEE Main (continued)"
+  - slug: limits-16.53
+    series: limits
+    book: "16.53"
+    scan: 134
+    label: "16.53"
+    title: "PYQ — JEE Main (continued)"
+  - slug: limits-16.54
+    series: limits
+    book: "16.54"
+    scan: 135
+    label: "16.54"
+    title: "PYQ — JEE Main (continued)"
+  - slug: limits-16.55
+    series: limits
+    book: "16.55"
+    scan: 136
+    label: "16.55"
+    title: "PYQ — JEE Main (continued)"
+  - slug: limits-16.56
+    series: limits
+    book: "16.56"
+    scan: 137
+    label: "16.56"
+    title: "PYQ — JEE Main (continued)"
+  - slug: limits-16.57
+    series: limits
+    book: "16.57"
+    scan: 138
+    label: "16.57"
+    title: "PYQ — JEE Main (continued)"
+  - slug: limits-16.58
+    series: limits
+    book: "16.58"
+    scan: 139
+    label: "16.58"
+    title: "PYQ — JEE Main (end)"
+  - slug: limits-16.59
+    series: limits
+    book: "16.59"
+    scan: 140
+    label: "16.59"
+    title: "PYQ — JEE Advanced"
+  - slug: limits-16.60
+    series: limits
+    book: "16.60"
+    scan: 141
+    label: "16.60"
+    title: "PYQ — JEE Advanced (continued)"
+  - slug: limits-16.61
+    series: limits
+    book: "16.61"
+    scan: 142
+    label: "16.61"
+    title: "PYQ — JEE Advanced (continued)"
+  - slug: limits-16.62
+    series: limits
+    book: "16.62"
+    scan: 143
+    label: "16.62"
+    title: "PYQ — JEE Advanced (end)"
+  - slug: limits-16.63
+    series: limits
+    book: "16.63"
+    scan: 144
+    label: "16.63"
+    title: "Answer key"
+  - slug: limits-16.64
+    series: limits
+    book: "16.64"
+    scan: 145
+    label: "16.64"
+    title: "Answer key (end)"
+  - slug: diff-17.1
+    series: diff
+    book: "17.1"
+    scan: 146
+    label: "17.1"
+    title: "Geometrical meaning of a derivative"
+  - slug: diff-17.2
+    series: diff
+    book: "17.2"
+    scan: 147
+    label: "17.2"
+    title: "Standard derivatives"
+  - slug: diff-17.3
+    series: diff
+    book: "17.3"
+    scan: 148
+    label: "17.3"
+    title: "Theorems and the chain rule"
+  - slug: diff-17.4
+    series: diff
+    book: "17.4"
+    scan: 149
+    label: "17.4"
+    title: "Chain rule illustrations"
+  - slug: diff-17.5
+    series: diff
+    book: "17.5"
+    scan: 150
+    label: "17.5"
+    title: "Standard substitutions"
+  - slug: diff-17.6
+    series: diff
+    book: "17.6"
+    scan: 151
+    label: "17.6"
+    title: "Inverse and implicit functions"
+  - slug: diff-17.7
+    series: diff
+    book: "17.7"
+    scan: 152
+    label: "17.7"
+    title: "Parametric form"
+  - slug: diff-17.8
+    series: diff
+    book: "17.8"
+    scan: 153
+    label: "17.8"
+    title: "Logarithmic differentiation"
+  - slug: diff-17.16
+    series: diff
+    book: "17.16"
+    scan: 161
+    label: "17.16"
+    title: "Exercise 2, Q1–6"
+  - slug: diff-17.17
+    series: diff
+    book: "17.17"
+    scan: 162
+    label: "17.17"
+    title: "Exercise 2, Q7–18"
+  - slug: diff-17.18
+    series: diff
+    book: "17.18"
+    scan: 163
+    label: "17.18"
+    title: "Exercise 2, Q19–30"
+  - slug: diff-17.19
+    series: diff
+    book: "17.19"
+    scan: 164
+    label: "17.19"
+    title: "Exercise 2, Q31–42"
+  - slug: diff-17.20
+    series: diff
+    book: "17.20"
+    scan: 165
+    label: "17.20"
+    title: "Exercise 2, Q43–55"

@@ -1,0 +1,42 @@
+{% comment %}
+  Prev/next navigation for Phys Ph-2 exercise-book typed pages.
+
+  Typed pages here are slugs (day-6-level-2, day-6-level-2-p32, …), not
+  numbered typed-page-N, so prev/next are passed explicitly rather than
+  derived. No data-book-page attribute: Kindle mode's numeric paging would
+  rewrite the digits inside a slug and land on a page that does not exist.
+
+  Usage:
+    {% include pcm_phyph2ex_typed_nav.html
+         title="Day 6 · Level 2 — Frictional Forces"
+         meta="Q8–Q11"
+         book_page="32" scan="34"
+         prev_slug="day-6-level-2"     prev_label="Q1–Q7 · p. 31"
+         next_slug="day-6-level-2-p33" next_label="Q12–Q16 · p. 33" %}
+{% endcomment %}
+{% assign base = '/class11/modulus/physics/phase2/exercise-book' %}
+{% assign typed_root = base | append: '/typed/' %}
+{% assign title = include.title | default: 'Phys Ph-2 Exercise Book' %}
+
+<div class="pcm-uam-typed-nav">
+  <nav class="pcm-uam-scan-nav" aria-label="Typed page navigation">
+    {% if include.prev_slug %}
+    <a class="pcm-uam-scan-nav-btn" href="{{ typed_root | append: include.prev_slug | append: '/' | relative_url }}" rel="prev">&larr;&nbsp;{{ include.prev_label | default: 'Previous' }}</a>
+    {% else %}
+    <span class="pcm-uam-scan-nav-btn pcm-uam-scan-nav-btn--disabled" aria-hidden="true">&larr;</span>
+    {% endif %}
+    <span class="pcm-uam-scan-nav-label">{{ title }}{% if include.meta or include.book_page %} <span class="pcm-uam-scan-meta">·{% if include.meta %} {{ include.meta }}{% endif %}{% if include.book_page %} · book p.&nbsp;{{ include.book_page }}{% endif %}</span>{% endif %}</span>
+    {% if include.next_slug %}
+    <a class="pcm-uam-scan-nav-btn" href="{{ typed_root | append: include.next_slug | append: '/' | relative_url }}" rel="next">{{ include.next_label | default: 'Next' }}&nbsp;&rarr;</a>
+    {% else %}
+    <span class="pcm-uam-scan-nav-btn pcm-uam-scan-nav-btn--disabled" aria-hidden="true">&rarr;</span>
+    {% endif %}
+  </nav>
+  <p class="pcm-uam-typed-toggle">
+    {% if include.scan %}<a href="{{ base | append: '/scan/scan-page-' | append: include.scan | append: '/' | relative_url }}">View scan p.&nbsp;{{ include.book_page }}</a> · {% endif %}
+    <a href="{{ base | append: '/friction-quick-concepts/' | relative_url }}">Quick concepts</a>
+    · <a href="{{ typed_root | relative_url }}">All typed pages</a>
+    · <a href="{{ base | append: '/' | relative_url }}">Exercise-book hub</a>
+    · <a href="?kindle=1" class="pcm-kindle-enter" title="Page-only reading mode (K)">Kindle mode</a>
+  </p>
+</div>

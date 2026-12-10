@@ -1,0 +1,18 @@
+{% comment %}
+  Quick jump bar across Ch 3 intext worked-solution pages.
+  Usage: {% include pcm_chemph1_ch3_intext_strip.html current="3-2" %}
+{% endcomment %}
+{% assign typed_root = '/class11/modulus/chemistry/phase1/chemistry-ph1/typed/' %}
+
+<p class="chemph1-intext-strip">
+<strong>Ch 3 Intext solutions:</strong>
+{% for item in site.data.chemph1_links.intext %}
+  {% if item.chapter == 3 and item.solutions %}
+    {% if item.id == include.current %}
+  <span class="chemph1-intext-strip-current">Intext {{ item.num }}</span>
+    {% else %}
+  <a href="{{ typed_root | append: item.solutions | append: '/' | relative_url }}">Intext {{ item.num }}</a>
+    {% endif %}
+  {% endif %}
+{% endfor %}
+</p>

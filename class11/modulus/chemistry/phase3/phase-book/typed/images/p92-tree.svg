@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 220" role="img" aria-labelledby="p92treeT">
+  <title id="p92treeT">Classification of organic compounds into acyclic and cyclic families</title>
+  <g fill="none" stroke="#1a1a1a" stroke-width="1.15">
+    <path d="M360 28 V44 H180 V60 M360 44 H540 V60"/>
+    <path d="M180 78 V92 H90 V108 M180 92 H270 V108"/>
+    <path d="M540 78 V92 H430 V108 M540 92 H650 V108"/>
+    <path d="M430 126 V140 H370 V154 M430 140 H490 V154"/>
+    <path d="M650 126 V140 H600 V154 M650 140 H700 V154"/>
+    <path d="M430 172 V186 H330 V200 M430 186 H530 V200"/>
+  </g>
+  <g fill="#1a1a1a" font-family="Times New Roman, Times, serif" font-size="12" text-anchor="middle">
+    <text x="360" y="18">Organic Compounds</text>
+    <text x="180" y="74">Open chain acyclic or</text>
+    <text x="180" y="88">aliphatic compound</text>
+    <text x="540" y="74">Closed chain or</text>
+    <text x="540" y="88">cyclic compounds</text>
+    <text x="90" y="122">Saturated</text>
+    <text x="270" y="122">Unsaturated</text>
+    <text x="430" y="122">Homocyclic Compounds</text>
+    <text x="650" y="122">Heterocyclic Compounds</text>
+    <text x="370" y="168">Alicyclic Compounds</text>
+    <text x="490" y="168">Aromatic Compounds</text>
+    <text x="600" y="168">Alicyclic</text>
+    <text x="700" y="168">Aromatic Compounds</text>
+    <text x="330" y="214">Benzenoid Aromatic Compounds</text>
+    <text x="530" y="214">Non-Benzenoid Aromatic Compounds</text>
+  </g>
+</svg>

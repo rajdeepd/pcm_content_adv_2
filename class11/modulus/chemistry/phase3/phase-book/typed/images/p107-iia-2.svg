@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 156 96" role="img">
+<title>Acetaldoxime, hydroxyl up</title>
+<g fill="none" stroke="#1a1a1a" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round">
+<line x1="56.0" y1="45.4" x2="80.0" y2="45.4"/><line x1="56.0" y1="42.6" x2="80.0" y2="42.6"/>
+<line x1="43.4" y1="37.4" x2="35.4" y2="26.0"/>
+<line x1="43.4" y1="50.6" x2="35.4" y2="62.0"/>
+<line x1="93.2" y1="36.6" x2="101.2" y2="25.2"/>
+<ellipse cx="98.3" cy="58.7" rx="8" ry="5" transform="rotate(55.0 98.3 58.7)"/>
+</g><g fill="#1a1a1a" stroke="none" font-family="Times New Roman, Times, serif">
+<text x="48.0" y="48.0" font-size="13" text-anchor="middle">C</text>
+<text x="88.0" y="48.0" font-size="13" text-anchor="middle">N</text>
+<text x="29.1" y="20.8" font-size="12" text-anchor="middle">CH3</text>
+<text x="30.8" y="72.4" font-size="12" text-anchor="middle">H</text>
+<text x="105.8" y="22.4" font-size="12" text-anchor="middle">OH</text>
+<circle cx="96.5" cy="60.0" r="1.25"/>
+<circle cx="100.1" cy="57.5" r="1.25"/>
+</g></svg>

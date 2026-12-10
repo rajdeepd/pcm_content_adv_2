@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 110" role="img" aria-labelledby="p2ureaT">
+  <title id="p2ureaT">NH4OCN heated at 60 degrees C gives urea, NH2-C-NH2 with O double-bonded above the carbon</title>
+  <defs><marker id="a2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#1e40af"/></marker></defs>
+  <g fill="none" stroke="#1e40af" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M104.0 60.5 L184.0 60.5" stroke-width="1.8" marker-end="url(#a2)"/>
+    <path d="M230.5 60.5 L244.5 60.5"/>
+    <path d="M262.5 60.5 L276.5 60.5"/>
+    <path d="M250.3 50.0 L250.3 34.0"/>
+    <path d="M256.7 50.0 L256.7 34.0"/>
+  </g>
+  <g fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">
+    <text x="10.0" y="66.0" font-size="16" xml:space="preserve">NH<tspan dy="4" font-size="11">4</tspan><tspan dy="-4">OCN</tspan></text>
+    <text x="144.0" y="54.0" font-size="13" text-anchor="middle" xml:space="preserve">&#916;</text>
+    <text x="144.0" y="86.0" font-size="13" text-anchor="middle" xml:space="preserve">60&#176;C</text>
+    <text x="196.0" y="66.0" font-size="16" xml:space="preserve">NH<tspan dy="4" font-size="11">2</tspan><tspan dy="-4"></tspan></text>
+    <text x="248.0" y="66.0" font-size="16" xml:space="preserve">C</text>
+    <text x="280.0" y="66.0" font-size="16" xml:space="preserve">NH<tspan dy="4" font-size="11">2</tspan><tspan dy="-4"></tspan></text>
+    <text x="253.5" y="30.0" font-size="16" text-anchor="middle" xml:space="preserve">O</text>
+    <text x="253.5" y="100.0" font-size="14" text-anchor="middle" font-style="italic" xml:space="preserve">Urea</text>
+  </g>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 150" role="img" aria-labelledby="p36esterprefixT">
+  <title id="p36esterprefixT">Two ester prefixes, each attached to a boxed PC: PC-C(=O)-OR, alkoxy carbonyl, and PC-O-C(=O)-R, alkanoyl oxy</title>
+  <rect x="10.0" y="48.0" width="29.9" height="22" fill="none" stroke="#1e40af" stroke-width="1.8"/>
+  <rect x="10.0" y="120.0" width="29.9" height="22" fill="none" stroke="#1e40af" stroke-width="1.8"/>
+  <g fill="none" stroke="#1e40af" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M42.9 58.5 L55.9 58.5"/>
+    <path d="M62.2 49.0 L62.2 28.0"/>
+    <path d="M68.6 49.0 L68.6 28.0"/>
+    <path d="M74.4 58.5 L87.4 58.5"/>
+    <path d="M42.9 130.5 L55.9 130.5"/>
+    <path d="M75.9 130.5 L88.9 130.5"/>
+    <path d="M94.7 121.0 L94.7 100.0"/>
+    <path d="M101.1 121.0 L101.1 100.0"/>
+    <path d="M106.9 130.5 L119.9 130.5"/>
+  </g>
+  <g fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">
+    <text x="25.0" y="64.0" font-size="14" text-anchor="middle" xml:space="preserve">PC</text>
+    <text x="59.9" y="64.0" font-size="16" xml:space="preserve">C</text>
+    <text x="65.4" y="24.0" font-size="16" text-anchor="middle" xml:space="preserve">O</text>
+    <text x="90.9" y="64.0" font-size="16" xml:space="preserve">OR</text>
+    <text x="134.4" y="64.0" font-size="14" font-style="italic" xml:space="preserve">Alkoxy carbonyl</text>
+    <text x="25.0" y="136.0" font-size="14" text-anchor="middle" xml:space="preserve">PC</text>
+    <text x="59.9" y="136.0" font-size="16" xml:space="preserve">O</text>
+    <text x="92.4" y="136.0" font-size="16" xml:space="preserve">C</text>
+    <text x="97.9" y="96.0" font-size="16" text-anchor="middle" xml:space="preserve">O</text>
+    <text x="123.4" y="136.0" font-size="16" xml:space="preserve">R</text>
+    <text x="154.4" y="136.0" font-size="14" font-style="italic" xml:space="preserve">Alkanoyl oxy</text>
+  </g>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="35 14 304 232" role="img" aria-labelledby="t">
+  <title id="t">Dichlorocyclopropane with =CHCH3; ring is SC; SC = 1</title>
+  <rect x="35" y="14" width="304" height="232" fill="#fff"/>
+  <path d="M90,60 L90,140 L170,100 Z" fill="none" stroke="#1e3a8a" stroke-width="2.4" stroke-linejoin="round"/>
+  <text x="58" y="42" text-anchor="middle" font-size="18" fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">Cl</text>
+  <line x1="90" y1="60" x2="70" y2="45" stroke="#1e3a8a" stroke-width="2.1"/>
+    <text x="57" y="176" text-anchor="middle" font-size="18" fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">Cl</text>
+  <line x1="90" y1="140" x2="70" y2="158" stroke="#1e3a8a" stroke-width="2.1"/>
+  <text x="105" y="80" font-size="16" fill="#b45309" font-family="Georgia, 'Times New Roman', serif">*</text>
+  <text x="105" y="135" font-size="16" fill="#b45309" font-family="Georgia, 'Times New Roman', serif">*</text>
+  <line x1="170" y1="96" x2="220" y2="96" stroke="#0f172a" stroke-width="2.3"/>
+  <line x1="170" y1="104" x2="220" y2="104" stroke="#0f172a" stroke-width="2.3"/>
+  <text x="235" y="108" font-size="18" font-weight="700" fill="#0f172a" font-family="Georgia, 'Times New Roman', serif">C</text>
+  <line x1="248" y1="90" x2="275" y2="65" stroke="#1e3a8a" stroke-width="2.1"/>
+  <line x1="248" y1="112" x2="275" y2="145" stroke="#1e3a8a" stroke-width="2.1"/>
+  <text x="290" y="68" font-size="18" fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">H</text>
+  <text x="290" y="155" font-size="18" fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">CH&#8323;</text>
+  <text x="180" y="200" text-anchor="middle" font-size="16" fill="#334155" font-family="Georgia, 'Times New Roman', serif">the ring is SC</text>
+  <text x="180" y="230" text-anchor="middle" font-size="18" fill="#0f172a" font-family="Georgia, 'Times New Roman', serif">&#8756; SC = 1</text>
+</svg>

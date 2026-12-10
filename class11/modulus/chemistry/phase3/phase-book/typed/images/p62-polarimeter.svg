@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 360" role="img">
+<title>Polarimeter: light source, fixed polarizer, polarimeter tube with the sample, and a rotatable analyser with a degree scale</title>
+<rect width="460" height="360" fill="#ffffff"/>
+<g fill="none" stroke="#1a1a1a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+<rect x="2" y="2" width="456" height="356" rx="22" stroke-width="1.3"/>
+<g transform="translate(105,290) rotate(-42.12)"><rect x="-12" y="-14" width="322.1" height="28" rx="14" fill="#d6d6d6" stroke="none"/></g>
+<circle cx="100" cy="292" r="9" fill="#ffffff"/>
+<line x1="96.0" y1="301.0" x2="96.0" y2="307.0"/>
+<line x1="104.0" y1="301.0" x2="104.0" y2="307.0"/>
+<line x1="96.0" y1="307.0" x2="104.0" y2="307.0"/>
+<line x1="87.8" y1="287.6" x2="82.1" y2="285.5" stroke-width="1"/>
+<line x1="93.5" y1="280.7" x2="90.5" y2="275.5" stroke-width="1"/>
+<line x1="104.4" y1="279.8" x2="106.5" y2="274.1" stroke-width="1"/>
+<line x1="111.3" y1="285.5" x2="116.5" y2="282.5" stroke-width="1"/>
+<line x1="112.2" y1="296.4" x2="117.9" y2="298.5" stroke-width="1"/>
+<line x1="100.0" y1="278.0" x2="100.0" y2="269.0" stroke-width="1"/>
+<polygon points="100.0,269.0 101.9,272.5 98.1,272.5" fill="#1a1a1a" stroke-width="0.6"/>
+<line x1="137.4" y1="252.6" x2="155.4" y2="252.6" stroke-width="1"/>
+<line x1="138.6" y1="248.1" x2="154.2" y2="257.1" stroke-width="1"/>
+<line x1="141.9" y1="244.8" x2="150.9" y2="260.4" stroke-width="1"/>
+<line x1="146.4" y1="243.6" x2="146.4" y2="261.6" stroke-width="1"/>
+<line x1="150.9" y1="244.8" x2="141.9" y2="260.4" stroke-width="1"/>
+<line x1="154.2" y1="248.1" x2="138.6" y2="257.1" stroke-width="1"/>
+<circle cx="180.9" cy="221.4" r="17" fill="#333333" stroke="none"/>
+<line x1="208.5" y1="204.4" x2="208.5" y2="186.4" stroke-width="1"/>
+<polygon points="208.5,186.4 210.4,189.9 206.6,189.9" fill="#1a1a1a" stroke-width="0.6"/>
+<line x1="208.5" y1="188.4" x2="208.5" y2="206.4" stroke-width="1"/>
+<polygon points="208.5,206.4 206.6,202.9 210.4,202.9" fill="#1a1a1a" stroke-width="0.6"/>
+<circle cx="233.8" cy="173.5" r="15" fill="#ffffff" stroke-width="2.2"/>
+<circle cx="233.8" cy="173.5" r="11.5" fill="none" stroke-width="0.9"/>
+<line x1="233.8" y1="181.5" x2="233.8" y2="162.5" stroke-width="1"/>
+<polygon points="233.8,162.5 235.6,165.7 232.0,165.7" fill="#1a1a1a" stroke-width="0.6"/>
+<line x1="233.8" y1="165.5" x2="233.8" y2="184.5" stroke-width="1"/>
+<polygon points="233.8,184.5 232.0,181.3 235.6,181.3" fill="#1a1a1a" stroke-width="0.6"/>
+<line x1="260.7" y1="154.5" x2="267.7" y2="137.5" stroke-width="1"/>
+<polygon points="267.7,137.5 268.1,141.1 264.9,139.8" fill="#1a1a1a" stroke-width="0.6"/>
+<circle cx="293.6" cy="119.4" r="15" fill="#ffffff" stroke-width="2.2"/>
+<circle cx="293.6" cy="119.4" r="11.5" fill="none" stroke-width="0.9"/>
+<line x1="287.6" y1="128.4" x2="299.6" y2="110.4" stroke-width="1"/>
+<circle cx="352" cy="70" r="30" fill="#ffffff" stroke-width="1"/>
+<line x1="374.0" y1="70.0" x2="382.0" y2="70.0" stroke-width="0.9"/>
+<line x1="376.1" y1="76.5" x2="381.0" y2="77.8" stroke-width="0.9"/>
+<line x1="373.7" y1="82.5" x2="378.0" y2="85.0" stroke-width="0.9"/>
+<line x1="369.7" y1="87.7" x2="373.2" y2="91.2" stroke-width="0.9"/>
+<line x1="364.5" y1="91.7" x2="367.0" y2="96.0" stroke-width="0.9"/>
+<line x1="358.5" y1="94.1" x2="359.8" y2="99.0" stroke-width="0.9"/>
+<line x1="352.0" y1="92.0" x2="352.0" y2="100.0" stroke-width="0.9"/>
+<line x1="345.5" y1="94.1" x2="344.2" y2="99.0" stroke-width="0.9"/>
+<line x1="339.5" y1="91.7" x2="337.0" y2="96.0" stroke-width="0.9"/>
+<line x1="334.3" y1="87.7" x2="330.8" y2="91.2" stroke-width="0.9"/>
+<line x1="330.3" y1="82.5" x2="326.0" y2="85.0" stroke-width="0.9"/>
+<line x1="327.9" y1="76.5" x2="323.0" y2="77.8" stroke-width="0.9"/>
+<line x1="330.0" y1="70.0" x2="322.0" y2="70.0" stroke-width="0.9"/>
+<line x1="327.9" y1="63.5" x2="323.0" y2="62.2" stroke-width="0.9"/>
+<line x1="330.3" y1="57.5" x2="326.0" y2="55.0" stroke-width="0.9"/>
+<line x1="334.3" y1="52.3" x2="330.8" y2="48.8" stroke-width="0.9"/>
+<line x1="339.5" y1="48.3" x2="337.0" y2="44.0" stroke-width="0.9"/>
+<line x1="345.5" y1="45.9" x2="344.2" y2="41.0" stroke-width="0.9"/>
+<line x1="352.0" y1="48.0" x2="352.0" y2="40.0" stroke-width="0.9"/>
+<line x1="358.5" y1="45.9" x2="359.8" y2="41.0" stroke-width="0.9"/>
+<line x1="364.5" y1="48.3" x2="367.0" y2="44.0" stroke-width="0.9"/>
+<line x1="369.7" y1="52.3" x2="373.2" y2="48.8" stroke-width="0.9"/>
+<line x1="373.7" y1="57.5" x2="378.0" y2="55.0" stroke-width="0.9"/>
+<line x1="376.1" y1="63.5" x2="381.0" y2="62.2" stroke-width="0.9"/>
+<circle cx="352" cy="70" r="18" fill="#333333" stroke="none"/>
+<text x="352" y="36" font-size="9.5" text-anchor="middle" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none">0°</text>
+<text x="318" y="60" font-size="9.5" text-anchor="end" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none">+90°</text>
+<text x="386" y="74" font-size="9.5" text-anchor="start" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none">–90°</text>
+<text x="354" y="114" font-size="9.5" text-anchor="middle" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none">+180°</text>
+<path d="M 324 30 A 46 46 0 0 1 382 30" stroke-width="1"/>
+<line x1="376.0" y1="27.0" x2="383.0" y2="31.0" stroke-width="1"/>
+<polygon points="383.0,31.0 378.4,30.9 380.6,27.1" fill="#1a1a1a" stroke-width="0.6"/>
+<line x1="330.0" y1="27.0" x2="323.0" y2="31.0" stroke-width="1"/>
+<polygon points="323.0,31.0 325.4,27.1 327.6,30.9" fill="#1a1a1a" stroke-width="0.6"/>
+<path d="M 398 42 Q 412 33 426 42 Q 412 49 398 42 Z" fill="#ffffff" stroke-width="1.1"/>
+<circle cx="412" cy="41.5" r="3.6" fill="#1a1a1a" stroke="none"/>
+<line x1="400.0" y1="35.0" x2="424.0" y2="33.0" stroke-width="1.6"/>
+<text x="120" y="32" font-size="16" text-anchor="start" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none">Polarimeter</text>
+<text x="76" y="52" font-size="12" text-anchor="start" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none">Used to measure the optical</text>
+<text x="76" y="67" font-size="12" text-anchor="start" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none">rotation of  molecules in</text>
+<text x="76" y="82" font-size="12" text-anchor="start" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none">solution</text>
+<text x="12" y="108" font-size="11.5" text-anchor="start" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none">The polarimeter tube contains</text>
+<text x="12" y="122" font-size="11.5" text-anchor="start" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none">an optically active substance</text>
+<text x="12" y="136" font-size="11.5" text-anchor="start" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none">in a solution wich causes the</text>
+<text x="12" y="150" font-size="11.5" text-anchor="start" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none">plane of polarizec light to</text>
+<text x="12" y="164" font-size="11.5" text-anchor="start" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none">rotate</text>
+<line x1="178.0" y1="137.0" x2="208.0" y2="150.0" stroke-width="0.9"/>
+<polygon points="208.0,150.0 203.5,150.4 205.2,146.4" fill="#1a1a1a" stroke-width="0.6"/>
+<text x="260" y="197" font-size="12" text-anchor="start" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none">Fixed polarizer</text>
+<text x="260" y="210" font-size="12" text-anchor="start" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none">cannot rotate</text>
+<line x1="292.0" y1="186.0" x2="289.6" y2="136.4" stroke-width="0.9"/>
+<polygon points="289.6,136.4 292.0,140.3 287.6,140.5" fill="#1a1a1a" stroke-width="0.6"/>
+<text x="180" y="262" font-size="12" text-anchor="start" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none">Fixed polarizer</text>
+<text x="184" y="275" font-size="12" text-anchor="start" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none">cannot rotate</text>
+<line x1="188.0" y1="251.0" x2="190.9" y2="236.4" stroke-width="0.9"/>
+<polygon points="190.9,236.4 192.3,240.7 188.0,239.9" fill="#1a1a1a" stroke-width="0.6"/>
+<text x="96" y="322" font-size="12" text-anchor="start" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none">Light source</text>
+<line x1="122.0" y1="311.0" x2="106.0" y2="289.0" stroke-width="0.9"/>
+<polygon points="106.0,289.0 110.1,290.9 106.6,293.5" fill="#1a1a1a" stroke-width="0.6"/>
+<text x="345" y="146.0" font-size="11.5" text-anchor="start" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none">Analyzer, A</text>
+<text x="345" y="160.5" font-size="11.5" text-anchor="start" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none">rotatable polarizer</text>
+<text x="345" y="175.0" font-size="11.5" text-anchor="start" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none">This lens is</text>
+<text x="345" y="189.5" font-size="11.5" text-anchor="start" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none">rotated until an</text>
+<text x="345" y="204.0" font-size="11.5" text-anchor="start" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none">light goes through</text>
+<text x="345" y="218.5" font-size="11.5" text-anchor="start" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none">the second lens.</text>
+<text x="345" y="233.0" font-size="11.5" text-anchor="start" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none">The angle is then</text>
+<text x="345" y="247.5" font-size="11.5" text-anchor="start" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none">measured to</text>
+<text x="345" y="262.0" font-size="11.5" text-anchor="start" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none">determine the</text>
+<text x="345" y="276.5" font-size="11.5" text-anchor="start" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none">optical rotation</text>
+<text x="345" y="291.0" font-size="11.5" text-anchor="start" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none">of the solution.</text>
+<line x1="368.0" y1="135.0" x2="368.0" y2="97.0" stroke-width="0.9"/>
+<polygon points="368.0,97.0 370.2,101.0 365.8,101.0" fill="#1a1a1a" stroke-width="0.6"/>
+<line x1="334.0" y1="318.0" x2="334.0" y2="92.0" stroke-width="0.9"/>
+<polygon points="334.0,92.0 336.2,96.0 331.8,96.0" fill="#1a1a1a" stroke-width="0.6"/>
+<text x="120" y="333" font-size="12" text-anchor="start" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none">Notice that the place of the vibration light has</text>
+<text x="120" y="348" font-size="12" text-anchor="start" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none">changed after going through the polarimeter tube.</text>
+</g>
+</svg>

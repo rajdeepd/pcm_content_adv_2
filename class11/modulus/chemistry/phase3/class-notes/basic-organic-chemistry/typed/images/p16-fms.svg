@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 470 150" role="img" aria-labelledby="p16fmsT">
+  <title id="p16fmsT">F > M > S with three strokes down: main functional group (BOSS), with priority order below it; multiple bond; side chain or substituent</title>
+  <defs><marker id="a16" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#1e40af"/></marker></defs>
+  <g fill="none" stroke="#1e40af" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M215.0 30.0 L80.0 54.0"/>
+    <path d="M235.0 30.0 L235.0 54.0"/>
+    <path d="M255.0 30.0 L390.0 54.0"/>
+    <path d="M80.0 94.0 L80.0 112.0" stroke-width="1.6" marker-end="url(#a16)"/>
+  </g>
+  <g fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">
+    <text x="235.0" y="22.0" font-size="16" text-anchor="middle" xml:space="preserve">F &gt; M &gt; S</text>
+    <text x="80.0" y="70.0" font-size="14" text-anchor="middle" xml:space="preserve">main functional group</text>
+    <text x="80.0" y="87.0" font-size="14" text-anchor="middle" xml:space="preserve">(BOSS)</text>
+    <text x="80.0" y="128.0" font-size="13" text-anchor="middle" font-style="italic" xml:space="preserve">priority order</text>
+    <text x="235.0" y="70.0" font-size="14" text-anchor="middle" xml:space="preserve">multiple bond</text>
+    <text x="390.0" y="70.0" font-size="14" text-anchor="middle" xml:space="preserve">side chain</text>
+    <text x="390.0" y="87.0" font-size="14" text-anchor="middle" xml:space="preserve">or substituent</text>
+  </g>
+</svg>

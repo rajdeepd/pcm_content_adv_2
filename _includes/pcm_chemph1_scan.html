@@ -1,0 +1,118 @@
+{% comment %}
+  Embedded Chemistry Phase 1 scan with prev/next navigation.
+  Usage: {% include pcm_chemph1_scan.html book_page="1.1" %}
+{% endcomment %}
+{% assign book_str = include.book_page | append: '' %}
+{% assign scan_root = '/class11/modulus/chemistry/phase1/chemistry-ph1/scan/scan-page-' %}
+{% assign img_root = 'https://pcm-content-adv-2.s3.us-east-1.amazonaws.com/class11/chem/phase1/phase-book/scans/page-' %}
+{% assign typed_root = '/class11/modulus/chemistry/phase1/chemistry-ph1/typed/page-' %}
+{% assign compact = include.compact | default: 'false' %}
+{% assign scan_num = 0 %}
+{% assign total_scans = site.data.chemph1_scans.pages | size %}
+{% assign typed_slug = '' %}
+{% assign ad_slug = '' %}
+{% assign ad_label = 'Additional info' %}
+
+{% for p in site.data.chemph1_scans.pages %}
+  {% if p.book_page == book_str %}
+    {% assign scan_num = p.scan %}
+  {% endif %}
+{% endfor %}
+
+{% for p in site.data.chemph1_ch1.pages %}
+  {% if p.scan == scan_num %}
+    {% assign typed_slug = p.slug %}
+  {% endif %}
+{% endfor %}
+{% if typed_slug == '' %}
+  {% for p in site.data.chemph1_ch2.pages %}
+    {% if p.scan == scan_num %}
+      {% assign typed_slug = p.slug %}
+    {% endif %}
+  {% endfor %}
+{% endif %}
+{% if typed_slug == '' %}
+  {% for p in site.data.chemph1_ch3.pages %}
+    {% if p.scan == scan_num %}
+      {% assign typed_slug = p.slug %}
+    {% endif %}
+  {% endfor %}
+{% endif %}
+
+{% for p in site.data.chemph1_ad.pages %}
+  {% if p.book_page == book_str %}
+    {% if p.ad_slug %}{% assign ad_slug = p.ad_slug %}{% endif %}
+    {% if p.ad_label %}{% assign ad_label = p.ad_label %}{% endif %}
+  {% endif %}
+{% endfor %}
+
+<div class="pcm-uam-scan{% if compact == 'true' %} pcm-uam-scan--compact{% endif %}" data-book-page="{{ book_str }}" data-scan="{{ scan_num }}">
+  {% include pcm_chemph1_section_banner.html book_page=book_str %}
+  <nav class="pcm-uam-scan-nav" aria-label="Scan page navigation">
+    {% if scan_num > 1 %}
+    {% assign prev_scan = scan_num | minus: 1 %}
+    <a class="pcm-uam-scan-nav-btn" href="{{ scan_root | append: prev_scan | append: '/' | relative_url }}" rel="prev">← prev</a>
+    {% else %}
+    <span class="pcm-uam-scan-nav-btn pcm-uam-scan-nav-btn--disabled" aria-hidden="true">←</span>
+    {% endif %}
+    <span class="pcm-uam-scan-nav-label">Page {{ book_str }} <span class="pcm-uam-scan-meta">· scan {{ scan_num }}/{{ total_scans }}</span></span>
+    {% if scan_num < total_scans %}
+    {% assign next_scan = scan_num | plus: 1 %}
+    <a class="pcm-uam-scan-nav-btn" href="{{ scan_root | append: next_scan | append: '/' | relative_url }}" rel="next">next →</a>
+    {% else %}
+    <span class="pcm-uam-scan-nav-btn pcm-uam-scan-nav-btn--disabled" aria-hidden="true">→</span>
+    {% endif %}
+  </nav>
+  <figure class="pcm-uam-scan-figure">
+    <img
+      class="pcm-uam-scan-img"
+      src="{{ img_root }}{{ scan_num | prepend: '000' | slice: -3, 3 }}-{{ book_str }}.png"
+      alt="Chemistry Phase 1 — page {{ book_str }}"
+      loading="lazy"
+      decoding="async"
+    />
+  </figure>
+  <p class="pcm-uam-scan-foot">
+    <a href="{{ '/class11/modulus/chemistry/phase1/chemistry-ph1/scan/' | relative_url }}">All scans</a>
+    {% if typed_slug != '' %}
+    · <a href="{{ typed_root | append: typed_slug | append: '/' | relative_url }}">Typed p.&nbsp;{{ book_str }}</a>
+    {% endif %}
+    {% if ad_slug != '' %}
+    · <a href="{{ typed_root | append: ad_slug | append: '/' | relative_url }}">{{ ad_label }}</a>
+    {% endif %}
+    {% assign foot_intext = nil %}
+    {% for item in site.data.chemph1_links.intext %}
+      {% for sp in item.scan_pages %}
+        {% if sp.page == book_str %}
+          {% assign foot_intext = item %}
+        {% endif %}
+      {% endfor %}
+    {% endfor %}
+    {% if foot_intext %}
+      {% if foot_intext.solutions and foot_intext.primary_page == book_str %}
+    · <a href="{{ '/class11/modulus/chemistry/phase1/chemistry-ph1/typed/' | append: foot_intext.solutions | append: '/' | relative_url }}">{{ foot_intext.label }} solutions</a>
+      {% elsif foot_intext.typed %}
+    · <a href="{{ typed_root | append: foot_intext.typed | append: '/' | relative_url }}#intext-exercise-{{ foot_intext.num }}">{{ foot_intext.label }}</a>
+      {% endif %}
+    {% endif %}
+    {% assign foot_exercise = nil %}
+    {% for item in site.data.chemph1_links.exercises %}
+      {% for sp in item.scan_pages %}
+        {% if sp.page == book_str %}
+          {% assign foot_exercise = item %}
+        {% endif %}
+      {% endfor %}
+    {% endfor %}
+    {% if foot_exercise %}
+      {% if foot_exercise.typed and typed_slug == '' %}
+    · <a href="{{ typed_root | append: foot_exercise.typed | append: '/' | relative_url }}">Typed p.&nbsp;{{ book_str }}</a>
+      {% endif %}
+      {% if foot_exercise.solutions and foot_exercise.primary_page == book_str %}
+    · <a href="{{ '/class11/modulus/chemistry/phase1/chemistry-ph1/typed/' | append: foot_exercise.solutions | append: '/' | relative_url }}">{{ foot_exercise.label }} solutions</a>
+      {% endif %}
+    {% endif %}
+    · arrow keys ← → to turn pages
+  </p>
+</div>
+
+{% include pcm_chemph1_solution_link.html book_page=book_str %}

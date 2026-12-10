@@ -1,0 +1,259 @@
+{% comment %}
+  Embedded Physics Phase 1 scan with prev/next navigation.
+  Usage: {% include pcm_phyph1_scan.html book_page="1.1" %}
+{% endcomment %}
+{% assign book_str = include.book_page | append: '' %}
+{% assign scan_root = '/class11/modulus/physics/phase1/physics-ph1/scan/scan-page-' %}
+{% assign img_root = 'https://pcm-content-adv-2.s3.us-east-1.amazonaws.com/class11/physics/phase1/phase-book/scans/page-' %}
+{% assign compact = include.compact | default: 'false' %}
+{% assign total_scans = site.data.phyph1_scans.pages | size %}
+
+{% if include.scan %}
+{% assign scan_num = include.scan | plus: 0 %}
+{% else %}
+{% assign scan_num = 0 %}
+{% for p in site.data.phyph1_scans.pages %}
+  {% if p.book_page == book_str %}
+    {% assign scan_num = p.scan %}
+  {% endif %}
+{% endfor %}
+{% endif %}
+
+{% assign chapter = nil %}
+{% for c in site.data.phyph1_topics %}
+  {% if scan_num >= c.start and scan_num <= c.end %}{% assign chapter = c %}{% endif %}
+{% endfor %}
+
+<div class="pcm-uam-scan-layout">
+<div class="pcm-uam-scan{% if compact == 'true' %} pcm-uam-scan--compact{% endif %}" data-book-page="{{ book_str }}" data-scan="{{ scan_num }}">
+  <nav class="pcm-uam-scan-nav" aria-label="Scan page navigation">
+    {% if scan_num > 1 %}
+    {% assign prev_scan = scan_num | minus: 1 %}
+    <a class="pcm-uam-scan-nav-btn" href="{{ scan_root | append: prev_scan | append: '/' | relative_url }}" rel="prev">← prev</a>
+    {% else %}
+    <span class="pcm-uam-scan-nav-btn pcm-uam-scan-nav-btn--disabled" aria-hidden="true">←</span>
+    {% endif %}
+    <span class="pcm-uam-scan-nav-label">Page {{ book_str }} <span class="pcm-uam-scan-meta">· scan {{ scan_num }}/{{ total_scans }}</span></span>
+    <form class="pcm-uam-page-jump pcm-uam-page-jump--book" role="search" aria-label="Go to book page or scan" data-jump-prefix="{{ scan_root | relative_url }}" data-jump-suffix="/" data-jump-min="1" data-jump-max="{{ total_scans }}">
+      <label class="pcm-uam-page-jump__label" for="pcm-phyph1-jump-{{ scan_num }}">Go to</label>
+      <input class="pcm-uam-page-jump__input pcm-uam-page-jump__input--book" id="pcm-phyph1-jump-{{ scan_num }}" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" placeholder="{{ book_str }}" aria-label="Book page such as 4.37, or scan number" />
+      <button class="pcm-uam-page-jump__go" type="submit">Go</button>
+    </form>
+    {% if scan_num < total_scans %}
+    {% assign next_scan = scan_num | plus: 1 %}
+    <a class="pcm-uam-scan-nav-btn" href="{{ scan_root | append: next_scan | append: '/' | relative_url }}" rel="next">next →</a>
+    {% else %}
+    <span class="pcm-uam-scan-nav-btn pcm-uam-scan-nav-btn--disabled" aria-hidden="true">→</span>
+    {% endif %}
+  </nav>
+  <details class="pcm-uam-scan-collapse" open>
+    <summary class="pcm-uam-scan-collapse-summary">Book scan <span class="pcm-uam-scan-collapse-hint">(click to minimise)</span></summary>
+    <figure class="pcm-uam-scan-figure">
+      <img
+        class="pcm-uam-scan-img"
+        src="{{ img_root }}{{ scan_num | prepend: '000' | slice: -3, 3 }}-{{ book_str }}.png"
+        alt="Physics Phase 1 — page {{ book_str }}"
+        loading="lazy"
+        decoding="async"
+      />
+    </figure>
+  </details>
+  <p class="pcm-uam-scan-foot">
+    <a href="{{ '/class11/modulus/physics/phase1/physics-ph1/scan/' | relative_url }}">All scans</a>
+    {% if book_str == '1.17' or book_str == '1.18' %}
+    · <a href="{{ '/class11/modulus/physics/phase1/physics-ph1/typed/intext-4-solutions-1.17/' | relative_url }}">Intext 4 solutions</a>
+    {% elsif book_str == '3.3' %}
+    · <a href="{{ '/class11/modulus/physics/phase1/physics-ph1/typed/intext-1-solutions-3.3/' | relative_url }}">Intext 1 solutions</a>
+    {% elsif book_str == '2.4' %}
+    · <a href="{{ '/class11/modulus/physics/phase1/physics-ph1/typed/intext-1-solutions-2.4/' | relative_url }}">Intext 1 solutions</a>
+    {% elsif book_str == '2.14' %}
+    · <a href="{{ '/class11/modulus/physics/phase1/physics-ph1/typed/intext-3-solutions-2.14/' | relative_url }}">Intext 3 solutions</a>
+    {% elsif book_str == '2.9' or book_str == '2.10' %}
+    · <a href="{{ '/class11/modulus/physics/phase1/physics-ph1/typed/intext-2-solutions-2.9/' | relative_url }}">Intext 2 solutions</a>
+    {% elsif book_str == '3.4' %}
+    · <a href="{{ '/class11/modulus/physics/phase1/physics-ph1/typed/intext-1-solutions-3.4/' | relative_url }}">Intext 1 solutions</a>
+    {% elsif book_str == '3.5' %}
+    · <a href="{{ '/class11/modulus/physics/phase1/physics-ph1/typed/intext-2-solutions-3.5/' | relative_url }}">Intext 2 solutions</a>
+    {% elsif book_str == '3.8' %}
+    · <a href="{{ '/class11/modulus/physics/phase1/physics-ph1/typed/intext-3-solutions-3.8/' | relative_url }}">Intext 3 solutions</a>
+    {% elsif book_str == '3.10' %}
+    · <a href="{{ '/class11/modulus/physics/phase1/physics-ph1/typed/intext-4-solutions-3.10/' | relative_url }}">Intext 4 solutions</a>
+    {% elsif book_str == '3.18' %}
+    · <a href="{{ '/class11/modulus/physics/phase1/physics-ph1/typed/illustrations-28-29-intext-6-3.18/' | relative_url }}">Illustrations 28–29 &amp; Intext 6 (Q51–52) solutions</a>
+    {% elsif book_str == '3.20' %}
+    · <a href="{{ '/class11/modulus/physics/phase1/physics-ph1/typed/illustrations-31-33-solutions-3.20/' | relative_url }}">Illustrations 31–33 solutions</a>
+    {% elsif book_str == '3.26' %}
+    · <a href="{{ '/class11/modulus/physics/phase1/physics-ph1/typed/exercise-1-solutions-3.26/' | relative_url }}">Exercise 1 solutions</a>
+    {% elsif book_str == '3.27' %}
+    · <a href="{{ '/class11/modulus/physics/phase1/physics-ph1/typed/exercise-1-solutions-3.27/' | relative_url }}">Exercise 1 solutions</a>
+    {% elsif book_str == '3.28' %}
+    · <a href="{{ '/class11/modulus/physics/phase1/physics-ph1/typed/exercise-1-solutions-3.28/' | relative_url }}">Exercise 1 solutions</a>
+    {% elsif book_str == '3.33' %}
+    · <a href="{{ '/class11/modulus/physics/phase1/physics-ph1/typed/exercise-2-solutions-3.33/' | relative_url }}">Exercise 2 solutions</a>
+    {% elsif book_str == '3.34' %}
+    · <a href="{{ '/class11/modulus/physics/phase1/physics-ph1/typed/exercise-2-solutions-3.34/' | relative_url }}">Exercise 2 solutions</a>
+    {% elsif book_str == '3.35' %}
+    · <a href="{{ '/class11/modulus/physics/phase1/physics-ph1/typed/exercise-2-solutions-3.35/' | relative_url }}">Exercise 2 solutions</a>
+    {% elsif book_str == '4.15' %}
+    · <a href="#typed">Typed questions</a>
+    {% elsif book_str == '4.19' %}
+    · <a href="{{ '/class11/modulus/physics/phase1/physics-ph1/typed/exercise-1-solutions-4.19/' | relative_url }}">Exercise 1 solutions</a>
+    {% elsif book_str == '4.40' %}
+    · <a href="{{ '/class11/modulus/physics/phase1/physics-ph1/typed/jee-main-solutions-4-40/' | relative_url }}">JEE Main PYQ solutions</a>
+    {% elsif book_str == '4.41' %}
+    · <a href="{{ '/class11/modulus/physics/phase1/physics-ph1/typed/jee-main-solutions-4-41/' | relative_url }}">JEE Main 2024 PYQ solutions</a>
+    {% else %}
+    {% assign jee_pyq_ch3 = "3.52,3.53,3.54,3.55,3.56,3.57,3.58,3.59,3.60,3.61,3.62,3.63,3.64,3.65" | split: "," %}
+    {% if jee_pyq_ch3 contains book_str %}
+    {% assign jee_slug = book_str | replace: '.', '-' | prepend: 'jee-main-solutions-' %}
+    · <a href="{{ '/class11/modulus/physics/phase1/physics-ph1/typed/' | append: jee_slug | append: '/' | relative_url }}">JEE Main PYQ solutions</a>
+    {% elsif book_str == '3.66' or book_str == '3.67' %}
+    {% assign jee_slug = book_str | replace: '.', '-' | prepend: 'jee-advanced-solutions-' %}
+    · <a href="{{ '/class11/modulus/physics/phase1/physics-ph1/typed/' | append: jee_slug | append: '/' | relative_url }}">JEE Advanced PYQ solutions</a>
+    {% endif %}
+    {% endif %}
+    · <a href="{{ '/class11/modulus/physics/phase1/physics-ph1/topic-index/' | relative_url }}">Topic index</a>
+    · type 4.37 or a scan number · arrow keys ← → to turn pages
+  </p>
+
+  {% assign sol_url = '' %}
+  {% assign sol_label = '' %}
+  {% if book_str == '1.17' or book_str == '1.18' %}
+    {% assign sol_url = '/class11/modulus/physics/phase1/physics-ph1/typed/intext-4-solutions-1.17/' %}
+    {% assign sol_label = 'Intext 4 solutions (Q31–40) · Chapter 1' %}
+  {% elsif book_str == '3.3' or book_str == '3.4' %}
+    {% assign sol_url = '/class11/modulus/physics/phase1/physics-ph1/typed/intext-1-solutions-3.3/' %}
+    {% assign sol_label = 'Intext 1 solutions (Q1–10) · Chapter 3' %}
+  {% elsif book_str == '2.4' %}
+    {% assign sol_url = '/class11/modulus/physics/phase1/physics-ph1/typed/intext-1-solutions-2.4/' %}
+    {% assign sol_label = 'Intext 1 solutions (Q1–10) · Chapter 2' %}
+  {% elsif book_str == '2.14' %}
+    {% assign sol_url = '/class11/modulus/physics/phase1/physics-ph1/typed/intext-3-solutions-2.14/' %}
+    {% assign sol_label = 'Intext 3 solutions (Q21–30) · Chapter 2' %}
+  {% elsif book_str == '2.9' or book_str == '2.10' %}
+    {% assign sol_url = '/class11/modulus/physics/phase1/physics-ph1/typed/intext-2-solutions-2.9/' %}
+    {% assign sol_label = 'Intext 2 solutions (Q11–20) · Chapter 2' %}
+  {% elsif book_str == '3.5' %}
+    {% assign sol_url = '/class11/modulus/physics/phase1/physics-ph1/typed/intext-2-solutions-3.5/' %}
+    {% assign sol_label = 'Intext 2 solutions (Q11–20) · Chapter 3' %}
+  {% elsif book_str == '3.8' %}
+    {% assign sol_url = '/class11/modulus/physics/phase1/physics-ph1/typed/intext-3-solutions-3.8/' %}
+    {% assign sol_label = 'Intext 3 solutions (Q21–30) · Chapter 3' %}
+  {% elsif book_str == '3.10' %}
+    {% assign sol_url = '/class11/modulus/physics/phase1/physics-ph1/typed/intext-4-solutions-3.10/' %}
+    {% assign sol_label = 'Intext 4 solutions (Q31–40) · Chapter 3' %}
+  {% elsif book_str == '3.18' %}
+    {% assign sol_url = '/class11/modulus/physics/phase1/physics-ph1/typed/illustrations-28-29-intext-6-3.18/' %}
+    {% assign sol_label = 'Illustrations 28–29 & Intext 6 (Q51–52) solutions · Chapter 3' %}
+  {% elsif book_str == '3.20' %}
+    {% assign sol_url = '/class11/modulus/physics/phase1/physics-ph1/typed/illustrations-31-33-solutions-3.20/' %}
+    {% assign sol_label = 'Illustrations 31–33 solutions · Chapter 3' %}
+  {% elsif book_str == '3.26' %}
+    {% assign sol_url = '/class11/modulus/physics/phase1/physics-ph1/typed/exercise-1-solutions-3.26/' %}
+    {% assign sol_label = 'Exercise 1 solutions (Q1–12) · Chapter 3' %}
+  {% elsif book_str == '3.27' %}
+    {% assign sol_url = '/class11/modulus/physics/phase1/physics-ph1/typed/exercise-1-solutions-3.27/' %}
+    {% assign sol_label = 'Exercise 1 solutions (Q13–21) · Chapter 3' %}
+  {% elsif book_str == '3.28' %}
+    {% assign sol_url = '/class11/modulus/physics/phase1/physics-ph1/typed/exercise-1-solutions-3.28/' %}
+    {% assign sol_label = 'Exercise 1 solutions (Q22–30) · Chapter 3' %}
+  {% elsif book_str == '3.33' %}
+    {% assign sol_url = '/class11/modulus/physics/phase1/physics-ph1/typed/exercise-2-solutions-3.33/' %}
+    {% assign sol_label = 'Exercise 2 solutions (Q19–27) · Chapter 3' %}
+  {% elsif book_str == '3.34' %}
+    {% assign sol_url = '/class11/modulus/physics/phase1/physics-ph1/typed/exercise-2-solutions-3.34/' %}
+    {% assign sol_label = 'Exercise 2 solutions (Q28–34) · Chapter 3' %}
+  {% elsif book_str == '3.35' %}
+    {% assign sol_url = '/class11/modulus/physics/phase1/physics-ph1/typed/exercise-2-solutions-3.35/' %}
+    {% assign sol_label = 'Exercise 2 solutions (Q35–47) · Chapter 3' %}
+  {% elsif book_str == '4.19' %}
+    {% assign sol_url = '/class11/modulus/physics/phase1/physics-ph1/typed/exercise-1-solutions-4.19/' %}
+    {% assign sol_label = 'Exercise 1 solutions (Q1–11) · Chapter 4' %}
+  {% elsif book_str == '4.40' %}
+    {% assign sol_url = '/class11/modulus/physics/phase1/physics-ph1/typed/jee-main-solutions-4-40/' %}
+    {% assign sol_label = 'JEE Main PYQ solutions (Q34–45) · Chapter 4' %}
+  {% elsif book_str == '4.41' %}
+    {% assign sol_url = '/class11/modulus/physics/phase1/physics-ph1/typed/jee-main-solutions-4-41/' %}
+    {% assign sol_label = 'JEE Main 2024 PYQ solutions (Q46–59) · Chapter 4' %}
+  {% else %}
+    {% assign jee_pyq_ch3 = "3.52,3.53,3.54,3.55,3.56,3.57,3.58,3.59,3.60,3.61,3.62,3.63,3.64,3.65" | split: "," %}
+    {% if jee_pyq_ch3 contains book_str %}
+      {% assign jee_slug = book_str | replace: '.', '-' | prepend: 'jee-main-solutions-' %}
+      {% assign sol_url = '/class11/modulus/physics/phase1/physics-ph1/typed/' | append: jee_slug | append: '/' %}
+      {% assign sol_label = 'JEE Main PYQ solutions (p. ' | append: book_str | append: ')' %}
+    {% elsif book_str == '3.66' or book_str == '3.67' %}
+      {% assign jee_slug = book_str | replace: '.', '-' | prepend: 'jee-advanced-solutions-' %}
+      {% assign sol_url = '/class11/modulus/physics/phase1/physics-ph1/typed/' | append: jee_slug | append: '/' %}
+      {% assign sol_label = 'JEE Advanced PYQ solutions (p. ' | append: book_str | append: ')' %}
+    {% endif %}
+  {% endif %}
+
+  {% if sol_url != '' %}
+    {% include pcm_exbook_typed_embed.html url=sol_url label=sol_label %}
+  {% endif %}
+</div>
+{% if chapter and chapter.topics %}
+<aside class="pcm-uam-scan-topicnav pcm-uam-scan-topicnav--dock" aria-label="Index of pages">
+  <details class="pcm-uam-scan-topics">
+    <summary class="pcm-uam-scan-topicnav-title">{{ chapter.short | default: 'Pages' }}</summary>
+    <ol class="pcm-uam-scan-topicnav-list">
+      {% for t in chapter.topics %}
+      <li{% if scan_num >= t.start and scan_num <= t.end %} class="is-active"{% endif %}>
+        <a href="{{ scan_root | append: t.start | append: '/' | relative_url }}">
+          <span class="pcm-uam-scan-topicnav-range">p.&nbsp;{{ t.book }}{% if t.book_end %}–{{ t.book_end }}{% endif %}</span>
+          <span class="pcm-uam-scan-topicnav-name">{{ t.name }}</span>
+        </a>
+      </li>
+      {% endfor %}
+    </ol>
+  </details>
+</aside>
+{% endif %}
+</div>
+<script type="application/json" id="pcm-phyph1-jump-map">{ {% for p in site.data.phyph1_scans.pages %}"{{ p.book_page }}":{{ p.scan }}{% unless forloop.last %},{% endunless %}{% endfor %} }</script>
+<script>
+(function () {
+  var mapEl = document.getElementById('pcm-phyph1-jump-map');
+  var map = {};
+  if (mapEl) {
+    try { map = JSON.parse(mapEl.textContent); } catch (err) { map = {}; }
+  }
+  function resolve(raw, min, max) {
+    var s = String(raw || '').trim().toLowerCase()
+      .replace(/^(p\.?|page|scan)\s*/, '')
+      .replace(/\s+/g, '');
+    if (!s) return null;
+    if (Object.prototype.hasOwnProperty.call(map, s) && s !== 'blank') return map[s];
+    if (!/^\d+$/.test(s)) return null;
+    var n = parseInt(s, 10);
+    if (isNaN(n)) return null;
+    if (!isNaN(min) && n < min) return null;
+    if (!isNaN(max) && n > max) return null;
+    return n;
+  }
+  var forms = document.querySelectorAll('.pcm-uam-scan .pcm-uam-page-jump[data-jump-prefix]');
+  Array.prototype.forEach.call(forms, function (form) {
+    if (form.getAttribute('data-pcm-phyph1-jump')) return;
+    form.setAttribute('data-pcm-phyph1-jump', '1');
+    var input = form.querySelector('.pcm-uam-page-jump__input');
+    if (!input) return;
+    var prefix = form.getAttribute('data-jump-prefix') || '';
+    var suffix = form.getAttribute('data-jump-suffix') || '/';
+    var min = parseInt(form.getAttribute('data-jump-min'), 10);
+    var max = parseInt(form.getAttribute('data-jump-max'), 10);
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var n = resolve(input.value, min, max);
+      if (!n) {
+        form.classList.add('is-invalid');
+        input.setAttribute('aria-invalid', 'true');
+        input.title = 'Try a book page such as 4.37, or a scan number';
+        return;
+      }
+      form.classList.remove('is-invalid');
+      input.removeAttribute('aria-invalid');
+      window.location.href = prefix + n + suffix;
+    });
+  });
+})();
+</script>

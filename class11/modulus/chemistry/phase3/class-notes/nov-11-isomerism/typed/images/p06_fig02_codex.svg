@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="27 8 484 208" role="img" aria-labelledby="t">
+  <title id="t">Example (iv): exocyclic C=C with CHCl vs CH2 ring paths can exhibit geometrical isomerism</title>
+  <rect x="27" y="8" width="484" height="208" fill="#fff"/>
+  <!-- left substituents -->
+  <text x="50" y="52" text-anchor="middle" font-size="20" fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">H</text>
+  <text x="50" y="152" text-anchor="middle" font-size="20" fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">Cl</text>
+  <line x1="64" y1="60" x2="108" y2="88" stroke="#1e3a8a" stroke-width="2.2" stroke-linecap="round"/>
+  <line x1="66" y1="138" x2="108" y2="112" stroke="#1e3a8a" stroke-width="2.2" stroke-linecap="round"/>
+  <!-- C=C -->
+  <text x="120" y="108" text-anchor="middle" font-size="22" font-weight="700" fill="#0f172a" font-family="Georgia, 'Times New Roman', serif">C</text>
+  <line x1="132" y1="94" x2="154" y2="94" stroke="#0f172a" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="132" y1="102" x2="154" y2="102" stroke="#0f172a" stroke-width="2.4" stroke-linecap="round"/>
+  <text x="166" y="108" text-anchor="middle" font-size="22" font-weight="700" fill="#0f172a" font-family="Georgia, 'Times New Roman', serif">C</text>
+  <!-- bonds from right C to circle rims (stop before text) -->
+  <line x1="178" y1="92" x2="208" y2="66" stroke="#1e3a8a" stroke-width="2.2" stroke-linecap="round"/>
+  <line x1="178" y1="108" x2="208" y2="138" stroke="#1e3a8a" stroke-width="2.2" stroke-linecap="round"/>
+  <!-- circled CHCl (x) -->
+  <circle cx="234" cy="52" r="28" fill="#fff" stroke="#64748b" stroke-width="1.6"/>
+  <text x="234" y="58" text-anchor="middle" font-size="15" fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">CHCl</text>
+  <text x="270" y="30" text-anchor="start" font-size="15" fill="#0f172a" font-family="Georgia, 'Times New Roman', serif">x</text>
+  <!-- circled CH2 (y) -->
+  <circle cx="234" cy="152" r="28" fill="#fff" stroke="#64748b" stroke-width="1.6"/>
+  <text x="234" y="158" text-anchor="middle" font-size="15" fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">CH<tspan baseline-shift="sub" font-size="11">2</tspan></text>
+  <text x="270" y="178" text-anchor="start" font-size="15" fill="#0f172a" font-family="Georgia, 'Times New Roman', serif">y</text>
+  <!-- closing CH2 of ring — bonds stop at circle rims -->
+  <line x1="260" y1="66" x2="308" y2="100" stroke="#1e3a8a" stroke-width="2.2" stroke-linecap="round"/>
+  <line x1="260" y1="138" x2="308" y2="108" stroke="#1e3a8a" stroke-width="2.2" stroke-linecap="round"/>
+  <text x="334" y="112" text-anchor="middle" font-size="15" fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">CH<tspan baseline-shift="sub" font-size="11">2</tspan></text>
+  <!-- conditions below clear of Cl / circles -->
+  <text x="58" y="198" text-anchor="middle" font-size="15" fill="#b45309" font-family="Georgia, 'Times New Roman', serif">a &#8800; b</text>
+  <text x="234" y="198" text-anchor="middle" font-size="15" fill="#b45309" font-family="Georgia, 'Times New Roman', serif">x &#8800; y</text>
+  <!-- verdict well clear of terminal CH2 -->
+  <text x="410" y="104" text-anchor="start" font-size="17" fill="#047857" font-family="Georgia, 'Times New Roman', serif">Can exhibit</text>
+  <text x="410" y="128" text-anchor="start" font-size="16" fill="#475569" font-family="Georgia, 'Times New Roman', serif">(iv)</text>
+</svg>

@@ -1,0 +1,166 @@
+{% comment %}
+  Embedded Physics Phase 2 phase-book scan with prev/next navigation,
+  a "Go to" jump box (printed page 5.31 or scan number) and a chapter topic list.
+  Images served from S3 (keys named __Page_NNN.png).
+  Printed-page map: _data/phyph2_pages.yml. Topics: _data/phyph2_topics.yml.
+  Usage: {% include pcm_phyph2_scan.html page=1 total=166 title="Phys Ph-2 Book" %}
+{% endcomment %}
+{% assign p = include.page | plus: 0 %}
+{% assign total = include.total | plus: 0 %}
+{% assign title = include.title | default: "Phys Ph-2 Book" %}
+{% assign base = '/class11/modulus/physics/phase2/phase-book' %}
+{% assign scan_root = base | append: '/scan/scan-page-' %}
+{% assign img_root = 'https://pcm-content-adv-2.s3.us-east-1.amazonaws.com/class11/physics/phase2/phase-book/scans/__Page_' %}
+{% assign prev_page = p | minus: 1 %}
+{% assign next_page = p | plus: 1 %}
+{% assign chapter = nil %}
+{% for c in site.data.phyph2_topics %}
+  {% if p >= c.start and p <= c.end %}{% assign chapter = c %}{% endif %}
+{% endfor %}
+{% assign printed = nil %}
+{% assign printed_prev = nil %}
+{% assign printed_next = nil %}
+{% for page_ch in site.data.phyph2_pages %}
+  {% if p >= page_ch.scan_start and p <= page_ch.scan_end %}
+    {% assign book_n = p | minus: page_ch.offset %}
+    {% assign printed = page_ch.chapter | append: '.' | append: book_n %}
+  {% endif %}
+  {% if prev_page >= page_ch.scan_start and prev_page <= page_ch.scan_end %}
+    {% assign book_n_prev = prev_page | minus: page_ch.offset %}
+    {% assign printed_prev = page_ch.chapter | append: '.' | append: book_n_prev %}
+  {% endif %}
+  {% if next_page >= page_ch.scan_start and next_page <= page_ch.scan_end %}
+    {% assign book_n_next = next_page | minus: page_ch.offset %}
+    {% assign printed_next = page_ch.chapter | append: '.' | append: book_n_next %}
+  {% endif %}
+{% endfor %}
+
+<div class="pcm-uam-scan-layout">
+<div class="pcm-uam-scan pcm-cpp-scan" data-book-page="{{ p }}" data-pdf-page="{{ p }}"{% if printed %} data-printed-page="{{ printed }}"{% endif %}>
+  <nav class="pcm-uam-scan-nav" aria-label="Scan page navigation">
+    {% if p > 1 %}
+    <a class="pcm-uam-scan-nav-btn" href="{{ scan_root | append: prev_page | append: '/' | relative_url }}" rel="prev">{% if printed_prev %}← {{ printed_prev }}{% else %}← scan&nbsp;{{ prev_page }}{% endif %}</a>
+    {% else %}
+    <span class="pcm-uam-scan-nav-btn pcm-uam-scan-nav-btn--disabled" aria-hidden="true">←</span>
+    {% endif %}
+    <span class="pcm-uam-scan-nav-label">{{ title }} <span class="pcm-uam-scan-meta">{% if printed %}· p.&nbsp;{{ printed }} · scan {{ p }}/{{ total }}{% else %}· scan {{ p }}/{{ total }}{% endif %}{% if chapter %} · Ch&nbsp;{{ chapter.chapter }}{% endif %}</span></span>
+    <form class="pcm-uam-page-jump pcm-uam-page-jump--book" role="search" aria-label="Go to book page or scan" data-jump-prefix="{{ scan_root | relative_url }}" data-jump-suffix="/" data-jump-min="1" data-jump-max="{{ total }}" data-page-map='[{% for page_ch in site.data.phyph2_pages %}{"c":{{ page_ch.chapter }},"off":{{ page_ch.offset }},"b0":{{ page_ch.book_start }},"b1":{{ page_ch.book_end }}}{% unless forloop.last %},{% endunless %}{% endfor %}]'>
+      <label class="pcm-uam-page-jump__label" for="pcm-phyph2-jump-input">Go to</label>
+      <input class="pcm-uam-page-jump__input pcm-uam-page-jump__input--book" id="pcm-phyph2-jump-input" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" placeholder="{% if printed %}{{ printed }}{% else %}{{ p }}{% endif %}" aria-label="Book page such as 5.31, or scan number" />
+      <button class="pcm-uam-page-jump__go" type="submit">Go</button>
+    </form>
+    {% if p < total %}
+    <a class="pcm-uam-scan-nav-btn" href="{{ scan_root | append: next_page | append: '/' | relative_url }}" rel="next">{% if printed_next %}{{ printed_next }} →{% else %}scan&nbsp;{{ next_page }} →{% endif %}</a>
+    {% else %}
+    <span class="pcm-uam-scan-nav-btn pcm-uam-scan-nav-btn--disabled" aria-hidden="true">→</span>
+    {% endif %}
+  </nav>
+  {% assign phyph2_typed_root = base | append: '/typed/' %}
+  {% assign phyph2_has_typed = false %}
+  {% for tp in site.data.phyph2_typed.pages %}
+    {% if tp.scan == p %}{% assign phyph2_has_typed = true %}{% endif %}
+  {% endfor %}
+  {% if phyph2_has_typed %}
+  <p class="pcm-uam-typed-toggle">
+    {% assign phyph2_typed_sep = '' %}
+    {% for tp in site.data.phyph2_typed.pages %}
+      {% if tp.scan == p %}
+        {{ phyph2_typed_sep }}<a href="{{ phyph2_typed_root | append: tp.slug | append: '/' | relative_url }}">Typed · {{ tp.title | default: tp.label }}</a>
+        {% assign phyph2_typed_sep = ' · ' %}
+      {% endif %}
+    {% endfor %}
+  </p>
+  {% endif %}
+  <figure class="pcm-uam-scan-figure">
+    <img
+      class="pcm-uam-scan-img"
+      src="{{ img_root }}{{ p | prepend: '000' | slice: -3, 3 }}.png"
+      alt="{{ title }} — {% if printed %}p. {{ printed }} (scan {{ p }}){% else %}scan {{ p }}{% endif %}"
+      loading="lazy"
+      decoding="async"
+    />
+  </figure>
+  <p class="pcm-uam-scan-foot">
+    <a href="{{ base | append: '/scan/' | relative_url }}">All scans</a>
+    {% if chapter and chapter.map %}· <a href="{{ chapter.map | relative_url }}">{{ chapter.short | default: 'Chapter' }} topic map</a>{% endif %}
+    · <a href="{{ base | append: '/topic-index/' | relative_url }}">Topic index</a>
+    · <a href="{{ base | append: '/' | relative_url }}">Phase-book hub</a>
+    {% if phyph2_has_typed %}
+    {% for tp in site.data.phyph2_typed.pages %}
+      {% if tp.scan == p %}
+    · <a href="{{ phyph2_typed_root | append: tp.slug | append: '/' | relative_url }}">Typed · {{ tp.title | default: tp.label }}</a>
+      {% endif %}
+    {% endfor %}
+    {% else %}
+    · <span class="pcm-uam-typed-none">Typed page not available</span>
+    {% endif %}
+    · type 5.31 or a scan number · arrow keys ← →
+  </p>
+</div>
+{% if chapter and chapter.topics %}
+<aside class="pcm-uam-scan-topicnav" aria-label="Jump to topic">
+  <p class="pcm-uam-scan-topicnav-title">{{ chapter.short | default: 'Topics' }}</p>
+  <ol class="pcm-uam-scan-topicnav-list">
+    {% for t in chapter.topics %}
+    <li{% if p >= t.start and p <= t.end %} class="is-active"{% endif %}>
+      <a href="{{ scan_root | append: t.start | append: '/' | relative_url }}">
+        <span class="pcm-uam-scan-topicnav-range">p.&nbsp;{{ t.book }}{% if t.book_end %}–{{ t.book_end }}{% endif %} <span class="pcm-uam-scan-topicnav-scan">(scan {{ t.start }}{% if t.end != t.start %}–{{ t.end }}{% endif %})</span></span>
+        <span class="pcm-uam-scan-topicnav-name">{{ t.name }}</span>
+      </a>
+    </li>
+    {% endfor %}
+  </ol>
+</aside>
+{% endif %}
+</div>
+
+<script>
+(function () {
+  function resolvePhyph2Jump(raw, map, min, max) {
+    var s = String(raw || '').trim().toLowerCase().replace(/^p\.?\s*/, '').replace(/^page\s+/, '');
+    if (!s) return null;
+    var dotted = s.match(/^(\d+)\.(\d+)$/);
+    if (dotted) {
+      var ch = parseInt(dotted[1], 10);
+      var n = parseInt(dotted[2], 10);
+      for (var i = 0; i < map.length; i++) {
+        if (map[i].c === ch && n >= map[i].b0 && n <= map[i].b1) return map[i].off + n;
+      }
+      return null;
+    }
+    if (!/^\d+$/.test(s)) return null;
+    var scan = parseInt(s, 10);
+    if (isNaN(scan)) return null;
+    if (!isNaN(min) && scan < min) return null;
+    if (!isNaN(max) && scan > max) return null;
+    return scan;
+  }
+
+  var forms = document.querySelectorAll('.pcm-uam-page-jump[data-jump-prefix]');
+  Array.prototype.forEach.call(forms, function (form) {
+    if (form.dataset.pcmScanJumpInit) return;
+    form.dataset.pcmScanJumpInit = '1';
+    var input = form.querySelector('.pcm-uam-page-jump__input');
+    if (!input) return;
+    var prefix = form.getAttribute('data-jump-prefix') || '';
+    var suffix = form.getAttribute('data-jump-suffix') || '/';
+    var min = parseInt(form.getAttribute('data-jump-min'), 10);
+    var max = parseInt(form.getAttribute('data-jump-max'), 10);
+    var map = [];
+    try { map = JSON.parse(form.getAttribute('data-page-map') || '[]'); } catch (err) { map = []; }
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var n = map.length ? resolvePhyph2Jump(input.value, map, min, max) : parseInt(input.value, 10);
+      if (!n || isNaN(n)) {
+        form.classList.add('is-invalid');
+        input.setAttribute('aria-invalid', 'true');
+        input.title = 'Try a book page such as 5.31, or a scan number';
+        return;
+      }
+      form.classList.remove('is-invalid');
+      input.removeAttribute('aria-invalid');
+      window.location.href = prefix + n + suffix;
+    });
+  });
+})();
+</script>

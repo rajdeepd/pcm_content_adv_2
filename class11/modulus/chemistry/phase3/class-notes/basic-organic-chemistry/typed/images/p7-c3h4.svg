@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 148" role="img" aria-labelledby="p7cT">
+  <title id="p7cT">Three drawings of C3H4. A chain with a triple bond, an open chain of two bonds meeting at a peak with both bonds double, and a three-membered ring with the double bond along the base</title>
+  <g fill="none" stroke="#1e40af" stroke-width="2.4" stroke-linecap="butt" stroke-linejoin="round">
+    <path d="M14.5 84.9 L98.5 26.9"/>
+    <path d="M18.0 90.0 L102.0 32.0"/>
+    <path d="M21.5 95.1 L105.5 37.1"/>
+    <path d="M102.0 32.0 L178.0 90.0"/>
+    <path d="M210.0 108.0 L246.0 45.6 L282.0 108.0"/>
+    <path d="M221.7 99.8 L244.7 59.8"/>
+    <path d="M247.3 59.8 L270.3 99.8"/>
+    <path d="M340.0 108.0 L412.0 108.0 L376.0 45.6 Z"/>
+    <path d="M352.0 101.0 L400.0 101.0"/>
+  </g>
+  <g fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif" font-size="15">
+    <text x="88" y="138">(i)</text>
+    <text x="232" y="138">(ii)</text>
+    <text x="360" y="138">(iii)</text>
+  </g>
+</svg>

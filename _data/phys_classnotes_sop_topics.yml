@@ -1,0 +1,38 @@
+# Physics Phase 2 — System of Particles / Centre of Mass class notes
+# Site pages 1–4 map to Book 2 v3 pages 42–45; pages 5–9 map to 47–51
+- name: "Two-block leftover; definition of r_cm"
+  start: 1
+  end: 1
+  slug: "rcm-definition"
+- name: "CM components; moments about the CM"
+  start: 2
+  end: 2
+  slug: "cm-components"
+- name: "Mass moment and linear momentum"
+  start: 3
+  end: 3
+  slug: "mass-moment"
+- name: "F_net = M a_cm; rotating-ring tension"
+  start: 4
+  end: 4
+  slug: "ring-tension"
+- name: "10 kg and 30 kg; CM displacement"
+  start: 5
+  end: 5
+  slug: "two-block-shift"
+- name: "CM of a rod; linear density kx"
+  start: 6
+  end: 6
+  slug: "rod-cm"
+- name: "Semicircular ring"
+  start: 7
+  end: 7
+  slug: "semicircle-ring"
+- name: "Circular arc"
+  start: 8
+  end: 8
+  slug: "circular-arc"
+- name: "Semicircular disc"
+  start: 9
+  end: 9
+  slug: "semicircle-disc"

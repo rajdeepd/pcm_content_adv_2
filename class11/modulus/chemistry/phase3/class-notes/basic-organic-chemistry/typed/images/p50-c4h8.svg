@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="26 28 263 110" width="263" height="110">
+<rect x="26" y="28" width="263" height="110" fill="#ffffff"/>
+<line x1="40.0" y1="80.0" x2="67.7" y2="64.0" stroke="#1e40af" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="47.2" y1="82.2" x2="66.0" y2="71.3" stroke="#1e40af" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="67.7" y1="64.0" x2="95.4" y2="80.0" stroke="#1e40af" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="95.4" y1="80.0" x2="123.1" y2="64.0" stroke="#1e40af" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="220.0" y1="80.0" x2="247.7" y2="64.0" stroke="#1e40af" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="227.2" y1="82.2" x2="246.0" y2="71.3" stroke="#1e40af" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="247.7" y1="64.0" x2="275.4" y2="80.0" stroke="#1e40af" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="247.7" y1="64.0" x2="247.7" y2="42.0" stroke="#1e40af" stroke-width="2.2" stroke-linecap="round"/>
+<text x="85.0" y="120.0" font-family="Georgia, 'Times New Roman', serif" font-size="15" fill="#1e293b" text-anchor="middle" font-weight="normal">(a)</text>
+<text x="250.0" y="120.0" font-family="Georgia, 'Times New Roman', serif" font-size="15" fill="#1e293b" text-anchor="middle" font-weight="normal">(b)</text>
+</svg>

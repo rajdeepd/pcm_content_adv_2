@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="200" viewBox="0 0 500 200" font-family="Georgia, serif" role="img">
+  <title>Newman projections of axial and equatorial methylcyclohexane</title>
+  <rect width="500" height="200" fill="#fff"/>
+<circle cx="120" cy="90" r="22" fill="#fff" stroke="#1e3a8a" stroke-width="2"/>
+<line x1="139.1" y1="101.0" x2="161.6" y2="114.0" stroke="#64748b" stroke-width="1.5"/>
+<text x="170.22947341949745" y="123.0" text-anchor="middle" font-size="12" fill="#64748b">H</text>
+<line x1="100.9" y1="101.0" x2="78.4" y2="114.0" stroke="#64748b" stroke-width="1.5"/>
+<text x="69.77052658050256" y="123.0" text-anchor="middle" font-size="12" fill="#64748b">H</text>
+<line x1="120.0" y1="68.0" x2="120.0" y2="42.0" stroke="#64748b" stroke-width="1.5"/>
+<text x="119.99999999999999" y="36.0" text-anchor="middle" font-size="12" fill="#64748b">H</text>
+<line x1="120" y1="90" x2="120.0" y2="130.0" stroke="#047857" stroke-width="1.8"/>
+<text x="120.0" y="146.0" text-anchor="middle" font-size="13" fill="#047857">CH3</text>
+<line x1="120" y1="90" x2="85.4" y2="70.0" stroke="#1e3a8a" stroke-width="1.8"/>
+<text x="74.9666790032092" y="68.0" text-anchor="middle" font-size="13" fill="#1e3a8a">H</text>
+<line x1="120" y1="90" x2="154.6" y2="70.0" stroke="#1e3a8a" stroke-width="1.8"/>
+<text x="165.0333209967908" y="67.99999999999997" text-anchor="middle" font-size="13" fill="#1e3a8a">H</text>
+<circle cx="120" cy="90" r="3" fill="#1e3a8a"/>
+<text x="120" y="175" text-anchor="middle" font-size="14" fill="#047857">CH3 axial</text>
+<circle cx="360" cy="90" r="22" fill="#fff" stroke="#1e3a8a" stroke-width="2"/>
+<line x1="379.1" y1="101.0" x2="401.6" y2="114.0" stroke="#64748b" stroke-width="1.5"/>
+<text x="410.2294734194974" y="123.0" text-anchor="middle" font-size="12" fill="#64748b">H</text>
+<line x1="340.9" y1="101.0" x2="318.4" y2="114.0" stroke="#64748b" stroke-width="1.5"/>
+<text x="309.7705265805026" y="123.0" text-anchor="middle" font-size="12" fill="#64748b">H</text>
+<line x1="360.0" y1="68.0" x2="360.0" y2="42.0" stroke="#64748b" stroke-width="1.5"/>
+<text x="360.0" y="36.0" text-anchor="middle" font-size="12" fill="#64748b">H</text>
+<line x1="360" y1="90" x2="394.6" y2="70.0" stroke="#047857" stroke-width="1.8"/>
+<text x="405.0333209967908" y="67.99999999999997" text-anchor="middle" font-size="13" fill="#047857">CH3</text>
+<line x1="360" y1="90" x2="360.0" y2="130.0" stroke="#1e3a8a" stroke-width="1.8"/>
+<text x="360.0" y="146.0" text-anchor="middle" font-size="13" fill="#1e3a8a">H</text>
+<line x1="360" y1="90" x2="325.4" y2="70.0" stroke="#1e3a8a" stroke-width="1.8"/>
+<text x="314.9666790032092" y="68.0" text-anchor="middle" font-size="13" fill="#1e3a8a">H</text>
+<circle cx="360" cy="90" r="3" fill="#1e3a8a"/>
+<text x="360" y="175" text-anchor="middle" font-size="14" fill="#047857">CH3 equatorial</text>
+</svg>

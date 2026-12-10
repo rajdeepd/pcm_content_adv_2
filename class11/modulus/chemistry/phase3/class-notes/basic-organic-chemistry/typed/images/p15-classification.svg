@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" role="img" aria-labelledby="p15classificationT">
+  <title id="p15classificationT">Tree: organic compounds split into open chain (acyclic) and closed chain (cyclic). Open chain splits into saturated and unsaturated. Closed chain splits into aliphatic and aromatic, each split into homocyclic and heterocyclic. Under the aliphatic pair a pentagon is drawn for homocyclic and a triangle with O marked on it for heterocyclic</title>
+  <g fill="none" stroke="#1e40af" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M360.0 32.0 L150.0 64.0"/>
+    <path d="M360.0 32.0 L500.0 64.0"/>
+    <path d="M150.0 106.0 L75.0 140.0"/>
+    <path d="M150.0 106.0 L225.0 140.0"/>
+    <path d="M500.0 106.0 L410.0 140.0"/>
+    <path d="M500.0 106.0 L615.0 140.0"/>
+    <path d="M410.0 182.0 L350.0 220.0"/>
+    <path d="M410.0 182.0 L470.0 220.0"/>
+    <path d="M615.0 182.0 L565.0 220.0"/>
+    <path d="M615.0 182.0 L672.0 220.0"/>
+    <path d="M320.0 296.0 L350.0 268.0 L380.0 296.0 L380.0 336.0 L320.0 336.0 Z"/>
+    <path d="M464.0 294.0 L442.0 336.0 L486.0 336.0 Z"/>
+    <path d="M461.0 290.0 L469.0 272.0"/>
+    <path d="M467.0 293.0 L475.0 275.0"/>
+    <path d="M486.0 336.0 L500.0 336.0"/>
+  </g>
+  <g fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">
+    <text x="360.0" y="24.0" font-size="16" text-anchor="middle" xml:space="preserve">Classification of organic compound</text>
+    <text x="150.0" y="80.0" font-size="14" text-anchor="middle" xml:space="preserve">Open chain compound</text>
+    <text x="150.0" y="98.0" font-size="14" text-anchor="middle" xml:space="preserve">(Acyclic compound)</text>
+    <text x="500.0" y="80.0" font-size="14" text-anchor="middle" xml:space="preserve">Closed chain compound</text>
+    <text x="500.0" y="98.0" font-size="14" text-anchor="middle" xml:space="preserve">(Cyclic compound)</text>
+    <text x="75.0" y="156.0" font-size="14" text-anchor="middle" xml:space="preserve">Saturated</text>
+    <text x="75.0" y="174.0" font-size="14" text-anchor="middle" xml:space="preserve">compound</text>
+    <text x="225.0" y="156.0" font-size="14" text-anchor="middle" xml:space="preserve">Unsaturated</text>
+    <text x="225.0" y="174.0" font-size="14" text-anchor="middle" xml:space="preserve">compound</text>
+    <text x="410.0" y="156.0" font-size="14" text-anchor="middle" xml:space="preserve">Aliphatic</text>
+    <text x="410.0" y="174.0" font-size="14" text-anchor="middle" xml:space="preserve">compound</text>
+    <text x="615.0" y="156.0" font-size="14" text-anchor="middle" xml:space="preserve">Aromatic</text>
+    <text x="615.0" y="174.0" font-size="14" text-anchor="middle" xml:space="preserve">compound</text>
+    <text x="350.0" y="236.0" font-size="14" text-anchor="middle" xml:space="preserve">Homocyclic</text>
+    <text x="470.0" y="236.0" font-size="14" text-anchor="middle" xml:space="preserve">Heterocyclic</text>
+    <text x="565.0" y="236.0" font-size="14" text-anchor="middle" xml:space="preserve">Homocyclic</text>
+    <text x="672.0" y="236.0" font-size="14" text-anchor="middle" xml:space="preserve">Heterocyclic</text>
+    <text x="478.0" y="268.0" font-size="16" text-anchor="middle" xml:space="preserve">O</text>
+    <text x="510.0" y="341.5" font-size="16" text-anchor="middle" xml:space="preserve">O</text>
+  </g>
+</svg>

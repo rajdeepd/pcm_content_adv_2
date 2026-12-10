@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 150" role="img" aria-labelledby="p36amidesT">
+  <title id="p36amidesT">Primary amide R-C(=O)-NH2. Secondary amide R-C(=O)-NH-R prime with R prime circled as the side chain, N-alkyl. Tertiary amide R-C(=O)-N with circled R prime and R double prime, both side chains, N-alkyl-N-(alkyl) prime</title>
+  <ellipse cx="274.0" cy="64.5" rx="14.0" ry="13" fill="none" stroke="#1e40af" stroke-width="1.6"/>
+  <ellipse cx="504.0" cy="38.5" rx="14.0" ry="13" fill="none" stroke="#1e40af" stroke-width="1.6"/>
+  <ellipse cx="505.5" cy="88.5" rx="15.5" ry="13" fill="none" stroke="#1e40af" stroke-width="1.6"/>
+  <g fill="none" stroke="#1e40af" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M24.5 64.5 L37.5 64.5"/>
+    <path d="M43.3 55.0 L43.3 34.0"/>
+    <path d="M49.7 55.0 L49.7 34.0"/>
+    <path d="M55.5 64.5 L68.5 64.5"/>
+    <path d="M174.5 64.5 L187.5 64.5"/>
+    <path d="M193.3 55.0 L193.3 34.0"/>
+    <path d="M199.7 55.0 L199.7 34.0"/>
+    <path d="M205.5 64.5 L218.5 64.5"/>
+    <path d="M249.5 64.5 L262.5 64.5"/>
+    <path d="M414.5 64.5 L427.5 64.5"/>
+    <path d="M433.3 55.0 L433.3 34.0"/>
+    <path d="M439.7 55.0 L439.7 34.0"/>
+    <path d="M445.5 64.5 L458.5 64.5"/>
+    <path d="M476.0 58.0 L492.0 44.0"/>
+    <path d="M476.0 69.0 L492.0 84.0"/>
+  </g>
+  <g fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">
+    <text x="10.0" y="70.0" font-size="16" xml:space="preserve">R</text>
+    <text x="41.0" y="70.0" font-size="16" xml:space="preserve">C</text>
+    <text x="46.5" y="30.0" font-size="16" text-anchor="middle" xml:space="preserve">O</text>
+    <text x="72.0" y="70.0" font-size="16" xml:space="preserve">NH<tspan dy="4" font-size="11">2</tspan><tspan dy="-4"></tspan></text>
+    <text x="50.0" y="104.0" font-size="13" text-anchor="middle" font-style="italic" xml:space="preserve">1&#176; amide</text>
+    <text x="160.0" y="70.0" font-size="16" xml:space="preserve">R</text>
+    <text x="191.0" y="70.0" font-size="16" xml:space="preserve">C</text>
+    <text x="196.5" y="30.0" font-size="16" text-anchor="middle" xml:space="preserve">O</text>
+    <text x="222.0" y="70.0" font-size="16" xml:space="preserve">NH</text>
+    <text x="266.0" y="70.0" font-size="16" xml:space="preserve">R&#8242;</text>
+    <text x="292.0" y="56.0" font-size="12" font-style="italic" xml:space="preserve">side chain</text>
+    <text x="215.0" y="104.0" font-size="13" text-anchor="middle" font-style="italic" xml:space="preserve">2&#176; amide</text>
+    <text x="215.0" y="122.0" font-size="13" text-anchor="middle" font-style="italic" xml:space="preserve">N-alkyl</text>
+    <text x="400.0" y="70.0" font-size="16" xml:space="preserve">R</text>
+    <text x="431.0" y="70.0" font-size="16" xml:space="preserve">C</text>
+    <text x="436.5" y="30.0" font-size="16" text-anchor="middle" xml:space="preserve">O</text>
+    <text x="462.0" y="70.0" font-size="16" xml:space="preserve">N</text>
+    <text x="496.0" y="44.0" font-size="16" xml:space="preserve">R&#8242;</text>
+    <text x="520.0" y="36.0" font-size="12" font-style="italic" xml:space="preserve">side chain</text>
+    <text x="496.0" y="94.0" font-size="16" xml:space="preserve">R&#8243;</text>
+    <text x="524.0" y="94.0" font-size="12" font-style="italic" xml:space="preserve">side chain</text>
+    <text x="440.0" y="122.0" font-size="13" text-anchor="middle" font-style="italic" xml:space="preserve">3&#176; amide</text>
+    <text x="440.0" y="140.0" font-size="13" text-anchor="middle" font-style="italic" xml:space="preserve">N-alkyl-N-(alkyl)&#8242;</text>
+  </g>
+</svg>

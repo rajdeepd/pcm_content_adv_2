@@ -1,0 +1,89 @@
+{% comment %}
+  Typed-page directory for Maths Phase 1 class notes.
+
+  Pages 1–67 are typed under base. Pages 68–75 are scans only.
+  Pages 76–163 are typed under straight_base (including periodicity, pp. 92–97).
+  Every scan for pp. 1–163 lives under base.
+
+  Usage:
+    {% include pcm_math_classnotes_typed_index.html %}
+{% endcomment %}
+{% assign total = include.total | default: 163 | plus: 0 %}
+{% assign base = include.base | default: '/class11/modulus/maths/phase1/class-notes' %}
+{% assign straight_base = include.straight_base | default: '/class11/modulus/maths/phase1/class-notes/straight-lines' %}
+{% assign scan_root = base | append: '/scan/scan-page-' %}
+{% assign topics_key = include.topics | default: 'maths_classnotes_topics' %}
+{% assign topics = site.data[topics_key] %}
+
+<p class="pcm-typed-cta">
+  <a class="btn btn-primary" href="{{ base | append: '/typed/typed-page-1/' | relative_url }}">Start reading — typed p.&nbsp;1 →</a>
+</p>
+
+<h2 id="topics">Topics</h2>
+
+{% if topics %}
+<table class="pcm-topic-table">
+  <thead>
+    <tr><th>Topic</th><th>Pages</th><th>Read typed</th><th>Scan</th></tr>
+  </thead>
+  <tbody>
+  {% for t in topics %}
+    {% assign start = t.start | plus: 0 %}
+    <tr>
+      <td>{{ t.name }}</td>
+      <td>p.&nbsp;{{ t.start }}{% if t.end != t.start %}–{{ t.end }}{% endif %}</td>
+      <td class="pcm-typed-cell">
+        {% if start <= 67 %}
+          <a href="{{ base | append: '/typed/typed-page-' | append: start | append: '/' | relative_url }}">Typed&nbsp;→</a>
+        {% elsif start >= 76 %}
+          <a href="{{ straight_base | append: '/typed/typed-page-' | append: start | append: '/' | relative_url }}">Typed&nbsp;→</a>
+        {% else %}
+          —
+        {% endif %}
+      </td>
+      <td class="pcm-scan-cell"><a href="{{ scan_root | append: start | append: '/' | relative_url }}">Scan</a></td>
+    </tr>
+  {% endfor %}
+  </tbody>
+</table>
+{% endif %}
+
+<h2 id="pages">Pages</h2>
+
+<table class="pcm-typed-index">
+  <thead>
+    <tr><th>Page</th><th>Topic</th><th>Typed</th><th>Scan</th></tr>
+  </thead>
+  <tbody>
+  {% for p in (1..total) %}
+    {% assign topic = '' %}
+    {% assign is_start = false %}
+    {% if topics %}
+      {% for t in topics %}
+        {% assign t_start = t.start | plus: 0 %}
+        {% assign t_end = t.end | plus: 0 %}
+        {% if p >= t_start and p <= t_end %}
+          {% assign topic = t.name %}
+          {% if p == t_start %}{% assign is_start = true %}{% endif %}
+        {% endif %}
+      {% endfor %}
+    {% endif %}
+    <tr{% if is_start %} class="pcm-typed-index-newtopic"{% endif %}>
+      <td>{{ p }}</td>
+      <td>{{ topic }}</td>
+      <td class="pcm-typed-cell">
+        {% if p <= 67 %}
+          <a href="{{ base | append: '/typed/typed-page-' | append: p | append: '/' | relative_url }}">Typed&nbsp;→</a>
+        {% elsif p >= 76 %}
+          <a href="{{ straight_base | append: '/typed/typed-page-' | append: p | append: '/' | relative_url }}">Typed&nbsp;→</a>
+        {% else %}
+          —
+        {% endif %}
+      </td>
+      <td class="pcm-scan-cell"><a href="{{ scan_root | append: p | append: '/' | relative_url }}">Scan</a></td>
+    </tr>
+  {% endfor %}
+  </tbody>
+</table>
+
+<p>Pages 68–75 (graphs of trig functions) are scans only. Pages 164–208 continue in <a href="{{ straight_base | append: '/typed/' | relative_url }}">Straight Lines typed pages</a>.</p>

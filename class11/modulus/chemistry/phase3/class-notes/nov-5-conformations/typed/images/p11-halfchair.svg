@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 220" role="img" aria-labelledby="p11-halfchairsvg">
+  <title id="p11-halfchairsvg">Half-chair conformation of cyclohexane</title>
+  <rect width="520" height="220" fill="#fff"/>
+  <line x1="60.0" y1="150.0" x2="140.0" y2="70.0" stroke="#1e3a8a" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="140.0" y1="70.0" x2="250.0" y2="120.0" stroke="#1e3a8a" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="250.0" y1="120.0" x2="340.0" y2="90.0" stroke="#1e3a8a" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="340.0" y1="90.0" x2="400.0" y2="150.0" stroke="#1e3a8a" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="400.0" y1="150.0" x2="250.0" y2="180.0" stroke="#1e3a8a" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="250.0" y1="180.0" x2="60.0" y2="150.0" stroke="#1e3a8a" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="250.0" y1="120.0" x2="400.0" y2="150.0" stroke="#1e3a8a" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="4 3"/>
+  <text x="250.0" y="208.0" text-anchor="middle" font-size="14" fill="#334155" font-family="Georgia, 'Times New Roman', serif">half chair</text>
+</svg>

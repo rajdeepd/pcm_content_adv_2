@@ -1,0 +1,164 @@
+{% comment %}
+  Prev/next navigation for Math Ph-1 typed pages.
+  Usage: {% include pcm_mathph1_typed_nav.html book_page="1.1" chapter="1" %}
+  chapter defaults to 1 (Ch1); use chapter="2" for Trigonometric Equations
+  and chapter="3" for Inverse Trigonometric Functions.
+{% endcomment %}
+{% assign book_str = include.book_page | append: '' %}
+{% assign ch_key = include.chapter | default: '' | append: '' %}
+{% if ch_key == '' %}
+  {% assign ch_key = book_str | slice: 0, 1 %}
+{% endif %}
+{% assign typed_root = '/class11/modulus/maths/phase1/mathematics-ph1/typed/page-' %}
+{% assign scan_root = '/class11/modulus/maths/phase1/mathematics-ph1/scan/scan-page-' %}
+{% assign img_root = 'https://pcm-content-adv-2.s3.us-east-1.amazonaws.com/class11/maths/phase1/scans/page-' %}
+{% if ch_key == '3' %}
+  {% assign pages = site.data.mathph1_ch3.pages %}
+{% elsif ch_key == '2' %}
+  {% assign pages = site.data.mathph1_ch2.pages %}
+{% else %}
+  {% assign pages = site.data.mathph1_ch1.pages %}
+{% endif %}
+
+{% assign scan_num = 0 %}
+{% assign display_label = book_str %}
+{% assign has_prev = false %}
+{% assign has_next = false %}
+{% assign prev_slug = '' %}
+{% assign next_slug = '' %}
+{% assign prev_label = '' %}
+{% assign next_label = '' %}
+{% assign place = include.place | default: 'top' %}
+{% assign jump_id = 'pcm-mathph1-jump-' | append: place %}
+
+{% for p in pages %}
+  {% if p.slug == book_str %}
+    {% assign scan_num = p.scan %}
+    {% assign display_label = p.label %}
+    {% assign cur_idx = forloop.index0 %}
+    {% unless forloop.first %}
+      {% assign has_prev = true %}
+    {% endunless %}
+    {% unless forloop.last %}
+      {% assign has_next = true %}
+    {% endunless %}
+  {% endif %}
+{% endfor %}
+
+{% if has_prev %}
+  {% assign prev_idx = cur_idx | minus: 1 %}
+  {% for p in pages %}
+    {% if forloop.index0 == prev_idx %}
+      {% assign prev_slug = p.slug %}
+      {% assign prev_label = p.label %}
+    {% endif %}
+  {% endfor %}
+{% endif %}
+{% if has_next %}
+  {% assign next_idx = cur_idx | plus: 1 %}
+  {% for p in pages %}
+    {% if forloop.index0 == next_idx %}
+      {% assign next_slug = p.slug %}
+      {% assign next_label = p.label %}
+    {% endif %}
+  {% endfor %}
+{% endif %}
+
+<div class="pcm-uam-typed-nav{% if place == 'bottom' %} pcm-mathph4-book-nav{% endif %}" data-book-page="{{ book_str }}" data-scan="{{ scan_num }}" data-chapter="{{ ch_key }}"{% if ch_key == '3' %} data-pcm-mathph1-jump{% endif %}>
+  <nav class="pcm-uam-scan-nav" aria-label="Typed page navigation">
+    {% if has_prev %}
+    <a class="pcm-uam-scan-nav-btn" href="{{ typed_root | append: prev_slug | append: '/' | relative_url }}" rel="prev">&larr;&nbsp;p.&nbsp;{{ prev_label }}</a>
+    {% else %}
+    <span class="pcm-uam-scan-nav-btn pcm-uam-scan-nav-btn--disabled" aria-hidden="true">&larr;</span>
+    {% endif %}
+    <span class="pcm-uam-scan-nav-label">Typed p.&nbsp;{{ display_label }}{% if book_str == '1.36-cont' %} (cont.){% endif %} <span class="pcm-uam-scan-meta">{% if ch_key == '3' %}· scan {{ scan_num }}{% else %}· book layout{% endif %}</span></span>
+    {% if ch_key == '3' %}
+    <form class="pcm-uam-page-jump" role="search" aria-label="Go to book page or scan number">
+      <label class="pcm-uam-page-jump__label" for="{{ jump_id }}">Go to</label>
+      <input class="pcm-uam-page-jump__input pcm-uam-page-jump__input--book" id="{{ jump_id }}" type="text" inputmode="decimal" placeholder="3.6 or 76" aria-label="Book page such as 3.6, or scan number" autocomplete="off" />
+      <button class="pcm-uam-page-jump__go" type="submit">Go</button>
+    </form>
+    {% endif %}
+    {% if has_next %}
+    <a class="pcm-uam-scan-nav-btn" href="{{ typed_root | append: next_slug | append: '/' | relative_url }}" rel="next">p.&nbsp;{{ next_label }}{% if next_slug == '1.36-cont' %} (cont.){% endif %}&nbsp;&rarr;</a>
+    {% else %}
+    <span class="pcm-uam-scan-nav-btn pcm-uam-scan-nav-btn--disabled" aria-hidden="true">&rarr;</span>
+    {% endif %}
+  </nav>
+  {% if place != 'bottom' %}
+  <p class="pcm-uam-typed-toggle">
+    <a href="{{ '/class11/modulus/maths/phase1/mathematics-ph1/typed/' | relative_url }}">All typed pages</a>
+    · <a href="{{ scan_root | append: scan_num | append: '/' | relative_url }}">Open scan p.&nbsp;{{ display_label }}</a>
+  </p>
+  {% endif %}
+</div>
+
+{% if place != 'bottom' %}
+{% assign pad = scan_num | prepend: '000' | slice: -3, 3 %}
+{% if ch_key == '3' %}
+<details class="pcm-typed-scan" style="margin:0.5rem 0 1.25rem;border:1px solid #cbd5e1;border-radius:8px;background:#f8fafc;overflow:hidden;">
+  <summary style="cursor:pointer;padding:0.6rem 0.9rem;font-weight:600;font-size:0.9rem;color:#334155;background:#eef2f7;font-family:system-ui,-apple-system,sans-serif;list-style:revert;">Original scan — book p.&nbsp;{{ display_label }} (scan {{ scan_num }})</summary>
+  <figure style="margin:0;padding:0.75rem;text-align:center;background:#fff;">
+    <img src="{{ img_root }}{{ pad }}-{{ display_label }}.png" alt="Original scan — book page {{ display_label }} (scan {{ scan_num }})" loading="lazy" decoding="async" style="max-width:640px;width:100%;height:auto;border:1px solid #e2e8f0;border-radius:4px;" />
+  </figure>
+</details>
+<script type="application/json" id="pcm-mathph1-jump-map">{ {% for p in pages %}"{{ p.label }}":"{{ typed_root | append: p.slug | append: '/' | relative_url }}","{{ p.scan }}":"{{ typed_root | append: p.slug | append: '/' | relative_url }}"{% unless forloop.last %},{% endunless %}{% endfor %} }</script>
+<script>
+(function(){
+  var mapEl=document.getElementById('pcm-mathph1-jump-map');
+  if(!mapEl) return;
+  var map;
+  try { map=JSON.parse(mapEl.textContent); } catch(e){ return; }
+  function norm(s){
+    return String(s||'').trim().toLowerCase()
+      .replace(/^(p\.?|page|scan)\s*/,'')
+      .replace(/\s+/g,'');
+  }
+  function go(form){
+    var input=form.querySelector('.pcm-uam-page-jump__input');
+    if(!input) return;
+    var key=norm(input.value);
+    var href=map[key];
+    form.classList.toggle('is-invalid', !href);
+    if(href) window.location.href=href;
+  }
+  document.querySelectorAll('[data-pcm-mathph1-jump] .pcm-uam-page-jump').forEach(function(form){
+    if(form.getAttribute('data-bound')) return;
+    form.setAttribute('data-bound','1');
+    form.addEventListener('submit', function(e){
+      e.preventDefault();
+      go(form);
+    });
+  });
+})();
+</script>
+{% else %}
+<details class="pcm-classnotes-scan-embed pcm-mathph1-scan-embed" id="pcm-scan-embed">
+  <summary>Original scan — p.&nbsp;{{ display_label }} (scan {{ scan_num }})</summary>
+  <figure class="pcm-uam-scan-figure">
+    <a href="{{ scan_root | append: scan_num | append: '/' | relative_url }}">
+      <img
+        class="pcm-uam-scan-img"
+        src="{{ img_root }}{{ pad }}-{{ display_label }}.png"
+        alt="Mathematics Phase 1 — page {{ display_label }} (scan {{ scan_num }})"
+        loading="lazy"
+        decoding="async"
+      />
+    </a>
+  </figure>
+</details>
+<script>
+(function(){
+  var K='pcm-scan-embed-open', el=document.getElementById('pcm-scan-embed');
+  if(el){
+    var stored=localStorage.getItem(K);
+    if(stored==='1') el.setAttribute('open','');
+    else el.removeAttribute('open');
+    el.addEventListener('toggle',function(){
+      localStorage.setItem(K, el.open?'1':'0');
+    });
+  }
+})();
+</script>
+{% endif %}
+{% endif %}

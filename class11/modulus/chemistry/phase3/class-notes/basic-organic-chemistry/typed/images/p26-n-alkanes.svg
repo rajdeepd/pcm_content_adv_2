@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 130" role="img" aria-labelledby="p26nalkanesT">
+  <title id="p26nalkanesT">n-butane drawn as a four-point zigzag rising, falling and rising; n-pentane drawn as a five-point zigzag of two peaks</title>
+  <g fill="none" stroke="#1e40af" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M110.0 62.0 L140.0 20.0 L170.0 62.0 L200.0 20.0"/>
+    <path d="M110.0 118.0 L140.0 84.0 L170.0 118.0 L200.0 84.0 L230.0 118.0"/>
+  </g>
+  <g fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">
+    <text x="10.0" y="44.0" font-size="14" font-style="italic" xml:space="preserve">n-butane</text>
+    <text x="10.0" y="112.0" font-size="14" font-style="italic" xml:space="preserve">n-pentane</text>
+  </g>
+</svg>

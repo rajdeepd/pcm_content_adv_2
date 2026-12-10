@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-57 25 574 164" width="574" height="164">
+<rect x="-57" y="25" width="574" height="164" fill="#ffffff"/>
+<line x1="70.9" y1="54.0" x2="86.9" y2="54.0" stroke="#1e40af" stroke-width="1.9" stroke-linecap="round"/>
+<line x1="49.0" y1="67.0" x2="49.0" y2="85.0" stroke="#1e40af" stroke-width="1.9" stroke-linecap="round"/>
+<line x1="63.7" y1="94.0" x2="79.7" y2="94.0" stroke="#1e40af" stroke-width="1.9" stroke-linecap="round"/>
+<line x1="49.0" y1="107.0" x2="49.0" y2="125.0" stroke="#1e40af" stroke-width="1.9" stroke-linecap="round"/>
+<line x1="70.9" y1="134.0" x2="86.9" y2="134.0" stroke="#1e40af" stroke-width="1.9" stroke-linecap="round"/>
+<line x1="360.9" y1="54.0" x2="376.9" y2="54.0" stroke="#1e40af" stroke-width="1.9" stroke-linecap="round"/>
+<line x1="339.0" y1="67.0" x2="339.0" y2="85.0" stroke="#1e40af" stroke-width="1.9" stroke-linecap="round"/>
+<line x1="353.7" y1="94.0" x2="369.7" y2="94.0" stroke="#1e40af" stroke-width="1.9" stroke-linecap="round"/>
+<line x1="339.0" y1="107.0" x2="339.0" y2="125.0" stroke="#1e40af" stroke-width="1.9" stroke-linecap="round"/>
+<line x1="360.9" y1="134.0" x2="376.9" y2="134.0" stroke="#1e40af" stroke-width="1.9" stroke-linecap="round"/>
+<text x="40.0" y="60.0" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#1e3a8a" text-anchor="start" font-weight="normal">CH<tspan dy="4.8" font-size="12.2">2</tspan></text>
+<text x="90.9" y="60.0" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#1e3a8a" text-anchor="start" font-weight="normal">CN</text>
+<text x="40.0" y="100.0" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#1e3a8a" text-anchor="start" font-weight="normal">CH</text>
+<text x="83.7" y="100.0" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#1e3a8a" text-anchor="start" font-weight="normal">CN</text>
+<text x="40.0" y="140.0" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#1e3a8a" text-anchor="start" font-weight="normal">CH<tspan dy="4.8" font-size="12.2">2</tspan></text>
+<text x="90.9" y="140.0" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#1e3a8a" text-anchor="start" font-weight="normal">CN</text>
+<rect x="33" y="39" width="39.86" height="110" rx="4" fill="none" stroke="#c81e1e" stroke-width="1.6"/>
+<text x="75.0" y="170.0" font-family="Georgia, 'Times New Roman', serif" font-size="15" fill="#1e293b" text-anchor="middle" font-weight="normal">propane-1,2,3-tricarbonitrile</text>
+<text x="330.0" y="60.0" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#1e3a8a" text-anchor="start" font-weight="normal">CH<tspan dy="4.8" font-size="12.2">2</tspan></text>
+<text x="380.9" y="60.0" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#1e3a8a" text-anchor="start" font-weight="normal">COOH</text>
+<text x="330.0" y="100.0" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#1e3a8a" text-anchor="start" font-weight="normal">CH</text>
+<text x="373.7" y="100.0" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#1e3a8a" text-anchor="start" font-weight="normal">COOH</text>
+<text x="330.0" y="140.0" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#1e3a8a" text-anchor="start" font-weight="normal">CH<tspan dy="4.8" font-size="12.2">2</tspan></text>
+<text x="380.9" y="140.0" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#1e3a8a" text-anchor="start" font-weight="normal">COOH</text>
+<rect x="323" y="39" width="39.860000000000014" height="110" rx="4" fill="none" stroke="#c81e1e" stroke-width="1.6"/>
+<text x="375.0" y="170.0" font-family="Georgia, 'Times New Roman', serif" font-size="15" fill="#1e293b" text-anchor="middle" font-weight="normal">propane-1,2,3-tricarboxylic acid</text>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 150" role="img" aria-labelledby="p24chainT">
+  <title id="p24chainT">Six-carbon zigzag: OH up on C2, CHO down on C3, C=O up on C4, and the last carbon written C with =O up and -OH to the right</title>
+  <g fill="none" stroke="#1e40af" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M30.0 100.0 L88.0 62.0 L146.0 100.0 L204.0 62.0 L262.0 100.0"/>
+    <path d="M262.0 100.0 L313.0 69.0"/>
+    <path d="M316.8 50.0 L316.8 34.0"/>
+    <path d="M323.2 50.0 L323.2 34.0"/>
+    <path d="M328.0 62.0 L342.0 62.0"/>
+    <path d="M88.0 62.0 L88.0 40.0"/>
+    <path d="M146.0 100.0 L146.0 120.0"/>
+    <path d="M200.8 62.0 L200.8 42.0"/>
+    <path d="M207.2 62.0 L207.2 42.0"/>
+  </g>
+  <g fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">
+    <text x="320.0" y="68.0" font-size="16" text-anchor="middle" xml:space="preserve">C</text>
+    <text x="320.0" y="30.0" font-size="16" text-anchor="middle" xml:space="preserve">O</text>
+    <text x="345.0" y="68.0" font-size="16" xml:space="preserve">OH</text>
+    <text x="88.0" y="35.0" font-size="16" text-anchor="middle" xml:space="preserve">OH</text>
+    <text x="146.0" y="138.0" font-size="16" text-anchor="middle" xml:space="preserve">CHO</text>
+    <text x="204.0" y="38.0" font-size="16" text-anchor="middle" xml:space="preserve">O</text>
+  </g>
+</svg>

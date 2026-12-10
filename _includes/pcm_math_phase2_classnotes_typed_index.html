@@ -1,0 +1,55 @@
+{% comment %}
+  Page directory for a Maths Phase 2 class-notes "Typed pages" index: a start
+  button plus a Page / Topic / Typed / Scan table. The topic column comes from
+  the section's topic map in _data, so it stays in step with the scan viewer.
+
+  Usage:
+    {% include pcm_math_phase2_classnotes_typed_index.html total=13
+       base="/class11/modulus/maths/phase2/class-notes/sets-relations"
+       topics="maths_phase2_classnotes_sets_relations_topics" %}
+{% endcomment %}
+{% assign total = include.total | plus: 0 %}
+{% assign first = include.first | default: 1 | plus: 0 %}
+{% assign base = include.base | default: '/class11/modulus/maths/phase2/class-notes' %}
+{% assign typed_root = base | append: '/typed/typed-page-' %}
+{% assign scan_root = base | append: '/scan/scan-page-' %}
+{% assign topics = site.data[include.topics] %}
+{% assign has_dates = false %}
+{% for t in topics %}{% if t.date %}{% assign has_dates = true %}{% endif %}{% endfor %}
+
+<p class="pcm-typed-cta">
+  <a class="btn btn-primary" href="{{ typed_root | append: first | append: '/' | relative_url }}">Start reading — typed p.&nbsp;{{ first }} →</a>
+</p>
+
+<table class="pcm-typed-index">
+  <thead>
+    <tr>{% if has_dates %}<th>Date</th>{% endif %}<th>Page</th><th>Topic</th><th>Typed</th><th>Scan</th></tr>
+  </thead>
+  <tbody>
+  {% for p in (first..total) %}
+    {% assign topic = '' %}
+    {% assign topic_date = '' %}
+    {% assign is_start = false %}
+    {% if topics %}
+      {% for t in topics %}
+        {% if p >= t.start and p <= t.end %}
+          {% assign topic = t.name %}
+          {% assign topic_date = t.date %}
+          {% if p == t.start %}{% assign is_start = true %}{% endif %}
+        {% endif %}
+      {% endfor %}
+    {% endif %}
+    {% comment %}Only print the date when it changes, so each class reads as one block.{% endcomment %}
+    {% assign show_date = topic_date %}
+    {% if topic_date == prev_date %}{% assign show_date = '' %}{% endif %}
+    {% assign prev_date = topic_date %}
+    <tr{% if is_start %} class="pcm-typed-index-newtopic"{% endif %}>
+      {% if has_dates %}<td class="pcm-topic-date">{{ show_date }}</td>{% endif %}
+      <td>{{ p }}</td>
+      <td>{{ topic }}</td>
+      <td class="pcm-typed-cell"><a href="{{ typed_root | append: p | append: '/' | relative_url }}">Typed&nbsp;→</a></td>
+      <td class="pcm-scan-cell"><a href="{{ scan_root | append: p | append: '/' | relative_url }}">Scan</a></td>
+    </tr>
+  {% endfor %}
+  </tbody>
+</table>

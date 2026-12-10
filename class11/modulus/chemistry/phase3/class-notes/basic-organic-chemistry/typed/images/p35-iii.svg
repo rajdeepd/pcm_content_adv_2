@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 110" role="img" aria-labelledby="p35iiiT">
+  <title id="p35iiiT">H-C(=O)-O-C(=O)-CH3, ethanoic methanoic anhydride, opens to H-C(=O)-OH plus CH3-C(=O)-OH</title>
+  <defs><marker id="a35iii" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#1e40af"/></marker></defs>
+  <g fill="none" stroke="#1e40af" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M25.5 58.5 L38.5 58.5"/>
+    <path d="M44.3 49.0 L44.3 26.0"/>
+    <path d="M50.7 49.0 L50.7 26.0"/>
+    <path d="M56.5 58.5 L69.5 58.5"/>
+    <path d="M89.0 58.5 L102.0 58.5"/>
+    <path d="M107.8 49.0 L107.8 26.0"/>
+    <path d="M114.2 49.0 L114.2 26.0"/>
+    <path d="M120.0 58.5 L133.0 58.5"/>
+    <path d="M178.5 58.0 L216.5 58.0" stroke-width="2.1" marker-end="url(#a35iii)"/>
+    <path d="M242.0 58.5 L255.0 58.5"/>
+    <path d="M260.8 49.0 L260.8 26.0"/>
+    <path d="M267.2 49.0 L267.2 26.0"/>
+    <path d="M273.0 58.5 L286.0 58.5"/>
+    <path d="M379.5 58.5 L392.5 58.5"/>
+    <path d="M398.3 49.0 L398.3 26.0"/>
+    <path d="M404.7 49.0 L404.7 26.0"/>
+    <path d="M410.5 58.5 L423.5 58.5"/>
+  </g>
+  <g fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">
+    <text x="10.0" y="64.0" font-size="16" xml:space="preserve">H</text>
+    <text x="42.0" y="64.0" font-size="16" xml:space="preserve">C</text>
+    <text x="47.5" y="22.0" font-size="16" text-anchor="middle" xml:space="preserve">O</text>
+    <text x="73.0" y="64.0" font-size="16" xml:space="preserve">O</text>
+    <text x="105.5" y="64.0" font-size="16" xml:space="preserve">C</text>
+    <text x="111.0" y="22.0" font-size="16" text-anchor="middle" xml:space="preserve">O</text>
+    <text x="136.5" y="64.0" font-size="16" xml:space="preserve">CH<tspan dy="4" font-size="11">3</tspan><tspan dy="-4"></tspan></text>
+    <text x="10.0" y="96.0" font-size="13" font-style="italic" xml:space="preserve">Ethanoic methanoic anhydride</text>
+    <text x="226.5" y="64.0" font-size="16" xml:space="preserve">H</text>
+    <text x="258.5" y="64.0" font-size="16" xml:space="preserve">C</text>
+    <text x="264.0" y="22.0" font-size="16" text-anchor="middle" xml:space="preserve">O</text>
+    <text x="289.5" y="64.0" font-size="16" xml:space="preserve">OH</text>
+    <text x="330.0" y="64.0" font-size="16" xml:space="preserve">+</text>
+    <text x="346.0" y="64.0" font-size="16" xml:space="preserve">CH<tspan dy="4" font-size="11">3</tspan><tspan dy="-4"></tspan></text>
+    <text x="396.0" y="64.0" font-size="16" xml:space="preserve">C</text>
+    <text x="401.5" y="22.0" font-size="16" text-anchor="middle" xml:space="preserve">O</text>
+    <text x="427.0" y="64.0" font-size="16" xml:space="preserve">OH</text>
+  </g>
+</svg>

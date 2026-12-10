@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120.0 80.0" width="120.0" height="80.0" role="img">
+<title>2-Ethyl-3-methylbut-2-enedioic anhydride</title>
+<rect width="120.0" height="80.0" fill="#ffffff"/>
+<g fill="none" stroke="#1a1a1a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+<line x1="30.0" y1="50.0" x2="50.0" y2="28.0"/>
+<line x1="50.0" y1="28.0" x2="80.0" y2="28.0"/>
+<line x1="80.0" y1="28.0" x2="100.0" y2="50.0"/>
+<line x1="100.0" y1="50.0" x2="65.0" y2="66.0"/>
+<line x1="65.0" y1="66.0" x2="30.0" y2="50.0"/>
+<line x1="50.0" y1="28.0" x2="40.0" y2="14.0"/>
+<line x1="40.0" y1="14.0" x2="28.0" y2="20.0"/>
+<line x1="80.0" y1="28.0" x2="90.0" y2="14.0"/>
+<line x1="50.0" y1="29.2" x2="80.0" y2="29.2"/>
+<line x1="50.0" y1="26.8" x2="80.0" y2="26.8"/>
+<line x1="30.8" y1="49.1" x2="18.8" y2="39.1"/>
+<line x1="29.2" y1="50.9" x2="17.2" y2="40.9"/>
+<line x1="100.8" y1="50.9" x2="112.8" y2="40.9"/>
+<line x1="99.2" y1="49.1" x2="111.2" y2="39.1"/>
+</g>
+<g fill="#1a1a1a" font-family="Times New Roman, Times, serif" font-size="13">
+<text x="12.0" y="38.0" text-anchor="end">O</text>
+<text x="118.0" y="38.0" text-anchor="start">O</text>
+<text x="65.0" y="78.0" text-anchor="middle">O</text>
+<text x="46.0" y="12.0" text-anchor="end">Et</text>
+<text x="96.0" y="12.0" text-anchor="start">Me</text>
+</g>
+</svg>

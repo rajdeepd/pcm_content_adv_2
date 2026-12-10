@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 170" role="img">
+<title>Illustration 3: iodomethyl cyclopentanesulfonic acid and a substituted cyclohexanol</title>
+<g fill="none" stroke="#1a1a1a" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round">
+<line x1="70.0" y1="42.0" x2="96.6" y2="61.3"/>
+<line x1="96.6" y1="61.3" x2="86.5" y2="92.7"/>
+<line x1="86.5" y1="92.7" x2="53.5" y2="92.7"/>
+<line x1="53.5" y1="92.7" x2="43.4" y2="61.3"/>
+<line x1="43.4" y1="61.3" x2="70.0" y2="42.0"/>
+<line x1="70.0" y1="40.0" x2="70.0" y2="24.0"/>
+<line x1="96.6" y1="61.3" x2="112.6" y2="65.3"/>
+<line x1="86.5" y1="92.7" x2="100.5" y2="104.7"/>
+<line x1="230.0" y1="46.0" x2="257.7" y2="62.0"/>
+<line x1="257.7" y1="62.0" x2="257.7" y2="94.0"/>
+<line x1="257.7" y1="94.0" x2="230.0" y2="110.0"/>
+<line x1="230.0" y1="110.0" x2="202.3" y2="94.0"/>
+<line x1="202.3" y1="94.0" x2="202.3" y2="62.0"/>
+<line x1="202.3" y1="62.0" x2="230.0" y2="46.0"/>
+<line x1="230.0" y1="46.0" x2="230.0" y2="30.0"/>
+<line x1="257.7" y1="94.0" x2="275.7" y2="102.0"/>
+<line x1="230.0" y1="110.0" x2="230.0" y2="126.0"/>
+<line x1="230.0" y1="126.0" x2="214.0" y2="142.0"/>
+<line x1="230.0" y1="126.0" x2="246.0" y2="142.0"/>
+</g>
+<g fill="#1a1a1a" font-family="Times New Roman, Times, serif" text-anchor="middle">
+<text x="8.0" y="78.0" font-size="13" text-anchor="start">(a)</text>
+<text x="70.0" y="20.0" font-size="11" text-anchor="middle">SO<tspan baseline-shift="sub" font-size="10">3</tspan>H</text>
+<text x="118.6" y="69.3" font-size="13" text-anchor="start">I</text>
+<text x="104.5" y="116.7" font-size="11" text-anchor="start">CH<tspan baseline-shift="sub" font-size="10">3</tspan></text>
+<text x="168.0" y="78.0" font-size="13" text-anchor="start">(b)</text>
+<text x="230.0" y="26.0" font-size="12" text-anchor="middle">CH<tspan baseline-shift="sub" font-size="10">3</tspan></text>
+<text x="281.7" y="106.0" font-size="12" text-anchor="start">OH</text>
+<text x="208.0" y="154.0" font-size="11" text-anchor="middle">CH<tspan baseline-shift="sub" font-size="10">3</tspan></text>
+<text x="252.0" y="154.0" font-size="11" text-anchor="middle">CH<tspan baseline-shift="sub" font-size="10">3</tspan></text>
+<text x="230.0" y="132.0" font-size="11" text-anchor="middle">CH</text>
+</g>
+</svg>

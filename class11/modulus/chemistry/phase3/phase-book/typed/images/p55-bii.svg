@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 60 88" role="img">
+<title>1,4-Dimethylcyclohexane</title>
+<rect width="60" height="88" fill="#ffffff"/>
+<g fill="none" stroke="#1a1a1a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+<polygon points="30.0,24.0 47.3,34.0 47.3,54.0 30.0,64.0 12.7,54.0 12.7,34.0"/>
+<line x1="30.0" y1="24.0" x2="30.0" y2="6.0"/>
+<line x1="30.0" y1="64.0" x2="30.0" y2="82.0"/>
+</g>
+</svg>

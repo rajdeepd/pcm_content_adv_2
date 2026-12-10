@@ -1,0 +1,41 @@
+{% comment %}
+  Physics class-notes figure: scan crop (default) + optional redrawn SVG, with toggle.
+  Usage:
+    {% include pcm_phy_classnotes_figure.html scan="p35-setup.png" drawn="p35-setup.svg" alt="..." width=70 %}
+    {% include pcm_phy_classnotes_figure.html scan="p36-vertical.png" alt="..." %}
+  Toggle script lives in pcm_phy_classnotes_typed_nav.html (once per page).
+{% endcomment %}
+{% assign alt = include.alt | default: "Class notes diagram" %}
+{% assign img_base = include.img_base | default: '/pcm_content_adv_2/class11/modulus/physics/phase1/class-notes/typed/images' %}
+{% assign width = include.width | default: 70 %}
+
+<div class="pcm-classnotes-visual" data-pcm-fig-toggle markdown="0">
+  {% if include.drawn %}
+  <div class="pcm-classnotes-visual-bar" role="group" aria-label="Figure source">
+    <button type="button" class="pcm-classnotes-visual-btn is-active" data-mode="scan">Scan figure</button>
+    <button type="button" class="pcm-classnotes-visual-btn" data-mode="drawn">Redrawn</button>
+  </div>
+  {% endif %}
+  <figure class="pcm-classnotes-figure pcm-classnotes-visual-panel" data-panel="scan">
+    <img
+      class="pcm-classnotes-fig-primary pcm-classnotes-fig-crop"
+      src="{{ img_base }}/{{ include.scan }}"
+      alt="{{ alt }} (from scan)"
+      style="width: {{ width }}%; max-width: {{ width }}%;"
+      loading="lazy"
+      decoding="async"
+    />
+  </figure>
+  {% if include.drawn %}
+  <figure class="pcm-classnotes-figure pcm-classnotes-visual-panel" data-panel="drawn" hidden>
+    <img
+      class="pcm-classnotes-fig-primary pcm-classnotes-fig-svg"
+      src="{{ img_base }}/{{ include.drawn }}"
+      alt="{{ alt }} (redrawn)"
+      style="width: {{ width }}%; max-width: {{ width }}%;"
+      loading="lazy"
+      decoding="async"
+    />
+  </figure>
+  {% endif %}
+</div>

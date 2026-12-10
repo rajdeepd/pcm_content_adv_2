@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="47 12 212 201" role="img" aria-labelledby="t">
+  <title id="t">cis-cyclohexene with sp² carbons</title>
+  <rect x="47" y="12" width="212" height="201" fill="#fff"/>
+  <path d="M 242.4,136.0 L 180.0,172.0 L 117.6,136.0 L 117.6,64.0 L 180.0,28.0 L 242.4,64.0 Z" fill="none" stroke="#1e3a8a" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+  <line x1="125.6" y1="64.0" x2="125.6" y2="136.0" stroke="#1e3a8a" stroke-width="2.2" stroke-linecap="round"/>
+  <line x1="117.6" y1="64.0" x2="79.6" y2="46.0" stroke="#1e3a8a" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="117.6" y1="136.0" x2="79.6" y2="154.0" stroke="#1e3a8a" stroke-width="2.4" stroke-linecap="round"/>
+  <text x="67.6" y="50.0" text-anchor="middle" font-size="18" fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">H</text>
+  <text x="67.6" y="160.0" text-anchor="middle" font-size="18" fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">H</text>
+  <text x="156.6" y="77.0" text-anchor="middle" font-size="13" fill="#475569" font-family="Georgia, 'Times New Roman', serif">sp²</text>
+  <text x="156.6" y="132.0" text-anchor="middle" font-size="13" fill="#475569" font-family="Georgia, 'Times New Roman', serif">sp²</text>
+  <text x="180.0" y="195.0" text-anchor="middle" font-size="16" fill="#334155" font-family="Georgia, 'Times New Roman', serif">cis-cyclohexene</text>
+</svg>

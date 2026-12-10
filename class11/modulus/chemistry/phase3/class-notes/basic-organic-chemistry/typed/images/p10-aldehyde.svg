@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 74" role="img" aria-labelledby="p10-aldehydeT">
+  <title id="p10-aldehydeT">Aldehyde: carbon double-bonded up to oxygen and single-bonded to hydrogen</title>
+  <g fill="none" stroke="#1e40af" stroke-width="2.15" stroke-linecap="butt" stroke-linejoin="round">
+    <path d="M22.0 50.0 L36.0 50.0"/>
+    <path d="M41.9 24.0 L41.9 40.0"/>
+    <path d="M48.1 24.0 L48.1 40.0"/>
+    <path d="M56.0 50.0 L74.0 50.0"/>
+    <path d="M218.0 50.0 L232.0 50.0"/>
+    <path d="M237.8 24.0 L237.8 40.0"/>
+    <path d="M244.2 24.0 L244.2 40.0"/>
+    <path d="M252.0 50.0 L270.0 50.0"/>
+  </g>
+  <g fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif" font-size="17">
+    <text x="4" y="56" font-size="17">R</text>
+    <text x="38" y="56" font-size="17">C</text>
+    <text x="38" y="16" font-size="17">O</text>
+    <text x="78" y="56" font-size="17">H</text>
+    <text x="180" y="56" font-size="17">CH<tspan font-size="12" dy="4">3</tspan></text>
+    <text x="234" y="56" font-size="17">C</text>
+    <text x="234" y="16" font-size="17">O</text>
+    <text x="274" y="56" font-size="17">H</text>
+  </g>
+</svg>

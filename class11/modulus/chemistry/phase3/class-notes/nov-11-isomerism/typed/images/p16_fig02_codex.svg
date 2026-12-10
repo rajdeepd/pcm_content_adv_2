@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="12 17 357 172" role="img" aria-labelledby="t">
+  <title id="t">CIP rule 1: Br(1)/Cl(2) C=C CH3(2)/I(1)</title>
+  <rect x="12" y="17" width="357" height="172" fill="#fff"/>
+  <text x="70" y="50" text-anchor="middle" font-size="20" fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">Br</text>
+  <circle cx="40" cy="45" r="13" fill="none" stroke="#1e3a8a" stroke-width="1.6"/>
+  <text x="40" y="50" text-anchor="middle" font-size="15" fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">1</text>
+  <text x="70" y="165" text-anchor="middle" font-size="20" fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">Cl</text>
+  <circle cx="40" cy="160" r="13" fill="none" stroke="#1e3a8a" stroke-width="1.6"/>
+  <text x="40" y="165" text-anchor="middle" font-size="15" fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">2</text>
+  <line x1="90" y1="58" x2="130" y2="90" stroke="#1e3a8a" stroke-width="2.3"/>
+  <line x1="90" y1="148" x2="130" y2="112" stroke="#1e3a8a" stroke-width="2.3"/>
+  <text x="145" y="110" text-anchor="middle" font-size="22" font-weight="700" fill="#0f172a" font-family="Georgia, 'Times New Roman', serif">C</text>
+  <line x1="160" y1="94" x2="200" y2="94" stroke="#0f172a" stroke-width="2.5"/>
+  <line x1="160" y1="104" x2="200" y2="104" stroke="#0f172a" stroke-width="2.5"/>
+  <text x="218" y="110" text-anchor="middle" font-size="22" font-weight="700" fill="#0f172a" font-family="Georgia, 'Times New Roman', serif">C</text>
+  <line x1="235" y1="90" x2="275" y2="55" stroke="#1e3a8a" stroke-width="2.3"/>
+  <line x1="235" y1="112" x2="275" y2="150" stroke="#1e3a8a" stroke-width="2.3"/>
+  <text x="300" y="50" text-anchor="middle" font-size="20" fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">CH&#8323;</text>
+  <circle cx="340" cy="45" r="13" fill="none" stroke="#1e3a8a" stroke-width="1.6"/>
+  <text x="340" y="50" text-anchor="middle" font-size="15" fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">2</text>
+  <text x="295" y="165" text-anchor="middle" font-size="20" fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">I</text>
+  <circle cx="340" cy="160" r="13" fill="none" stroke="#1e3a8a" stroke-width="1.6"/>
+  <text x="340" y="165" text-anchor="middle" font-size="15" fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">1</text>
+</svg>

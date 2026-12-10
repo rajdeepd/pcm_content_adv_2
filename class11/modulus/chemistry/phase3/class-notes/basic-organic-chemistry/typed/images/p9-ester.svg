@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 74" role="img" aria-labelledby="p9-esterT">
+  <title id="p9-esterT">Ester: carbon double-bonded up to oxygen, then single-bonded to oxygen, then R prime</title>
+  <g fill="none" stroke="#1e40af" stroke-width="2.15" stroke-linecap="butt" stroke-linejoin="round">
+    <path d="M22.0 50.0 L40.0 50.0"/>
+    <path d="M47.9 24.0 L47.9 40.0"/>
+    <path d="M54.1 24.0 L54.1 40.0"/>
+    <path d="M62.0 50.0 L80.0 50.0"/>
+    <path d="M100.0 50.0 L118.0 50.0"/>
+  </g>
+  <g fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif" font-size="17">
+    <text x="4" y="56" font-size="17">R</text>
+    <text x="44" y="56" font-size="17">C</text>
+    <text x="40" y="16" font-size="17">O</text>
+    <text x="84" y="56" font-size="17">O</text>
+    <text x="122" y="56" font-size="17">R'</text>
+  </g>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 120" role="img">
+<title>Bond-line structure for the parent-chain count</title>
+<g fill="none" stroke="#1a1a1a" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round">
+<line x1="40.0" y1="18.0" x2="40.0" y2="48.0"/>
+<line x1="40.0" y1="18.0" x2="78.0" y2="18.0"/>
+<line x1="78.0" y1="18.0" x2="78.0" y2="48.0"/>
+<line x1="78.0" y1="48.0" x2="118.0" y2="48.0"/>
+<line x1="118.0" y1="18.0" x2="118.0" y2="48.0"/>
+<line x1="118.0" y1="18.0" x2="156.0" y2="18.0"/>
+<line x1="156.0" y1="18.0" x2="156.0" y2="48.0"/>
+<line x1="78.0" y1="48.0" x2="52.0" y2="78.0"/>
+<line x1="52.0" y1="78.0" x2="24.0" y2="78.0"/>
+<line x1="24.0" y1="78.0" x2="24.0" y2="108.0"/>
+<line x1="118.0" y1="48.0" x2="146.0" y2="78.0"/>
+<line x1="146.0" y1="78.0" x2="186.0" y2="78.0"/>
+<line x1="146.0" y1="78.0" x2="146.0" y2="108.0"/>
+</g>
+<g fill="#1a1a1a" font-family="Times New Roman, Times, serif" text-anchor="middle">
+
+</g>
+</svg>

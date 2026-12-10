@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 100" role="img" aria-labelledby="p92i2bT">
+  <title id="p92i2bT">Unlabelled 2,2,4-trimethylpentane</title>
+  <g fill="none" stroke="#1a1a1a" stroke-width="1.45" stroke-linecap="round">
+    <path d="M42 50 H62"/>
+    <path d="M90 50 H110"/>
+    <path d="M148 50 H168"/>
+    <path d="M204 50 H222"/>
+    <path d="M76 38 V20"/>
+    <path d="M76 62 V80"/>
+    <path d="M186 62 V80"/>
+  </g>
+  <g fill="#1a1a1a" font-family="Times New Roman, Times, serif" font-size="12">
+    <text x="24" y="54" text-anchor="middle">CH<tspan font-size="8" baseline-shift="sub">3</tspan></text>
+    <text x="76" y="54" text-anchor="middle">C</text>
+    <text x="128" y="54" text-anchor="middle">CH<tspan font-size="8" baseline-shift="sub">2</tspan></text>
+    <text x="186" y="54" text-anchor="middle">CH</text>
+    <text x="240" y="54" text-anchor="middle">CH<tspan font-size="8" baseline-shift="sub">3</tspan></text>
+    <text x="76" y="16" text-anchor="middle">CH<tspan font-size="8" baseline-shift="sub">3</tspan></text>
+    <text x="76" y="94" text-anchor="middle">CH<tspan font-size="8" baseline-shift="sub">3</tspan></text>
+    <text x="186" y="94" text-anchor="middle">CH<tspan font-size="8" baseline-shift="sub">3</tspan></text>
+  </g>
+</svg>

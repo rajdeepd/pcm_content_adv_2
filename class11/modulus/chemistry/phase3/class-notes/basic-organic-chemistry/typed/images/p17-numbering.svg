@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 290 130" role="img" aria-labelledby="p17numberingT">
+  <title id="p17numberingT">Five-carbon zigzag with OH up on the second carbon and C=O up on the fourth. Numbering 1 to 5 from the OH end, written above, is crossed out. Numbering 1 to 5 from the carbonyl end, written below, is ticked: the carbonyl carbon is C-2 and the OH carbon is C-4</title>
+  <g fill="none" stroke="#1e40af" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M40.0 94.0 L85.0 66.0 L135.0 94.0 L185.0 66.0 L228.0 90.0"/>
+    <path d="M85.0 66.0 L85.0 46.0"/>
+    <path d="M181.5 66.0 L181.5 44.0"/>
+    <path d="M188.5 66.0 L188.5 44.0"/>
+    <path d="M261 77 L271 87 M271 77 L261 87" stroke-width="1.8"/>
+    <path d="M246 114 L251 120 L263 105" stroke-width="1.8"/>
+  </g>
+  <g fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">
+    <text x="85.0" y="38.0" font-size="16" text-anchor="middle" xml:space="preserve">OH</text>
+    <text x="185.0" y="36.0" font-size="16" text-anchor="middle" xml:space="preserve">O</text>
+    <text x="28.0" y="88.0" font-size="12" text-anchor="middle" xml:space="preserve">1</text>
+    <text x="72.0" y="56.0" font-size="12" text-anchor="middle" xml:space="preserve">2</text>
+    <text x="135.0" y="80.0" font-size="12" text-anchor="middle" xml:space="preserve">3</text>
+    <text x="170.0" y="56.0" font-size="12" text-anchor="middle" xml:space="preserve">4</text>
+    <text x="242.0" y="86.0" font-size="12" text-anchor="middle" xml:space="preserve">5</text>
+    <text x="40.0" y="116.0" font-size="12" text-anchor="middle" xml:space="preserve">5</text>
+    <text x="85.0" y="86.0" font-size="12" text-anchor="middle" xml:space="preserve">4</text>
+    <text x="135.0" y="116.0" font-size="12" text-anchor="middle" xml:space="preserve">3</text>
+    <text x="185.0" y="86.0" font-size="12" text-anchor="middle" xml:space="preserve">2</text>
+    <text x="228.0" y="112.0" font-size="12" text-anchor="middle" xml:space="preserve">1</text>
+  </g>
+</svg>

@@ -1,0 +1,35 @@
+{% comment %}
+  Link from Phys Ph-1 ex-book scan pages to typed solutions when available.
+  Usage: {% include pcm_phyph1ex_solution_link.html scan=49 %}
+{% endcomment %}
+{% assign scan_n = include.scan | plus: 0 %}
+{% assign entry = nil %}
+{% for p in site.data.phyph1ex_typed.pages %}
+  {% if p.scan == scan_n %}
+    {% assign entry = p %}
+    {% break %}
+  {% endif %}
+{% endfor %}
+{% if entry %}
+<p class="pcm-uam-typed-toggle pcm-exbook-verify">
+  <a href="{{ entry.url | relative_url }}">Worked solutions ↗</a>
+  · <a href="{{ '/class11/modulus/physics/phase1/physics-ph1-ex/scan/scan-page-' | append: scan_n | append: '/' | relative_url }}">This scan</a>
+  · <a href="{{ '/class11/modulus/physics/phase1/physics-ph1-ex/typed/' | relative_url }}">All typed</a>
+</p>
+{% if entry.embed %}
+{% include pcm_exbook_typed_embed.html url=entry.url label=entry.title %}
+{% endif %}
+{% else %}
+  {% assign todo_entry = nil %}
+  {% for t in site.data.phyph1ex_typed.todo %}
+    {% if t.scan == scan_n %}
+      {% assign todo_entry = t %}
+      {% break %}
+    {% endif %}
+  {% endfor %}
+  {% if todo_entry %}
+  <p class="pcm-uam-typed-toggle pcm-exbook-verify pcm-uam-typed-toggle--todo">
+    <span class="pcm-uam-typed-todo-badge">⏳ Solution coming soon</span> — {{ todo_entry.note }}
+  </p>
+  {% endif %}
+{% endif %}

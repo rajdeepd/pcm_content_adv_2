@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 230 92" role="img">
+<title>2,2,3,3-Tetramethylbutane</title>
+<g fill="none" stroke="#1a1a1a" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round">
+<line x1="70.0" y1="40.0" x2="100.0" y2="40.0"/>
+<line x1="118.0" y1="40.0" x2="148.0" y2="40.0"/>
+<line x1="100.0" y1="32.0" x2="100.0" y2="16.0"/>
+<line x1="148.0" y1="32.0" x2="148.0" y2="16.0"/>
+<line x1="100.0" y1="48.0" x2="100.0" y2="64.0"/>
+<line x1="148.0" y1="48.0" x2="148.0" y2="64.0"/>
+</g>
+<g fill="#1a1a1a" font-family="Times New Roman, Times, serif" text-anchor="middle">
+<text x="48.0" y="44.0" font-size="13" text-anchor="end">H<tspan baseline-shift="sub" font-size="10">3</tspan>C</text>
+<text x="100.0" y="44.0" font-size="14" text-anchor="middle">C</text>
+<text x="148.0" y="44.0" font-size="14" text-anchor="middle">C</text>
+<text x="176.0" y="44.0" font-size="13" text-anchor="start">CH<tspan baseline-shift="sub" font-size="10">3</tspan></text>
+<text x="100.0" y="12.0" font-size="12" text-anchor="middle">CH<tspan baseline-shift="sub" font-size="10">3</tspan></text>
+<text x="148.0" y="12.0" font-size="12" text-anchor="middle">CH<tspan baseline-shift="sub" font-size="10">3</tspan></text>
+<text x="100.0" y="78.0" font-size="12" text-anchor="middle">CH<tspan baseline-shift="sub" font-size="10">3</tspan></text>
+<text x="148.0" y="78.0" font-size="12" text-anchor="middle">CH<tspan baseline-shift="sub" font-size="10">3</tspan></text>
+</g>
+</svg>

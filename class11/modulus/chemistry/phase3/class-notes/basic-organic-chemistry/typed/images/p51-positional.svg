@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="26 10 661 128" width="661" height="128">
+<rect x="26" y="10" width="661" height="128" fill="#ffffff"/>
+<line x1="40.0" y1="80.0" x2="67.7" y2="64.0" stroke="#1e40af" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="67.7" y1="64.0" x2="95.4" y2="80.0" stroke="#1e40af" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="95.4" y1="80.0" x2="113.6" y2="69.5" stroke="#1e40af" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="240.0" y1="80.0" x2="267.7" y2="64.0" stroke="#1e40af" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="267.7" y1="64.0" x2="295.4" y2="80.0" stroke="#1e40af" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="267.7" y1="64.0" x2="267.7" y2="42.0" stroke="#1e40af" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="420.0" y1="80.0" x2="447.7" y2="64.0" stroke="#1e40af" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="427.2" y1="82.2" x2="446.0" y2="71.3" stroke="#1e40af" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="447.7" y1="64.0" x2="475.4" y2="80.0" stroke="#1e40af" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="475.4" y1="80.0" x2="503.1" y2="64.0" stroke="#1e40af" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="590.0" y1="80.0" x2="617.7" y2="64.0" stroke="#1e40af" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="617.7" y1="64.0" x2="645.4" y2="80.0" stroke="#1e40af" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="624.9" y1="61.8" x2="643.7" y2="72.7" stroke="#1e40af" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="645.4" y1="80.0" x2="673.1" y2="64.0" stroke="#1e40af" stroke-width="2.2" stroke-linecap="round"/>
+<rect x="113.4" y="55.0" width="22.6" height="20" fill="#ffffff"/>
+<text x="115.4" y="70.6" font-family="Georgia, 'Times New Roman', serif" font-size="16" fill="#1e3a8a" text-anchor="start" font-weight="normal">OH</text>
+<text x="85.0" y="120.0" font-family="Georgia, 'Times New Roman', serif" font-size="15" fill="#1e293b" text-anchor="middle" font-weight="normal">propan-1-ol</text>
+<text x="267.7" y="37.0" font-family="Georgia, 'Times New Roman', serif" font-size="16" fill="#1e3a8a" text-anchor="middle" font-weight="normal">OH</text>
+<text x="268.0" y="120.0" font-family="Georgia, 'Times New Roman', serif" font-size="15" fill="#1e293b" text-anchor="middle" font-weight="normal">propan-2-ol</text>
+<text x="465.0" y="120.0" font-family="Georgia, 'Times New Roman', serif" font-size="15" fill="#1e293b" text-anchor="middle" font-weight="normal">but-1-ene</text>
+<text x="635.0" y="120.0" font-family="Georgia, 'Times New Roman', serif" font-size="15" fill="#1e293b" text-anchor="middle" font-weight="normal">but-2-ene</text>
+</svg>

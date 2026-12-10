@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 180" role="img">
+<title>Ex. 27 (d). Two exchanges put H at the bottom. The configuration is R.</title>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="8.0" y="90.0" text-anchor="start" font-family="Times New Roman, Times, serif" font-size="13" fill="#1a1a1a"><tspan>(d)</tspan></text>
+<line x1="155" y1="59" x2="155" y2="131" stroke="#1a1a1a" stroke-width="1.5"/>
+<line x1="121" y1="95" x2="189" y2="95" stroke="#1a1a1a" stroke-width="1.5"/>
+<text x="155.0" y="45.0" text-anchor="middle" font-family="Times New Roman, Times, serif" font-size="13" fill="#1a1a1a"><tspan>CHO</tspan></text>
+<text x="179.5" y="45.0" text-anchor="middle" font-family="Times New Roman, Times, serif" font-size="11" fill="#1a1a1a"><tspan>(</tspan><tspan dy="3.2" font-size="8">2</tspan><tspan dy="-3.2" font-size="11">&#8203;</tspan><tspan>)</tspan></text>
+<text x="201.0" y="99.0" text-anchor="start" font-family="Times New Roman, Times, serif" font-size="13" fill="#1a1a1a"><tspan>OH</tspan></text>
+<text x="223.0" y="85.0" text-anchor="start" font-family="Times New Roman, Times, serif" font-size="11" fill="#1a1a1a"><tspan>(</tspan><tspan dy="3.2" font-size="8">1</tspan><tspan dy="-3.2" font-size="11">&#8203;</tspan><tspan>)</tspan></text>
+<text x="155.0" y="151.0" text-anchor="middle" font-family="Times New Roman, Times, serif" font-size="13" fill="#1a1a1a"><tspan>CH</tspan><tspan dy="3.2" font-size="8">2</tspan><tspan dy="-3.2" font-size="13">&#8203;</tspan><tspan>OH</tspan></text>
+<text x="185.4" y="151.0" text-anchor="middle" font-family="Times New Roman, Times, serif" font-size="11" fill="#1a1a1a"><tspan>(</tspan><tspan dy="3.2" font-size="8">3</tspan><tspan dy="-3.2" font-size="11">&#8203;</tspan><tspan>)</tspan></text>
+<text x="109.0" y="99.0" text-anchor="end" font-family="Times New Roman, Times, serif" font-size="13" fill="#1a1a1a"><tspan>H</tspan></text>
+<text x="96.0" y="85.0" text-anchor="end" font-family="Times New Roman, Times, serif" font-size="11" fill="#1a1a1a"><tspan>(</tspan><tspan dy="3.2" font-size="8">4</tspan><tspan dy="-3.2" font-size="11">&#8203;</tspan><tspan>)</tspan></text>
+<path d="M 230,16 C 250,40 210,28 196,66" fill="none" stroke="#1a1a1a" stroke-width="1.15"/>
+<polygon points="196,66 204,56 190,56" fill="#1a1a1a"/>
+<path d="M 88,108 C 40,128 55,155 100,132" fill="none" stroke="#1a1a1a" stroke-width="1.15"/>
+<polygon points="100,132 90,122 88,132" fill="#1a1a1a"/>
+
+<text x="280.0" y="100.0" text-anchor="middle" font-family="Times New Roman, Times, serif" font-size="16" fill="#1a1a1a"><tspan>≡</tspan></text>
+<line x1="410" y1="59" x2="410" y2="131" stroke="#1a1a1a" stroke-width="1.5"/>
+<line x1="376" y1="95" x2="444" y2="95" stroke="#1a1a1a" stroke-width="1.5"/>
+<text x="410.0" y="45.0" text-anchor="middle" font-family="Times New Roman, Times, serif" font-size="13" fill="#1a1a1a"><tspan>OH</tspan></text>
+<text x="431.0" y="45.0" text-anchor="middle" font-family="Times New Roman, Times, serif" font-size="11" fill="#1a1a1a"><tspan>(</tspan><tspan dy="3.2" font-size="8">1</tspan><tspan dy="-3.2" font-size="11">&#8203;</tspan><tspan>)</tspan></text>
+<text x="456.0" y="99.0" text-anchor="start" font-family="Times New Roman, Times, serif" font-size="13" fill="#1a1a1a"><tspan>CHO</tspan></text>
+<text x="485.0" y="85.0" text-anchor="start" font-family="Times New Roman, Times, serif" font-size="11" fill="#1a1a1a"><tspan>(</tspan><tspan dy="3.2" font-size="8">2</tspan><tspan dy="-3.2" font-size="11">&#8203;</tspan><tspan>)</tspan></text>
+<text x="410.0" y="151.0" text-anchor="middle" font-family="Times New Roman, Times, serif" font-size="13" fill="#1a1a1a"><tspan>H</tspan></text>
+<text x="427.5" y="151.0" text-anchor="middle" font-family="Times New Roman, Times, serif" font-size="11" fill="#1a1a1a"><tspan>(</tspan><tspan dy="3.2" font-size="8">4</tspan><tspan dy="-3.2" font-size="11">&#8203;</tspan><tspan>)</tspan></text>
+<text x="364.0" y="99.0" text-anchor="end" font-family="Times New Roman, Times, serif" font-size="13" fill="#1a1a1a"><tspan>HOH</tspan><tspan dy="3.2" font-size="8">2</tspan><tspan dy="-3.2" font-size="13">&#8203;</tspan><tspan>C</tspan></text>
+<text x="325.2" y="85.0" text-anchor="end" font-family="Times New Roman, Times, serif" font-size="11" fill="#1a1a1a"><tspan>(</tspan><tspan dy="3.2" font-size="8">3</tspan><tspan dy="-3.2" font-size="11">&#8203;</tspan><tspan>)</tspan></text>
+<path d="M 418,75 A 20 20 0 0 1 430,89" fill="none" stroke="#1a1a1a" stroke-width="1.2"/>
+<polygon points="430,89 421,91 424,82" fill="#1a1a1a"/>
+<text x="432.0" y="116.0" text-anchor="middle" font-family="Times New Roman, Times, serif" font-size="13" fill="#1a1a1a"><tspan>R</tspan></text>
+</svg>

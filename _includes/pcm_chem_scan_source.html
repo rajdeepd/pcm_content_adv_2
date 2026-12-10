@@ -1,0 +1,66 @@
+{% comment %}
+  Scan figure with an optional Raw image tab.
+  scan_img (required), alt (required), raw_img (optional), href (optional link around each image).
+{% endcomment %}
+{% assign scan_loading = include.loading | default: 'lazy' %}
+{% if include.raw_img != nil and include.raw_img != '' %}
+<div class="pcm-classnotes-visual" data-pcm-scan-source>
+  <div class="pcm-classnotes-visual-bar" role="tablist" aria-label="Scan source">
+    <button type="button" class="pcm-classnotes-visual-btn is-active" role="tab" data-mode="cleaned" aria-selected="true">Cleaned</button>
+    <button type="button" class="pcm-classnotes-visual-btn" role="tab" data-mode="raw" aria-selected="false">Raw image</button>
+  </div>
+  <figure class="pcm-uam-scan-figure pcm-classnotes-visual-panel" data-panel="cleaned">
+    {% if include.cleaned_missing == true %}
+    <div class="pcm-classnotes-fig-placeholder">
+      <p class="pcm-classnotes-fig-ph-label">Cleaned scan not available</p>
+      <p class="pcm-classnotes-fig-ph-hint">This page has no cleaned sheet. Raw image opens the original photo.</p>
+    </div>
+    {% else %}
+    {% if include.href %}<a href="{{ include.href }}">{% endif %}
+    <img class="pcm-uam-scan-img" src="{{ include.scan_img }}" alt="{{ include.alt }}" loading="{{ scan_loading }}" decoding="async" />
+    {% if include.href %}</a>{% endif %}
+    {% endif %}
+  </figure>
+  <figure class="pcm-uam-scan-figure pcm-classnotes-visual-panel" data-panel="raw" hidden>
+    {% if include.href %}<a href="{{ include.href }}">{% endif %}
+    <img class="pcm-uam-scan-img" src="{{ include.raw_img }}" alt="{{ include.alt }} — raw image" loading="{{ scan_loading }}" decoding="async" />
+    {% if include.href %}</a>{% endif %}
+  </figure>
+</div>
+<script>
+(function () {
+  var root = document.currentScript.previousElementSibling;
+  if (!root || root.getAttribute('data-bound')) return;
+  root.setAttribute('data-bound', '1');
+  var key = 'pcm-scan-source-tab';
+  function apply(mode) {
+    root.querySelectorAll('.pcm-classnotes-visual-btn').forEach(function (b) {
+      var on = b.getAttribute('data-mode') === mode;
+      b.classList.toggle('is-active', on);
+      b.setAttribute('aria-selected', on ? 'true' : 'false');
+    });
+    root.querySelectorAll('.pcm-classnotes-visual-panel').forEach(function (p) {
+      if (p.getAttribute('data-panel') === mode) p.removeAttribute('hidden');
+      else p.setAttribute('hidden', '');
+    });
+  }
+  var saved = 'cleaned';
+  try { saved = localStorage.getItem(key) || 'cleaned'; } catch (e) {}
+  if (!root.querySelector('[data-mode="' + saved + '"]')) saved = 'cleaned';
+  apply(saved);
+  root.querySelectorAll('.pcm-classnotes-visual-btn').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var mode = btn.getAttribute('data-mode');
+      try { localStorage.setItem(key, mode); } catch (e) {}
+      apply(mode);
+    });
+  });
+})();
+</script>
+{% else %}
+<figure class="pcm-uam-scan-figure">
+  {% if include.href %}<a href="{{ include.href }}">{% endif %}
+  <img class="pcm-uam-scan-img" src="{{ include.scan_img }}" alt="{{ include.alt }}" loading="{{ scan_loading }}" decoding="async" />
+  {% if include.href %}</a>{% endif %}
+</figure>
+{% endif %}

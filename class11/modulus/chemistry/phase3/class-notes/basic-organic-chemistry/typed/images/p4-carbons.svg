@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 248" role="img" aria-labelledby="p4cT">
+  <title id="p4cT">Condensed formula with each carbon marked 1, 2, 3, or 4 degree; a first 2 degree label above CH2 is struck out</title>
+  <g fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif" font-size="18">
+    <text x="8" y="118">CH<tspan font-size="13" dy="5">3</tspan></text>
+    <text x="78" y="118">CH<tspan font-size="13" dy="5">2</tspan></text>
+    <text x="158" y="118">CH</text>
+    <text x="248" y="118">C</text>
+    <text x="330" y="118">CH<tspan font-size="13" dy="5">3</tspan></text>
+    <text x="148" y="178">CH<tspan font-size="13" dy="5">3</tspan></text>
+    <text x="228" y="188">CH<tspan font-size="13" dy="5">3</tspan></text>
+    <text x="300" y="168">CH<tspan font-size="13" dy="5">3</tspan></text>
+  </g>
+  <g fill="none" stroke="#1e40af" stroke-width="1.8" stroke-linecap="round">
+    <path d="M52 112 L74 112"/>
+    <path d="M122 112 L154 112"/>
+    <path d="M184 112 L244 112"/>
+    <path d="M264 112 L326 112"/>
+    <path d="M168 124 L168 158"/>
+    <path d="M254 124 L248 168"/>
+    <path d="M262 122 L312 152"/>
+  </g>
+  <g fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif" font-size="15">
+    <text x="4" y="168">1&#176;C</text>
+    <text x="86" y="36">2&#176;C</text>
+    <text x="78" y="168">2&#176;C</text>
+    <text x="156" y="36">3&#176;C</text>
+    <text x="148" y="214">1&#176;C</text>
+    <text x="236" y="36">4&#176;C</text>
+    <text x="228" y="224">1&#176;C</text>
+    <text x="312" y="204">1&#176;C</text>
+    <text x="400" y="114">1&#176;C</text>
+  </g>
+  <g fill="none" stroke="#1e40af" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M22 148 L22 128"/>
+    <path d="M18 136 L22 128 L26 136"/>
+    <path d="M82 36 L124 24"/>
+    <path d="M96 148 L96 128"/>
+    <path d="M92 136 L96 128 L100 136"/>
+    <path d="M172 48 L172 96"/>
+    <path d="M168 56 L172 48 L176 56"/>
+    <path d="M168 198 L168 186"/>
+    <path d="M164 190 L168 198 L172 190"/>
+    <path d="M252 48 L252 96"/>
+    <path d="M248 56 L252 48 L256 56"/>
+    <path d="M248 208 L248 196"/>
+    <path d="M244 200 L248 208 L252 200"/>
+    <path d="M328 188 L328 176"/>
+    <path d="M324 180 L328 188 L332 180"/>
+    <path d="M378 108 L396 108"/>
+    <path d="M388 104 L396 108 L388 112"/>
+  </g>
+</svg>

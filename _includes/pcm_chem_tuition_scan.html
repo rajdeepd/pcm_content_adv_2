@@ -1,0 +1,55 @@
+{% comment %}
+  Chemistry tuition scan viewer. Images are zero-padded
+  (page-001.jpg). Pass img_root up to and including "page-".
+  Usage:
+    {% include pcm_chem_tuition_scan.html page=1 total=24 title="GOC — Naming" base="/class11/modulus/chemistry/tuition/goc-naming" img_root="/pcm_content_adv_2/class11/modulus/chemistry/tuition/goc-naming/scans/page-" ext="jpg" %}
+{% endcomment %}
+{% assign p = include.page | plus: 0 %}
+{% assign total = include.total | plus: 0 %}
+{% assign title = include.title | default: "Chemistry Tuition" %}
+{% assign base = include.base %}
+{% assign scan_root = base | append: '/scan/scan-page-' %}
+{% assign img_root = include.img_root %}
+{% assign ext = include.ext | default: 'jpg' %}
+{% assign prev_page = p | minus: 1 %}
+{% assign next_page = p | plus: 1 %}
+{% assign pad = p | prepend: '000' | slice: -3, 3 %}
+{% assign next_pad = next_page | prepend: '000' | slice: -3, 3 %}
+{% assign prev_pad = prev_page | prepend: '000' | slice: -3, 3 %}
+
+<div class="pcm-uam-scan pcm-cpp-scan" data-book-page="{{ p }}" data-pdf-page="{{ p }}">
+  <nav class="pcm-uam-scan-nav" aria-label="Scan page navigation">
+    {% if p > 1 %}
+    <a class="pcm-uam-scan-nav-btn" href="{{ scan_root | append: prev_page | append: '/' | relative_url }}" rel="prev">← p.&nbsp;{{ prev_page }}</a>
+    {% else %}
+    <span class="pcm-uam-scan-nav-btn pcm-uam-scan-nav-btn--disabled" aria-hidden="true">←</span>
+    {% endif %}
+    <span class="pcm-uam-scan-nav-label">{{ title }} <span class="pcm-uam-scan-meta">· p.&nbsp;{{ p }}/{{ total }}</span></span>
+    {% if p < total %}
+    <a class="pcm-uam-scan-nav-btn" href="{{ scan_root | append: next_page | append: '/' | relative_url }}" rel="next">p.&nbsp;{{ next_page }} →</a>
+    {% else %}
+    <span class="pcm-uam-scan-nav-btn pcm-uam-scan-nav-btn--disabled" aria-hidden="true">→</span>
+    {% endif %}
+  </nav>
+  <figure class="pcm-uam-scan-figure">
+    <img
+      class="pcm-uam-scan-img"
+      src="{{ img_root }}{{ pad }}.{{ ext }}"
+      alt="{{ title }} — page {{ p }}"
+      loading="lazy"
+      decoding="async"
+    />
+  </figure>
+  <p class="pcm-uam-scan-foot">
+    <a href="{{ base | append: '/scan/' | relative_url }}">All scans</a>
+    · <a href="{{ base | append: '/' | relative_url }}">Notes hub</a>
+    · <a href="{{ '/class11/modulus/chemistry/tuition/' | relative_url }}">Chemistry Tuition</a>
+    · arrow keys ← → to turn pages
+  </p>
+</div>
+{% if p < total %}
+<link rel="prefetch" as="image" href="{{ img_root }}{{ next_pad }}.{{ ext }}">
+{% endif %}
+{% if p > 1 %}
+<link rel="prefetch" as="image" href="{{ img_root }}{{ prev_pad }}.{{ ext }}">
+{% endif %}

@@ -1,0 +1,120 @@
+# Applications of Derivatives — subtopic index over the Methods of Differentiation notebook
+# (class11/modulus/maths/phase3/class-notes/methods-of-differentiation).
+# pages: notebook page numbers, matching scan-page-N and typed-page-N.
+# typed: page numbers in this group that have a full transcription (the rest are TODO stubs).
+# base / book: rows from part 2 (Extrema and Mean Value Theorems, class-notes/extrema-and-mvt) set both;
+# rows without them are part 1 (Methods of Differentiation notebook). Part 2 pp. 1–4 repeat part 1
+# pp. 42–45, so they are not listed again.
+- name: "Overview"
+  detail: "What the applications chapter covers"
+  pages: [14]
+  typed: [14]
+  date: "13 Nov"
+- name: "Tangent and normal"
+  detail: "Definitions, vertical and horizontal tangents, intercepts, tangent meeting the curve again, repeated roots"
+  pages: [15, 16, 17, 18, 19]
+  typed: [15, 16, 17, 18, 19]
+  date: "13 Nov"
+- name: "Lengths of tangent and normal"
+  detail: "Tangent, normal, subtangent and subnormal lengths, with an example"
+  pages: [24, 25, 26]
+  typed: [24, 25, 26]
+  date: "17 Nov"
+- name: "Angle between curves"
+  detail: "Angle at intersection, touching curves, orthogonal curves"
+  pages: [26, 27]
+  typed: [26, 27]
+  date: "17 Nov"
+- name: "Shortest distance"
+  detail: "Along the common normal; from a point to a parabola"
+  pages: [28, 29, 30]
+  typed: [28, 29, 30]
+  date: "17 Nov"
+- name: "Constant-property problems"
+  detail: "Astroid intercept AB, xy = c² triangle area, xⁿ − yⁿ ratio AP : BP"
+  pages: [31, 32, 33]
+  typed: [31, 32, 33]
+  date: "20 Nov"
+- name: "Determinant derivatives"
+  detail: "Derivative of a determinant; trigonometric examples"
+  pages: [34]
+  typed: [34]
+  date: "21 Nov"
+- name: "Monotonicity"
+  detail: "Increasing and decreasing at a point and on an interval, tests using f′, sin x < x < tan x, critical points of x^(1/x)"
+  pages: [35, 36, 37, 38, 39]
+  typed: [35, 36, 37, 38, 39]
+  date: "21 Nov"
+- name: "Concavity"
+  detail: "f″ > 0 and f″ < 0; when f(x) + f(1 − x) and f(x²) + f(2 − x²) increase"
+  pages: [40, 41, 42]
+  typed: [40, 41, 42]
+  date: "21 Nov"
+- name: "Jensen's inequality"
+  detail: "Statement for convex and concave f; tan A + tan B + tan C ≥ 3√3"
+  pages: [42, 43]
+  typed: [42, 43]
+  date: "26 Nov"
+- name: "Stationary, critical and inflection points"
+  detail: "Definitions and how they differ"
+  pages: [44]
+  typed: [44]
+  date: "26 Nov"
+- name: "Local and global extrema"
+  detail: "Local maxima and minima, absolute extrema"
+  pages: [45]
+  typed: [45]
+  date: "26 Nov"
+- name: "First derivative test"
+  detail: "Local extremum at a discontinuity; sign change of f′; derivative of an integral"
+  pages: [5, 6]
+  typed: [5, 6]
+  base: "/class11/modulus/maths/phase3/class-notes/extrema-and-mvt"
+  book: 2
+- name: "Second and nth derivative tests"
+  detail: "Cases for f″(a); nth derivative test with n even or odd"
+  pages: [7, 8]
+  typed: [7, 8]
+  base: "/class11/modulus/maths/phase3/class-notes/extrema-and-mvt"
+  book: 2
+- name: "Global extrema"
+  detail: "Greatest and least values on [a, b] and on (a, b)"
+  pages: [8, 9]
+  typed: [8, 9]
+  base: "/class11/modulus/maths/phase3/class-notes/extrema-and-mvt"
+  book: 2
+- name: "Intermediate value theorem"
+  detail: "f takes every value between its least and greatest; roots of odd-degree polynomials"
+  pages: [10]
+  typed: [10]
+  date: "1 Dec"
+  base: "/class11/modulus/maths/phase3/class-notes/extrema-and-mvt"
+  book: 2
+- name: "Rolle's theorem"
+  detail: "Statement; roots of f and f′; 2a + 3b + 6c = 0 example"
+  pages: [11, 12, 13]
+  typed: [11, 12, 13]
+  date: "1 Dec"
+  base: "/class11/modulus/maths/phase3/class-notes/extrema-and-mvt"
+  book: 2
+- name: "Repeated roots"
+  detail: "Multiplicity k of a root of f, k − 1 for f′"
+  pages: [13]
+  typed: [13]
+  date: "1 Dec"
+  base: "/class11/modulus/maths/phase3/class-notes/extrema-and-mvt"
+  book: 2
+- name: "Lagrange and Cauchy mean value theorems"
+  detail: "f′(c) = (f(b) − f(a))/(b − a) and the Cauchy form"
+  pages: [14]
+  typed: [14]
+  date: "1 Dec"
+  base: "/class11/modulus/maths/phase3/class-notes/extrema-and-mvt"
+  book: 2
+- name: "Roots of a cubic"
+  detail: "Real roots from the discriminant of f′ and the sign of f(α)·f(β)"
+  pages: [15, 16, 17, 18, 19]
+  typed: [15, 16, 17, 18, 19]
+  date: "3 Dec"
+  base: "/class11/modulus/maths/phase3/class-notes/extrema-and-mvt"
+  book: 2

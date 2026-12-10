@@ -1,0 +1,58 @@
+# Phys Ph-1 exercise book — day → topic → book page range
+# book_page = scan − 2  (scan 1–2 = cover / blank; content from scan 3 = book p. 1)
+# Day starts verified from booklet headers; gaps filled by index (p. 4) + spacing.
+
+topics:
+  udm:
+    label: "Units, Dimensions & Measurements"
+    short: "UDM"
+    days: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  vectors:
+    label: "Vectors"
+    short: "Vectors"
+    days: [10, 11, 12, 13, 14, 15, 16, 17]
+  kin2d:
+    label: "Kinematics in 2D"
+    short: "Kin2D"
+    days: [18, 19, 20, 21, 22, 23, 24, 25, 26]
+  lm:
+    label: "Laws of Motion"
+    short: "LM"
+    days: [27, 28, 29, 30, 31, 32, 33, 34]
+
+# book_page_start for each day (end = next start − 1; day 34 ends at book 128)
+days:
+  - { day: 1,  topic: udm,     book_start: 3,   book_end: 4 }
+  - { day: 2,  topic: udm,     book_start: 5,   book_end: 6 }
+  - { day: 3,  topic: udm,     book_start: 7,   book_end: 10 }
+  - { day: 4,  topic: udm,     book_start: 11,  book_end: 14 }
+  - { day: 5,  topic: udm,     book_start: 15,  book_end: 16 }
+  - { day: 6,  topic: udm,     book_start: 17,  book_end: 18 }
+  - { day: 7,  topic: udm,     book_start: 19,  book_end: 22 }
+  - { day: 8,  topic: udm,     book_start: 23,  book_end: 26 }
+  - { day: 9,  topic: udm,     book_start: 27,  book_end: 29 }
+  - { day: 10, topic: vectors, book_start: 30,  book_end: 30 }
+  - { day: 11, topic: vectors, book_start: 31,  book_end: 33 }
+  - { day: 12, topic: vectors, book_start: 34,  book_end: 36 }
+  - { day: 13, topic: vectors, book_start: 37,  book_end: 40 }
+  - { day: 14, topic: vectors, book_start: 41,  book_end: 44 }
+  - { day: 15, topic: vectors, book_start: 45,  book_end: 46 }
+  - { day: 16, topic: vectors, book_start: 47,  book_end: 49 }
+  - { day: 17, topic: vectors, book_start: 50,  book_end: 53 }
+  - { day: 18, topic: kin2d,   book_start: 54,  book_end: 57 }
+  - { day: 19, topic: kin2d,   book_start: 58,  book_end: 61 }
+  - { day: 20, topic: kin2d,   book_start: 62,  book_end: 65 }
+  - { day: 21, topic: kin2d,   book_start: 66,  book_end: 69 }
+  - { day: 22, topic: kin2d,   book_start: 70,  book_end: 73 }
+  - { day: 23, topic: kin2d,   book_start: 74,  book_end: 77 }
+  - { day: 24, topic: kin2d,   book_start: 78,  book_end: 81 }
+  - { day: 25, topic: kin2d,   book_start: 82,  book_end: 87 }
+  - { day: 26, topic: kin2d,   book_start: 88,  book_end: 90 }
+  - { day: 27, topic: lm,      book_start: 91,  book_end: 93 }
+  - { day: 28, topic: lm,      book_start: 94,  book_end: 99 }
+  - { day: 29, topic: lm,      book_start: 100, book_end: 103 }
+  - { day: 30, topic: lm,      book_start: 104, book_end: 109 }
+  - { day: 31, topic: lm,      book_start: 110, book_end: 113 }
+  - { day: 32, topic: lm,      book_start: 114, book_end: 117 }
+  - { day: 33, topic: lm,      book_start: 118, book_end: 126 }
+  - { day: 34, topic: lm,      book_start: 127, book_end: 128 }

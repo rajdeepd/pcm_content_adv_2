@@ -1,0 +1,54 @@
+# Physics Phase 3 phase-book. start/end are scan numbers.
+# Scans 7–50 are printed pages 9.1–9.44 (minor = scan − 6).
+# The bucket currently stops at scan 50. Later chapters are in the printed
+# contents and are not listed here until their scans are uploaded.
+- name: "Front matter"
+  book: "cover–contents"
+  start: 1
+  end: 6
+  sections:
+    - name: "Cover"
+      book: "scan 1"
+      start: 1
+      end: 1
+    - name: "Foreword"
+      book: "scan 3"
+      start: 3
+      end: 3
+    - name: "Contents"
+      book: "scan 5"
+      start: 5
+      end: 5
+- name: "9. Rotational Dynamics"
+  book: "9.1–9.44"
+  start: 7
+  end: 50
+  sections:
+    - name: "Theory"
+      book: "9.1–9.20"
+      start: 7
+      end: 26
+    - name: "Exercise-1"
+      book: "9.21–9.26"
+      start: 27
+      end: 32
+    - name: "Exercise-2"
+      book: "9.27–9.33"
+      start: 33
+      end: 39
+    - name: "Exercise-3"
+      book: "9.34"
+      start: 40
+      end: 40
+    - name: "Exercise-4"
+      book: "9.35–9.42"
+      start: 41
+      end: 48
+    - name: "Previous Year (EAMCET)"
+      book: "9.43"
+      start: 49
+      end: 49
+    - name: "Previous Year (JEE Main)"
+      book: "9.44"
+      start: 50
+      end: 50

@@ -1,0 +1,33 @@
+# 19 Nov 2026 — Optical isomerism — 13 handwritten pages. Continues the 11 Nov isomerism set.
+- name: "Racemic mixture and enantiomeric excess"
+  start: 1
+  end: 1
+  slug: "racemic-ee"
+- name: "Optical purity numericals"
+  start: 2
+  end: 2
+  slug: "optical-purity"
+- name: "Counting optical isomers"
+  start: 3
+  end: 3
+  slug: "count-optical"
+- name: "Counting stereoisomers"
+  start: 4
+  end: 5
+  slug: "count-stereo"
+- name: "R/S nomenclature in Fischer"
+  start: 6
+  end: 7
+  slug: "rs-fischer"
+- name: "Fischer projection operations"
+  start: 8
+  end: 10
+  slug: "fischer-ops"
+- name: "R/S in the wedge formula"
+  start: 11
+  end: 11
+  slug: "rs-wedge"
+- name: "D/L configuration"
+  start: 12
+  end: 13
+  slug: "dl-config"

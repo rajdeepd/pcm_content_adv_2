@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 230 110" width="230" height="110" role="img">
+<title>2-Ethyl-2-methyloxirane</title>
+<rect width="230" height="110" fill="#ffffff"/>
+<g fill="none" stroke="#1a1a1a" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round">
+<line x1="78.0" y1="52.0" x2="124.0" y2="52.0"/>
+<line x1="78.0" y1="52.0" x2="101.0" y2="24.0"/>
+<line x1="124.0" y1="52.0" x2="101.0" y2="24.0"/>
+<line x1="78.0" y1="52.0" x2="78.0" y2="72.0"/>
+<line x1="78.0" y1="52.0" x2="50.0" y2="70.0"/>
+</g>
+<g fill="#1a1a1a" font-family="Times New Roman, Times, serif" font-size="13">
+<text x="101.0" y="16.0" text-anchor="middle" font-size="13">O</text>
+<text x="78.0" y="88.0" text-anchor="middle" font-size="13">CH3</text>
+<text x="4.0" y="84.0" text-anchor="start" font-size="13">CH3CH2</text>
+<text x="132.0" y="56.0" text-anchor="start" font-size="13">CH2</text>
+</g>
+</svg>

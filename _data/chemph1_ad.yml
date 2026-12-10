@@ -1,0 +1,6 @@
+# Supplement typed pages linked from scan footers (book pages without full typed transcription).
+pages:
+  - book_page: "3.14"
+    scan: 86
+    ad_slug: "3.14-ad"
+    ad_label: "Additional info"

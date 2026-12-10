@@ -1,0 +1,8 @@
+{% comment %}
+  Booklet page footer for exercise-book day pages.
+  Usage: {% include pcm_exbook_footer.html brand_link="/class11/.../questions/day-3/" brand_text="Questions only · Day 3" page_num="13–14" %}
+{% endcomment %}
+<footer class="booklet-page-foot">
+  <span class="booklet-page-brand"><a href="{{ include.brand_link | relative_url }}">{{ include.brand_text }}</a></span>
+  <span class="booklet-page-num">{{ include.page_num }}</span>
+</footer>

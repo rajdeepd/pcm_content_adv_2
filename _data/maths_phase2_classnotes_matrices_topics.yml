@@ -1,0 +1,32 @@
+# Maths Phase 2 Class Notes — Matrices & Determinants topic map (page ranges)
+# Source: "Maths notes 8 Aug 2026 onwards (matrices and deter)" (16 handwritten pages).
+- name: "Definition, Order & Element Notation"
+  start: 1
+  end: 2
+- name: "Row, Column & Null Matrices"
+  start: 3
+  end: 3
+- name: "Principal & Off Diagonal; Triangular Matrices"
+  start: 4
+  end: 6
+- name: "Scalar & Identity Matrices"
+  start: 7
+  end: 7
+- name: "Addition & Scalar Multiplication"
+  start: 8
+  end: 8
+- name: "Properties of Addition; Additive Identity & Inverse"
+  start: 9
+  end: 10
+- name: "Trace & Equal Matrices"
+  start: 11
+  end: 11
+- name: "Multiplication of Matrices (with example)"
+  start: 12
+  end: 13
+- name: "Associativity, Multiplicative Identity & Properties"
+  start: 14
+  end: 15
+- name: "Singular & Idempotent Matrices"
+  start: 16
+  end: 16

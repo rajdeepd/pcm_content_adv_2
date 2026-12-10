@@ -1,0 +1,28 @@
+{% comment %}
+  Combined Isomerism TOC for class notes (structural → conformational → geometrical → optical → D/L and R/S).
+{% endcomment %}
+{% for g in site.data.chem_classnotes_isomerism_toc %}
+<h3>{{ g.title }}</h3>
+<p><em>{{ g.source }}{% if g.date %} · {{ g.date }}{% endif %}</em></p>
+<div markdown="0">
+<table>
+  <thead>
+    <tr><th>Topic</th><th>Pages</th><th>Open</th></tr>
+  </thead>
+  <tbody>
+{% for t in g.items %}
+    <tr>
+      <td>{{ t.name }}</td>
+      <td>{{ t.pages }}</td>
+      <td>
+        <a href="{{ t.scan | relative_url }}">Scan</a>
+        {%- if t.typed -%}
+         · <a href="{{ t.typed | relative_url }}">{% if t.typed_todo %}Typed TODO{% else %}Typed{% endif %}</a>
+        {%- endif -%}
+      </td>
+    </tr>
+{% endfor %}
+  </tbody>
+</table>
+</div>
+{% endfor %}

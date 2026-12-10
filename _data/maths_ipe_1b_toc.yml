@@ -1,0 +1,331 @@
+# Maths IPE 1B contents (printed pages on scans 15–17).
+# start/end are scan numbers. book is the printed page.
+# Numbered book pages map to scan = page + 18.
+- name: "0. Prerequisites"
+  book: "1–8"
+  start: 19
+  end: 26
+  sections:
+    - name: "Introduction"
+      book: "1"
+      start: 19
+      end: 19
+    - name: "0.1 Prerequisites"
+      book: "2"
+      start: 20
+      end: 26
+- name: "1. Locus"
+  book: "9–16"
+  start: 27
+  end: 34
+  sections:
+    - name: "Introduction"
+      book: "9"
+      start: 27
+      end: 26
+    - name: "1.1 Definition of Locus — Illustrations"
+      book: "9"
+      start: 27
+      end: 28
+    - name: "1.2 Equation of Locus — Problems connected to it"
+      book: "11"
+      start: 29
+      end: 34
+- name: "2. Transformation of Axes"
+  book: "17–26"
+  start: 35
+  end: 44
+  sections:
+    - name: "Introduction"
+      book: "17"
+      start: 35
+      end: 34
+    - name: "2.1 Transformation of axes — Rules, derivations and illustrations"
+      book: "17"
+      start: 35
+      end: 36
+    - name: "2.2 Rotation of axes — Derivations, Illustrations"
+      book: "19"
+      start: 37
+      end: 44
+- name: "3. The Straight Line"
+  book: "27–78"
+  start: 45
+  end: 96
+  sections:
+    - name: "Introduction"
+      book: "27"
+      start: 45
+      end: 45
+    - name: "3.1 Revision of fundamental results"
+      book: "28"
+      start: 46
+      end: 54
+    - name: "3.2 Straight line — Normal form, Illustrations"
+      book: "37"
+      start: 55
+      end: 56
+    - name: "3.3 Straight line — Symmetric form"
+      book: "39"
+      start: 57
+      end: 59
+    - name: "3.4 Straight line — Reduction into various forms"
+      book: "42"
+      start: 60
+      end: 63
+    - name: "3.5 Intersection of two straight lines"
+      book: "46"
+      start: 64
+      end: 66
+    - name: "3.6 Family of straight lines — Concurrent lines"
+      book: "49"
+      start: 67
+      end: 68
+    - name: "3.7 Condition for Concurrent lines"
+      book: "51"
+      start: 69
+      end: 72
+    - name: "3.8 Angle between two lines"
+      book: "55"
+      start: 73
+      end: 75
+    - name: "3.9 Length of the perpendicular from a point to a line"
+      book: "58"
+      start: 76
+      end: 75
+    - name: "3.10 Distance between two parallel lines"
+      book: "58"
+      start: 76
+      end: 82
+    - name: "3.11 Concurrent lines — Properties related to a triangle"
+      book: "65"
+      start: 83
+      end: 96
+- name: "4. Pair of Straight Lines"
+  book: "79–104"
+  start: 97
+  end: 122
+  sections:
+    - name: "Introduction"
+      book: "79"
+      start: 97
+      end: 96
+    - name: "4.1 Equations of a pair of lines passing through the origin, Angle between a pair of lines"
+      book: "79"
+      start: 97
+      end: 100
+    - name: "4.2 Condition for perpendicular and coincident lines, bisectors of angles"
+      book: "83"
+      start: 101
+      end: 103
+    - name: "4.3 Pair of bisectors of angles"
+      book: "86"
+      start: 104
+      end: 108
+    - name: "4.4 Pair of lines — Second degree general equation"
+      book: "91"
+      start: 109
+      end: 110
+    - name: "4.5 Conditions for parallel lines — Distance between them, Point of intersection of pair of lines"
+      book: "93"
+      start: 111
+      end: 117
+    - name: "4.6 Homogenising a second degree equation with a first degree equation in x and y"
+      book: "100"
+      start: 118
+      end: 122
+- name: "5. Introduction to Three Dimensional Coordinate Geometry"
+  book: "105–122"
+  start: 123
+  end: 140
+  sections:
+    - name: "Introduction"
+      book: "105"
+      start: 123
+      end: 123
+    - name: "5.1 Coordinates"
+      book: "106"
+      start: 124
+      end: 128
+    - name: "5.2 Section formula"
+      book: "111"
+      start: 129
+      end: 135
+    - name: "5.3 Solved Problems"
+      book: "118"
+      start: 136
+      end: 140
+- name: "6. Direction Cosines and Direction Ratios"
+  book: "123–138"
+  start: 141
+  end: 156
+  sections:
+    - name: "Introduction"
+      book: "123"
+      start: 141
+      end: 140
+    - name: "6.1 Direction cosines"
+      book: "123"
+      start: 141
+      end: 146
+    - name: "6.2 Direction ratios"
+      book: "129"
+      start: 147
+      end: 156
+- name: "7. The Plane"
+  book: "139–150"
+  start: 157
+  end: 168
+  sections:
+    - name: "Introduction"
+      book: "139"
+      start: 157
+      end: 156
+    - name: "7.1 Cartesian equation of a plane — Simple illustrations"
+      book: "139"
+      start: 157
+      end: 168
+- name: "8. Limits and Continuity"
+  book: "151–188"
+  start: 169
+  end: 206
+  sections:
+    - name: "Introduction"
+      book: "151"
+      start: 169
+      end: 169
+    - name: "8.1 Intervals and neighbourhoods"
+      book: "152"
+      start: 170
+      end: 171
+    - name: "8.2 Limits"
+      book: "154"
+      start: 172
+      end: 184
+    - name: "8.3 Standard limits"
+      book: "167"
+      start: 185
+      end: 193
+    - name: "8.4 Continuity"
+      book: "176"
+      start: 194
+      end: 206
+- name: "9. Differentiation"
+  book: "189–226"
+  start: 207
+  end: 244
+  sections:
+    - name: "Introduction"
+      book: "189"
+      start: 207
+      end: 207
+    - name: "9.1 Derivative of a function"
+      book: "190"
+      start: 208
+      end: 210
+    - name: "9.2 Elementary properties"
+      book: "193"
+      start: 211
+      end: 219
+    - name: "9.3 Trigonometric, Inverse Trigonometric, Hyperbolic, Inverse Hyperbolic Functions — Derivatives"
+      book: "202"
+      start: 220
+      end: 228
+    - name: "9.4 Methods of differentiation"
+      book: "211"
+      start: 229
+      end: 235
+    - name: "9.5 Second Order Derivatives"
+      book: "218"
+      start: 236
+      end: 244
+- name: "10. Applications of Derivatives"
+  book: "227–284"
+  start: 245
+  end: 302
+  sections:
+    - name: "Introduction"
+      book: "227"
+      start: 245
+      end: 244
+    - name: "10.1 Errors and approximations"
+      book: "227"
+      start: 245
+      end: 249
+    - name: "10.2 Geometrical interpretation of the derivative"
+      book: "232"
+      start: 250
+      end: 250
+    - name: "10.3 Equations of tangent and normal to a curve"
+      book: "233"
+      start: 251
+      end: 256
+    - name: "10.4 Lengths of tangent, normal, subtangent and subnormal"
+      book: "239"
+      start: 257
+      end: 258
+    - name: "10.5 Angle between two curves and condition for orthogonality of curves"
+      book: "241"
+      start: 259
+      end: 261
+    - name: "10.6 Derivative as a rate of change"
+      book: "244"
+      start: 262
+      end: 267
+    - name: "10.7 Rolle's Theorem and Lagrange's Mean Value Theorem"
+      book: "250"
+      start: 268
+      end: 271
+    - name: "10.8 Increasing and Decreasing functions"
+      book: "254"
+      start: 272
+      end: 279
+    - name: "10.9 Maxima and Minima"
+      book: "262"
+      start: 280
+      end: 302
+- name: "Reference Books"
+  book: "285"
+  start: 303
+  end: 303
+  sections:
+    - name: "Reference Books"
+      book: "285"
+      start: 303
+      end: 303
+- name: "Syllabus"
+  book: "286–287"
+  start: 304
+  end: 305
+  sections:
+    - name: "Syllabus"
+      book: "286"
+      start: 304
+      end: 305
+- name: "Model Question Paper"
+  book: "288–290"
+  start: 306
+  end: 308
+  sections:
+    - name: "Model Question Paper"
+      book: "288"
+      start: 306
+      end: 308
+- name: "Mathematical Activity"
+  book: "291–294"
+  start: 309
+  end: 312
+  sections:
+    - name: "Mathematical Activity"
+      book: "291"
+      start: 309
+      end: 312
+- name: "Greek Alphabet"
+  book: "295"
+  start: 313
+  end: 313
+  sections:
+    - name: "Greek Alphabet"
+      book: "295"
+      start: 313
+      end: 313

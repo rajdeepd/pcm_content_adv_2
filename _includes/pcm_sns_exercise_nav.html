@@ -1,0 +1,84 @@
+{% comment %}
+  Question ↔ solution navigation for Arihant S&S exercise pages.
+  Requires _data/sns_exercise_map.yml (run md/build_question_index.py).
+  Usage: {% include pcm_sns_exercise_nav.html book_page=266 %}
+{% endcomment %}
+{% assign book = include.book_page | append: '' %}
+{% assign pinfo = site.data.sns_exercise_map.pages[book] %}
+{% if pinfo %}
+{% assign ex = pinfo.exercise %}
+{% assign typed_root = '/class11/arihant/maths/sequence-and-series/typed/typed-page-' %}
+{% assign practice_hub = '/class11/arihant/maths/sequence-and-series/practice/' %}
+
+<div class="sns-exercise-nav" data-exercise="{{ ex }}" data-role="{{ pinfo.role }}">
+  <div class="sns-exercise-nav-head">
+    <strong>{{ pinfo.exercise_title }}</strong>
+    {% if pinfo.role == 'questions' %}
+    <span class="sns-exercise-nav-badge sns-exercise-nav-badge--q">Questions</span>
+    {% elsif pinfo.role == 'solutions' %}
+    <span class="sns-exercise-nav-badge sns-exercise-nav-badge--s">Solutions</span>
+    {% elsif pinfo.role == 'answer_key' %}
+    <span class="sns-exercise-nav-badge sns-exercise-nav-badge--a">Answer key</span>
+    {% endif %}
+  </div>
+  <p class="sns-exercise-nav-links">
+    {% if pinfo.role == 'questions' %}
+    <a href="{{ practice_hub | relative_url }}">All exercises</a>
+    · Questions p.&nbsp;{{ pinfo.questions_pages | first }}–{{ pinfo.questions_pages | last }}
+    · <a href="{{ typed_root | append: pinfo.solution_pages.first | append: '/' | relative_url }}">Solutions p.&nbsp;{{ pinfo.solution_pages.first }}–{{ pinfo.solution_pages.last }}</a>
+    {% if pinfo.answer_key_page %}
+    · <a href="{{ typed_root | append: pinfo.answer_key_page | append: '/' | relative_url }}">Answer key (p.&nbsp;{{ pinfo.answer_key_page }})</a>
+    {% endif %}
+    {% elsif pinfo.role == 'solutions' %}
+    <a href="{{ practice_hub | relative_url }}">All exercises</a>
+    · <a href="{{ typed_root | append: pinfo.questions_pages.first | append: '/' | relative_url }}">Questions p.&nbsp;{{ pinfo.questions_pages.first }}–{{ pinfo.questions_pages.last }}</a>
+    · Solutions p.&nbsp;{{ pinfo.solution_pages.first }}–{{ pinfo.solution_pages.last }}
+    {% if pinfo.answer_key_page %}
+    · <a href="{{ typed_root | append: pinfo.answer_key_page | append: '/' | relative_url }}">Answer key (p.&nbsp;{{ pinfo.answer_key_page }})</a>
+    {% endif %}
+    {% elsif pinfo.role == 'answer_key' %}
+    <a href="{{ practice_hub | relative_url }}">All exercises</a>
+    · Answer key for Exercises 1 &amp; 2
+    · <a href="{{ typed_root | append: '266/' | relative_url }}">Ex 1 questions</a>
+    · <a href="{{ typed_root | append: '276/' | relative_url }}">Ex 1 solutions</a>
+    · <a href="{{ typed_root | append: '269/' | relative_url }}">Ex 2 questions</a>
+    · <a href="{{ typed_root | append: '284/' | relative_url }}">Ex 2 solutions</a>
+    {% endif %}
+  </p>
+  {% if pinfo.also_questions and pinfo.also_questions.questions_on_page %}
+  <p class="sns-exercise-nav-jump">
+    <span class="sns-exercise-nav-jump-label">Exercise 3 on this page — jump to solution:</span>
+    {% assign ex3 = pinfo.also_questions.exercise %}
+    {% for q in pinfo.also_questions.questions_on_page %}
+    {% assign qkey = ex3 | append: '-' | append: q %}
+    {% assign qrec = site.data.sns_exercise_map.questions[qkey] %}
+    {% if qrec.solution_page %}
+    <a href="{{ typed_root | append: qrec.solution_page | append: '/' | relative_url }}#{{ ex3 }}-sol-{{ q }}" class="sns-exercise-q-link">{{ q }}</a>{% unless forloop.last %} · {% endunless %}
+    {% endif %}
+    {% endfor %}
+  </p>
+  {% elsif pinfo.questions_on_page %}
+  <p class="sns-exercise-nav-jump">
+    {% if pinfo.role == 'questions' %}
+    <span class="sns-exercise-nav-jump-label">Jump to solution:</span>
+    {% for q in pinfo.questions_on_page %}
+    {% assign qkey = ex | append: '-' | append: q %}
+    {% assign qrec = site.data.sns_exercise_map.questions[qkey] %}
+    {% if qrec.solution_page %}
+    <a href="{{ typed_root | append: qrec.solution_page | append: '/' | relative_url }}#{{ ex }}-sol-{{ q }}" class="sns-exercise-q-link" title="Q{{ q }} → solution p.{{ qrec.solution_page }}">{{ q }}</a>{% unless forloop.last %} · {% endunless %}
+    {% endif %}
+    {% endfor %}
+    {% elsif pinfo.role == 'solutions' %}
+    <span class="sns-exercise-nav-jump-label">Jump to question:</span>
+    {% for q in pinfo.questions_on_page %}
+    {% assign qkey = ex | append: '-' | append: q %}
+    {% assign qrec = site.data.sns_exercise_map.questions[qkey] %}
+    {% if qrec.question_page %}
+    <a href="{{ typed_root | append: qrec.question_page | append: '/' | relative_url }}#{{ ex }}-q-{{ q }}" class="sns-exercise-q-link" title="Sol {{ q }} → question p.{{ qrec.question_page }}">{{ q }}</a>{% unless forloop.last %} · {% endunless %}
+    {% endif %}
+    {% endfor %}
+    {% endif %}
+  </p>
+  {% endif %}
+</div>
+{% endif %}

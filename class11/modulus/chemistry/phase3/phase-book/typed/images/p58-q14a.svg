@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 59 40" role="img">
+<title>Methanal</title>
+<rect width="59" height="40" fill="#ffffff"/>
+<g fill="none" stroke="#1a1a1a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+<text x="4.0" y="34.5" font-size="13" text-anchor="start" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none">H</text>
+<line x1="14.9" y1="30.0" x2="23.9" y2="30.0"/>
+<text x="25.4" y="34.5" font-size="13" text-anchor="start" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none">C</text>
+<line x1="35.6" y1="30.0" x2="44.6" y2="30.0"/>
+<text x="46.1" y="34.5" font-size="13" text-anchor="start" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none">H</text>
+<line x1="31.6" y1="23.0" x2="31.6" y2="13.0"/>
+<line x1="27.9" y1="23.0" x2="27.9" y2="13.0"/>
+<text x="29.8" y="10.6" font-size="13" text-anchor="middle" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none">O</text>
+</g>
+</svg>

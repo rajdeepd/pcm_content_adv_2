@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 164" role="img">
+<title>2-Cyclopropylbutane</title>
+<g fill="none" stroke="#1a1a1a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+<line x1="40.0" y1="24.0" x2="40.0" y2="46.0"/>
+<line x1="52.0" y1="62.0" x2="78.0" y2="62.0"/>
+<line x1="108.0" y1="62.0" x2="158.0" y2="62.0"/>
+<line x1="40.0" y1="74.0" x2="40.0" y2="88.0"/>
+<line x1="40.0" y1="92.0" x2="53.9" y2="116.0"/>
+<line x1="53.9" y1="116.0" x2="26.1" y2="116.0"/>
+<line x1="26.1" y1="116.0" x2="40.0" y2="92.0"/>
+</g>
+<g fill="#1a1a1a" font-family="Times New Roman, Times, serif" text-anchor="middle">
+<text x="40.0" y="18.0" font-size="12" text-anchor="middle">CH<tspan baseline-shift="sub" font-size="10">3</tspan></text>
+<text x="22.0" y="16.0" font-size="10" text-anchor="middle">1</text>
+<text x="40.0" y="66.0" font-size="12" text-anchor="middle">CH</text>
+<text x="22.0" y="58.0" font-size="10" text-anchor="middle">2</text>
+<text x="92.0" y="66.0" font-size="12" text-anchor="middle">CH<tspan baseline-shift="sub" font-size="10">2</tspan></text>
+<text x="92.0" y="52.0" font-size="10" text-anchor="middle">3</text>
+<text x="174.0" y="66.0" font-size="12" text-anchor="start">CH<tspan baseline-shift="sub" font-size="10">3</tspan></text>
+<text x="158.0" y="52.0" font-size="10" text-anchor="middle">4</text>
+<text x="100.0" y="150.0" font-size="12" text-anchor="middle">2-cyclopropylbutane</text>
+</g>
+</svg>

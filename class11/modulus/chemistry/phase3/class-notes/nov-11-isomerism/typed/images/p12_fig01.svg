@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 260" role="img" aria-labelledby="t">
+  <title id="t">Practice molecule with two geometric centres circled</title>
+  <rect width="560" height="260" fill="#fff"/>
+  <!-- highlight circles -->
+  <ellipse cx="200" cy="110" rx="175" ry="95" fill="none" stroke="#94a3b8" stroke-width="1.6"/>
+  <ellipse cx="455" cy="130" rx="78" ry="70" fill="none" stroke="#94a3b8" stroke-width="1.6"/>
+  <!-- left H/Cl -->
+  <text x="48" y="58" text-anchor="middle" font-size="20.8" fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">H</text>
+  <text x="48" y="168" text-anchor="middle" font-size="20.8" fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">Cl</text>
+  <line x1="58" y1="66" x2="90" y2="96" stroke="#1e3a8a" stroke-width="2.1"/>
+  <line x1="60" y1="152" x2="90" y2="116" stroke="#1e3a8a" stroke-width="2.1"/>
+  <text x="102" y="116" text-anchor="middle" font-size="23.4" font-weight="700" fill="#0f172a" font-family="Georgia, 'Times New Roman', serif">C</text>
+  <line x1="114" y1="102" x2="148" y2="102" stroke="#0f172a" stroke-width="2.3"/>
+  <line x1="114" y1="110" x2="148" y2="110" stroke="#0f172a" stroke-width="2.3"/>
+  <!-- cyclohexane (pointy-top hex) attached at left vertex -->
+  <path d="M160,106 L210,70 L270,70 L320,106 L270,142 L210,142 Z" fill="none" stroke="#1e3a8a" stroke-width="2.3" stroke-linejoin="round"/>
+  <!-- right exocyclic =C(H)- -->
+  <line x1="320" y1="100" x2="355" y2="100" stroke="#0f172a" stroke-width="2.3"/>
+  <line x1="320" y1="108" x2="355" y2="108" stroke="#0f172a" stroke-width="2.3"/>
+  <text x="370" y="112" text-anchor="middle" font-size="23.4" font-weight="700" fill="#0f172a" font-family="Georgia, 'Times New Roman', serif">C</text>
+  <line x1="370" y1="118" x2="370" y2="148" stroke="#1e3a8a" stroke-width="2.1"/>
+  <text x="370" y="168" text-anchor="middle" font-size="19.5" fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">H</text>
+  <!-- chain to Br -->
+  <line x1="382" y1="102" x2="410" y2="102" stroke="#1e3a8a" stroke-width="2.1"/>
+  <text x="424" y="112" text-anchor="middle" font-size="23.4" font-weight="700" fill="#0f172a" font-family="Georgia, 'Times New Roman', serif">C</text>
+  <line x1="436" y1="100" x2="468" y2="100" stroke="#0f172a" stroke-width="2.3"/>
+  <line x1="436" y1="108" x2="468" y2="108" stroke="#0f172a" stroke-width="2.3"/>
+  <text x="482" y="112" text-anchor="middle" font-size="23.4" font-weight="700" fill="#0f172a" font-family="Georgia, 'Times New Roman', serif">C</text>
+  <line x1="424" y1="96" x2="424" y2="72" stroke="#1e3a8a" stroke-width="2.0"/>
+  <text x="424" y="64" text-anchor="middle" font-size="19.5" fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">H</text>
+  <line x1="494" y1="96" x2="518" y2="70" stroke="#1e3a8a" stroke-width="2.0"/>
+  <line x1="494" y1="116" x2="518" y2="150" stroke="#1e3a8a" stroke-width="2.0"/>
+  <text x="530" y="68" text-anchor="middle" font-size="19.5" fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">H</text>
+  <text x="530" y="162" text-anchor="middle" font-size="19.5" fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">Br</text>
+  <text x="280" y="230" text-anchor="middle" font-size="23.4" fill="#0f172a" font-family="Georgia, 'Times New Roman', serif">Geometric centres = 2</text>
+</svg>

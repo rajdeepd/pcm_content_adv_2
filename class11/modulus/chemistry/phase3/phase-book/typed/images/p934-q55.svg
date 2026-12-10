@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 110" width="200" height="110" role="img">
+<title>2-(Phenoxycarbonyl)benzoic acid</title>
+<rect width="200" height="110" fill="#ffffff"/>
+<g fill="none" stroke="#1a1a1a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+<line x1="70.0" y1="36.0" x2="89.1" y2="47.0"/>
+<line x1="89.1" y1="47.0" x2="89.1" y2="69.0"/>
+<line x1="89.1" y1="69.0" x2="70.0" y2="80.0"/>
+<line x1="70.0" y1="80.0" x2="50.9" y2="69.0"/>
+<line x1="50.9" y1="69.0" x2="50.9" y2="47.0"/>
+<line x1="50.9" y1="47.0" x2="70.0" y2="36.0"/>
+<circle cx="70.0" cy="58.0" r="9.2"/>
+<line x1="166.0" y1="52.0" x2="158.0" y2="65.9"/>
+<line x1="158.0" y1="65.9" x2="142.0" y2="65.9"/>
+<line x1="142.0" y1="65.9" x2="134.0" y2="52.0"/>
+<line x1="134.0" y1="52.0" x2="142.0" y2="38.1"/>
+<line x1="142.0" y1="38.1" x2="158.0" y2="38.1"/>
+<line x1="158.0" y1="38.1" x2="166.0" y2="52.0"/>
+<circle cx="150.0" cy="52.0" r="6.7"/>
+<line x1="70.0" y1="36.0" x2="70.0" y2="22.0"/><line x1="89.1" y1="47.0" x2="101.2" y2="40.0"/><line x1="101.2" y1="40.0" x2="107.2" y2="26.0"/><line x1="101.2" y1="40.0" x2="117.2" y2="42.0"/><line x1="117.2" y1="42.0" x2="134.0" y2="52.0"/><line x1="104.2" y1="38.0" x2="110.2" y2="26.0"/>
+</g>
+<g fill="#1a1a1a" font-family="Times New Roman, Times, serif" font-size="13">
+<text x="70.0" y="18.0" text-anchor="middle" font-size="13">COOH</text><text x="115.2" y="24.0" text-anchor="middle" font-size="13">O</text><text x="117.2" y="56.0" text-anchor="middle" font-size="13">O</text>
+</g>
+</svg>

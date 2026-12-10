@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 108" role="img" aria-labelledby="p92i2T">
+  <title id="p92i2T">2,2,4-trimethylpentane with degree labels</title>
+  <g fill="none" stroke="#1a1a1a" stroke-width="1.45" stroke-linecap="round">
+    <path d="M48 54 H68"/>
+    <path d="M98 54 H118"/>
+    <path d="M158 54 H178"/>
+    <path d="M218 54 H236"/>
+    <path d="M84 42 V24"/>
+    <path d="M84 66 V84"/>
+    <path d="M198 66 V84"/>
+  </g>
+  <g fill="#1a1a1a" font-family="Times New Roman, Times, serif" font-size="12">
+    <text x="28" y="58" text-anchor="middle"><tspan font-size="8">1&#176;</tspan>CH<tspan font-size="8" baseline-shift="sub">3</tspan></text>
+    <text x="84" y="58" text-anchor="middle"><tspan font-size="8">4&#176;</tspan>C</text>
+    <text x="138" y="58" text-anchor="middle"><tspan font-size="8">2&#176;</tspan>CH<tspan font-size="8" baseline-shift="sub">2</tspan></text>
+    <text x="198" y="58" text-anchor="middle"><tspan font-size="8">3&#176;</tspan>CH</text>
+    <text x="256" y="58" text-anchor="middle"><tspan font-size="8">1&#176;</tspan>CH<tspan font-size="8" baseline-shift="sub">3</tspan></text>
+    <text x="84" y="18" text-anchor="middle"><tspan font-size="8">1&#176;</tspan>CH<tspan font-size="8" baseline-shift="sub">3</tspan></text>
+    <text x="84" y="100" text-anchor="middle"><tspan font-size="8">1&#176;</tspan>CH<tspan font-size="8" baseline-shift="sub">3</tspan></text>
+    <text x="198" y="100" text-anchor="middle"><tspan font-size="8">1&#176;</tspan>CH<tspan font-size="8" baseline-shift="sub">3</tspan></text>
+  </g>
+</svg>

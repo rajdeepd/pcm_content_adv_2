@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 240" role="img" aria-labelledby="t">
+  <title id="t">CIP priorities on H(Cl)C=C(CH3)Et with atom breakdowns</title>
+  <rect width="620" height="240" fill="#fff"/>
+  <!-- outer notebook box -->
+  <rect x="10" y="10" width="600" height="220" rx="6" fill="none" stroke="#93c5fd" stroke-width="2"/>
+  <!-- vertical divider -->
+  <line x1="370" y1="22" x2="370" y2="218" stroke="#93c5fd" stroke-width="1.8"/>
+
+  <!-- ===== LEFT: alkene ===== -->
+  <!-- H (priority 2) -->
+  <circle cx="40" cy="55" r="13" fill="none" stroke="#1e3a8a" stroke-width="1.6"/>
+  <text x="40" y="60" text-anchor="middle" font-size="15" fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">2</text>
+  <text x="76" y="62" text-anchor="middle" font-size="20" fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">H</text>
+  <!-- Cl (priority 1) -->
+  <circle cx="40" cy="190" r="13" fill="none" stroke="#1e3a8a" stroke-width="1.6"/>
+  <text x="40" y="195" text-anchor="middle" font-size="15" fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">1</text>
+  <text x="76" y="196" text-anchor="middle" font-size="20" fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">Cl</text>
+  <!-- bonds to left C -->
+  <line x1="94" y1="72" x2="138" y2="106" stroke="#1e3a8a" stroke-width="2.3" stroke-linecap="round"/>
+  <line x1="96" y1="175" x2="138" y2="130" stroke="#1e3a8a" stroke-width="2.3" stroke-linecap="round"/>
+  <!-- C=C -->
+  <text x="156" y="128" text-anchor="middle" font-size="22" font-weight="700" fill="#0f172a" font-family="Georgia, 'Times New Roman', serif">C</text>
+  <line x1="172" y1="110" x2="218" y2="110" stroke="#0f172a" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="172" y1="120" x2="218" y2="120" stroke="#0f172a" stroke-width="2.5" stroke-linecap="round"/>
+  <text x="236" y="128" text-anchor="middle" font-size="22" font-weight="700" fill="#0f172a" font-family="Georgia, 'Times New Roman', serif">C</text>
+  <!-- bonds to right substituents -->
+  <line x1="252" y1="106" x2="290" y2="62" stroke="#1e3a8a" stroke-width="2.3" stroke-linecap="round"/>
+  <line x1="252" y1="130" x2="290" y2="175" stroke="#1e3a8a" stroke-width="2.3" stroke-linecap="round"/>
+  <!-- CH3 (priority 2) -->
+  <text x="312" y="55" text-anchor="middle" font-size="18" fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">CH&#8323;</text>
+  <circle cx="348" cy="50" r="13" fill="none" stroke="#1e3a8a" stroke-width="1.6"/>
+  <text x="348" y="55" text-anchor="middle" font-size="15" fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">2</text>
+  <!-- CH2-CH3 (priority 1) -->
+  <text x="305" y="196" text-anchor="middle" font-size="16" fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">CH&#8322;&#8722;CH&#8323;</text>
+  <circle cx="348" cy="178" r="13" fill="none" stroke="#1e3a8a" stroke-width="1.6"/>
+  <text x="348" y="183" text-anchor="middle" font-size="15" fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">1</text>
+
+  <!-- ===== RIGHT: atom breakdowns ===== -->
+  <!-- methyl: C(H,H,H) → 2 -->
+  <text x="400" y="82" text-anchor="middle" font-size="18" font-weight="700" fill="#0f172a" font-family="Georgia, 'Times New Roman', serif">C</text>
+  <line x1="412" y1="66" x2="442" y2="44" stroke="#1e3a8a" stroke-width="1.9" stroke-linecap="round"/>
+  <line x1="415" y1="78" x2="448" y2="78" stroke="#1e3a8a" stroke-width="1.9" stroke-linecap="round"/>
+  <line x1="412" y1="90" x2="442" y2="114" stroke="#1e3a8a" stroke-width="1.9" stroke-linecap="round"/>
+  <text x="456" y="48" font-size="17" fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">H</text>
+  <text x="460" y="84" font-size="17" fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">H</text>
+  <text x="456" y="120" font-size="17" fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">H</text>
+  <path d="M482,40 C496,40 496,62 496,78 C496,94 496,116 482,116" fill="none" stroke="#1e3a8a" stroke-width="1.7"/>
+  <circle cx="530" cy="78" r="13" fill="none" stroke="#1e3a8a" stroke-width="1.6"/>
+  <text x="530" y="83" text-anchor="middle" font-size="15" fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">2</text>
+
+  <!-- ethyl first C: C(H,H,C) → 1 -->
+  <text x="400" y="178" text-anchor="middle" font-size="18" font-weight="700" fill="#0f172a" font-family="Georgia, 'Times New Roman', serif">C</text>
+  <line x1="412" y1="162" x2="442" y2="140" stroke="#1e3a8a" stroke-width="1.9" stroke-linecap="round"/>
+  <line x1="415" y1="174" x2="448" y2="174" stroke="#1e3a8a" stroke-width="1.9" stroke-linecap="round"/>
+  <line x1="412" y1="186" x2="442" y2="210" stroke="#1e3a8a" stroke-width="1.9" stroke-linecap="round"/>
+  <text x="456" y="144" font-size="17" fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">H</text>
+  <text x="460" y="180" font-size="17" fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">H</text>
+  <text x="456" y="216" font-size="17" fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">C</text>
+  <path d="M482,136 C496,136 496,158 496,174 C496,190 496,212 482,212" fill="none" stroke="#1e3a8a" stroke-width="1.7"/>
+  <circle cx="530" cy="174" r="13" fill="none" stroke="#1e3a8a" stroke-width="1.6"/>
+  <text x="530" y="179" text-anchor="middle" font-size="15" fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">1</text>
+</svg>

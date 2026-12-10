@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 176 112" role="img">
+<title>2-Methylcyclohexanone oxime, hydroxyl down</title>
+<g fill="none" stroke="#1a1a1a" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round">
+<line x1="74.0" y1="52.0" x2="63.0" y2="32.9"/>
+<line x1="63.0" y1="32.9" x2="41.0" y2="32.9"/>
+<line x1="41.0" y1="32.9" x2="30.0" y2="52.0"/>
+<line x1="30.0" y1="52.0" x2="41.0" y2="71.1"/>
+<line x1="41.0" y1="71.1" x2="63.0" y2="71.1"/>
+<line x1="63.0" y1="71.1" x2="74.0" y2="52.0"/>
+<line x1="65.0" y1="29.5" x2="71.0" y2="19.1"/>
+<line x1="76.0" y1="53.4" x2="98.0" y2="53.4"/><line x1="76.0" y1="50.6" x2="98.0" y2="50.6"/>
+<ellipse cx="117.1" cy="37.8" rx="8" ry="5" transform="rotate(-52.0 117.1 37.8)"/>
+<line x1="111.5" y1="59.1" x2="120.2" y2="70.1"/>
+</g><g fill="#1a1a1a" stroke="none" font-family="Times New Roman, Times, serif">
+<text x="76.5" y="13.4" font-size="12" text-anchor="middle">CH3</text>
+<text x="106.0" y="56.0" font-size="13" text-anchor="middle">N</text>
+<circle cx="118.8" cy="39.2" r="1.25"/>
+<circle cx="115.3" cy="36.5" r="1.25"/>
+<text x="125.1" y="80.3" font-size="12" text-anchor="middle">OH</text>
+</g></svg>

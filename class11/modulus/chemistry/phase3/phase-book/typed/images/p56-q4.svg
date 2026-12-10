@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 222" role="img">
+<title>Four C9H19N amines (i) to (iv)</title>
+<rect width="330" height="222" fill="#ffffff"/>
+<g fill="none" stroke="#1a1a1a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+<text x="2.0" y="56.5" font-size="13" text-anchor="start" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none">(i)</text>
+<polygon points="88.0,42.0 105.3,52.0 105.3,72.0 88.0,82.0 70.7,72.0 70.7,52.0"/>
+<line x1="88.0" y1="42.0" x2="88.0" y2="30.0"/>
+<text x="92.0" y="26.6" font-size="13" text-anchor="middle" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none">NH<tspan font-size="9" dy="3.5">2</tspan></text>
+<line x1="70.7" y1="52.0" x2="58.7" y2="52.0"/>
+<text x="57.7" y="56.5" font-size="13" text-anchor="end" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none">H<tspan font-size="9" dy="3.5">3</tspan><tspan dy="-3.5">C</tspan></text>
+<line x1="105.3" y1="52.0" x2="117.3" y2="52.0"/>
+<text x="118.3" y="56.5" font-size="13" text-anchor="start" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none">CH<tspan font-size="9" dy="3.5">3</tspan></text>
+<line x1="88.0" y1="82.0" x2="88.0" y2="94.0"/>
+<text x="92.0" y="106.5" font-size="13" text-anchor="middle" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none">CH<tspan font-size="9" dy="3.5">3</tspan></text>
+<text x="150.0" y="56.5" font-size="13" text-anchor="start" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none">(ii)</text>
+<polygon points="250.0,42.0 267.3,52.0 267.3,72.0 250.0,82.0 232.7,72.0 232.7,52.0"/>
+<line x1="250.0" y1="42.0" x2="250.0" y2="30.0"/>
+<text x="258.0" y="26.6" font-size="13" text-anchor="middle" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none">NHCH<tspan font-size="9" dy="3.5">3</tspan></text>
+<line x1="232.7" y1="72.0" x2="220.7" y2="72.0"/>
+<text x="219.7" y="76.5" font-size="13" text-anchor="end" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none">H<tspan font-size="9" dy="3.5">3</tspan><tspan dy="-3.5">C</tspan></text>
+<line x1="267.3" y1="72.0" x2="279.3" y2="72.0"/>
+<text x="280.3" y="76.5" font-size="13" text-anchor="start" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none">CH<tspan font-size="9" dy="3.5">3</tspan></text>
+<text x="2.0" y="190.6" font-size="13" text-anchor="start" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none">(iii)</text>
+<polygon points="88.0,166.0 105.3,176.0 105.3,196.0 88.0,206.0 70.7,196.0 70.7,176.0"/>
+<line x1="88.0" y1="166.0" x2="88.0" y2="147.0"/>
+<text x="83.7" y="144.6" font-size="13" text-anchor="start" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none">CH<tspan font-size="9" dy="3.5">2</tspan></text>
+<line x1="107.9" y1="140.0" x2="113.9" y2="140.0"/>
+<text x="115.4" y="144.6" font-size="13" text-anchor="start" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none">CH<tspan font-size="9" dy="3.5">2</tspan></text>
+<line x1="139.6" y1="140.0" x2="145.6" y2="140.0"/>
+<text x="147.1" y="144.6" font-size="13" text-anchor="start" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none">NH<tspan font-size="9" dy="3.5">2</tspan></text>
+<line x1="105.3" y1="196.0" x2="114.8" y2="201.5"/>
+<text x="115.8" y="214.1" font-size="13" text-anchor="start" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none">CH<tspan font-size="9" dy="3.5">3</tspan></text>
+<text x="184.0" y="190.6" font-size="13" text-anchor="start" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none">(iv)</text>
+<polygon points="250.0,166.0 267.3,176.0 267.3,196.0 250.0,206.0 232.7,196.0 232.7,176.0"/>
+<line x1="250.0" y1="166.0" x2="250.0" y2="147.0"/>
+<text x="245.7" y="144.6" font-size="13" text-anchor="start" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none">CH<tspan font-size="9" dy="3.5">2</tspan></text>
+<line x1="269.9" y1="140.0" x2="275.9" y2="140.0"/>
+<text x="277.4" y="144.6" font-size="13" text-anchor="start" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none">NHC<tspan font-size="9" dy="3.5">2</tspan><tspan dy="-3.5">H</tspan><tspan font-size="9" dy="3.5">5</tspan></text>
+</g>
+</svg>

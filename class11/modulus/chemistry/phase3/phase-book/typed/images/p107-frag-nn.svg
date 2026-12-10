@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 78 36" role="img">
+<title>N=N</title>
+<g fill="none" stroke="#1a1a1a" stroke-width="1.6" stroke-linecap="round">
+<line x1="6" y1="18" x2="16" y2="18"/>
+<line x1="28" y1="16" x2="48" y2="16"/>
+<line x1="28" y1="21" x2="48" y2="21"/>
+<line x1="60" y1="18" x2="72" y2="18"/>
+</g><g fill="#1a1a1a" font-family="Times New Roman, Times, serif" font-size="16" text-anchor="middle">
+<text x="22" y="23">N</text>
+<text x="54" y="23">N</text>
+</g></svg>

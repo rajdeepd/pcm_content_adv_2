@@ -1,0 +1,44 @@
+{% comment %}
+  Chemistry Phase 3 & 4 exercise book. One 150-page booklet.
+  S3 keys are page-NNN.png. Locally, scans 83–150 are stored as __Page_NNN.png
+  in the Dropbox folder; the dev server resolves that name when serving.
+  Usage: {% include pcm_chemph34ex_scan.html page=4 total=150 title="Chem Ph-3 & 4 Exercise Book" %}
+{% endcomment %}
+{% assign p = include.page | plus: 0 %}
+{% assign total = include.total | plus: 0 %}
+{% assign title = include.title | default: "Chem Ph-3 & 4 Exercise Book" %}
+{% assign base = '/class11/modulus/chemistry/phase3-4/exercise-book' %}
+{% assign scan_root = base | append: '/scan/scan-page-' %}
+{% assign img_root = 'https://pcm-content-adv-2.s3.us-east-1.amazonaws.com/class11/chem/phase3-4/exercise-book/page-' %}
+{% assign prev_page = p | minus: 1 %}
+{% assign next_page = p | plus: 1 %}
+
+<div class="pcm-uam-scan pcm-cpp-scan pcm-chemph34ex-scan" data-pdf-page="{{ p }}">
+  <nav class="pcm-uam-scan-nav" aria-label="Scan page navigation">
+    {% if p > 1 %}
+    <a class="pcm-uam-scan-nav-btn" href="{{ scan_root | append: prev_page | append: '/' | relative_url }}" rel="prev">← scan&nbsp;{{ prev_page }}</a>
+    {% else %}
+    <span class="pcm-uam-scan-nav-btn pcm-uam-scan-nav-btn--disabled" aria-hidden="true">←</span>
+    {% endif %}
+    <span class="pcm-uam-scan-nav-label">{{ title }} <span class="pcm-uam-scan-meta">· scan&nbsp;{{ p }}/{{ total }}</span></span>
+    {% if p < total %}
+    <a class="pcm-uam-scan-nav-btn" href="{{ scan_root | append: next_page | append: '/' | relative_url }}" rel="next">scan&nbsp;{{ next_page }} →</a>
+    {% else %}
+    <span class="pcm-uam-scan-nav-btn pcm-uam-scan-nav-btn--disabled" aria-hidden="true">→</span>
+    {% endif %}
+  </nav>
+  <figure class="pcm-uam-scan-figure">
+    <img
+      class="pcm-uam-scan-img"
+      src="{{ img_root }}{{ p | prepend: '000' | slice: -3, 3 }}.png"
+      alt="{{ title }} — scan page {{ p }}"
+      loading="lazy"
+      decoding="async"
+    />
+  </figure>
+  <p class="pcm-uam-scan-foot">
+    <a href="{{ base | append: '/scan/' | relative_url }}">All scans</a>
+    · <a href="{{ base | append: '/' | relative_url }}">Exercise-book hub</a>
+    · arrow keys ← → to turn pages
+  </p>
+</div>

@@ -1,0 +1,237 @@
+{
+  "mode": "built-in image_gen",
+  "prompt_summary": "Recreate each source scan as formal typeset textbook notes on pure white, matching the November 19 reference. Preserve content, order, formulas, labels and stereochemical meaning; redraw diagrams; remove handwriting, rules, branding and photo artifacts; retain page numbers. Apply targeted corrections to visible transcription and drawing errors.",
+  "entries": [
+    {
+      "page": 1,
+      "generated_path": "/Users/rdua/.codex/generated_images/01a1f88e-19bf-7183-9a8a-d4693cb5df1e/exec-c7c615bf-3ccb-42b1-82aa-9b7fdd5447f4.png",
+      "file": "page-1.png",
+      "width": 1054,
+      "height": 1492
+    },
+    {
+      "page": 2,
+      "generated_path": "/Users/rdua/.codex/generated_images/01a1f88e-19bf-7183-9a8a-d4693cb5df1e/exec-db71894e-0feb-420a-8fb5-fe354d60a876.png",
+      "file": "page-2.png",
+      "width": 1068,
+      "height": 1472
+    },
+    {
+      "page": 3,
+      "generated_path": "/Users/rdua/.codex/generated_images/01a1f88e-19bf-7183-9a8a-d4693cb5df1e/exec-41a2760c-5d65-4170-b500-7884ee88091b.png",
+      "file": "page-3.png",
+      "width": 1040,
+      "height": 1512
+    },
+    {
+      "page": 4,
+      "generated_path": "/Users/rdua/.codex/generated_images/01a1f88e-19bf-7183-9a8a-d4693cb5df1e/exec-df7039ca-6bab-4277-8f8f-f3d679d61863.png",
+      "file": "page-4.png",
+      "width": 1237,
+      "height": 1272
+    },
+    {
+      "page": 5,
+      "generated_path": "/Users/rdua/.codex/generated_images/01a1f88e-19bf-7183-9a8a-d4693cb5df1e/exec-a598b255-850c-4309-af6b-9a3f2c556e00.png",
+      "file": "page-5.png",
+      "width": 1024,
+      "height": 1536
+    },
+    {
+      "page": 6,
+      "generated_path": "/Users/rdua/.codex/generated_images/01a1f88e-19bf-7183-9a8a-d4693cb5df1e/exec-3d3f87f5-2d4b-4b2c-a33e-9c82a9c00985.png",
+      "file": "page-6.png",
+      "width": 975,
+      "height": 1614
+    },
+    {
+      "page": 7,
+      "generated_path": "/Users/rdua/.codex/generated_images/01a1f88e-19bf-7183-9a8a-d4693cb5df1e/exec-b99740f8-880c-411d-b3b9-922964519be2.png",
+      "file": "page-7.png",
+      "width": 1038,
+      "height": 1515
+    },
+    {
+      "page": 8,
+      "generated_path": "/Users/rdua/.codex/generated_images/01a1f88e-19bf-7183-9a8a-d4693cb5df1e/exec-9dca09c3-1f8e-41c7-8546-f489ebae17d7.png",
+      "file": "page-8.png",
+      "width": 987,
+      "height": 1593
+    },
+    {
+      "page": 9,
+      "generated_path": "/Users/rdua/.codex/generated_images/01a1f88e-19bf-7183-9a8a-d4693cb5df1e/exec-3d99b30b-3c47-477b-823f-4930113629c3.png",
+      "file": "page-9.png",
+      "width": 1011,
+      "height": 1555
+    },
+    {
+      "page": 10,
+      "generated_path": "/Users/rdua/.codex/generated_images/01a1f88e-19bf-7183-9a8a-d4693cb5df1e/exec-41cbc423-ec11-4fa6-8be1-5e65891e216b.png",
+      "file": "page-10.png",
+      "width": 1038,
+      "height": 1515
+    },
+    {
+      "page": 11,
+      "generated_path": "/Users/rdua/.codex/generated_images/01a1f88e-19bf-7183-9a8a-d4693cb5df1e/exec-0a69d438-6028-48d4-99fe-d6b915c0cb8b.png",
+      "file": "page-11.png",
+      "width": 1038,
+      "height": 1515
+    },
+    {
+      "page": 12,
+      "generated_path": "/Users/rdua/.codex/generated_images/01a1f88e-19bf-7183-9a8a-d4693cb5df1e/exec-c5514e7c-7b9f-4129-a1e8-5b69244d6372.png",
+      "file": "page-12.png",
+      "width": 1038,
+      "height": 1515
+    },
+    {
+      "page": 13,
+      "generated_path": "/Users/rdua/.codex/generated_images/01a1f88e-19bf-7183-9a8a-d4693cb5df1e/exec-20c26733-8f3b-4415-ba9a-93a45dd12730.png",
+      "file": "page-13.png",
+      "width": 1536,
+      "height": 1024
+    },
+    {
+      "page": 14,
+      "generated_path": "/Users/rdua/.codex/generated_images/01a1f88e-19bf-7183-9a8a-d4693cb5df1e/exec-93b67837-bf0e-4bff-8670-23448e6c027b.png",
+      "file": "page-14.png",
+      "width": 1076,
+      "height": 1461
+    },
+    {
+      "page": 15,
+      "generated_path": "/Users/rdua/.codex/generated_images/01a1f88e-19bf-7183-9a8a-d4693cb5df1e/exec-975d9118-2b5a-4f5a-b781-9361f5bafddc.png",
+      "file": "page-15.png",
+      "width": 1024,
+      "height": 1536
+    },
+    {
+      "page": 16,
+      "generated_path": "/Users/rdua/.codex/generated_images/01a1f88e-19bf-7183-9a8a-d4693cb5df1e/exec-d7481600-cd0b-4e07-a6ab-a8939a2b5951.png",
+      "file": "page-16.png",
+      "width": 1044,
+      "height": 1507
+    },
+    {
+      "page": 17,
+      "generated_path": "/Users/rdua/.codex/generated_images/01a1f88e-19bf-7183-9a8a-d4693cb5df1e/exec-e304178f-f0c0-49fa-96d5-87c5fe7e03b6.png",
+      "file": "page-17.png",
+      "width": 1024,
+      "height": 1536
+    },
+    {
+      "page": 18,
+      "generated_path": "/Users/rdua/.codex/generated_images/01a1f88e-19bf-7183-9a8a-d4693cb5df1e/exec-c88f6902-c332-437d-9722-80e996de1910.png",
+      "file": "page-18.png",
+      "width": 1024,
+      "height": 1536
+    },
+    {
+      "page": 19,
+      "generated_path": "/Users/rdua/.codex/generated_images/01a1f88e-19bf-7183-9a8a-d4693cb5df1e/exec-fc47d58a-9f44-4d78-92c8-c6bb5ad7a756.png",
+      "file": "page-19.png",
+      "width": 1066,
+      "height": 1475
+    },
+    {
+      "page": 20,
+      "generated_path": "/Users/rdua/.codex/generated_images/01a1f88e-19bf-7183-9a8a-d4693cb5df1e/exec-9964f3ec-9313-47a3-9a5c-f207584e3b55.png",
+      "file": "page-20.png",
+      "width": 1066,
+      "height": 1475
+    },
+    {
+      "page": 21,
+      "generated_path": "/Users/rdua/.codex/generated_images/01a1f88e-19bf-7183-9a8a-d4693cb5df1e/exec-5ad81a78-56a3-48c9-9590-f2695e49dae1.png",
+      "file": "page-21.png",
+      "width": 1038,
+      "height": 1515
+    },
+    {
+      "page": 22,
+      "generated_path": "/Users/rdua/.codex/generated_images/01a1f88e-19bf-7183-9a8a-d4693cb5df1e/exec-8dd425da-e660-454c-a36e-c0d31c3495fe.png",
+      "file": "page-22.png",
+      "width": 972,
+      "height": 1619
+    },
+    {
+      "page": 23,
+      "generated_path": "/Users/rdua/.codex/generated_images/01a1f88e-19bf-7183-9a8a-d4693cb5df1e/exec-7cc38190-d9b3-4d05-b13c-0ef46b7cb1f0.png",
+      "file": "page-23.png",
+      "width": 1024,
+      "height": 1536
+    },
+    {
+      "page": 24,
+      "generated_path": "/Users/rdua/.codex/generated_images/01a1f88e-19bf-7183-9a8a-d4693cb5df1e/exec-f74b9d5a-a866-4e52-bbc5-fbc037ad2360.png",
+      "file": "page-24.png",
+      "width": 1024,
+      "height": 1536
+    },
+    {
+      "page": 25,
+      "generated_path": "/Users/rdua/.codex/generated_images/01a1f88e-19bf-7183-9a8a-d4693cb5df1e/exec-dff511ed-9e35-4576-b00b-866ca329251e.png",
+      "file": "page-25.png",
+      "width": 1049,
+      "height": 1500
+    },
+    {
+      "page": 26,
+      "generated_path": "/Users/rdua/.codex/generated_images/01a1f88e-19bf-7183-9a8a-d4693cb5df1e/exec-593c29cf-8de3-41b7-8ff7-f684858ae076.png",
+      "file": "page-26.png",
+      "width": 1024,
+      "height": 1536
+    },
+    {
+      "page": 27,
+      "generated_path": "/Users/rdua/.codex/generated_images/01a1f88e-19bf-7183-9a8a-d4693cb5df1e/exec-2f5fd7dc-c2db-4e8d-a259-e87959d5ab50.png",
+      "file": "page-27.png",
+      "width": 1024,
+      "height": 1536
+    },
+    {
+      "page": 28,
+      "generated_path": "/Users/rdua/.codex/generated_images/01a1f88e-19bf-7183-9a8a-d4693cb5df1e/exec-c1c4b8bb-5392-4f42-bd2d-58c836328f5f.png",
+      "file": "page-28.png",
+      "width": 1024,
+      "height": 1536
+    },
+    {
+      "page": 29,
+      "generated_path": "/Users/rdua/.codex/generated_images/01a1f88e-19bf-7183-9a8a-d4693cb5df1e/exec-9eed4f7c-396e-46db-91f8-6ed113f5f64b.png",
+      "file": "page-29.png",
+      "width": 1011,
+      "height": 1555
+    },
+    {
+      "page": 30,
+      "generated_path": "/Users/rdua/.codex/generated_images/01a1f88e-19bf-7183-9a8a-d4693cb5df1e/exec-c75b65f2-6457-4a1c-88f4-0130c1fce1ec.png",
+      "file": "page-30.png",
+      "width": 1049,
+      "height": 1500
+    },
+    {
+      "page": 31,
+      "generated_path": "/Users/rdua/.codex/generated_images/01a1f88e-19bf-7183-9a8a-d4693cb5df1e/exec-2a6163e8-7807-4776-9f00-1b5ef27d6240.png",
+      "file": "page-31.png",
+      "width": 1049,
+      "height": 1500
+    },
+    {
+      "page": 32,
+      "generated_path": "/Users/rdua/.codex/generated_images/01a1f88e-19bf-7183-9a8a-d4693cb5df1e/exec-441bcf73-503c-4eca-b5fe-31878a13af3e.png",
+      "file": "page-32.png",
+      "width": 1018,
+      "height": 1544
+    },
+    {
+      "page": 33,
+      "generated_path": "/Users/rdua/.codex/generated_images/01a1f88e-19bf-7183-9a8a-d4693cb5df1e/exec-3bf6d1d2-8a09-4cd9-b8ac-e11c94e45df9.png",
+      "file": "page-33.png",
+      "width": 987,
+      "height": 1593
+    }
+  ]
+}

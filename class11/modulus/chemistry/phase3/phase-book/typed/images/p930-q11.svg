@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 110 104" width="110" height="104" role="img">
+<title>Q11 structure</title>
+<rect width="110" height="104" fill="#ffffff"/>
+<g fill="none" stroke="#1a1a1a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+<line x1="50.0" y1="36.0" x2="72.5" y2="49.0"/>
+<line x1="72.5" y1="49.0" x2="72.5" y2="75.0"/>
+<line x1="68.3" y1="53.2" x2="68.3" y2="70.8"/>
+<line x1="72.5" y1="75.0" x2="50.0" y2="88.0"/>
+<line x1="50.0" y1="88.0" x2="27.5" y2="75.0"/>
+<line x1="27.5" y1="75.0" x2="27.5" y2="49.0"/>
+<line x1="27.5" y1="49.0" x2="50.0" y2="36.0"/>
+<line x1="50.0" y1="36.0" x2="50.0" y2="16.5"/>
+<line x1="50.0" y1="16.5" x2="68.0" y2="6.1"/>
+<line x1="72.5" y1="49.0" x2="90.5" y2="38.6"/>
+</g>
+<g fill="#1a1a1a" font-family="Times New Roman, Times, serif">
+
+</g>
+</svg>

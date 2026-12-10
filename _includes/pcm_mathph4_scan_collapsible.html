@@ -1,0 +1,16 @@
+{% comment %}
+  Collapsible original scan, for embedding at the top of a Maths Phase-4 typed page.
+  Image is served from S3. Unlike the Phase-2 physics book the keys carry no
+  "scans/" folder and no "__Page_" prefix -- they are page-NNN.png at the
+  phase-book root. Collapsed by default.
+  Usage: {% include pcm_mathph4_scan_collapsible.html scan=30 book="15.1" %}
+{% endcomment %}
+{% assign pdf = include.scan | plus: 0 %}
+{% assign img_num = pdf | prepend: '000' | slice: -3, 3 %}
+{% assign img_src = 'https://pcm-content-adv-2.s3.us-east-1.amazonaws.com/class11/maths/phase4/phase-book/page-' | append: img_num | append: '.png' %}
+<details class="pcm-typed-scan pcm-uam-scan" data-scan="{{ pdf }}" style="margin:0.5rem auto 1.25rem;border:1px solid #cbd5e1;border-radius:8px;background:#f8fafc;overflow:hidden;">
+  <summary style="cursor:pointer;padding:0.6rem 0.9rem;font-weight:600;font-size:0.9rem;color:#334155;background:#eef2f7;font-family:system-ui,-apple-system,sans-serif;list-style:revert;">📄 Original scan — book p.&nbsp;{{ include.book }} (scan {{ pdf }})</summary>
+  <figure class="pcm-uam-scan-figure" style="margin:0;padding:0.75rem;text-align:center;background:#fff;">
+    <img class="pcm-uam-scan-img" src="{{ img_src }}" alt="Original scan — book page {{ include.book }} (scan {{ pdf }})" loading="lazy" decoding="async" style="width:100%;max-width:100%;height:auto;border:1px solid #e2e8f0;border-radius:4px;" />
+  </figure>
+</details>

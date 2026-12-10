@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 146" role="img">
+<title>3-Cyclopentylhexane</title>
+<g fill="none" stroke="#1a1a1a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+<line x1="30.0" y1="28.0" x2="44.0" y2="28.0"/>
+<line x1="72.0" y1="28.0" x2="86.0" y2="28.0"/>
+<line x1="114.0" y1="28.0" x2="136.0" y2="28.0"/>
+<line x1="164.0" y1="28.0" x2="186.0" y2="28.0"/>
+<line x1="214.0" y1="28.0" x2="236.0" y2="28.0"/>
+<line x1="100.0" y1="36.0" x2="100.0" y2="56.0"/>
+<line x1="100.0" y1="56.0" x2="120.9" y2="71.2"/>
+<line x1="120.9" y1="71.2" x2="112.9" y2="95.8"/>
+<line x1="112.9" y1="95.8" x2="87.1" y2="95.8"/>
+<line x1="87.1" y1="95.8" x2="79.1" y2="71.2"/>
+<line x1="79.1" y1="71.2" x2="100.0" y2="56.0"/>
+</g>
+<g fill="#1a1a1a" font-family="Times New Roman, Times, serif" text-anchor="middle">
+<text x="16.0" y="32.0" font-size="12" text-anchor="middle">CH<tspan baseline-shift="sub" font-size="10">3</tspan></text>
+<text x="58.0" y="32.0" font-size="12" text-anchor="middle">CH<tspan baseline-shift="sub" font-size="10">2</tspan></text>
+<text x="100.0" y="32.0" font-size="12" text-anchor="middle">CH</text>
+<text x="150.0" y="32.0" font-size="12" text-anchor="middle">CH<tspan baseline-shift="sub" font-size="10">2</tspan></text>
+<text x="200.0" y="32.0" font-size="12" text-anchor="middle">CH<tspan baseline-shift="sub" font-size="10">2</tspan></text>
+<text x="250.0" y="32.0" font-size="12" text-anchor="middle">CH<tspan baseline-shift="sub" font-size="10">3</tspan></text>
+<text x="150.0" y="130.0" font-size="12" text-anchor="middle">3-Cyclopentylhexane</text>
+</g>
+</svg>

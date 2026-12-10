@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 230" role="img" aria-labelledby="p2-q3T">
+  <title id="p2-q3T">Question 3: wedge, Fischer, sawhorse and Newman projections</title>
+  <rect width="960" height="230" fill="#fff"/>
+  <line x1="78.0" y1="96.0" x2="158.0" y2="96.0" stroke="#1e3a8a" stroke-width="2.2" stroke-linecap="round"/>
+  <line x1="78.0" y1="96.0" x2="50.0" y2="60.0" stroke="#1e3a8a" stroke-width="2.1" stroke-linecap="round"/>
+  <text x="44.0" y="56.0" text-anchor="end" font-size="15" fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">COOH</text>
+  <line x1="72.0" y1="98.6" x2="71.5" y2="94.6" stroke="#1e3a8a" stroke-width="1.5" stroke-linecap="round"/><line x1="65.8" y1="100.1" x2="65.2" y2="94.4" stroke="#1e3a8a" stroke-width="1.5" stroke-linecap="round"/><line x1="59.6" y1="101.5" x2="58.9" y2="94.3" stroke="#1e3a8a" stroke-width="1.5" stroke-linecap="round"/><line x1="53.4" y1="102.9" x2="52.6" y2="94.1" stroke="#1e3a8a" stroke-width="1.5" stroke-linecap="round"/><line x1="47.3" y1="104.4" x2="46.2" y2="93.9" stroke="#1e3a8a" stroke-width="1.5" stroke-linecap="round"/><line x1="41.1" y1="105.8" x2="39.9" y2="93.7" stroke="#1e3a8a" stroke-width="1.5" stroke-linecap="round"/>
+  <text x="30.0" y="104.0" text-anchor="end" font-size="15" fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">HO</text>
+  <line x1="78.7" y1="102.4" x2="74.8" y2="101.5" stroke="#1e3a8a" stroke-width="1.5" stroke-linecap="round"/><line x1="78.3" y1="108.5" x2="72.7" y2="107.3" stroke="#1e3a8a" stroke-width="1.5" stroke-linecap="round"/><line x1="77.8" y1="114.6" x2="70.7" y2="113.1" stroke="#1e3a8a" stroke-width="1.5" stroke-linecap="round"/><line x1="77.4" y1="120.7" x2="68.6" y2="118.8" stroke="#1e3a8a" stroke-width="1.5" stroke-linecap="round"/><line x1="76.9" y1="126.8" x2="66.6" y2="124.6" stroke="#1e3a8a" stroke-width="1.5" stroke-linecap="round"/><line x1="76.4" y1="132.9" x2="64.6" y2="130.4" stroke="#1e3a8a" stroke-width="1.5" stroke-linecap="round"/>
+  <text x="70.0" y="150.0" text-anchor="middle" font-size="15" fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">H</text>
+  <polygon points="158.0,96.0 171.4,57.1 160.6,54.9" fill="#1e3a8a"/>
+  <text x="166.0" y="46.0" text-anchor="middle" font-size="15" fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">OH</text>
+  <line x1="158.0" y1="96.0" x2="198.0" y2="88.0" stroke="#1e3a8a" stroke-width="2.1" stroke-linecap="round"/>
+  <text x="204.0" y="90.0" text-anchor="start" font-size="15" fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">H</text>
+  <polygon points="158.0,96.0 190.9,124.6 197.1,115.4" fill="#1e3a8a"/>
+  <text x="202.0" y="128.0" text-anchor="start" font-size="15" fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">CH<tspan dy="3.5" font-size="11">3</tspan></text>
+  <line x1="230" y1="100" x2="267" y2="100" stroke="#1e3a8a" stroke-width="1.6"/><polyline points="267,96 275,100 267,104" fill="none" stroke="#1e3a8a" stroke-width="1.6" stroke-linejoin="round"/>
+  <line x1="370" y1="43" x2="370" y2="167" stroke="#1e3a8a" stroke-width="2"/>
+  <line x1="324" y1="83" x2="416" y2="83" stroke="#1e3a8a" stroke-width="2"/>
+  <line x1="324" y1="127" x2="416" y2="127" stroke="#1e3a8a" stroke-width="2"/>
+  <text x="370.0" y="35.0" text-anchor="middle" font-size="15" fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">CH<tspan dy="3.5" font-size="11">3</tspan></text>
+  <text x="318.0" y="87.0" text-anchor="end" font-size="15" fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">HO</text>
+  <text x="422.0" y="87.0" text-anchor="start" font-size="15" fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">OH</text>
+  <text x="318.0" y="131.0" text-anchor="end" font-size="15" fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">HO</text>
+  <text x="422.0" y="131.0" text-anchor="start" font-size="15" fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">H</text>
+  <text x="370.0" y="187.0" text-anchor="middle" font-size="15" fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">COOH</text>
+  <line x1="510" y1="100" x2="474" y2="62" stroke="#1e3a8a" stroke-width="2.1" stroke-linecap="round"/>
+  <text x="474.0" y="60.0" text-anchor="end" font-size="15" fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">HO</text>
+  <line x1="510" y1="100" x2="538" y2="60" stroke="#1e3a8a" stroke-width="2.1" stroke-linecap="round"/>
+  <text x="538.0" y="58.0" text-anchor="start" font-size="15" fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">H</text>
+  <line x1="510" y1="100" x2="502" y2="142" stroke="#1e3a8a" stroke-width="2.1" stroke-linecap="round"/>
+  <text x="502.0" y="156.0" text-anchor="middle" font-size="15" fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">COOH</text>
+  <line x1="510" y1="100" x2="628" y2="100" stroke="#1e3a8a" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="628" y1="100" x2="610" y2="58" stroke="#1e3a8a" stroke-width="2.1" stroke-linecap="round"/>
+  <text x="610.0" y="54.0" text-anchor="middle" font-size="15" fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">CH<tspan dy="3.5" font-size="11">3</tspan></text>
+  <line x1="628" y1="100" x2="666" y2="72" stroke="#1e3a8a" stroke-width="2.1" stroke-linecap="round"/>
+  <text x="666.0" y="72.0" text-anchor="start" font-size="15" fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">OH</text>
+  <line x1="628" y1="100" x2="634" y2="142" stroke="#1e3a8a" stroke-width="2.1" stroke-linecap="round"/>
+  <text x="634.0" y="156.0" text-anchor="middle" font-size="15" fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">H</text>
+  <circle cx="800.0" cy="105.0" r="26" fill="#fff" stroke="#1e3a8a" stroke-width="2"/>
+  <line x1="775.9" y1="114.7" x2="753.6" y2="123.7" stroke="#1e3a8a" stroke-width="2" stroke-linecap="round"/>
+  <line x1="825.6" y1="109.5" x2="849.2" y2="113.7" stroke="#1e3a8a" stroke-width="2" stroke-linecap="round"/>
+  <line x1="816.7" y1="124.9" x2="832.1" y2="143.3" stroke="#1e3a8a" stroke-width="2" stroke-linecap="round"/>
+  <line x1="800.0" y1="105.0" x2="755.0" y2="79.0" stroke="#1e3a8a" stroke-width="2.3" stroke-linecap="round"/>
+  <line x1="800.0" y1="105.0" x2="845.0" y2="79.0" stroke="#1e3a8a" stroke-width="2.3" stroke-linecap="round"/>
+  <line x1="800.0" y1="105.0" x2="800.0" y2="157.0" stroke="#1e3a8a" stroke-width="2.3" stroke-linecap="round"/>
+  <text x="735.9" y="72.0" text-anchor="end" font-size="15" fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">OH</text>
+  <text x="864.1" y="72.0" text-anchor="start" font-size="15" fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">H</text>
+  <text x="800.0" y="191.0" text-anchor="middle" font-size="15" fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">CH<tspan dy="3.5" font-size="11">3</tspan></text>
+  <text x="731.4" y="136.7" text-anchor="end" font-size="15" fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">HO</text>
+  <text x="872.9" y="121.8" text-anchor="start" font-size="15" fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">H</text>
+  <text x="847.6" y="165.7" text-anchor="start" font-size="15" fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">COOH</text>
+</svg>

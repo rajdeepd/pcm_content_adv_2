@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 168 108" role="img">
+<title>2-Methylbut-1-ene</title>
+<g fill="none" stroke="#1a1a1a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+<line x1="78.0" y1="20.0" x2="112.0" y2="20.0"/>
+<line x1="72.0" y1="28.0" x2="72.0" y2="52.0"/>
+<line x1="74.0" y1="72.0" x2="74.0" y2="86.0"/>
+</g>
+<g fill="#1a1a1a" font-family="Times New Roman, Times, serif">
+<text x="16.0" y="24.0" font-size="13" text-anchor="start">CH<tspan baseline-shift="sub" font-size="11">2</tspan></text>
+<text x="52.0" y="24.0" font-size="13" text-anchor="middle">=</text>
+<text x="68.0" y="24.0" font-size="13" text-anchor="start">C</text>
+<text x="116.0" y="24.0" font-size="13" text-anchor="start">CH<tspan baseline-shift="sub" font-size="11">3</tspan></text>
+<text x="74.0" y="68.0" font-size="13" text-anchor="middle">CH<tspan baseline-shift="sub" font-size="11">2</tspan></text>
+<text x="74.0" y="100.0" font-size="13" text-anchor="middle">CH<tspan baseline-shift="sub" font-size="11">3</tspan></text>
+</g>
+</svg>

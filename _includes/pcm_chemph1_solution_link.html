@@ -1,0 +1,75 @@
+{% comment %}
+  Prominent cross-links below a Chem Ph-1 scan page (intext / exercise ↔ typed ↔ solutions ↔ answer key).
+  Usage: {% include pcm_chemph1_solution_link.html book_page="3.7" %}
+{% endcomment %}
+{% assign book_str = include.book_page | append: '' %}
+{% assign typed_root = '/class11/modulus/chemistry/phase1/chemistry-ph1/typed/' %}
+{% assign scan_root = '/class11/modulus/chemistry/phase1/chemistry-ph1/scan/scan-page-' %}
+
+{% assign matched_intext = nil %}
+{% assign intext_is_primary = false %}
+{% for item in site.data.chemph1_links.intext %}
+  {% for sp in item.scan_pages %}
+    {% if sp.page == book_str %}
+      {% assign matched_intext = item %}
+      {% if item.primary_page == book_str %}
+        {% assign intext_is_primary = true %}
+      {% endif %}
+    {% endif %}
+  {% endfor %}
+{% endfor %}
+
+{% assign matched_exercise = nil %}
+{% assign exercise_is_primary = false %}
+{% for item in site.data.chemph1_links.exercises %}
+  {% for sp in item.scan_pages %}
+    {% if sp.page == book_str %}
+      {% assign matched_exercise = item %}
+      {% if item.primary_page == book_str %}
+        {% assign exercise_is_primary = true %}
+      {% endif %}
+    {% endif %}
+  {% endfor %}
+{% endfor %}
+
+{% if matched_intext %}
+<p class="pcm-exbook-verify pcm-exbook-verify--scan-links">
+{% if matched_intext.solutions and intext_is_primary %}
+<a href="{{ typed_root | append: matched_intext.solutions | append: '/' | relative_url }}"><strong>Worked solutions — {{ matched_intext.label }}{% if matched_intext.q_range %} ({{ matched_intext.q_range }}){% endif %} →</strong></a>
+{% elsif matched_intext.typed %}
+{% if intext_is_primary %}
+<a href="{{ typed_root | append: 'page-' | append: matched_intext.typed | append: '/' | relative_url }}#intext-exercise-{{ matched_intext.num }}"><strong>{{ matched_intext.label }} — typed questions →</strong></a>
+{% else %}
+<a href="{{ typed_root | append: 'page-' | append: matched_intext.typed | append: '/' | relative_url }}#intext-exercise-{{ matched_intext.num }}">{{ matched_intext.label }} — typed</a>
+{% endif %}
+{% else %}
+<strong>{{ matched_intext.label }}</strong>{% if matched_intext.q_range %} ({{ matched_intext.q_range }}){% endif %}
+{% endif %}
+{% for sp in matched_intext.scan_pages %}
+{% unless sp.page == book_str %}
+ · <a href="{{ scan_root | append: sp.scan | append: '/' | relative_url }}">Book scan p.&nbsp;{{ sp.page }}{% if sp.note %} ({{ sp.note }}){% endif %}</a>
+{% endunless %}
+{% endfor %}
+{% if matched_intext.answer_scan %}
+ · <a href="{{ scan_root | append: matched_intext.answer_scan | append: '/' | relative_url }}">Answer key (p.&nbsp;{{ matched_intext.answer_key }})</a>
+{% endif %}
+</p>
+{% elsif matched_exercise %}
+<p class="pcm-exbook-verify pcm-exbook-verify--scan-links">
+{% if matched_exercise.solutions and exercise_is_primary %}
+<a href="{{ typed_root | append: matched_exercise.solutions | append: '/' | relative_url }}"><strong>Worked solutions — {{ matched_exercise.label }}{% if matched_exercise.q_range %} ({{ matched_exercise.q_range }}){% endif %} →</strong></a>
+{% elsif matched_exercise.solutions %}
+<a href="{{ typed_root | append: matched_exercise.solutions | append: '/' | relative_url }}">{{ matched_exercise.label }} — worked solutions (Q1–18)</a>
+{% elsif exercise_is_primary %}
+<a href="{{ typed_root | append: 'page-' | append: matched_exercise.typed | append: '/' | relative_url }}#exercise-{{ matched_exercise.num }}"><strong>{{ matched_exercise.label }} — typed questions →</strong></a>
+{% else %}
+<a href="{{ typed_root | append: 'page-' | append: matched_exercise.typed | append: '/' | relative_url }}#exercise-{{ matched_exercise.num }}">{{ matched_exercise.label }} — typed</a>
+{% endif %}
+{% for sp in matched_exercise.scan_pages %}
+{% unless sp.page == book_str %}
+ · <a href="{{ scan_root | append: sp.scan | append: '/' | relative_url }}">Book scan p.&nbsp;{{ sp.page }}{% if sp.note %} ({{ sp.note }}){% endif %}</a>
+{% endunless %}
+{% endfor %}
+ · <a href="{{ scan_root | append: matched_exercise.answer_scan | append: '/' | relative_url }}">Answer key (p.&nbsp;{{ matched_exercise.answer_key }})</a>
+</p>
+{% endif %}

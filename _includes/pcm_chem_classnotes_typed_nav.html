@@ -1,0 +1,274 @@
+{% comment %}
+  Prev/next navigation for Chemistry Phase 1 class-notes typed pages.
+  Usage: {% include pcm_chem_classnotes_typed_nav.html page=1 total=79 title="Atomic Structure Class Notes" %}
+{% endcomment %}
+{% assign page = include.page | plus: 0 %}
+{% assign total = include.total | plus: 0 %}
+{% assign title = include.title | default: "Class notes" %}
+{% assign base = include.base | default: '/class11/modulus/chemistry/phase1/class-notes/atomic-structure' %}
+{% if include.topic %}
+{% assign typed_root = base | append: '/typed/' | append: include.topic | append: '/typed-page-' %}
+{% else %}
+{% assign typed_root = base | append: '/typed/typed-page-' %}
+{% endif %}
+{% assign scan_root = base | append: '/scan/scan-page-' %}
+{% assign prev_page = page | minus: 1 %}
+{% assign next_page = page | plus: 1 %}
+
+{% assign prev_topic = include.prev_topic | default: include.topic %}
+{% assign next_topic = include.next_topic | default: include.topic %}
+
+{% assign typed_start = include.typed_start | default: 1 | plus: 0 %}
+{% assign typed_end = include.typed_end | default: total | plus: 0 %}
+{% assign prev_href = include.prev_href | default: '' %}
+{% assign next_href = include.next_href | default: '' %}
+{% assign prev_label = include.prev_label | default: '←' %}
+{% assign next_label = include.next_label | default: '→' %}
+
+{% capture img_host %}{% include pcm_s3_scan_host.html base=base %}{% endcapture %}
+{% assign img_host = img_host | strip %}
+{% assign img_root = img_host | append: base | append: '/scans/page-' %}
+{% if include.img_file %}
+{% assign scan_img_name = include.img_file | uri_escape %}
+{% assign scan_img = img_host | append: base | append: '/scans/' | append: scan_img_name %}
+{% else %}
+{% assign scan_img = img_root | append: page | append: '.png' %}
+{% endif %}
+{% assign raw_img = '' %}
+{% if include.raw == true or include.raw == 'true' %}
+{% assign raw_img = '/pcm_content_adv_2' | append: base | append: '/scans/raw/page-' | append: page | append: '.png' %}
+{% endif %}
+{% if include.cleaned == true or include.cleaned == 'true' %}
+{% assign raw_img = scan_img %}
+{% assign scan_img = '/pcm_content_adv_2' | append: base | append: '/scans-cleaned/page-' | append: page | append: '.png' %}
+{% endif %}
+{% assign cleaned_missing = false %}
+{% if base == '/class11/modulus/chemistry/phase3/class-notes/basic-organic-chemistry' %}
+{% assign raw_img = scan_img %}
+{% if page <= 30 %}
+{% assign scan_img = '/pcm_content_adv_2' | append: base | append: '/scans-cleaned/page-' | append: page | append: '.png' %}
+{% else %}
+{% assign cleaned_missing = true %}
+{% endif %}
+{% endif %}
+
+{% assign kg_section = nil %}
+{% if base == '/class11/modulus/chemistry/phase2/class-notes/gaseous-state' %}
+  {% assign kg_section = 'gas' %}
+{% elsif base == '/class11/modulus/chemistry/phase2/class-notes/chemical-equilibrium' %}
+  {% assign kg_section = 'eq' %}
+{% elsif base == '/class11/modulus/chemistry/phase1/class-notes/chemical-bonding' %}
+  {% if page >= 120 %}{% assign kg_section = 'bond' %}{% endif %}
+{% endif %}
+
+{% comment %} Periodicity typed pages that have a card on the "Missed in class notes" one-pager {% endcomment %}
+{% assign missed_base = '/class11/modulus/chemistry/phase1/class-notes/periodocity' %}
+{% assign missed_pages = '3,11,15,18,21,22,23,25,27,29,30,35,36,40,47,50,52' | split: ',' %}
+{% assign has_missed = false %}
+{% if base == missed_base %}
+  {% assign page_str = page | append: '' %}
+  {% if missed_pages contains page_str %}{% assign has_missed = true %}{% endif %}
+{% endif %}
+{% assign missed_href = missed_base | append: '/missed-in-notes/' | relative_url | append: '#p' | append: page %}
+
+{% comment %} Sections whose typed pages sit directly under /typed/, with no topic folder {% endcomment %}
+{% assign flat_typed_bases = '/class11/modulus/chemistry/phase1/class-notes/periodocity,/class11/modulus/chemistry/phase1/class-notes/stoichiometry,/class11/modulus/chemistry/phase1/class-notes/chemical-bonding,/class11/modulus/chemistry/phase2/class-notes/gaseous-state,/class11/modulus/chemistry/phase2/class-notes/chemical-equilibrium,/class11/modulus/chemistry/phase3/class-notes/basic-organic-chemistry,/class11/modulus/chemistry/phase3/class-notes/oct-31-conformations,/class11/modulus/chemistry/phase3/class-notes/nov-5-conformations,/class11/modulus/chemistry/phase3/class-notes/nov-11-isomerism,/class11/modulus/chemistry/phase3/class-notes/nov-19-optical,/class11/modulus/chemistry/phase3/class-notes/nov-21-p-block,/class11/modulus/chemistry/phase3/worksheets/organic-chem-12-nov' | split: ',' %}
+{% assign flat_typed = false %}
+{% if flat_typed_bases contains base %}{% assign flat_typed = true %}{% endif %}
+
+{% comment %} URL prefix/suffix around the page number, for the "go to page" jump control {% endcomment %}
+{% if flat_typed %}
+{% assign jump_prefix = base | append: '/typed/typed-page-' | relative_url %}
+{% else %}
+{% assign jump_prefix = base | append: '/typed/' | append: include.topic | append: '/typed-page-' | relative_url %}
+{% endif %}
+
+<div class="pcm-uam-typed-nav" data-book-page="{{ page }}" data-jump-prefix="{{ jump_prefix }}" data-jump-suffix="/" data-jump-min="{{ typed_start }}" data-jump-max="{{ typed_end }}">
+  <nav class="pcm-uam-scan-nav" aria-label="Typed notes navigation">
+    {% if prev_href != '' %}
+    <a class="pcm-uam-scan-nav-btn" href="{{ prev_href | relative_url }}" rel="prev">{{ prev_label }}</a>
+    {% elsif page > typed_start %}
+      {% if flat_typed %}
+      <a class="pcm-uam-scan-nav-btn" href="{{ base | append: '/typed/typed-page-' | append: prev_page | append: '/' | relative_url }}" rel="prev">← p.&nbsp;{{ prev_page }}</a>
+      {% else %}
+      <a class="pcm-uam-scan-nav-btn" href="{{ base | append: '/typed/' | append: prev_topic | append: '/typed-page-' | append: prev_page | append: '/' | relative_url }}" rel="prev">← p.&nbsp;{{ prev_page }}</a>
+      {% endif %}
+    {% else %}
+    <span class="pcm-uam-scan-nav-btn pcm-uam-scan-nav-btn--disabled" aria-hidden="true">←</span>
+    {% endif %}
+    <span class="pcm-uam-scan-nav-label">{{ title }} <span class="pcm-uam-scan-meta">· typed p.&nbsp;{{ page }}/{{ total }}</span></span>
+    <form class="pcm-uam-page-jump" role="search" aria-label="Go to typed page">
+      <label class="pcm-uam-page-jump__label" for="pcm-page-jump-input">Go to p.</label>
+      <input class="pcm-uam-page-jump__input" id="pcm-page-jump-input" type="number" inputmode="numeric" min="{{ typed_start }}" max="{{ typed_end }}" step="1" placeholder="{{ page }}" aria-label="Typed page number" />
+      <button class="pcm-uam-page-jump__go" type="submit">Go</button>
+    </form>
+    {% if next_href != '' %}
+    <a class="pcm-uam-scan-nav-btn" href="{{ next_href | relative_url }}" rel="next">{{ next_label }}</a>
+    {% elsif page < typed_end %}
+      {% if flat_typed %}
+      <a class="pcm-uam-scan-nav-btn" href="{{ base | append: '/typed/typed-page-' | append: next_page | append: '/' | relative_url }}" rel="next">p.&nbsp;{{ next_page }} →</a>
+      {% else %}
+      <a class="pcm-uam-scan-nav-btn" href="{{ base | append: '/typed/' | append: next_topic | append: '/typed-page-' | append: next_page | append: '/' | relative_url }}" rel="next">p.&nbsp;{{ next_page }} →</a>
+      {% endif %}
+    {% else %}
+    <span class="pcm-uam-scan-nav-btn pcm-uam-scan-nav-btn--disabled" aria-hidden="true">→</span>
+    {% endif %}
+  </nav>
+  <p class="pcm-uam-typed-toggle">
+    <a href="{{ scan_root | append: page | append: '/' | relative_url }}">View scan p.&nbsp;{{ page }}</a>
+    · <a href="{{ base | append: '/typed/' | relative_url }}">All topics</a>
+    · <a href="{{ base | append: '/' | relative_url }}">Notes hub</a>
+    {% if has_missed %}· <a class="pcm-uam-missed-link" href="{{ missed_href }}">Missed in notes&nbsp;↗</a>{% endif %}
+    · <a href="?kindle=1" class="pcm-kindle-enter" title="Page-only reading mode (K)">Kindle mode</a>
+    {% if kg_section %}
+    · <a href="{{ '/class11/modulus/chemistry/phase2/class-notes/knowledge-graph/' | relative_url }}">Graph</a>
+    {% endif %}
+    {% if base == '/class11/modulus/chemistry/phase2/class-notes/chemical-equilibrium' %}
+      {% assign pb_topic = nil %}
+      {% for t in site.data.chem_classnotes_chemical_equilibrium_topics %}
+        {% if t.slug == include.topic %}{% assign pb_topic = t %}{% endif %}
+      {% endfor %}
+      {% if pb_topic.pb %}
+        {% if pb_topic.pb_typed %}
+        · <a href="{{ '/class11/modulus/chemistry/phase2/typed/typed-page-' | append: pb_topic.pb_typed | append: '/' | relative_url }}">Phasebook {{ pb_topic.pb }}</a>
+        {% else %}
+        · <a href="{{ '/class11/modulus/chemistry/phase2/scan/scan-page-' | append: pb_topic.pb_scan | append: '/' | relative_url }}">Phasebook {{ pb_topic.pb }}</a>
+        {% endif %}
+        {% if pb_topic.pb_scan_alt %}
+        · <a href="{{ '/class11/modulus/chemistry/phase2/scan/scan-page-' | append: pb_topic.pb_scan_alt | append: '/' | relative_url }}">also scan {{ pb_topic.pb_scan_alt }}</a>
+        {% endif %}
+      {% endif %}
+    {% endif %}
+  </p>
+  <div class="pcm-notes-insert-toggles" id="pcm-notes-insert-toggles" hidden>
+    <span class="pcm-notes-insert-toggles__label">Inserts</span>
+    <label><input type="checkbox" id="pcm-insert-intext" data-pcm-insert="intext" /> Intext <span class="pcm-notes-insert-swatch pcm-notes-insert-swatch--mint" aria-hidden="true"></span></label>
+    <label><input type="checkbox" id="pcm-insert-illustration" data-pcm-insert="illustration" /> Illustrations <span class="pcm-notes-insert-swatch pcm-notes-insert-swatch--indigo" aria-hidden="true"></span></label>
+    <label><input type="checkbox" id="pcm-insert-exercise" data-pcm-insert="exercise" /> Exercises <span class="pcm-notes-insert-swatch pcm-notes-insert-swatch--mint" aria-hidden="true"></span></label>
+    <label><input type="checkbox" id="pcm-insert-theory" data-pcm-insert="theory" /> Theory <span class="pcm-notes-insert-swatch pcm-notes-insert-swatch--rose" aria-hidden="true"></span></label>
+    <label><input type="checkbox" id="pcm-insert-jeepyq" data-pcm-insert="jeepyq" /> JEE PYQ <span class="pcm-notes-insert-swatch pcm-notes-insert-swatch--amber" aria-hidden="true"></span></label>
+    <span class="pcm-notes-insert-toggles__hint">Mint = intext facts · Indigo = book illustrations · Rose = book theory · Amber = JEE PYQ gaps · Yellow = class notes</span>
+  </div>
+</div>
+
+<details class="pcm-classnotes-scan-embed" id="pcm-scan-embed">
+  <summary>Original scan — p.&nbsp;{{ page }}</summary>
+  {% assign scan_alt = title | append: ' — page ' | append: page | append: ' (scan)' %}
+  {% assign scan_href = scan_root | append: page | append: '/' | relative_url %}
+  {% if raw_img != '' %}
+  {% include pcm_chem_scan_source.html scan_img=scan_img raw_img=raw_img alt=scan_alt href=scan_href cleaned_missing=cleaned_missing %}
+  {% else %}
+  {% include pcm_chem_scan_source.html scan_img=scan_img alt=scan_alt href=scan_href cleaned_missing=cleaned_missing %}
+  {% endif %}
+</details>
+<script>
+(function(){
+  var K='pcm-scan-embed-open', el=document.getElementById('pcm-scan-embed');
+  if(el){
+    var stored=localStorage.getItem(K);
+    if(stored==='0') el.removeAttribute('open');
+    else el.setAttribute('open','');
+    el.addEventListener('toggle',function(){
+      localStorage.setItem(K, el.open?'1':'0');
+    });
+  }
+
+  var jumpForm=document.querySelector('.pcm-uam-page-jump');
+  if(jumpForm){
+    var wrap=jumpForm.closest('.pcm-uam-typed-nav');
+    var input=jumpForm.querySelector('.pcm-uam-page-jump__input');
+    var prefix=wrap && wrap.getAttribute('data-jump-prefix') || '';
+    var suffix=wrap && wrap.getAttribute('data-jump-suffix') || '/';
+    var min=parseInt(wrap && wrap.getAttribute('data-jump-min'),10);
+    var max=parseInt(wrap && wrap.getAttribute('data-jump-max'),10);
+    jumpForm.addEventListener('submit', function(e){
+      e.preventDefault();
+      var n=parseInt(input.value,10);
+      if(isNaN(n)) return;
+      if(!isNaN(min) && n<min) n=min;
+      if(!isNaN(max) && n>max) n=max;
+      window.location.href=prefix+n+suffix;
+    });
+  }
+
+  function applyInsert(kind, on){
+    document.documentElement.classList.toggle('pcm-insert-'+kind+'-on', !!on);
+    document.querySelectorAll('.pcm-notes-insert--'+kind).forEach(function(node){
+      if(on){
+        node.removeAttribute('hidden');
+        node.style.removeProperty('display');
+      }else{
+        node.setAttribute('hidden','');
+        node.style.setProperty('display','none','important');
+      }
+    });
+    try{ localStorage.setItem('pcm-notes-insert-v3-'+kind, on?'1':'0'); }catch(e){}
+  }
+
+  function initInsertToggles(){
+    var kinds=['intext','illustration','exercise','theory','jeepyq'];
+    var bar=document.getElementById('pcm-notes-insert-toggles');
+    var present=kinds.filter(function(kind){
+      return !!document.querySelector('.pcm-notes-insert--'+kind);
+    });
+    if(bar && present.length) bar.hidden=false;
+    kinds.forEach(function(kind){
+      var cb=document.getElementById('pcm-insert-'+kind);
+      if(!cb) return;
+      var label=cb.closest('label');
+      /* Only offer a toggle for kinds this page actually carries */
+      if(present.indexOf(kind)===-1){
+        if(label) label.hidden=true;
+        return;
+      }
+      var saved=null;
+      try{ saved=localStorage.getItem('pcm-notes-insert-v3-'+kind); }catch(e){}
+      /* Default ON (inserts visible); only '0' means pure notes */
+      var on=saved!=='0';
+      cb.checked=on;
+      applyInsert(kind, on);
+      cb.addEventListener('change', function(){ applyInsert(kind, cb.checked); });
+    });
+  }
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded', initInsertToggles);
+  else initInsertToggles();
+
+  /* Figure source toggle: Scan figure vs Redrawn (SVG). Shared with physics class-notes. */
+  function bindFigToggles(){
+    var FIG_KEY='pcm-chem-cn-fig-mode';
+    function applyFig(root, mode){
+      root.querySelectorAll('.pcm-classnotes-visual-btn').forEach(function(b){
+        b.classList.toggle('is-active', b.getAttribute('data-mode')===mode);
+      });
+      root.querySelectorAll('.pcm-classnotes-visual-panel').forEach(function(p){
+        var show=p.getAttribute('data-panel')===mode;
+        if(show) p.removeAttribute('hidden'); else p.setAttribute('hidden','');
+      });
+    }
+    document.querySelectorAll('[data-pcm-fig-toggle]').forEach(function(root){
+      if(root.getAttribute('data-bound')) return;
+      root.setAttribute('data-bound','1');
+      var saved=localStorage.getItem(FIG_KEY)||'scan';
+      if(!root.querySelector('[data-mode="'+saved+'"]')){
+        var def=root.querySelector('.pcm-classnotes-visual-btn.is-active')||root.querySelector('.pcm-classnotes-visual-btn');
+        saved=def?def.getAttribute('data-mode'):'scan';
+      }
+      applyFig(root, saved);
+      root.querySelectorAll('.pcm-classnotes-visual-btn').forEach(function(btn){
+        btn.addEventListener('click', function(){
+          var mode=btn.getAttribute('data-mode');
+          localStorage.setItem(FIG_KEY, mode);
+          document.querySelectorAll('[data-pcm-fig-toggle]').forEach(function(r){
+            if(r.querySelector('[data-mode="'+mode+'"]')) applyFig(r, mode);
+          });
+        });
+      });
+    });
+  }
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded', bindFigToggles);
+  else bindFigToggles();
+})();
+</script>
+{% if kg_section %}
+{% include pcm_chem_kg_rail.html section=kg_section page=page %}
+{% endif %}

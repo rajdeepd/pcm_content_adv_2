@@ -1,0 +1,20 @@
+# Quantum Numbers & Periodic Properties Class Notes — topic map (scan page ranges).
+# Source: class-notes/pdf/Book 11 Jul 2026 Chemistry Notes quantum no july 7 to july 17.pdf (49 pages)
+- name: "Quantum numbers & orbital shapes"
+  start: 1
+  end: 9
+- name: "Electronic configuration (Aufbau, Hund, exchange)"
+  start: 10
+  end: 19
+- name: "Wave function, nodes & radial plots"
+  start: 20
+  end: 32
+  slug: "wave-function-nodes-radial-plots"
+- name: "Periodic classification (history & blocks)"
+  start: 33
+  end: 45
+  slug: "periodic-classification-history-blocks"
+- name: "Periodic properties (shielding, Z_eff, trends)"
+  start: 46
+  end: 49
+  slug: "periodic-properties-shielding-zeff-trends"

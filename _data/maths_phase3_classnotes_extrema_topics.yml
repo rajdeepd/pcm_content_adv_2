@@ -1,0 +1,81 @@
+# Maths Phase 3 Class Notes — Book 4 Dec 2026 (pp. 1–19): extrema, mean value theorems, roots of a cubic.
+# Page numbers match scan filenames (page-001.png … page-019.png).
+# Pp. 1–4 repeat Methods of Differentiation pp. 42–45 (26 Nov class). Pp. 1–9 carry no dated heading;
+# p. 10 is headed 1/12/26 and p. 15 is headed 3/12.
+# section: extrema (pp. 1–9) · mvt (pp. 10–14) · cubic (pp. 15–19).
+- name: "Case 2 · Jensen’s inequality"
+  start: 1
+  end: 1
+  section: extrema
+- name: "Jensen — tan A + tan B + tan C ≥ 3√3"
+  start: 2
+  end: 2
+  section: extrema
+- name: "Stationary, critical and inflection points"
+  start: 3
+  end: 3
+  section: extrema
+- name: "Local and global maxima and minima"
+  start: 4
+  end: 4
+  section: extrema
+- name: "Local extremum at a discontinuity; first derivative test"
+  start: 5
+  end: 5
+  section: extrema
+- name: "First derivative test examples; derivative of an integral"
+  start: 6
+  end: 6
+  section: extrema
+- name: "Second and nth derivative tests"
+  start: 7
+  end: 7
+  section: extrema
+- name: "nth derivative test cases; global extremum on [a, b]"
+  start: 8
+  end: 8
+  section: extrema
+- name: "Global extremum on (a, b)"
+  start: 9
+  end: 9
+  section: extrema
+- name: "Intermediate value theorem; roots of polynomials"
+  start: 10
+  end: 10
+  date: "1 Dec"
+  section: mvt
+- name: "Rolle’s theorem"
+  start: 11
+  end: 11
+  date: "1 Dec"
+  section: mvt
+- name: "Roots of f and f′; 2a + 3b + 6c = 0 example"
+  start: 12
+  end: 12
+  date: "1 Dec"
+  section: mvt
+- name: "Repeated roots and multiplicity"
+  start: 13
+  end: 13
+  date: "1 Dec"
+  section: mvt
+- name: "Lagrange and Cauchy mean value theorems"
+  start: 14
+  end: 14
+  date: "1 Dec"
+  section: mvt
+- name: "Roots of a cubic — discriminant of f′ < 0"
+  start: 15
+  end: 15
+  date: "3 Dec"
+  section: cubic
+- name: "Roots of a cubic — discriminant of f′ = 0"
+  start: 16
+  end: 17
+  date: "3 Dec"
+  section: cubic
+- name: "Roots of a cubic — discriminant of f′ > 0"
+  start: 18
+  end: 19
+  date: "3 Dec"
+  section: cubic

@@ -1,0 +1,30 @@
+# Periodicity Class Notes — topic map (scan page ranges).
+# Source: class-notes/pdf/Book 11 Jul 2026 Chemistry Notes quantum no july 7 to july 17.pdf (pages 31-49)
+- name: "Wave function, nodes & radial plots"
+  start: 1
+  end: 2
+  slug: "wave-function-nodes-radial-plots"
+- name: "Periodic classification (history & blocks)"
+  start: 3
+  end: 15
+  slug: "periodic-classification-history-blocks"
+- name: "Periodic properties (shielding, Z_eff, trends)"
+  start: 16
+  end: 19
+  slug: "periodic-properties-shielding-zeff-trends"
+- name: "Atomic & ionic radius"
+  start: 20
+  end: 24
+  slug: "atomic-radius-trends"
+- name: "Ionization energy"
+  start: 25
+  end: 34
+  slug: "ionization-energy"
+- name: "Electron gain enthalpy"
+  start: 35
+  end: 41
+  slug: "electron-gain-enthalpy"
+- name: "Electronegativity"
+  start: 42
+  end: 52
+  slug: "electronegativity"

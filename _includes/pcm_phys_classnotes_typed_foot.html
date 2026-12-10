@@ -1,0 +1,16 @@
+{% comment %}
+  Close IPE dock wrappers opened by pcm_phys_classnotes_typed_nav.html.
+  Usage: {% include pcm_phys_classnotes_typed_foot.html dock_toc=true %}
+{% endcomment %}
+{% if include.dock_toc == true or include.dock_toc == 'true' %}
+</div>
+</div>
+<style>
+  .pcm-ipe-typed-main {
+    width: 100%;
+    max-width: none;
+    flex: none;
+    min-width: 0;
+  }
+</style>
+{% endif %}

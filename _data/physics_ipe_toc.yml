@@ -1,0 +1,84 @@
+# Physics IPE contents, from the printed contents (scans 13–16).
+# start/end are scan numbers of the pages the site serves. book is the printed page range.
+# start is the unit-opener scan; end is the scan before the next opener.
+# Printed ranges are the book's own and are not scan counts.
+- name: "Preliminary pages"
+  book: "i–xiv"
+  start: 1
+  end: 16
+- name: "1. Physical World and Measurement"
+  book: "1–36"
+  start: 17
+  end: 52
+- name: "2. Motion along a Straight Line"
+  book: "37–64"
+  start: 53
+  end: 80
+- name: "3. Motion in a Plane"
+  book: "65–104"
+  start: 81
+  end: 120
+- name: "4. Laws of Motion"
+  book: "105–142"
+  start: 121
+  end: 158
+- name: "5. Work, Energy and Power"
+  book: "143–174"
+  start: 159
+  end: 190
+- name: "6. System of Particles and Rotational Motion"
+  book: "175–230"
+  start: 191
+  end: 246
+- name: "7. Oscillations"
+  book: "231–258"
+  start: 247
+  end: 274
+- name: "8. Gravitation"
+  book: "259–290"
+  start: 275
+  end: 306
+- name: "9. Mechanical Properties of Solids"
+  book: "291–314"
+  start: 307
+  end: 330
+- name: "10. Mechanical Properties of Fluids"
+  book: "315–354"
+  start: 331
+  end: 370
+- name: "11. Thermal Properties of Matter"
+  book: "355–390"
+  start: 371
+  end: 406
+- name: "12. Thermodynamics"
+  book: "391–422"
+  start: 407
+  end: 438
+- name: "13. Kinetic Theory"
+  book: "423–448"
+  start: 439
+  end: 464
+- name: "14. Physics of Emerging Technologies"
+  book: "449–466"
+  start: 465
+  end: 482
+- name: "Appendices"
+  book: "467–486"
+  start: 483
+  end: 502
+- name: "Bibliography"
+  book: "487–488"
+  start: 503
+  end: 504
+- name: "Syllabus"
+  book: "489–494"
+  start: 505
+  end: 510
+- name: "Model Question Paper"
+  book: "495–496"
+  start: 511
+  end: 512
+- name: "Physics Practicals"
+  book: "497"
+  start: 513
+  end: 514

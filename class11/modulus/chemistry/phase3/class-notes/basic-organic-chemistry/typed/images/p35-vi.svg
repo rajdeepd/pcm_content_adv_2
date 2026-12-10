@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 150" role="img" aria-labelledby="p35viT">
+  <title id="p35viT">Bond-line chain anhydride CH3-CO-CH2-CO-O-CO-CH3, ethanoic 3-keto butanoic anhydride, opens to 3-keto butanoic acid plus ethanoic acid</title>
+  <defs><marker id="a35vi" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#1e40af"/></marker></defs>
+  <g fill="none" stroke="#1e40af" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M20.0 96.0 L48.0 70.0 L76.0 96.0 L104.0 70.0"/>
+    <path d="M104.0 70.0 L124.0 90.0"/>
+    <path d="M136.0 90.0 L160.0 70.0"/>
+    <path d="M160.0 70.0 L188.0 96.0"/>
+    <path d="M44.8 70.0 L44.8 54.0"/>
+    <path d="M51.2 70.0 L51.2 54.0"/>
+    <path d="M100.8 70.0 L100.8 54.0"/>
+    <path d="M107.2 70.0 L107.2 54.0"/>
+    <path d="M156.8 70.0 L156.8 54.0"/>
+    <path d="M163.2 70.0 L163.2 54.0"/>
+    <path d="M214.0 84.0 L262.0 84.0" stroke-width="2.1" marker-end="url(#a35vi)"/>
+    <path d="M290.0 96.0 L318.0 70.0 L346.0 96.0 L374.0 70.0 L398.0 92.0"/>
+    <path d="M314.8 70.0 L314.8 54.0"/>
+    <path d="M321.2 70.0 L321.2 54.0"/>
+    <path d="M370.8 70.0 L370.8 54.0"/>
+    <path d="M377.2 70.0 L377.2 54.0"/>
+    <path d="M482.0 92.0 L504.0 70.0"/>
+    <path d="M504.0 70.0 L530.0 96.0"/>
+    <path d="M500.8 70.0 L500.8 54.0"/>
+    <path d="M507.2 70.0 L507.2 54.0"/>
+  </g>
+  <g fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">
+    <text x="130.0" y="104.0" font-size="16" text-anchor="middle" xml:space="preserve">O</text>
+    <text x="48.0" y="50.0" font-size="16" text-anchor="middle" xml:space="preserve">O</text>
+    <text x="104.0" y="50.0" font-size="16" text-anchor="middle" xml:space="preserve">O</text>
+    <text x="160.0" y="50.0" font-size="16" text-anchor="middle" xml:space="preserve">O</text>
+    <text x="10.0" y="132.0" font-size="13" font-style="italic" xml:space="preserve">ethanoic 3-keto butanoic anhydride</text>
+    <text x="401.0" y="104.0" font-size="16" xml:space="preserve">OH</text>
+    <text x="318.0" y="50.0" font-size="16" text-anchor="middle" xml:space="preserve">O</text>
+    <text x="374.0" y="50.0" font-size="16" text-anchor="middle" xml:space="preserve">O</text>
+    <text x="344.0" y="132.0" font-size="13" text-anchor="middle" font-style="italic" xml:space="preserve">3-keto butanoic acid</text>
+    <text x="436.0" y="92.0" font-size="16" xml:space="preserve">+</text>
+    <text x="456.0" y="104.0" font-size="16" xml:space="preserve">HO</text>
+    <text x="504.0" y="50.0" font-size="16" text-anchor="middle" xml:space="preserve">O</text>
+    <text x="548.0" y="104.0" font-size="13" font-style="italic" xml:space="preserve">ethanoic acid</text>
+  </g>
+</svg>

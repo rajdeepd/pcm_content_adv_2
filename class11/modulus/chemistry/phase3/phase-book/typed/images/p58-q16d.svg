@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 40" role="img">
+<title>Cyclohexa-2,4-dien-1-one</title>
+<rect width="64" height="40" fill="#ffffff"/>
+<g fill="none" stroke="#1a1a1a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+<polygon points="40.0,20.0 31.0,35.6 13.0,35.6 4.0,20.0 13.0,4.4 31.0,4.4"/>
+<line x1="16.6" y1="8.0" x2="27.4" y2="8.0"/>
+<line x1="14.3" y1="30.7" x2="8.9" y2="21.3"/>
+<line x1="40.0" y1="21.9" x2="51.0" y2="21.9"/>
+<line x1="40.0" y1="18.1" x2="51.0" y2="18.1"/>
+<text x="57.0" y="24.6" font-size="13" text-anchor="middle" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none">O</text>
+</g>
+</svg>

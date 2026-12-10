@@ -1,0 +1,36 @@
+- start: 1
+  end: 5
+  name: "Front matter"
+- start: 6
+  end: 16
+  name: "Hydrogen · theory"
+- start: 17
+  end: 27
+  name: "Hydrogen · exercises"
+- start: 28
+  end: 32
+  name: "Hydrogen · PYQ"
+- start: 33
+  end: 33
+  name: "Hydrogen · answer key"
+- start: 34
+  end: 48
+  name: "s-Block · theory"
+- start: 49
+  end: 67
+  name: "s-Block · exercises · PYQ"
+- start: 68
+  end: 68
+  name: "s-Block · answer key"
+- start: 69
+  end: 83
+  name: "p-Block I · theory"
+- start: 84
+  end: 108
+  name: "p-Block I · exercises · PYQ"
+- start: 109
+  end: 109
+  name: "p-Block I · answer key"
+- start: 110
+  end: 111
+  name: "Back matter"

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 110" role="img" aria-labelledby="p35iiT">
+  <title id="p35iiT">CH3-C(=O)-O-C(=O)-C2H5, ethanoic propanoic anhydride, opens to CH3-C(=O)-OH, ethanoic acid, plus HO-C(=O)-C2H5, propanoic acid</title>
+  <defs><marker id="a35ii" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#1e40af"/></marker></defs>
+  <g fill="none" stroke="#1e40af" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M43.5 58.5 L56.5 58.5"/>
+    <path d="M62.3 49.0 L62.3 26.0"/>
+    <path d="M68.7 49.0 L68.7 26.0"/>
+    <path d="M74.5 58.5 L87.5 58.5"/>
+    <path d="M107.0 58.5 L120.0 58.5"/>
+    <path d="M125.8 49.0 L125.8 26.0"/>
+    <path d="M132.2 49.0 L132.2 26.0"/>
+    <path d="M138.0 58.5 L151.0 58.5"/>
+    <path d="M203.5 58.0 L241.5 58.0" stroke-width="2.1" marker-end="url(#a35ii)"/>
+    <path d="M285.0 58.5 L298.0 58.5"/>
+    <path d="M303.8 49.0 L303.8 26.0"/>
+    <path d="M310.2 49.0 L310.2 26.0"/>
+    <path d="M316.0 58.5 L329.0 58.5"/>
+    <path d="M417.0 58.5 L430.0 58.5"/>
+    <path d="M435.8 49.0 L435.8 26.0"/>
+    <path d="M442.2 49.0 L442.2 26.0"/>
+    <path d="M448.0 58.5 L461.0 58.5"/>
+  </g>
+  <g fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">
+    <text x="10.0" y="64.0" font-size="16" xml:space="preserve">CH<tspan dy="4" font-size="11">3</tspan><tspan dy="-4"></tspan></text>
+    <text x="60.0" y="64.0" font-size="16" xml:space="preserve">C</text>
+    <text x="65.5" y="22.0" font-size="16" text-anchor="middle" xml:space="preserve">O</text>
+    <text x="91.0" y="64.0" font-size="16" xml:space="preserve">O</text>
+    <text x="123.5" y="64.0" font-size="16" xml:space="preserve">C</text>
+    <text x="129.0" y="22.0" font-size="16" text-anchor="middle" xml:space="preserve">O</text>
+    <text x="154.5" y="64.0" font-size="16" xml:space="preserve">C<tspan dy="4" font-size="11">2</tspan><tspan dy="-4">H</tspan><tspan dy="4" font-size="11">5</tspan><tspan dy="-4"></tspan></text>
+    <text x="10.0" y="96.0" font-size="13" font-style="italic" xml:space="preserve">Ethanoic propanoic anhydride</text>
+    <text x="251.5" y="64.0" font-size="16" xml:space="preserve">CH<tspan dy="4" font-size="11">3</tspan><tspan dy="-4"></tspan></text>
+    <text x="301.5" y="64.0" font-size="16" xml:space="preserve">C</text>
+    <text x="307.0" y="22.0" font-size="16" text-anchor="middle" xml:space="preserve">O</text>
+    <text x="332.5" y="64.0" font-size="16" xml:space="preserve">OH</text>
+    <text x="304.2" y="96.0" font-size="13" text-anchor="middle" font-style="italic" xml:space="preserve">Ethanoic acid</text>
+    <text x="373.0" y="64.0" font-size="16" xml:space="preserve">+</text>
+    <text x="389.0" y="64.0" font-size="16" xml:space="preserve">HO</text>
+    <text x="433.5" y="64.0" font-size="16" xml:space="preserve">C</text>
+    <text x="439.0" y="22.0" font-size="16" text-anchor="middle" xml:space="preserve">O</text>
+    <text x="464.5" y="64.0" font-size="16" xml:space="preserve">C<tspan dy="4" font-size="11">2</tspan><tspan dy="-4">H</tspan><tspan dy="4" font-size="11">5</tspan><tspan dy="-4"></tspan></text>
+    <text x="444.2" y="96.0" font-size="13" text-anchor="middle" font-style="italic" xml:space="preserve">Propanoic acid</text>
+  </g>
+</svg>

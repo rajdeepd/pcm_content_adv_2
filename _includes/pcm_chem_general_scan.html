@@ -1,0 +1,44 @@
+{% comment %}
+  Embedded Chemistry Phase 1 general worksheet scan with prev/next navigation.
+  Usage: {% include pcm_chem_general_scan.html slug="redox-questions" page=1 total=3 title="Redox Questions" %}
+{% endcomment %}
+{% assign page = include.page | plus: 0 %}
+{% assign total = include.total | plus: 0 %}
+{% assign title = include.title | default: "Chemistry worksheet" %}
+{% assign slug = include.slug | default: "general" %}
+{% assign base = '/class11/modulus/chemistry/phase1/general' %}
+{% assign scan_root = base | append: '/scan/scan-page-' %}
+{% assign img_root = '/pcm_content_adv_2' | append: base | append: '/scans/page-' %}
+{% assign prev_page = page | minus: 1 %}
+{% assign next_page = page | plus: 1 %}
+
+<div class="pcm-uam-scan pcm-cpp-scan" data-book-page="{{ page }}" data-pdf-page="{{ page }}">
+  <nav class="pcm-uam-scan-nav" aria-label="Scan page navigation">
+    {% if page > 1 %}
+    <a class="pcm-uam-scan-nav-btn" href="{{ scan_root | append: prev_page | append: '/' | relative_url }}" rel="prev">← p.&nbsp;{{ prev_page }}</a>
+    {% else %}
+    <span class="pcm-uam-scan-nav-btn pcm-uam-scan-nav-btn--disabled" aria-hidden="true">←</span>
+    {% endif %}
+    <span class="pcm-uam-scan-nav-label">{{ title }} <span class="pcm-uam-scan-meta">· p.&nbsp;{{ page }}/{{ total }}</span></span>
+    {% if page < total %}
+    <a class="pcm-uam-scan-nav-btn" href="{{ scan_root | append: next_page | append: '/' | relative_url }}" rel="next">p.&nbsp;{{ next_page }} →</a>
+    {% else %}
+    <span class="pcm-uam-scan-nav-btn pcm-uam-scan-nav-btn--disabled" aria-hidden="true">→</span>
+    {% endif %}
+  </nav>
+  <figure class="pcm-uam-scan-figure">
+    <img
+      class="pcm-uam-scan-img"
+      src="{{ img_root }}{{ page }}.png"
+      alt="{{ title }} — worksheet page {{ page }}"
+      loading="lazy"
+      decoding="async"
+    />
+  </figure>
+  <p class="pcm-uam-scan-foot">
+    <a href="{{ base | append: '/scan/' | relative_url }}">All scans</a>
+    · <a href="{{ base | append: '/typed/typed-page-' | append: page | append: '/' | relative_url }}">Questions p.&nbsp;{{ page }}</a>
+    · <a href="{{ base | append: '/typed/typed-solutions-page-' | append: page | append: '/' | relative_url }}">Solutions p.&nbsp;{{ page }}</a>
+    · arrow keys ← → to turn pages
+  </p>
+</div>

@@ -1,0 +1,37 @@
+{% comment %}
+  "Browse by topic" table for a Maths Phase 2 class-notes section, driven by the
+  section's topic map in _data. Leads with the typed transcription and keeps the
+  original scan as a secondary link.
+
+  Usage:
+    {% include pcm_math_phase2_classnotes_topic_table.html
+       base="/class11/modulus/maths/phase2/class-notes/sets-relations"
+       topics="maths_phase2_classnotes_sets_relations_topics" %}
+
+  Optional section="applications" keeps only the rows whose `section` matches.
+{% endcomment %}
+{% assign base = include.base | default: '/class11/modulus/maths/phase2/class-notes' %}
+{% assign typed_root = base | append: '/typed/typed-page-' %}
+{% assign scan_root = base | append: '/scan/scan-page-' %}
+{% assign topics = site.data[include.topics] %}
+{% if include.section %}{% assign topics = topics | where: "section", include.section %}{% endif %}
+{% assign has_dates = false %}
+{% for t in topics %}{% if t.date %}{% assign has_dates = true %}{% endif %}{% endfor %}
+{% if topics %}
+<table class="pcm-topic-table">
+  <thead>
+    <tr>{% if has_dates %}<th>Date</th>{% endif %}<th>Topic</th><th>Pages</th><th>Read typed</th><th>Scan</th></tr>
+  </thead>
+  <tbody>
+  {% for t in topics %}
+    <tr>
+      {% if has_dates %}<td class="pcm-topic-date">{{ t.date }}</td>{% endif %}
+      <td>{{ t.name }}</td>
+      <td>p.&nbsp;{{ t.start }}{% if t.end != t.start %}–{{ t.end }}{% endif %}</td>
+      <td class="pcm-typed-cell"><a href="{{ typed_root | append: t.start | append: '/' | relative_url }}">Typed&nbsp;→</a></td>
+      <td class="pcm-scan-cell"><a href="{{ scan_root | append: t.start | append: '/' | relative_url }}">Scan</a></td>
+    </tr>
+  {% endfor %}
+  </tbody>
+</table>
+{% endif %}

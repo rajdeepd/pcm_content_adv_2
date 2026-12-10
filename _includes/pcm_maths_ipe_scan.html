@@ -1,0 +1,301 @@
+{% comment %}
+  Maths IPE scan viewer. Images stay on S3 as page-001.png …
+  Usage: {% include pcm_maths_ipe_scan.html page=1 total=415 book="1A" title="Maths IPE 1A" %}
+{% endcomment %}
+{% assign p = include.page | plus: 0 %}
+{% assign total = include.total | plus: 0 %}
+{% assign book = include.book | default: "1A" %}
+{% assign title = include.title | default: "Maths IPE" %}
+{% assign base = '/class11/modulus/maths/IPE/' | append: book %}
+{% assign scan_root = base | append: '/scan/scan-page-' %}
+{% assign img_root = 'https://pcm-content-adv-2.s3.us-east-1.amazonaws.com/class11/IPE/maths/' | append: book | append: '/page-' %}
+{% assign prev_page = p | minus: 1 %}
+{% assign next_page = p | plus: 1 %}
+{% assign img_file = p | prepend: '000' | slice: -3, 3 | append: '.png' %}
+{% assign toc = nil %}
+{% if book == "1A" %}{% assign toc = site.data.maths_ipe_1a_toc %}{% endif %}
+{% if book == "1B" %}{% assign toc = site.data.maths_ipe_1b_toc %}{% endif %}
+
+{% if toc %}
+<div class="pcm-uam-scan-layout pcm-ipe-scan-layout">
+<aside class="pcm-uam-scan-topicnav pcm-uam-scan-topicnav--dock pcm-ipe-toc" aria-label="Contents">
+  <details class="pcm-uam-scan-topics" id="pcm-ipe-toc" data-ipe-book="{{ book }}">
+    <summary class="pcm-uam-scan-topicnav-title">Contents</summary>
+    {% for ch in toc %}
+    <details class="pcm-ipe-toc-ch{% if p >= ch.start and p <= ch.end %} is-active{% endif %}"{% if p >= ch.start and p <= ch.end %} open{% endif %}>
+      <summary>
+        <span class="pcm-ipe-toc-ch-name">{{ ch.name }}</span>
+        <span class="pcm-ipe-toc-pg">{{ ch.book }}</span>
+      </summary>
+      <ol class="pcm-ipe-toc-sec">
+        {% for s in ch.sections %}
+        <li{% if p >= s.start and p <= s.end %} class="is-active"{% endif %}>
+          <a href="{{ scan_root | append: s.start | append: '/' | relative_url }}">
+            <span class="pcm-ipe-toc-sec-name">{{ s.name }}</span>
+            <span class="pcm-ipe-toc-pg">{{ s.book }}</span>
+          </a>
+        </li>
+        {% endfor %}
+      </ol>
+    </details>
+    {% endfor %}
+  </details>
+</aside>
+{% endif %}
+<div class="pcm-uam-scan pcm-cpp-scan pcm-ipe-scan" data-book-page="{{ p }}" data-pdf-page="{{ p }}" data-jump-max="{{ total }}">
+  <nav class="pcm-uam-scan-nav" aria-label="Scan page navigation">
+    {% if p > 1 %}
+    <a class="pcm-uam-scan-nav-btn" href="{{ scan_root | append: prev_page | append: '/' | relative_url }}" rel="prev">← scan&nbsp;{{ prev_page }}</a>
+    {% else %}
+    <span class="pcm-uam-scan-nav-btn pcm-uam-scan-nav-btn--disabled" aria-hidden="true">←</span>
+    {% endif %}
+    <span class="pcm-uam-scan-nav-label">{{ title }} <span class="pcm-uam-scan-meta">· scan&nbsp;{{ p }}/{{ total }}</span></span>
+    <form class="pcm-uam-page-jump" role="search" aria-label="Go to scan page" data-jump-prefix="{{ scan_root | relative_url }}" data-jump-suffix="/" data-jump-min="1" data-jump-max="{{ total }}">
+      <label class="pcm-uam-page-jump__label" for="pcm-ipe-jump-{{ book }}-{{ p }}">Go to p.</label>
+      <input class="pcm-uam-page-jump__input" id="pcm-ipe-jump-{{ book }}-{{ p }}" type="number" inputmode="numeric" min="1" max="{{ total }}" step="1" placeholder="{{ p }}" aria-label="Scan page number" />
+      <button class="pcm-uam-page-jump__go" type="submit">Go</button>
+    </form>
+    {% if p < total %}
+    <a class="pcm-uam-scan-nav-btn" href="{{ scan_root | append: next_page | append: '/' | relative_url }}" rel="next">scan&nbsp;{{ next_page }} →</a>
+    {% else %}
+    <span class="pcm-uam-scan-nav-btn pcm-uam-scan-nav-btn--disabled" aria-hidden="true">→</span>
+    {% endif %}
+  </nav>
+  <figure class="pcm-uam-scan-figure">
+    <img
+      class="pcm-uam-scan-img"
+      src="{{ img_root }}{{ img_file }}"
+      alt="{{ title }} — scan page {{ p }}"
+      loading="lazy"
+      decoding="async"
+    />
+  </figure>
+  <p class="pcm-uam-scan-foot">
+    {% if book == "1B" %}
+    <a href="{{ base | append: '/typed/typed-page-' | append: p | append: '/' | relative_url }}">Typed scan&nbsp;{{ p }}</a>
+    · <a href="{{ base | append: '/typed/' | relative_url }}">All typed</a> ·
+    {% endif %}
+    <a href="{{ base | append: '/scan/' | relative_url }}">All scans</a>
+    · <a href="{{ base | append: '/' | relative_url }}">IPE {{ book }} hub</a>
+    · arrow keys ← → to turn pages
+  </p>
+</div>
+<style>
+  body:has(.pcm-ipe-scan) .main-content-wrap {
+    padding-top: 0.35rem !important;
+  }
+  body:has(.pcm-ipe-scan) .breadcrumb-nav {
+    margin-top: 0 !important;
+  }
+  body:has(.pcm-ipe-scan) .breadcrumb-nav-list {
+    margin-bottom: 0.25rem;
+  }
+  .main-content:has(.pcm-ipe-scan) > main > h3 {
+    margin: 0 0 0.15rem;
+    padding: 0;
+    border: 0;
+    font-size: 1.05rem;
+    font-weight: 650;
+    line-height: 1.25;
+  }
+  .main-content:has(.pcm-ipe-scan) > main > h3 + p {
+    margin: 0 0 0.2rem;
+  }
+  .pcm-uam-scan.pcm-ipe-scan { margin-top: 0.35rem; }
+  .pcm-ipe-scan-layout > .pcm-uam-scan.pcm-ipe-scan { margin-top: 0; }
+</style>
+{% if toc %}
+<style>
+  /* TOC sits in the right margin, just outside the scan. The left margin
+     stays the same when the site nav is hidden, so the scan does not jump. */
+  @media (min-width: 66.5rem) {
+    body:has(.pcm-ipe-scan-layout) .side-bar {
+      width: max(14.5rem, calc((100% - 66.5rem) / 2 + 11.25rem));
+    }
+    body:has(.pcm-ipe-scan-layout) .side-bar + .main,
+    body.sidebar-collapsed:has(.pcm-ipe-scan-layout) .main,
+    html.pcm-sidebar-start-collapsed:has(.pcm-ipe-scan-layout) .main {
+      margin-left: max(14.5rem, calc((100% - 66.5rem) / 2 + 11.25rem)) !important;
+      margin-right: 3rem;
+    }
+    body:has(#pcm-ipe-toc[open]) .side-bar + .main,
+    body.sidebar-collapsed:has(#pcm-ipe-toc[open]) .main,
+    html.pcm-sidebar-start-collapsed:has(#pcm-ipe-toc[open]) .main {
+      margin-right: 11.4rem;
+    }
+  }
+  @media (min-width: 50rem) and (max-width: 66.49rem) {
+    body:has(.pcm-ipe-scan-layout) .side-bar + .main,
+    body.sidebar-collapsed:has(.pcm-ipe-scan-layout) .main,
+    html.pcm-sidebar-start-collapsed:has(.pcm-ipe-scan-layout) .main {
+      margin-left: 15.5rem !important;
+    }
+    body:has(#pcm-ipe-toc[open]) .side-bar + .main,
+    body.sidebar-collapsed:has(#pcm-ipe-toc[open]) .main,
+    html.pcm-sidebar-start-collapsed:has(#pcm-ipe-toc[open]) .main {
+      margin-right: 11.4rem;
+    }
+  }
+  .pcm-ipe-scan-layout {
+    display: block;
+    position: relative;
+    overflow: visible;
+    margin-top: 0.15rem;
+  }
+  .pcm-ipe-scan-layout > .pcm-uam-scan {
+    width: 100%;
+    max-width: none;
+    flex: none;
+    min-width: 0;
+  }
+  .pcm-ipe-toc.pcm-uam-scan-topicnav {
+    position: absolute !important;
+    top: 0;
+    bottom: 0;
+    left: calc(100% + 0.4rem) !important;
+    right: auto !important;
+    width: 0 !important;
+    height: auto;
+    flex: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    border: 0 !important;
+    background: transparent !important;
+    overflow: visible !important;
+    max-height: none !important;
+    box-shadow: none !important;
+    z-index: 8;
+  }
+  .pcm-ipe-toc > .pcm-uam-scan-topics {
+    position: sticky;
+    top: 0.75rem;
+    transform: none;
+    width: 1.9rem;
+    max-height: calc(100vh - 5.5rem);
+    overflow: auto;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+    margin: 0;
+    background: #f8fafc;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    padding: 0.35rem 0.12rem;
+    box-shadow: 0 6px 16px rgba(15, 23, 42, 0.1);
+  }
+  .pcm-ipe-toc > .pcm-uam-scan-topics::-webkit-scrollbar {
+    width: 0;
+    height: 0;
+    display: none;
+  }
+  .pcm-ipe-toc > .pcm-uam-scan-topics[open] {
+    width: 10.4rem;
+    padding: 0.4rem 0.35rem 0.45rem;
+  }
+  .pcm-ipe-toc .pcm-uam-scan-topicnav-title {
+    font-size: 0.62rem;
+    letter-spacing: 0.04em;
+    margin: 0;
+  }
+  .pcm-ipe-toc.pcm-uam-scan-topicnav--dock > .pcm-uam-scan-topics:not([open]) > summary {
+    writing-mode: vertical-rl;
+    transform: rotate(180deg);
+    text-align: center;
+    font-size: 0.62rem;
+  }
+  .pcm-ipe-toc a,
+  .pcm-ipe-toc summary {
+    overflow: visible !important;
+    text-overflow: unset !important;
+    white-space: normal !important;
+  }
+  .pcm-ipe-toc-ch { border-top: 1px solid #e2e8f0; margin: 0; }
+  .pcm-ipe-toc-ch > summary {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 0.28rem;
+    cursor: pointer;
+    list-style: none;
+    font-size: 0.66rem;
+    font-weight: 700;
+    line-height: 1.25;
+    padding: 0.28rem 0.05rem;
+    color: #0f172a;
+  }
+  .pcm-ipe-toc-ch > summary::-webkit-details-marker { display: none; }
+  .pcm-ipe-toc-ch > summary::before { content: "▸ "; color: #64748b; font-weight: 600; }
+  .pcm-ipe-toc-ch[open] > summary::before { content: "▾ "; }
+  .pcm-ipe-toc-ch.is-active > summary { color: #0369a1; }
+  .pcm-ipe-toc-ch-name { flex: 1 1 auto; min-width: 0; }
+  .pcm-ipe-toc-sec { list-style: none; margin: 0 0 0.2rem; padding: 0 0 0.1rem 0.45rem; }
+  .pcm-ipe-toc-sec a {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 0.28rem;
+    text-decoration: none;
+    color: #334155;
+    font-size: 0.62rem;
+    line-height: 1.25;
+    padding: 0.14rem 0.2rem;
+    border-radius: 4px;
+  }
+  .pcm-ipe-toc-sec a:hover { background: #e2e8f0; }
+  .pcm-ipe-toc-sec li.is-active a { background: #0ea5e9; color: #fff; }
+  .pcm-ipe-toc-sec-name { flex: 1 1 auto; min-width: 0; }
+  .pcm-ipe-toc-pg {
+    flex: 0 0 auto;
+    font-variant-numeric: tabular-nums;
+    font-weight: 700;
+    font-size: 0.58rem;
+    color: #64748b;
+  }
+  .pcm-ipe-toc-sec li.is-active .pcm-ipe-toc-pg,
+  .pcm-ipe-toc-ch.is-active > summary .pcm-ipe-toc-pg { color: #0369a1; }
+  .pcm-ipe-toc-sec li.is-active .pcm-ipe-toc-pg { color: #e0f2fe; }
+</style>
+</div>
+{% endif %}
+{% if p < total %}
+<link rel="prefetch" as="image" href="{{ img_root }}{{ next_page | prepend: '000' | slice: -3, 3 }}.png">
+{% endif %}
+<script>
+(function () {
+  var form = document.querySelector('.pcm-uam-scan-nav .pcm-uam-page-jump');
+  if (!form || form.dataset.pcmScanJumpInit) return;
+  form.dataset.pcmScanJumpInit = '1';
+  var input = form.querySelector('.pcm-uam-page-jump__input');
+  var prefix = form.getAttribute('data-jump-prefix') || '';
+  var suffix = form.getAttribute('data-jump-suffix') || '/';
+  var min = parseInt(form.getAttribute('data-jump-min'), 10);
+  var max = parseInt(form.getAttribute('data-jump-max'), 10);
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var n = parseInt(input.value, 10);
+    if (isNaN(n)) return;
+    if (!isNaN(min) && n < min) n = min;
+    if (!isNaN(max) && n > max) n = max;
+    window.location.href = prefix + n + suffix;
+  });
+})();
+(function () {
+  var det = document.getElementById('pcm-ipe-toc');
+  if (!det || det.dataset.pcmIpeInit) return;
+  det.dataset.pcmIpeInit = '1';
+  var key = 'pcm-ipe-' + (det.getAttribute('data-ipe-book') || '1A') + '-toc-open';
+  try {
+    var stored = localStorage.getItem(key);
+    if (stored === '0') det.open = false;
+    else if (stored === '1') det.open = true;
+  } catch (e) {}
+  det.addEventListener('toggle', function () {
+    try { localStorage.setItem(key, det.open ? '1' : '0'); } catch (e) {}
+  });
+  var active = det.querySelector('.pcm-ipe-toc-sec li.is-active');
+  if (active && det.open) {
+    var aRect = det.getBoundingClientRect();
+    var r = active.getBoundingClientRect();
+    det.scrollTop += r.top - aRect.top - 48;
+  }
+})();
+</script>

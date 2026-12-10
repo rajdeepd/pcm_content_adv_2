@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 100" width="140" height="100" role="img">
+<title>2,3-Epoxy-2,3-dimethylbutane</title>
+<rect width="140" height="100" fill="#ffffff"/>
+<g fill="none" stroke="#1a1a1a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+<line x1="40" y1="58" x2="70" y2="28"/>
+<line x1="70" y1="28" x2="100" y2="58"/>
+<line x1="40" y1="58" x2="100" y2="58"/>
+<line x1="40" y1="58" x2="22" y2="46"/>
+<line x1="40" y1="58" x2="28" y2="74"/>
+<line x1="100" y1="58" x2="118" y2="46"/>
+<line x1="100" y1="58" x2="112" y2="74"/>
+</g>
+<g fill="#1a1a1a" font-family="Times New Roman, Times, serif" font-size="13">
+<text x="64" y="22">O</text>
+</g>
+</svg>

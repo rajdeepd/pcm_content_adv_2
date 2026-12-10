@@ -1,0 +1,95 @@
+{% comment %}
+  Prev/next + scan embed + page jump for Chemistry Ph-4 phase-book typed pages.
+  Scan N maps to typed-page-N. Typed range currently 34–57 (s-Block through Exercise 4, booklet 15.24).
+  Usage: {% include pcm_chemph4_typed_nav.html scan=34 book_page="15.1" chapter="Ch 15: s-Block Elements" prev_scan=nil next_scan=35 typed_start=34 typed_end=50 %}
+{% endcomment %}
+{% assign scan = include.scan | plus: 0 %}
+{% assign book_page = include.book_page | append: '' %}
+{% assign chapter = include.chapter | default: 's-Block Elements' %}
+{% assign typed_root = '/class11/modulus/chemistry/phase4/phase-book/typed/typed-page-' %}
+{% assign scan_root = '/class11/modulus/chemistry/phase4/phase-book/scan/scan-page-' %}
+{% assign img_root = 'https://pcm-content-adv-2.s3.us-east-1.amazonaws.com/class11/chem/phase4/phase-book/' %}
+{% assign typed_start = include.typed_start | default: 34 | plus: 0 %}
+{% assign typed_end = include.typed_end | default: 57 | plus: 0 %}
+{% assign jump_prefix = typed_root | relative_url %}
+{% assign rec = nil %}
+{% for p in site.data.chemph4_phasebook_scans %}
+  {% if p.scan == scan %}{% assign rec = p %}{% endif %}
+{% endfor %}
+{% assign img_file = rec.file %}
+{% include pcm_chemph4_book_styles.html %}
+
+<div class="pcm-uam-typed-nav" data-scan="{{ scan }}" data-book-page="{{ book_page }}" data-jump-prefix="{{ jump_prefix }}" data-jump-suffix="/" data-jump-min="{{ typed_start }}" data-jump-max="{{ typed_end }}">
+  <nav class="pcm-uam-scan-nav" aria-label="Typed page navigation">
+    {% if include.prev_scan %}
+    <a class="pcm-uam-scan-nav-btn" href="{{ typed_root | append: include.prev_scan | append: '/' | relative_url }}" rel="prev">← Typed</a>
+    {% else %}
+    <span class="pcm-uam-scan-nav-btn pcm-uam-scan-nav-btn--disabled" aria-hidden="true">←</span>
+    {% endif %}
+    <span class="pcm-uam-scan-nav-label">Typed p.&nbsp;{{ book_page }} <span class="pcm-uam-scan-meta">· {{ chapter }}</span></span>
+    <form class="pcm-uam-page-jump" role="search" aria-label="Go to typed page">
+      <label class="pcm-uam-page-jump__label" for="pcm-page-jump-input">Go to scan p.</label>
+      <input class="pcm-uam-page-jump__input" id="pcm-page-jump-input" type="number" inputmode="numeric" min="{{ typed_start }}" max="{{ typed_end }}" step="1" placeholder="{{ scan }}" aria-label="Typed page number" />
+      <button class="pcm-uam-page-jump__go" type="submit">Go</button>
+    </form>
+    {% if include.next_scan %}
+    <a class="pcm-uam-scan-nav-btn" href="{{ typed_root | append: include.next_scan | append: '/' | relative_url }}" rel="next">Typed →</a>
+    {% else %}
+    <span class="pcm-uam-scan-nav-btn pcm-uam-scan-nav-btn--disabled" aria-hidden="true">→</span>
+    {% endif %}
+  </nav>
+  <p class="pcm-uam-typed-toggle">
+    <a href="{{ scan_root | append: scan | append: '/' | relative_url }}">Open scan p.&nbsp;{{ book_page }}</a>
+    · <a href="{{ '/class11/modulus/chemistry/phase4/phase-book/typed/' | relative_url }}">All typed pages</a>
+    · <a href="{{ '/class11/modulus/chemistry/phase4/phase-book/' | relative_url }}">Phase-book hub</a>
+    {% if scan >= 34 and scan <= 68 %}
+    · <a href="{{ '/class11/modulus/chemistry/phase4/s-block-elements/' | relative_url }}">s-Block chapter</a>
+    {% endif %}
+  </p>
+</div>
+
+<details class="pcm-classnotes-scan-embed pcm-chemph4-scan-embed" id="pcm-scan-embed">
+  <summary>Original scan — p.&nbsp;{{ book_page }} (scan {{ scan }})</summary>
+  <figure class="pcm-uam-scan-figure">
+    <a href="{{ scan_root | append: scan | append: '/' | relative_url }}">
+      <img
+        class="pcm-uam-scan-img"
+        src="{{ img_root }}{{ img_file }}"
+        alt="{{ chapter }} — page {{ book_page }} (scan {{ scan }})"
+        loading="lazy"
+        decoding="async"
+      />
+    </a>
+  </figure>
+</details>
+<script>
+(function(){
+  var K='pcm-scan-embed-open', el=document.getElementById('pcm-scan-embed');
+  if(el){
+    var stored=localStorage.getItem(K);
+    if(stored==='1') el.setAttribute('open','');
+    else el.removeAttribute('open');
+    el.addEventListener('toggle',function(){
+      localStorage.setItem(K, el.open?'1':'0');
+    });
+  }
+
+  var jumpForm=document.querySelector('.pcm-uam-page-jump');
+  if(jumpForm){
+    var wrap=jumpForm.closest('.pcm-uam-typed-nav');
+    var input=jumpForm.querySelector('.pcm-uam-page-jump__input');
+    var prefix=wrap && wrap.getAttribute('data-jump-prefix') || '';
+    var suffix=wrap && wrap.getAttribute('data-jump-suffix') || '/';
+    var min=parseInt(wrap && wrap.getAttribute('data-jump-min'),10);
+    var max=parseInt(wrap && wrap.getAttribute('data-jump-max'),10);
+    jumpForm.addEventListener('submit', function(e){
+      e.preventDefault();
+      var n=parseInt(input.value,10);
+      if(isNaN(n)) return;
+      if(!isNaN(min) && n<min) n=min;
+      if(!isNaN(max) && n>max) n=max;
+      window.location.href=prefix+n+suffix;
+    });
+  }
+})();
+</script>

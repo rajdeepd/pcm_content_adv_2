@@ -1,0 +1,25 @@
+{% comment %}
+  Chem Ph-3 page-jump resolver: accepts a scan number ("36") or a book
+  page ("9.30", "p. 9.30") and returns the scan number, or null.
+  Usage: {% include pcm_chemph3_page_jump.html %} before the form script.
+{% endcomment %}
+<script>
+window.pcmChemPh3ResolvePage = window.pcmChemPh3ResolvePage || (function () {
+  var map = {
+    {%- for p in site.data.chemph3_phasebook_scans -%}
+    {%- assign bp = p.book_page | append: '' -%}
+    {%- if bp contains '.' -%}"{{ bp }}":{{ p.scan }},{%- endif -%}
+    {%- endfor -%}
+  };
+  return function (raw) {
+    var s = String(raw || '').trim().replace(/^p\.?\s*/i, '');
+    var m = s.match(/^(\d+)\s*[.\-]\s*(\d+)$/);
+    if (m) {
+      var key = parseInt(m[1], 10) + '.' + parseInt(m[2], 10);
+      return map.hasOwnProperty(key) ? map[key] : null;
+    }
+    if (/^\d+$/.test(s)) return parseInt(s, 10);
+    return null;
+  };
+})();
+</script>

@@ -1,0 +1,62 @@
+# Physics Phase 2 — Work, Power & Energy class notes
+# Site pages 1–7 map 1:1 to book page-01 … page-07 (Book 2 Sep 2026)
+# Site pages 8–12 are the 3–4 Sep continuation scans
+# Site pages 13–16 are the 5 Sep continuation scans
+# Site pages 17–19 are Power (7 Sep; Book 2 v2 pages 17–19)
+# Site page 20 is the 11 Sep leftover (Book 2 v2 page 26)
+- name: "Work–energy theorem — derivation & definition"
+  start: 1
+  end: 2
+  slug: "work-energy-theorem"
+- name: "Work examples — F(t), v(x)"
+  start: 3
+  end: 4
+  slug: "work-examples"
+- name: "Potential energy & conservative forces"
+  start: 5
+  end: 6
+  slug: "potential-energy"
+- name: "Work–energy theorem — mechanical energy form"
+  start: 7
+  end: 7
+  slug: "mechanical-energy"
+- name: "Test of a conservative force"
+  start: 8
+  end: 8
+  slug: "conservative-force-test"
+- name: "Spring energy problems"
+  start: 9
+  end: 11
+  slug: "spring-energy-problems"
+- name: "Work from position vectors; v = α√s"
+  start: 12
+  end: 12
+  slug: "vector-work"
+- name: "Spring energy in an accelerating box; least force on a spring-joined pair"
+  start: 13
+  end: 13
+  slug: "spring-energy-accelerating-box"
+- name: "Blocks A and B on a 45° incline — closing the gap (Pg 5.31 Q4)"
+  start: 14
+  end: 14
+  slug: "incline-two-blocks"
+- name: "Ring on a falling rod; falling chain; force at 60° on a block"
+  start: 15
+  end: 15
+  slug: "friction-mixed-problems"
+- name: "Force from a given potential energy; friction on a pair at four angles"
+  start: 16
+  end: 16
+  slug: "force-from-pe"
+- name: "Power — definition and projectile examples"
+  start: 17
+  end: 17
+  slug: "power-definition"
+- name: "Power problems — constant / variable P, drag"
+  start: 18
+  end: 19
+  slug: "power-problems"
+- name: "Polar-force work; spring–block energy (11 Sep leftover)"
+  start: 20
+  end: 20
+  slug: "polar-spring-leftover"

@@ -1,0 +1,30 @@
+{% comment %}
+  Cross-links for Math Ph-1 JEE Main PYQ study pages (concepts + hints + solutions).
+  Usage: {% include pcm_mathph1_pyq_study_links.html book_page="1.32" %}
+  Add book pages to pyq_study_pages when extending to new PYQ booklet pages.
+{% endcomment %}
+{% assign book_str = include.book_page | append: '' %}
+{% assign pyq_study_pages = "1.32,1.33,1.34,1.36" | split: "," %}
+{% if pyq_study_pages contains book_str %}
+{% assign scan_by_page = "1.32:38,1.33:39,1.34:40,1.36:41" | split: "," %}
+{% assign scan_num = 0 %}
+{% for pair in scan_by_page %}
+  {% assign parts = pair | split: ":" %}
+  {% if parts[0] == book_str %}
+    {% assign scan_num = parts[1] | plus: 0 %}
+  {% endif %}
+{% endfor %}
+{% assign base = '/class11/modulus/maths/phase1/mathematics-ph1' %}
+{% assign q_url = base | append: '/questions/page-' | append: book_str | append: '/' %}
+{% assign typed_url = base | append: '/typed/page-' | append: book_str | append: '/' %}
+{% assign sol_url = base | append: '/typed/solutions-page-' | append: book_str | append: '/' %}
+{% assign scan_url = base | append: '/scan/scan-page-' | append: scan_num | append: '/' %}
+{% assign key_url = base | append: '/typed/page-1.38/' %}
+<p class="pcm-exbook-verify pcm-exbook-verify--scan-links">
+<a href="{{ scan_url | relative_url }}"><strong>Book scan p.&nbsp;{{ book_str }}</strong></a>
+ · <a href="{{ typed_url | relative_url }}">Typed p.&nbsp;{{ book_str }}</a>
+ · <a href="{{ q_url | relative_url }}">Concepts &amp; hints</a>
+ · <a href="{{ sol_url | relative_url }}">Full solutions</a>
+ · <a href="{{ key_url | relative_url }}">Answer key (p.&nbsp;1.38)</a>
+</p>
+{% endif %}

@@ -1,0 +1,29 @@
+# 5 Nov 2026 conformations class — 11 handwritten pages (sheets dated 3 Nov and 4 Nov).
+- name: "Conformations of ethane"
+  start: 1
+  end: 2
+  slug: "ethane"
+- name: "Conformations of propane"
+  start: 3
+  end: 3
+  slug: "propane"
+- name: "Conformations of butane"
+  start: 4
+  end: 5
+  slug: "butane"
+- name: "Steric strain and most stable conformations"
+  start: 6
+  end: 6
+  slug: "most-stable"
+- name: "Conformations of ethylene glycol"
+  start: 7
+  end: 8
+  slug: "ethylene-glycol"
+- name: "Baeyer strain and cycloalkanes"
+  start: 8
+  end: 9
+  slug: "baeyer"
+- name: "Cyclohexane: chair, boat, twist boat, half chair"
+  start: 9
+  end: 11
+  slug: "cyclohexane"

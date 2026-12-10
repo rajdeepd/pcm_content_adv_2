@@ -1,0 +1,70 @@
+# NCERT Class 11 Chemistry — Unit 6 (kech106): Equilibrium
+# Section/topic index for the chapter replica.
+#   name  : topic label (may contain inline LaTeX)
+#   start : first PDF page of the topic (1-indexed, matches scans/page-N.png)
+#   end   : last PDF page of the topic
+#   slug  : kebab-case id (matches _reconstructed/<slug>.md where a fragment exists)
+- name: "Introduction — reversible reactions & the equilibrium state"
+  start: 1
+  end: 1
+  slug: "introduction"
+- name: "6.1 Equilibrium in physical processes (solid–liquid, liquid–vapour, solid–vapour)"
+  start: 2
+  end: 5
+  slug: "equilibrium-in-physical-processes"
+- name: "6.2 Equilibrium in chemical processes — dynamic equilibrium"
+  start: 5
+  end: 7
+  slug: "equilibrium-in-chemical-processes"
+- name: "6.3 Law of chemical equilibrium and equilibrium constant"
+  start: 7
+  end: 9
+  slug: "law-of-chemical-equilibrium"
+- name: "6.4 Homogeneous equilibria — $K_p$ and $K_c$"
+  start: 10
+  end: 12
+  slug: "homogeneous-equilibria"
+- name: "6.5 Heterogeneous equilibria"
+  start: 13
+  end: 13
+  slug: "heterogeneous-equilibria"
+- name: "6.6 Applications of the equilibrium constant"
+  start: 14
+  end: 16
+  slug: "applications-of-equilibrium-constant"
+- name: "6.7 Relationship between $K$ and Gibbs energy $G$"
+  start: 17
+  end: 17
+  slug: "equilibrium-constant-and-gibbs-energy"
+- name: "6.8 Factors affecting equilibria — Le Chatelier's principle"
+  start: 18
+  end: 20
+  slug: "factors-affecting-equilibria"
+- name: "6.9 Ionic equilibrium in solution"
+  start: 21
+  end: 22
+  slug: "ionic-equilibrium-in-solution"
+- name: "6.10 Acids, bases and salts"
+  start: 22
+  end: 25
+  slug: "acids-bases-and-salts"
+- name: "6.11 Ionization of acids and bases — pH, $K_a$, $K_b$"
+  start: 25
+  end: 35
+  slug: "ionization-of-acids-and-bases"
+- name: "6.12 Buffer solutions"
+  start: 36
+  end: 36
+  slug: "buffer-solutions"
+- name: "6.13 Solubility equilibria — solubility product $K_{sp}$"
+  start: 37
+  end: 40
+  slug: "solubility-equilibria"
+- name: "Summary"
+  start: 40
+  end: 41
+  slug: "summary"
+- name: "Exercises (6.1–6.32+)"
+  start: 41
+  end: 45
+  slug: "exercises"

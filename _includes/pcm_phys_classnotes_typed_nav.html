@@ -1,0 +1,165 @@
+{% comment %}
+  Prev/next + collapsible original-scan embed for Physics Phase 2 class-notes typed pages.
+  Usage:
+    {% include pcm_phys_classnotes_typed_nav.html page=1 total=7 title="..." base="..." %}
+{% endcomment %}
+{% assign page = include.page | plus: 0 %}
+{% assign total = include.total | plus: 0 %}
+{% assign first = include.first | default: 1 | plus: 0 %}
+{% assign title = include.title | default: "Physics Class Notes" %}
+{% assign base = include.base | default: '/class11/modulus/physics/phase2/class-notes/work-power-energy' %}
+{% assign typed_root = base | append: '/typed/typed-page-' %}
+{% assign scan_root = base | append: '/scan/scan-page-' %}
+{% assign prev_page = page | minus: 1 %}
+{% assign next_page = page | plus: 1 %}
+{% assign prev_href = include.prev_href | default: '' %}
+{% assign next_href = include.next_href | default: '' %}
+{% assign prev_label = include.prev_label | default: '←' %}
+{% assign next_label = include.next_label | default: '→' %}
+{% if include.img_root %}
+{% assign img_root = include.img_root %}
+{% else %}
+{% assign img_root = '/pcm_content_adv_2' | append: base | append: '/scans/page-' %}
+{% endif %}
+{% assign scan_img = img_root | append: page | append: '.png' %}
+{% assign raw_img = '' %}
+{% if include.cleaned == true or include.cleaned == 'true' %}
+{% assign scan_img = '/pcm_content_adv_2' | append: base | append: '/scans-cleaned/page-' | append: page | append: '.png' %}
+{% assign raw_img = '/pcm_content_adv_2' | append: base | append: '/scans/page-' | append: page | append: '.png' %}
+{% endif %}
+{% assign jump_prefix = typed_root | relative_url %}
+{% assign kg_cm = false %}
+{% if base == '/class11/modulus/physics/phase2/class-notes/circular-motion' %}
+{% assign kg_cm = true %}
+{% endif %}
+{% assign dock_toc = false %}
+{% if include.dock_toc == true or include.dock_toc == 'true' %}
+{% assign dock_toc = true %}
+{% endif %}
+
+{% if dock_toc %}
+<div class="pcm-uam-scan-layout pcm-ipe-scan-layout">
+{% include pcm_notes_ipe_toc.html toc_key=include.toc page=page scan_root=typed_root book=include.toc_book %}
+<div class="pcm-ipe-typed-main">
+{% endif %}
+<div class="pcm-uam-typed-nav{% if dock_toc %} pcm-ipe-scan{% endif %}" data-book-page="{{ page }}" data-jump-prefix="{{ jump_prefix }}" data-jump-suffix="/" data-jump-min="{{ first }}" data-jump-max="{{ total }}">
+  <nav class="pcm-uam-scan-nav" aria-label="Typed notes navigation">
+    {% if prev_href != '' %}
+    <a class="pcm-uam-scan-nav-btn" href="{{ prev_href | relative_url }}" rel="prev">{{ prev_label }}</a>
+    {% elsif page > first %}
+    <a class="pcm-uam-scan-nav-btn" href="{{ typed_root | append: prev_page | append: '/' | relative_url }}" rel="prev">← p.&nbsp;{{ prev_page }}</a>
+    {% else %}
+    <span class="pcm-uam-scan-nav-btn pcm-uam-scan-nav-btn--disabled" aria-hidden="true">←</span>
+    {% endif %}
+    <span class="pcm-uam-scan-nav-label">{{ title }} <span class="pcm-uam-scan-meta">· typed p.&nbsp;{{ page }}/{{ total }}</span></span>
+    <form class="pcm-uam-page-jump" role="search" aria-label="Go to typed page">
+      <label class="pcm-uam-page-jump__label" for="pcm-page-jump-input">Go to p.</label>
+      <input class="pcm-uam-page-jump__input" id="pcm-page-jump-input" type="number" inputmode="numeric" min="{{ first }}" max="{{ total }}" step="1" placeholder="{{ page }}" aria-label="Typed page number" />
+      <button class="pcm-uam-page-jump__go" type="submit">Go</button>
+    </form>
+    {% if next_href != '' %}
+    <a class="pcm-uam-scan-nav-btn" href="{{ next_href | relative_url }}" rel="next">{{ next_label }}</a>
+    {% elsif page < total %}
+    <a class="pcm-uam-scan-nav-btn" href="{{ typed_root | append: next_page | append: '/' | relative_url }}" rel="next">p.&nbsp;{{ next_page }} →</a>
+    {% else %}
+    <span class="pcm-uam-scan-nav-btn pcm-uam-scan-nav-btn--disabled" aria-hidden="true">→</span>
+    {% endif %}
+  </nav>
+  <p class="pcm-uam-typed-toggle">
+    <a href="{{ scan_root | append: page | append: '/' | relative_url }}">View scan p.&nbsp;{{ page }}</a>
+    · <a href="{{ base | append: '/typed/' | relative_url }}">All typed</a>
+    · <a href="{{ base | append: '/' | relative_url }}">Notes hub</a>
+    {% if kg_cm %}
+    · <a href="{{ base | append: '/knowledge-graph/' | relative_url }}">Graph</a>
+    {% endif %}
+    · <a href="?kindle=1" class="pcm-kindle-enter" title="Page-only reading mode (K)">Kindle mode</a>
+  </p>
+</div>
+
+<details class="pcm-classnotes-scan-embed" id="pcm-scan-embed" open>
+  <summary>Original scan — p.&nbsp;{{ page }}</summary>
+  {% assign scan_alt = title | append: ' — page ' | append: page | append: ' (scan)' %}
+  {% assign scan_href = scan_root | append: page | append: '/' | relative_url %}
+  {% if raw_img != '' %}
+  {% include pcm_chem_scan_source.html scan_img=scan_img raw_img=raw_img alt=scan_alt href=scan_href loading='eager' %}
+  {% else %}
+  {% include pcm_chem_scan_source.html scan_img=scan_img alt=scan_alt href=scan_href loading='eager' %}
+  {% endif %}
+</details>
+<script>
+(function(){
+  var K='pcm-scan-embed-open', el=document.getElementById('pcm-scan-embed');
+  if(el){
+    var stored=localStorage.getItem(K);
+    if(stored==='0') el.removeAttribute('open');
+    else el.setAttribute('open','');
+    /* If details was closed while lazy, force a reload when re-opened */
+    var img = el.querySelector('img.pcm-uam-scan-img');
+    function ensureScanImg() {
+      if (!img || !el.open) return;
+      if (img.complete && img.naturalWidth > 0) return;
+      var src = img.getAttribute('src');
+      if (src) img.src = src.split('#')[0] + '#t=' + Date.now();
+    }
+    el.addEventListener('toggle',function(){
+      localStorage.setItem(K, el.open?'1':'0');
+      ensureScanImg();
+    });
+    ensureScanImg();
+  }
+  var jumpForm=document.querySelector('.pcm-uam-page-jump');
+  if(jumpForm){
+    var wrap=jumpForm.closest('.pcm-uam-typed-nav');
+    var input=jumpForm.querySelector('.pcm-uam-page-jump__input');
+    var prefix=wrap && wrap.getAttribute('data-jump-prefix') || '';
+    var suffix=wrap && wrap.getAttribute('data-jump-suffix') || '/';
+    var min=parseInt(wrap && wrap.getAttribute('data-jump-min'),10);
+    var max=parseInt(wrap && wrap.getAttribute('data-jump-max'),10);
+    jumpForm.addEventListener('submit', function(e){
+      e.preventDefault();
+      var n=parseInt(input.value,10);
+      if(isNaN(n)) return;
+      if(!isNaN(min) && n<min) n=min;
+      if(!isNaN(max) && n>max) n=max;
+      window.location.href = prefix + n + suffix;
+    });
+  }
+})();
+</script>
+<script>
+(function(){
+  function bindFigToggles(){
+    var FIG_KEY='pcm-phys-classnotes-fig-mode';
+    function applyFig(root, mode){
+      root.querySelectorAll('.pcm-classnotes-visual-btn').forEach(function(b){
+        b.classList.toggle('is-active', b.getAttribute('data-mode')===mode);
+      });
+      root.querySelectorAll('.pcm-classnotes-visual-panel').forEach(function(p){
+        var show=p.getAttribute('data-panel')===mode;
+        if(show) p.removeAttribute('hidden'); else p.setAttribute('hidden','');
+      });
+    }
+    document.querySelectorAll('[data-pcm-fig-toggle]').forEach(function(root){
+      if(root.getAttribute('data-bound')) return;
+      root.setAttribute('data-bound','1');
+      var saved=localStorage.getItem(FIG_KEY)||'drawn';
+      if(!root.querySelector('[data-mode="drawn"]')) saved='scan';
+      applyFig(root, saved);
+      root.querySelectorAll('.pcm-classnotes-visual-btn').forEach(function(btn){
+        btn.addEventListener('click', function(){
+          var mode=btn.getAttribute('data-mode');
+          localStorage.setItem(FIG_KEY, mode);
+          document.querySelectorAll('[data-pcm-fig-toggle]').forEach(function(r){
+            if(r.querySelector('[data-mode="'+mode+'"]')) applyFig(r, mode);
+          });
+        });
+      });
+    });
+  }
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded', bindFigToggles);
+  else bindFigToggles();
+})();
+</script>
+{% if kg_cm %}
+{% include pcm_phys_circular_motion_kg_rail.html page=page %}
+{% endif %}

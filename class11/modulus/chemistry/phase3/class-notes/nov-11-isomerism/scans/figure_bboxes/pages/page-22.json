@@ -1,0 +1,33 @@
+{
+  "scan_file": "page-22.png",
+  "scan_num": null,
+  "book_page": "22",
+  "columns": 1,
+  "image": {
+    "width": 1400,
+    "height": 2333
+  },
+  "content_region": {
+    "x": 9,
+    "y": 45,
+    "w": 1382,
+    "h": 2279
+  },
+  "figure_count": 1,
+  "figures": [
+    {
+      "column": "left",
+      "bbox": {
+        "x": 208,
+        "y": 595,
+        "w": 859,
+        "h": 429
+      },
+      "area": 368511,
+      "aspect": 2.002,
+      "method": "manual",
+      "ink_density": 0,
+      "id": 1
+    }
+  ]
+}

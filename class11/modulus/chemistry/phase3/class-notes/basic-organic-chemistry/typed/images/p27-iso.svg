@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 470" role="img" aria-labelledby="p27isoT">
+  <title id="p27isoT">Iso compounds: (a) isobutane CH3-CH(CH3)-CH3; (b) isopentane CH3-CH2-CH(CH3)-CH3; (c) isohexane CH3-CH2-CH2-CH(CH3)-CH3; (d) isooctane CH3-C-CH2-CH-CH3 with CH3 above and CH2 below the second carbon and CH3 below the fourth; (e) isopropyl, CH-CH3 with CH3 below, in brackets</title>
+  <g fill="none" stroke="#1e40af" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M203.5 34.5 L217.5 34.5"/>
+    <path d="M247.5 34.5 L261.5 34.5"/>
+    <path d="M226.5 45.0 L226.5 57.0"/>
+    <path d="M203.5 124.5 L217.5 124.5"/>
+    <path d="M254.5 124.5 L268.5 124.5"/>
+    <path d="M298.5 124.5 L312.5 124.5"/>
+    <path d="M277.5 135.0 L277.5 147.0"/>
+    <path d="M203.5 214.5 L217.5 214.5"/>
+    <path d="M254.5 214.5 L268.5 214.5"/>
+    <path d="M305.5 214.5 L319.5 214.5"/>
+    <path d="M349.5 214.5 L363.5 214.5"/>
+    <path d="M328.5 225.0 L328.5 237.0"/>
+    <path d="M203.5 314.5 L217.5 314.5"/>
+    <path d="M235.5 314.5 L249.5 314.5"/>
+    <path d="M286.5 314.5 L300.5 314.5"/>
+    <path d="M330.5 314.5 L344.5 314.5"/>
+    <path d="M226.5 303.0 L226.5 291.0"/>
+    <path d="M226.5 325.0 L226.5 337.0"/>
+    <path d="M309.5 325.0 L309.5 337.0"/>
+    <path d="M154.0 412.5 L167.0 412.5"/>
+    <path d="M178.0 390.0 Q169.0 426.0 178.0 462.0" stroke-width="1.6"/>
+    <path d="M226.5 412.5 L240.5 412.5"/>
+    <path d="M205.5 423.0 L205.5 435.0"/>
+    <path d="M282.0 390.0 Q291.0 426.0 282.0 462.0" stroke-width="1.6"/>
+  </g>
+  <g fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">
+    <text x="6.0" y="40.0" font-size="14" xml:space="preserve">(a) Iso butane</text>
+    <text x="170.0" y="40.0" font-size="16" xml:space="preserve">CH<tspan dy="4" font-size="11">3</tspan><tspan dy="-4"></tspan></text>
+    <text x="221.0" y="40.0" font-size="16" xml:space="preserve">CH</text>
+    <text x="265.0" y="40.0" font-size="16" xml:space="preserve">CH<tspan dy="4" font-size="11">3</tspan><tspan dy="-4"></tspan></text>
+    <text x="226.5" y="73.0" font-size="16" text-anchor="middle" xml:space="preserve">CH<tspan dy="4" font-size="11">3</tspan><tspan dy="-4"></tspan></text>
+    <text x="6.0" y="130.0" font-size="14" xml:space="preserve">(b) Iso pentane</text>
+    <text x="170.0" y="130.0" font-size="16" xml:space="preserve">CH<tspan dy="4" font-size="11">3</tspan><tspan dy="-4"></tspan></text>
+    <text x="221.0" y="130.0" font-size="16" xml:space="preserve">CH<tspan dy="4" font-size="11">2</tspan><tspan dy="-4"></tspan></text>
+    <text x="272.0" y="130.0" font-size="16" xml:space="preserve">CH</text>
+    <text x="316.0" y="130.0" font-size="16" xml:space="preserve">CH<tspan dy="4" font-size="11">3</tspan><tspan dy="-4"></tspan></text>
+    <text x="277.5" y="163.0" font-size="16" text-anchor="middle" xml:space="preserve">CH<tspan dy="4" font-size="11">3</tspan><tspan dy="-4"></tspan></text>
+    <text x="6.0" y="220.0" font-size="14" xml:space="preserve">(c) Iso hexane</text>
+    <text x="170.0" y="220.0" font-size="16" xml:space="preserve">CH<tspan dy="4" font-size="11">3</tspan><tspan dy="-4"></tspan></text>
+    <text x="221.0" y="220.0" font-size="16" xml:space="preserve">CH<tspan dy="4" font-size="11">2</tspan><tspan dy="-4"></tspan></text>
+    <text x="272.0" y="220.0" font-size="16" xml:space="preserve">CH<tspan dy="4" font-size="11">2</tspan><tspan dy="-4"></tspan></text>
+    <text x="323.0" y="220.0" font-size="16" xml:space="preserve">CH</text>
+    <text x="367.0" y="220.0" font-size="16" xml:space="preserve">CH<tspan dy="4" font-size="11">3</tspan><tspan dy="-4"></tspan></text>
+    <text x="328.5" y="253.0" font-size="16" text-anchor="middle" xml:space="preserve">CH<tspan dy="4" font-size="11">3</tspan><tspan dy="-4"></tspan></text>
+    <text x="6.0" y="320.0" font-size="14" xml:space="preserve">(d) Iso octane</text>
+    <text x="6.0" y="300.0" font-size="13" xml:space="preserve">&#9733;</text>
+    <text x="170.0" y="320.0" font-size="16" xml:space="preserve">CH<tspan dy="4" font-size="11">3</tspan><tspan dy="-4"></tspan></text>
+    <text x="221.0" y="320.0" font-size="16" xml:space="preserve">C</text>
+    <text x="253.0" y="320.0" font-size="16" xml:space="preserve">CH<tspan dy="4" font-size="11">2</tspan><tspan dy="-4"></tspan></text>
+    <text x="304.0" y="320.0" font-size="16" xml:space="preserve">CH</text>
+    <text x="348.0" y="320.0" font-size="16" xml:space="preserve">CH<tspan dy="4" font-size="11">3</tspan><tspan dy="-4"></tspan></text>
+    <text x="226.5" y="286.0" font-size="16" text-anchor="middle" xml:space="preserve">CH<tspan dy="4" font-size="11">3</tspan><tspan dy="-4"></tspan></text>
+    <text x="226.5" y="353.0" font-size="16" text-anchor="middle" xml:space="preserve">CH<tspan dy="4" font-size="11">2</tspan><tspan dy="-4"></tspan></text>
+    <text x="309.5" y="353.0" font-size="16" text-anchor="middle" xml:space="preserve">CH<tspan dy="4" font-size="11">3</tspan><tspan dy="-4"></tspan></text>
+    <text x="6.0" y="418.0" font-size="14" xml:space="preserve">(e) Iso propyl</text>
+    <text x="200.0" y="418.0" font-size="16" xml:space="preserve">CH</text>
+    <text x="244.0" y="418.0" font-size="16" xml:space="preserve">CH<tspan dy="4" font-size="11">3</tspan><tspan dy="-4"></tspan></text>
+    <text x="205.5" y="451.0" font-size="16" text-anchor="middle" xml:space="preserve">CH<tspan dy="4" font-size="11">3</tspan><tspan dy="-4"></tspan></text>
+  </g>
+</svg>

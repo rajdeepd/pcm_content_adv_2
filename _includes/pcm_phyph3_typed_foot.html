@@ -1,0 +1,34 @@
+{% comment %}
+  Close the typed-page column opened by pcm_phyph3_typed_nav.html.
+  Keep the sheet inside the normal just-the-docs .main (800px) so it matches
+  the scan width and never spills over the left nav.
+{% endcomment %}
+</div>
+</div>
+<style>
+  .pcm-ipe-typed-main {
+    width: 100%;
+    max-width: none;
+    flex: none;
+    min-width: 0;
+  }
+  .main-content:has(.pcm-phyph3-sheet) > h1 {
+    display: none;
+  }
+  .pcm-phyph3-sheet {
+    max-width: 100%;
+    width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+    box-sizing: border-box;
+  }
+  /* Contents dock stays in the content column, never over the site nav. */
+  .pcm-ipe-scan-layout:has(.pcm-phyph3-sheet) {
+    position: relative;
+    max-width: 100%;
+    overflow: visible;
+  }
+  .pcm-ipe-scan-layout:has(.pcm-phyph3-sheet) .pcm-uam-scan-topicnav--dock {
+    z-index: 2;
+  }
+</style>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 166 66" role="img">
+<title>1-Bromo-1-chloro-2-methylbut-1-ene: Cl and Br on one carbon, CH3 and C2H5 on the other</title>
+<rect width="166" height="66" fill="#ffffff"/>
+<g fill="none" stroke="#1a1a1a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+<text x="62.0" y="38.5" font-size="13" text-anchor="middle" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none">C</text>
+<text x="96.0" y="38.5" font-size="13" text-anchor="middle" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none">C</text>
+<line x1="69.0" y1="32.1" x2="89.0" y2="32.1"/>
+<line x1="69.0" y1="35.9" x2="89.0" y2="35.9"/>
+<text x="26.0" y="14.6" font-size="13" text-anchor="middle" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none">Cl</text>
+<line x1="33.0" y1="15.0" x2="56.0" y2="28.0"/>
+<text x="24.0" y="62.5" font-size="13" text-anchor="middle" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none">Br</text>
+<line x1="33.0" y1="53.0" x2="56.0" y2="40.0"/>
+<line x1="102.0" y1="28.0" x2="122.0" y2="15.0"/>
+<text x="129.0" y="14.6" font-size="13" text-anchor="start" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none">CH<tspan font-size="9" dy="3.5">3</tspan></text>
+<line x1="102.0" y1="40.0" x2="122.0" y2="53.0"/>
+<text x="129.0" y="62.5" font-size="13" text-anchor="start" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none">C<tspan font-size="9" dy="3.5">2</tspan><tspan dy="-3.5">H</tspan><tspan font-size="9" dy="3.5">5</tspan></text>
+</g>
+</svg>

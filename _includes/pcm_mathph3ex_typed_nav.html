@@ -1,0 +1,91 @@
+{% comment %}
+  Prev/next and original-scan embed for Math Ph-3 exercise-book typed pages.
+  Printed page = scan − 2 on the Limits and Continuity block (scan 50 is p. 48).
+  Application of Derivatives is printed page = scan − 3 (scan 138 is p. 135); pass offset=3 there.
+  Usage: {% include pcm_mathph3ex_typed_nav.html scan=50 book_page="48" chapter="Continuity · Day 1" prev_scan=49 next_scan=51 %}
+{% endcomment %}
+{% assign scan = include.scan | plus: 0 %}
+{% assign book_page = include.book_page | append: '' %}
+{% assign chapter = include.chapter | default: 'Math Ph-3 Exercise Book' %}
+{% assign typed_root = '/class11/modulus/maths/phase3/exercise-book/typed/typed-page-' %}
+{% assign scan_root = '/class11/modulus/maths/phase3/exercise-book/scan/scan-page-' %}
+{% assign img_root = 'https://pcm-content-adv-2.s3.us-east-1.amazonaws.com/class11/maths/phase3/exercise-book/page-' %}
+{% assign typed_start = 5 %}
+{% assign typed_end = 72 %}
+{% if scan > typed_end %}{% assign typed_end = scan %}{% endif %}
+{% assign offset = include.offset | default: 2 | plus: 0 %}
+{% assign jump_prefix = typed_root | relative_url %}
+{% assign img_name = scan | prepend: '000' | slice: -3, 3 %}
+{% assign prev_book = include.prev_scan | plus: 0 | minus: offset %}
+{% assign next_book = include.next_scan | plus: 0 | minus: offset %}
+
+<div class="pcm-uam-typed-nav" data-scan="{{ scan }}" data-jump-prefix="{{ jump_prefix }}" data-jump-suffix="/" data-jump-min="{{ typed_start }}" data-jump-max="{{ typed_end }}">
+  <nav class="pcm-uam-scan-nav" aria-label="Typed page navigation">
+    {% if include.prev_scan %}
+    <a class="pcm-uam-scan-nav-btn" href="{{ typed_root | append: include.prev_scan | append: '/' | relative_url }}" rel="prev">← p.&nbsp;{{ prev_book }}</a>
+    {% else %}
+    <span class="pcm-uam-scan-nav-btn pcm-uam-scan-nav-btn--disabled" aria-hidden="true">←</span>
+    {% endif %}
+    <span class="pcm-uam-scan-nav-label">Typed p.&nbsp;{{ book_page }} <span class="pcm-uam-scan-meta">· {{ chapter }}</span></span>
+    <form class="pcm-uam-page-jump" role="search" aria-label="Go to typed page">
+      <label class="pcm-uam-page-jump__label" for="pcm-m3ex-jump-{{ scan }}">Scan</label>
+      <input class="pcm-uam-page-jump__input" id="pcm-m3ex-jump-{{ scan }}" type="number" inputmode="numeric" min="{{ typed_start }}" max="{{ typed_end }}" step="1" placeholder="{{ scan }}" aria-label="Scan number" />
+      <button class="pcm-uam-page-jump__go" type="submit">Go</button>
+    </form>
+    {% if include.next_scan %}
+    <a class="pcm-uam-scan-nav-btn" href="{{ typed_root | append: include.next_scan | append: '/' | relative_url }}" rel="next">p.&nbsp;{{ next_book }} →</a>
+    {% else %}
+    <span class="pcm-uam-scan-nav-btn pcm-uam-scan-nav-btn--disabled" aria-hidden="true">→</span>
+    {% endif %}
+  </nav>
+  <p class="pcm-uam-typed-toggle">
+    <a href="{{ scan_root | append: scan | append: '/' | relative_url }}">Open scan {{ scan }}</a>
+    · <a href="{{ '/class11/modulus/maths/phase3/exercise-book/typed/' | relative_url }}">All typed pages</a>
+    · <a href="{{ '/class11/modulus/maths/phase3/exercise-book/' | relative_url }}">Exercise-book hub</a>
+  </p>
+</div>
+
+<details class="pcm-classnotes-scan-embed" id="pcm-m3ex-scan-{{ scan }}">
+  <summary>Original scan — p.&nbsp;{{ book_page }} (scan {{ scan }})</summary>
+  <figure class="pcm-uam-scan-figure">
+    <a href="{{ scan_root | append: scan | append: '/' | relative_url }}">
+      <img
+        class="pcm-uam-scan-img"
+        src="{{ img_root }}{{ img_name }}.png"
+        alt="Math Ph-3 Exercise Book — page {{ book_page }} (scan {{ scan }})"
+        loading="lazy"
+        decoding="async"
+      />
+    </a>
+  </figure>
+</details>
+<script>
+(function(){
+  var el=document.getElementById('pcm-m3ex-scan-{{ scan }}');
+  if(el){
+    var K='pcm-m3ex-scan-embed-open';
+    var stored=localStorage.getItem(K);
+    if(stored==='1') el.setAttribute('open','');
+    else el.removeAttribute('open');
+    el.addEventListener('toggle',function(){
+      localStorage.setItem(K, el.open?'1':'0');
+    });
+  }
+  var jumpForm=document.querySelector('.pcm-uam-typed-nav .pcm-uam-page-jump');
+  if(!jumpForm) return;
+  var wrap=jumpForm.closest('.pcm-uam-typed-nav');
+  var input=jumpForm.querySelector('.pcm-uam-page-jump__input');
+  var prefix=wrap.getAttribute('data-jump-prefix')||'';
+  var suffix=wrap.getAttribute('data-jump-suffix')||'/';
+  var min=parseInt(wrap.getAttribute('data-jump-min'),10);
+  var max=parseInt(wrap.getAttribute('data-jump-max'),10);
+  jumpForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var n=parseInt(input.value,10);
+    if(isNaN(n)) return;
+    if(!isNaN(min) && n<min) n=min;
+    if(!isNaN(max) && n>max) n=max;
+    window.location.href=prefix+n+suffix;
+  });
+})();
+</script>

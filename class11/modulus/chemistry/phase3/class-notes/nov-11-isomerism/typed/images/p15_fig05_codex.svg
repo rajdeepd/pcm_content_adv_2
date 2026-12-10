@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="18 -5 262 210" role="img" aria-labelledby="t">
+  <title id="t">Br,Cl-cyclopropane with =CH2; SC = 1</title>
+  <rect x="18" y="-5" width="262" height="210" fill="#fff"/>
+  <path d="M90,55 L90,135 L165,95 Z" fill="none" stroke="#1e3a8a" stroke-width="2.4" stroke-linejoin="round"/>
+  <line x1="90" y1="55" x2="90" y2="28" stroke="#1e3a8a" stroke-width="2.1"/>
+  <text x="90" y="22" text-anchor="middle" font-size="18" fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">Br</text>
+  <line x1="90" y1="55" x2="55" y2="45" stroke="#1e3a8a" stroke-width="2.1"/>
+  <text x="40" y="48" text-anchor="middle" font-size="18" fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">Cl</text>
+  <line x1="90" y1="135" x2="55" y2="145" stroke="#1e3a8a" stroke-width="2.1"/>
+  <text x="40" y="152" text-anchor="middle" font-size="18" fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">Cl</text>
+  <line x1="165" y1="91" x2="215" y2="91" stroke="#0f172a" stroke-width="2.3"/>
+  <line x1="165" y1="99" x2="215" y2="99" stroke="#0f172a" stroke-width="2.3"/>
+  <text x="230" y="103" font-size="18" fill="#1e3a8a" font-family="Georgia, 'Times New Roman', serif">CH&#8322;</text>
+  <text x="160" y="190" text-anchor="middle" font-size="18" fill="#0f172a" font-family="Georgia, 'Times New Roman', serif">SC = 1</text>
+</svg>

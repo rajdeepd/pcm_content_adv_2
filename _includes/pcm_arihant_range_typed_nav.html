@@ -1,0 +1,67 @@
+{% comment %}
+  Prev/next + scan preview for Arihant Range & Periodicity typed pages.
+  Usage: {% include pcm_arihant_range_typed_nav.html page=9 %}
+    page = PDF page number (2..15)
+{% endcomment %}
+{% assign page = include.page | plus: 0 %}
+{% assign first_page = 2 %}
+{% assign last_page = 15 %}
+{% assign base = '/class11/modulus/maths/arihant' %}
+{% assign scan_root = base | append: '/scan/scan-page-' %}
+{% assign img_root = '/pcm_content_adv_2' | append: base | append: '/images/page-' %}
+{% assign prev_page = page | minus: 1 %}
+{% assign next_page = page | plus: 1 %}
+
+{% if page <= 9 %}
+  {% assign milestone = 'milestone-9' %}
+  {% assign milestone_label = 'Milestone 9 — Graphs &amp; Periodicity' %}
+{% else %}
+  {% assign milestone = 'milestone-10' %}
+  {% assign milestone_label = 'Milestone 10 — Range of Expressions' %}
+{% endif %}
+{% assign typed_root = base | append: '/typed/' | append: milestone | append: '/typed-page-' %}
+
+{% if prev_page <= 9 %}
+  {% assign prev_typed_root = base | append: '/typed/milestone-9/typed-page-' %}
+{% else %}
+  {% assign prev_typed_root = base | append: '/typed/milestone-10/typed-page-' %}
+{% endif %}
+{% if next_page <= 9 %}
+  {% assign next_typed_root = base | append: '/typed/milestone-9/typed-page-' %}
+{% else %}
+  {% assign next_typed_root = base | append: '/typed/milestone-10/typed-page-' %}
+{% endif %}
+
+<div class="pcm-uam-typed-nav" data-book-page="{{ page }}">
+  <nav class="pcm-uam-scan-nav" aria-label="Typed page navigation">
+    {% if page > first_page %}
+    <a class="pcm-uam-scan-nav-btn" href="{{ prev_typed_root | append: prev_page | append: '/' | relative_url }}" rel="prev">← p.&nbsp;{{ prev_page }}</a>
+    {% else %}
+    <span class="pcm-uam-scan-nav-btn pcm-uam-scan-nav-btn--disabled" aria-hidden="true">←</span>
+    {% endif %}
+    <span class="pcm-uam-scan-nav-label">Typed p.&nbsp;{{ page }} <span class="pcm-uam-scan-meta">· {{ milestone_label }}</span></span>
+    {% if page < last_page %}
+    <a class="pcm-uam-scan-nav-btn" href="{{ next_typed_root | append: next_page | append: '/' | relative_url }}" rel="next">p.&nbsp;{{ next_page }} →</a>
+    {% else %}
+    <span class="pcm-uam-scan-nav-btn pcm-uam-scan-nav-btn--disabled" aria-hidden="true">→</span>
+    {% endif %}
+  </nav>
+  <p class="pcm-uam-typed-toggle">
+    <a href="{{ scan_root | append: page | append: '/' | relative_url }}">View scan p.&nbsp;{{ page }}</a>
+    · <a href="{{ base | append: '/typed/' | relative_url }}">All typed</a>
+    · <a href="{{ base | append: '/' | relative_url }}">Notes hub</a>
+    · arrow keys ← → to turn pages
+  </p>
+  <details class="pcm-uam-scan-collapse arihant-range-scan-preview">
+    <summary class="pcm-uam-scan-collapse-summary">Book scan p.&nbsp;{{ page }} <span class="pcm-uam-scan-collapse-hint">(click to expand)</span></summary>
+    <figure class="pcm-uam-scan-figure">
+      <img
+        class="pcm-uam-scan-img"
+        src="{{ img_root }}{{ page }}.jpg"
+        alt="Arihant Maths — page {{ page }} scan"
+        loading="lazy"
+        decoding="async"
+      />
+    </figure>
+  </details>
+</div>
