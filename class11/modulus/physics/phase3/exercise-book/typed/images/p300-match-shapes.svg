@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="360" viewBox="0 0 600 360" font-family="Georgia, serif">
+  <rect width="600" height="360" fill="#fff"/>
+  <defs>
+    <marker id="ax" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#334155"/></marker>
+  </defs>
+
+  <!-- (p) ring, axis along x, P on -x axis -->
+  <g transform="translate(5,5)">
+    <text x="6" y="18" font-size="13" fill="#b45309">(p)</text>
+    <g stroke="#334155" stroke-width="1.4" marker-end="url(#ax)">
+      <line x1="40" y1="95" x2="175" y2="95"/>
+      <line x1="100" y1="95" x2="100" y2="25"/>
+    </g>
+    <ellipse cx="100" cy="95" rx="11" ry="42" fill="none" stroke="#1d4ed8" stroke-width="2"/>
+    <circle cx="48" cy="95" r="3" fill="#0f172a"/>
+    <text x="42" y="113" font-size="13" fill="#0f172a">P</text>
+    <text x="106" y="112" font-size="12" fill="#0f172a">O</text>
+    <g font-size="13" font-style="italic" fill="#0f172a">
+      <text x="178" y="99">x</text>
+      <text x="106" y="30">y</text>
+    </g>
+  </g>
+
+  <!-- (q) disc, axis along x, P on +x axis -->
+  <g transform="translate(205,5)">
+    <text x="6" y="18" font-size="13" fill="#b45309">(q)</text>
+    <ellipse cx="70" cy="95" rx="13" ry="42" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+    <g stroke="#334155" stroke-width="1.4" marker-end="url(#ax)">
+      <line x1="45" y1="95" x2="172" y2="95"/>
+      <line x1="70" y1="95" x2="70" y2="25"/>
+    </g>
+    <circle cx="132" cy="95" r="3" fill="#0f172a"/>
+    <text x="127" y="113" font-size="13" fill="#0f172a">P</text>
+    <text x="74" y="112" font-size="12" fill="#0f172a">O</text>
+    <g font-size="13" font-style="italic" fill="#0f172a">
+      <text x="176" y="99">x</text>
+      <text x="76" y="30">y</text>
+    </g>
+  </g>
+
+  <!-- (r) rectangular sheet in xy-plane, P on z-axis -->
+  <g transform="translate(405,5)">
+    <text x="6" y="18" font-size="13" fill="#b45309">(r)</text>
+    <rect x="58" y="42" width="78" height="96" fill="#dbeafe" fill-opacity="0.6" stroke="#1d4ed8" stroke-width="2"/>
+    <g stroke="#334155" stroke-width="1.4" marker-end="url(#ax)">
+      <line x1="97" y1="90" x2="178" y2="90"/>
+      <line x1="97" y1="90" x2="97" y2="22"/>
+    </g>
+    <line x1="97" y1="90" x2="47" y2="150" stroke="#334155" stroke-width="1.4" stroke-dasharray="4 3" marker-end="url(#ax)"/>
+    <circle cx="63" cy="131" r="3" fill="#0f172a"/>
+    <text x="46" y="128" font-size="13" fill="#0f172a">P</text>
+    <text x="102" y="106" font-size="12" fill="#0f172a">O</text>
+    <g font-size="13" font-style="italic" fill="#0f172a">
+      <text x="181" y="94">x</text>
+      <text x="103" y="28">y</text>
+      <text x="34" y="162">z</text>
+    </g>
+  </g>
+
+  <!-- (s) hemisphere, base in xy-plane, P at base centre -->
+  <g transform="translate(105,185)">
+    <text x="6" y="18" font-size="13" fill="#b45309">(s)</text>
+    <path d="M25 130 A50 56 0 0 1 125 130" fill="#dbeafe" fill-opacity="0.6" stroke="#1d4ed8" stroke-width="2"/>
+    <ellipse cx="75" cy="130" rx="50" ry="10" fill="none" stroke="#1d4ed8" stroke-width="2"/>
+    <line x1="75" y1="130" x2="75" y2="74" stroke="#334155" stroke-width="1.4" stroke-dasharray="4 3"/>
+    <g stroke="#334155" stroke-width="1.4" marker-end="url(#ax)">
+      <line x1="75" y1="74" x2="75" y2="28"/>
+      <line x1="75" y1="130" x2="178" y2="130"/>
+      <line x1="75" y1="130" x2="150" y2="58"/>
+    </g>
+    <circle cx="75" cy="130" r="3" fill="#0f172a"/>
+    <text x="58" y="157" font-size="12" fill="#0f172a">O</text>
+    <text x="80" y="157" font-size="13" fill="#0f172a">P</text>
+    <g font-size="13" font-style="italic" fill="#0f172a">
+      <text x="181" y="134">x</text>
+      <text x="153" y="56">y</text>
+      <text x="81" y="32">z</text>
+    </g>
+  </g>
+
+  <!-- (t) cone, base in xy-plane, P at apex -->
+  <g transform="translate(305,185)">
+    <text x="6" y="18" font-size="13" fill="#b45309">(t)</text>
+    <path d="M30 135 L75 48 L120 135" fill="#dbeafe" fill-opacity="0.6" stroke="#1d4ed8" stroke-width="2"/>
+    <ellipse cx="75" cy="135" rx="45" ry="9" fill="none" stroke="#1d4ed8" stroke-width="2"/>
+    <line x1="75" y1="135" x2="75" y2="48" stroke="#334155" stroke-width="1.4" stroke-dasharray="4 3"/>
+    <g stroke="#334155" stroke-width="1.4" marker-end="url(#ax)">
+      <line x1="75" y1="48" x2="75" y2="24"/>
+      <line x1="75" y1="135" x2="178" y2="135"/>
+      <line x1="75" y1="135" x2="150" y2="62"/>
+    </g>
+    <circle cx="75" cy="48" r="3" fill="#0f172a"/>
+    <text x="82" y="52" font-size="13" fill="#0f172a">P</text>
+    <text x="70" y="160" font-size="12" fill="#0f172a">O</text>
+    <g font-size="13" font-style="italic" fill="#0f172a">
+      <text x="181" y="139">x</text>
+      <text x="153" y="60">y</text>
+      <text x="81" y="28">z</text>
+    </g>
+  </g>
+</svg>

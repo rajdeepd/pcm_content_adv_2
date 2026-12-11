@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="220" viewBox="0 0 300 220" font-family="Georgia, serif">
+  <rect width="300" height="220" fill="#fff"/>
+  <line x1="40" y1="80" x2="290" y2="80" stroke="#94a3b8" stroke-width="1" stroke-dasharray="4 4"/>
+  <line x1="200" y1="10" x2="200" y2="210" stroke="#94a3b8" stroke-width="1" stroke-dasharray="4 4"/>
+  <rect x="80" y="74" width="80" height="12" fill="#bfdbfe" stroke="#1d4ed8" stroke-width="1.4"/>
+  <rect x="194" y="120" width="12" height="80" fill="#bfdbfe" stroke="#1d4ed8" stroke-width="1.4"/>
+  <circle cx="200" cy="80" r="4" fill="#0f172a"/>
+  <text x="208" y="72" font-size="14" font-style="italic" fill="#0f172a">m</text>
+  <text x="115" y="68" font-size="13" font-style="italic" fill="#0f172a">l</text>
+  <text x="112" y="104" font-size="13" font-style="italic" fill="#1d4ed8">M</text>
+  <text x="170" y="72" font-size="12" font-style="italic" fill="#0f172a">l/2</text>
+  <text x="208" y="105" font-size="12" font-style="italic" fill="#0f172a">l/2</text>
+  <text x="214" y="164" font-size="13" font-style="italic" fill="#0f172a">l</text>
+  <text x="176" y="164" font-size="13" font-style="italic" fill="#1d4ed8">M</text>
+</svg>

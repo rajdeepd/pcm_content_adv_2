@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="270" viewBox="0 0 360 270" font-family="Georgia, serif">
+  <rect width="360" height="270" fill="#fff"/>
+  <circle cx="150" cy="150" r="95" fill="#e2e8f0" stroke="#334155" stroke-width="1.8"/>
+  <line x1="150" y1="150" x2="150" y2="22" stroke="#334155" stroke-width="1.5"/>
+  <path d="M150 14 L145 26 L155 26 Z" fill="#334155"/>
+  <text x="130" y="26" font-size="15" font-style="italic" fill="#0f172a">y</text>
+  <line x1="150" y1="150" x2="332" y2="150" stroke="#334155" stroke-width="1.5"/>
+  <path d="M340 150 L328 145 L328 155 Z" fill="#334155"/>
+  <text x="344" y="155" font-size="15" font-style="italic" fill="#0f172a">x</text>
+  <line x1="150" y1="77.2" x2="211.1" y2="77.2" stroke="#64748b" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <text x="172" y="72" font-size="13" font-style="italic" fill="#64748b">r</text>
+  <line x1="150" y1="150" x2="211.1" y2="77.2" stroke="#0f172a" stroke-width="1.4"/>
+  <line x1="211.1" y1="77.2" x2="230" y2="54.7" stroke="#0f172a" stroke-width="1.2" stroke-dasharray="3 3"/>
+  <line x1="150" y1="150" x2="227.8" y2="204.5" stroke="#0f172a" stroke-width="1.4"/>
+  <text x="196" y="196" font-size="14" font-style="italic" fill="#0f172a">R</text>
+  <path d="M175 150 A25 25 0 0 0 166.1 130.85" fill="none" stroke="#b45309" stroke-width="1.4"/>
+  <text x="178" y="140" font-size="14" font-style="italic" fill="#b45309">φ</text>
+  <line x1="211.1" y1="77.2" x2="262" y2="77.2" stroke="#1d4ed8" stroke-width="1.8"/>
+  <path d="M270 77.2 L258 72.2 L258 82.2 Z" fill="#1d4ed8"/>
+  <text x="274" y="82" font-size="14" fill="#1d4ed8"><tspan font-style="italic">rω</tspan>²</text>
+  <circle cx="211.1" cy="77.2" r="3.5" fill="#0f172a"/>
+  <text x="200" y="66" font-size="14" fill="#0f172a">P</text>
+  <circle cx="150" cy="150" r="3" fill="#0f172a"/>
+  <text x="132" y="168" font-size="14" fill="#0f172a">O</text>
+</svg>

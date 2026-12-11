@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="190" viewBox="0 0 300 190" font-family="Georgia, serif">
+  <rect width="300" height="190" fill="#fff"/>
+  <path d="M65.1 85.1 A120 120 0 0 1 234.9 85.1" fill="none" stroke="#1d4ed8" stroke-width="4"/>
+  <line x1="150" y1="170" x2="65.1" y2="85.1" stroke="#334155" stroke-width="1.4"/>
+  <line x1="150" y1="170" x2="234.9" y2="85.1" stroke="#334155" stroke-width="1.4"/>
+  <path d="M128.8 148.8 A30 30 0 0 1 171.2 148.8" fill="none" stroke="#b45309" stroke-width="1.4"/>
+  <text x="140" y="140" font-size="13" font-style="italic" fill="#b45309">2α</text>
+  <circle cx="150" cy="170" r="3" fill="#0f172a"/>
+  <text x="145" y="186" font-size="13" fill="#0f172a">O</text>
+  <text x="194" y="138" font-size="13" font-style="italic" fill="#0f172a">R</text>
+  <text x="150" y="40" font-size="13" font-style="italic" fill="#1d4ed8">λ</text>
+</svg>

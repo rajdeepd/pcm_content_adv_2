@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="140" viewBox="0 0 600 140" font-family="Georgia, serif">
+  <rect width="600" height="140" fill="#fff"/>
+  <g stroke="#334155" stroke-width="1.4" fill="none">
+    <path d="M30 15 V110 H140"/>
+    <path d="M180 15 V110 H290"/>
+    <path d="M330 15 V110 H440"/>
+    <path d="M480 15 V110 H590"/>
+  </g>
+  <g stroke="#94a3b8" stroke-width="1" stroke-dasharray="3 3">
+    <line x1="80" y1="30" x2="80" y2="110"/>
+    <line x1="230" y1="100" x2="230" y2="110"/>
+    <line x1="380" y1="30" x2="380" y2="110"/>
+    <line x1="530" y1="30" x2="530" y2="110"/>
+  </g>
+  <g stroke="#1d4ed8" stroke-width="2" fill="none">
+    <path d="M30 110 L80 30 H138"/>
+    <path d="M186 15 C188 80 200 98 230 102 S270 104 288 104"/>
+    <path d="M330 110 L380 30 C392 62 410 86 438 96"/>
+    <path d="M480 30 H530 C542 62 560 86 588 96"/>
+  </g>
+  <g font-size="13" fill="#0f172a">
+    <text x="4" y="64">(A)</text><text x="154" y="64">(B)</text><text x="304" y="64">(C)</text><text x="454" y="64">(D)</text>
+  </g>
+  <g font-size="12" font-style="italic" fill="#0f172a">
+    <text x="76" y="126">R</text><text x="226" y="126">R</text><text x="376" y="126">R</text><text x="526" y="126">R</text>
+    <text x="34" y="18">v</text><text x="184" y="12">v</text><text x="334" y="18">v</text><text x="484" y="18">v</text>
+    <text x="134" y="126">r</text><text x="284" y="126">r</text><text x="434" y="126">r</text><text x="584" y="126">r</text>
+  </g>
+</svg>

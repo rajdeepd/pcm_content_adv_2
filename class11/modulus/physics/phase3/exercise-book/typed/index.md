@@ -617,52 +617,52 @@ Printed page = scan − 2 (scan 38 is p.&nbsp;36). Range: **scans 1–364**.
 | 284 | 282 | [Typed]({{ '/class11/modulus/physics/phase3/exercise-book/typed/typed-page-284/' | relative_url }}) | [Scan]({{ '/class11/modulus/physics/phase3/exercise-book/scan/scan-page-284/' | relative_url }}) | TODO |
 | 285 | 283 | [Typed]({{ '/class11/modulus/physics/phase3/exercise-book/typed/typed-page-285/' | relative_url }}) | [Scan]({{ '/class11/modulus/physics/phase3/exercise-book/scan/scan-page-285/' | relative_url }}) | TODO |
 | 286 | 284 | [Typed]({{ '/class11/modulus/physics/phase3/exercise-book/typed/typed-page-286/' | relative_url }}) | [Scan]({{ '/class11/modulus/physics/phase3/exercise-book/scan/scan-page-286/' | relative_url }}) | TODO |
-| 287 | 285 | [Typed]({{ '/class11/modulus/physics/phase3/exercise-book/typed/typed-page-287/' | relative_url }}) | [Scan]({{ '/class11/modulus/physics/phase3/exercise-book/scan/scan-page-287/' | relative_url }}) | TODO |
-| 288 | 286 | [Typed]({{ '/class11/modulus/physics/phase3/exercise-book/typed/typed-page-288/' | relative_url }}) | [Scan]({{ '/class11/modulus/physics/phase3/exercise-book/scan/scan-page-288/' | relative_url }}) | TODO |
-| 289 | 287 | [Typed]({{ '/class11/modulus/physics/phase3/exercise-book/typed/typed-page-289/' | relative_url }}) | [Scan]({{ '/class11/modulus/physics/phase3/exercise-book/scan/scan-page-289/' | relative_url }}) | TODO |
+| 287 | 285 | [Typed]({{ '/class11/modulus/physics/phase3/exercise-book/typed/typed-page-287/' | relative_url }}) | [Scan]({{ '/class11/modulus/physics/phase3/exercise-book/scan/scan-page-287/' | relative_url }}) | typed |
+| 288 | 286 | [Typed]({{ '/class11/modulus/physics/phase3/exercise-book/typed/typed-page-288/' | relative_url }}) | [Scan]({{ '/class11/modulus/physics/phase3/exercise-book/scan/scan-page-288/' | relative_url }}) | typed |
+| 289 | 287 | [Typed]({{ '/class11/modulus/physics/phase3/exercise-book/typed/typed-page-289/' | relative_url }}) | [Scan]({{ '/class11/modulus/physics/phase3/exercise-book/scan/scan-page-289/' | relative_url }}) | typed |
 | 290 | 288 | [Typed]({{ '/class11/modulus/physics/phase3/exercise-book/typed/typed-page-290/' | relative_url }}) | [Scan]({{ '/class11/modulus/physics/phase3/exercise-book/scan/scan-page-290/' | relative_url }}) | TODO |
 
 ## Gravitation · Day 2
 
 | Scan | Printed | Typed | Scan | Status |
 | ---- | ------- | ----- | ---- | ------ |
-| 291 | 289 | [Typed]({{ '/class11/modulus/physics/phase3/exercise-book/typed/typed-page-291/' | relative_url }}) | [Scan]({{ '/class11/modulus/physics/phase3/exercise-book/scan/scan-page-291/' | relative_url }}) | TODO |
-| 292 | 290 | [Typed]({{ '/class11/modulus/physics/phase3/exercise-book/typed/typed-page-292/' | relative_url }}) | [Scan]({{ '/class11/modulus/physics/phase3/exercise-book/scan/scan-page-292/' | relative_url }}) | TODO |
-| 293 | 291 | [Typed]({{ '/class11/modulus/physics/phase3/exercise-book/typed/typed-page-293/' | relative_url }}) | [Scan]({{ '/class11/modulus/physics/phase3/exercise-book/scan/scan-page-293/' | relative_url }}) | TODO |
+| 291 | 289 | [Typed]({{ '/class11/modulus/physics/phase3/exercise-book/typed/typed-page-291/' | relative_url }}) | [Scan]({{ '/class11/modulus/physics/phase3/exercise-book/scan/scan-page-291/' | relative_url }}) | typed |
+| 292 | 290 | [Typed]({{ '/class11/modulus/physics/phase3/exercise-book/typed/typed-page-292/' | relative_url }}) | [Scan]({{ '/class11/modulus/physics/phase3/exercise-book/scan/scan-page-292/' | relative_url }}) | typed |
+| 293 | 291 | [Typed]({{ '/class11/modulus/physics/phase3/exercise-book/typed/typed-page-293/' | relative_url }}) | [Scan]({{ '/class11/modulus/physics/phase3/exercise-book/scan/scan-page-293/' | relative_url }}) | typed |
 
 ## Gravitation · Day 3
 
 | Scan | Printed | Typed | Scan | Status |
 | ---- | ------- | ----- | ---- | ------ |
-| 294 | 292 | [Typed]({{ '/class11/modulus/physics/phase3/exercise-book/typed/typed-page-294/' | relative_url }}) | [Scan]({{ '/class11/modulus/physics/phase3/exercise-book/scan/scan-page-294/' | relative_url }}) | TODO |
-| 295 | 293 | [Typed]({{ '/class11/modulus/physics/phase3/exercise-book/typed/typed-page-295/' | relative_url }}) | [Scan]({{ '/class11/modulus/physics/phase3/exercise-book/scan/scan-page-295/' | relative_url }}) | TODO |
-| 296 | 294 | [Typed]({{ '/class11/modulus/physics/phase3/exercise-book/typed/typed-page-296/' | relative_url }}) | [Scan]({{ '/class11/modulus/physics/phase3/exercise-book/scan/scan-page-296/' | relative_url }}) | TODO |
-| 297 | 295 | [Typed]({{ '/class11/modulus/physics/phase3/exercise-book/typed/typed-page-297/' | relative_url }}) | [Scan]({{ '/class11/modulus/physics/phase3/exercise-book/scan/scan-page-297/' | relative_url }}) | TODO |
-| 298 | 296 | [Typed]({{ '/class11/modulus/physics/phase3/exercise-book/typed/typed-page-298/' | relative_url }}) | [Scan]({{ '/class11/modulus/physics/phase3/exercise-book/scan/scan-page-298/' | relative_url }}) | TODO |
+| 294 | 292 | [Typed]({{ '/class11/modulus/physics/phase3/exercise-book/typed/typed-page-294/' | relative_url }}) | [Scan]({{ '/class11/modulus/physics/phase3/exercise-book/scan/scan-page-294/' | relative_url }}) | typed |
+| 295 | 293 | [Typed]({{ '/class11/modulus/physics/phase3/exercise-book/typed/typed-page-295/' | relative_url }}) | [Scan]({{ '/class11/modulus/physics/phase3/exercise-book/scan/scan-page-295/' | relative_url }}) | typed |
+| 296 | 294 | [Typed]({{ '/class11/modulus/physics/phase3/exercise-book/typed/typed-page-296/' | relative_url }}) | [Scan]({{ '/class11/modulus/physics/phase3/exercise-book/scan/scan-page-296/' | relative_url }}) | typed |
+| 297 | 295 | [Typed]({{ '/class11/modulus/physics/phase3/exercise-book/typed/typed-page-297/' | relative_url }}) | [Scan]({{ '/class11/modulus/physics/phase3/exercise-book/scan/scan-page-297/' | relative_url }}) | typed |
+| 298 | 296 | [Typed]({{ '/class11/modulus/physics/phase3/exercise-book/typed/typed-page-298/' | relative_url }}) | [Scan]({{ '/class11/modulus/physics/phase3/exercise-book/scan/scan-page-298/' | relative_url }}) | typed |
 
 ## Gravitation · Day 4
 
 | Scan | Printed | Typed | Scan | Status |
 | ---- | ------- | ----- | ---- | ------ |
-| 299 | 297 | [Typed]({{ '/class11/modulus/physics/phase3/exercise-book/typed/typed-page-299/' | relative_url }}) | [Scan]({{ '/class11/modulus/physics/phase3/exercise-book/scan/scan-page-299/' | relative_url }}) | TODO |
-| 300 | 298 | [Typed]({{ '/class11/modulus/physics/phase3/exercise-book/typed/typed-page-300/' | relative_url }}) | [Scan]({{ '/class11/modulus/physics/phase3/exercise-book/scan/scan-page-300/' | relative_url }}) | TODO |
-| 301 | 299 | [Typed]({{ '/class11/modulus/physics/phase3/exercise-book/typed/typed-page-301/' | relative_url }}) | [Scan]({{ '/class11/modulus/physics/phase3/exercise-book/scan/scan-page-301/' | relative_url }}) | TODO |
-| 302 | 300 | [Typed]({{ '/class11/modulus/physics/phase3/exercise-book/typed/typed-page-302/' | relative_url }}) | [Scan]({{ '/class11/modulus/physics/phase3/exercise-book/scan/scan-page-302/' | relative_url }}) | TODO |
-| 303 | 301 | [Typed]({{ '/class11/modulus/physics/phase3/exercise-book/typed/typed-page-303/' | relative_url }}) | [Scan]({{ '/class11/modulus/physics/phase3/exercise-book/scan/scan-page-303/' | relative_url }}) | TODO |
+| 299 | 297 | [Typed]({{ '/class11/modulus/physics/phase3/exercise-book/typed/typed-page-299/' | relative_url }}) | [Scan]({{ '/class11/modulus/physics/phase3/exercise-book/scan/scan-page-299/' | relative_url }}) | typed |
+| 300 | 298 | [Typed]({{ '/class11/modulus/physics/phase3/exercise-book/typed/typed-page-300/' | relative_url }}) | [Scan]({{ '/class11/modulus/physics/phase3/exercise-book/scan/scan-page-300/' | relative_url }}) | typed |
+| 301 | 299 | [Typed]({{ '/class11/modulus/physics/phase3/exercise-book/typed/typed-page-301/' | relative_url }}) | [Scan]({{ '/class11/modulus/physics/phase3/exercise-book/scan/scan-page-301/' | relative_url }}) | typed |
+| 302 | 300 | [Typed]({{ '/class11/modulus/physics/phase3/exercise-book/typed/typed-page-302/' | relative_url }}) | [Scan]({{ '/class11/modulus/physics/phase3/exercise-book/scan/scan-page-302/' | relative_url }}) | typed |
+| 303 | 301 | [Typed]({{ '/class11/modulus/physics/phase3/exercise-book/typed/typed-page-303/' | relative_url }}) | [Scan]({{ '/class11/modulus/physics/phase3/exercise-book/scan/scan-page-303/' | relative_url }}) | typed |
 
 ## Gravitation · Day 5
 
 | Scan | Printed | Typed | Scan | Status |
 | ---- | ------- | ----- | ---- | ------ |
-| 304 | 302 | [Typed]({{ '/class11/modulus/physics/phase3/exercise-book/typed/typed-page-304/' | relative_url }}) | [Scan]({{ '/class11/modulus/physics/phase3/exercise-book/scan/scan-page-304/' | relative_url }}) | TODO |
-| 305 | 303 | [Typed]({{ '/class11/modulus/physics/phase3/exercise-book/typed/typed-page-305/' | relative_url }}) | [Scan]({{ '/class11/modulus/physics/phase3/exercise-book/scan/scan-page-305/' | relative_url }}) | TODO |
-| 306 | 304 | [Typed]({{ '/class11/modulus/physics/phase3/exercise-book/typed/typed-page-306/' | relative_url }}) | [Scan]({{ '/class11/modulus/physics/phase3/exercise-book/scan/scan-page-306/' | relative_url }}) | TODO |
+| 304 | 302 | [Typed]({{ '/class11/modulus/physics/phase3/exercise-book/typed/typed-page-304/' | relative_url }}) | [Scan]({{ '/class11/modulus/physics/phase3/exercise-book/scan/scan-page-304/' | relative_url }}) | typed |
+| 305 | 303 | [Typed]({{ '/class11/modulus/physics/phase3/exercise-book/typed/typed-page-305/' | relative_url }}) | [Scan]({{ '/class11/modulus/physics/phase3/exercise-book/scan/scan-page-305/' | relative_url }}) | typed |
+| 306 | 304 | [Typed]({{ '/class11/modulus/physics/phase3/exercise-book/typed/typed-page-306/' | relative_url }}) | [Scan]({{ '/class11/modulus/physics/phase3/exercise-book/scan/scan-page-306/' | relative_url }}) | typed |
 
 ## Gravitation · Day 6
 
 | Scan | Printed | Typed | Scan | Status |
 | ---- | ------- | ----- | ---- | ------ |
-| 307 | 305 | [Typed]({{ '/class11/modulus/physics/phase3/exercise-book/typed/typed-page-307/' | relative_url }}) | [Scan]({{ '/class11/modulus/physics/phase3/exercise-book/scan/scan-page-307/' | relative_url }}) | TODO |
+| 307 | 305 | [Typed]({{ '/class11/modulus/physics/phase3/exercise-book/typed/typed-page-307/' | relative_url }}) | [Scan]({{ '/class11/modulus/physics/phase3/exercise-book/scan/scan-page-307/' | relative_url }}) | typed |
 | 308 | 306 | [Typed]({{ '/class11/modulus/physics/phase3/exercise-book/typed/typed-page-308/' | relative_url }}) | [Scan]({{ '/class11/modulus/physics/phase3/exercise-book/scan/scan-page-308/' | relative_url }}) | TODO |
 | 309 | 307 | [Typed]({{ '/class11/modulus/physics/phase3/exercise-book/typed/typed-page-309/' | relative_url }}) | [Scan]({{ '/class11/modulus/physics/phase3/exercise-book/scan/scan-page-309/' | relative_url }}) | TODO |
 | 310 | 308 | [Typed]({{ '/class11/modulus/physics/phase3/exercise-book/typed/typed-page-310/' | relative_url }}) | [Scan]({{ '/class11/modulus/physics/phase3/exercise-book/scan/scan-page-310/' | relative_url }}) | TODO |
