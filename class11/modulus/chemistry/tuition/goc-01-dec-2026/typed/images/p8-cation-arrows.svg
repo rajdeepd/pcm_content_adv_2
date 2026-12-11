@@ -7,17 +7,15 @@
   <circle cx="168" cy="32" r="11" fill="#fff" stroke="#b91c1c" stroke-width="1.6"/>
   <text x="168" y="36.5" font-size="14" text-anchor="middle" fill="#b91c1c" font-weight="700">+</text>
   <text x="40" y="104" font-size="18" text-anchor="start" fill="#1e3a8a">R</text>
-  <line x1="70" y1="98" x2="118" y2="98" stroke="#b91c1c" stroke-width="2.2" stroke-linecap="round"/>
-  <path d="M100 98 L112 92 M112 98 L100 104" fill="none" stroke="#b91c1c" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M86 98 L98 92 M98 98 L86 104" fill="none" stroke="#b91c1c" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="58" y1="98" x2="108" y2="98" stroke="#b91c1c" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M74 98 L62 90 M74 98 L62 106 M88 98 L76 90 M88 98 L76 106 M102 98 L90 90 M102 98 L90 106" fill="none" stroke="#b91c1c" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
   <text x="132" y="104" font-size="18" text-anchor="middle" fill="#1e3a8a">CH2</text>
   <circle cx="176" cy="96" r="11" fill="#fff" stroke="#b91c1c" stroke-width="1.6"/>
   <text x="176" y="100.5" font-size="14" text-anchor="middle" fill="#b91c1c" font-weight="700">+</text>
   <text x="210" y="104" font-size="15" text-anchor="start" fill="#1a1a1a">R = EDG, +I, stable</text>
   <text x="40" y="168" font-size="18" text-anchor="start" fill="#1e3a8a">R</text>
-  <line x1="70" y1="162" x2="118" y2="162" stroke="#b91c1c" stroke-width="2.2" stroke-linecap="round"/>
-  <path d="M86 162 L74 156 M74 162 L86 168" fill="none" stroke="#b91c1c" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M100 162 L88 156 M88 162 L100 168" fill="none" stroke="#b91c1c" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="58" y1="162" x2="108" y2="162" stroke="#b91c1c" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M66 162 L78 154 M66 162 L78 170 M80 162 L92 154 M80 162 L92 170 M94 162 L106 154 M94 162 L106 170" fill="none" stroke="#b91c1c" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
   <text x="132" y="168" font-size="18" text-anchor="middle" fill="#1e3a8a">CH2</text>
   <circle cx="176" cy="160" r="11" fill="#fff" stroke="#b91c1c" stroke-width="1.6"/>
   <text x="176" y="164.5" font-size="14" text-anchor="middle" fill="#b91c1c" font-weight="700">+</text>

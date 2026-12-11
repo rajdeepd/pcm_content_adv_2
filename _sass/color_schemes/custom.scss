@@ -1,20 +1,21 @@
-// PCM Learning Hub - Custom Color Scheme
+// PCM 2 Learning Hub - yellow theme.
+// Variable names stay $blue-* because the rest of this file and the theme use them.
 
-$blue-000: #dbeafe;
-$blue-100: #bfdbfe;
-$blue-200: #93c5fd;
-$blue-300: #60a5fa;
-$blue-400: #3b82f6;
-$blue-500: #2563eb;
-$blue-600: #1d4ed8;
-$blue-700: #1e40af;
-$blue-800: #1e3a8a;
-$blue-900: #1e3059;
+$blue-000: #fffbeb;
+$blue-100: #fef3c7;
+$blue-200: #fde68a;
+$blue-300: #fcd34d;
+$blue-400: #fbbf24;
+$blue-500: #f59e0b;
+$blue-600: #d97706;
+$blue-700: #b45309;
+$blue-800: #92400e;
+$blue-900: #78350f;
 
 $link-color: $blue-700;
 $btn-primary-color: $blue-700;
-$sidebar-color: #f8fafc;
-$body-background-color: #ffffff;
+$sidebar-color: #fff3c4;
+$body-background-color: #fff6d4;
 $body-text-color: #1e293b;
 
 // Sidebar
@@ -26,17 +27,17 @@ $body-text-color: #1e293b;
 .nav-list .nav-list-item .nav-list-link {
   color: #475569;
   &:hover, &.active {
-    color: $blue-700;
-    background-color: $blue-000;
+    color: #7a4e00;
+    background-color: #ffe08a;
   }
 }
 
 // Header
 .site-header {
-  background-color: $blue-800;
+  background-color: #ffe08a;
   border-bottom: none;
   .site-title {
-    color: #ffffff;
+    color: #7a4e00;
     font-weight: 700;
   }
 }
@@ -74,7 +75,7 @@ blockquote {
 // Search
 .search-input {
   border-color: $blue-300;
-  &:focus { border-color: $blue-500; box-shadow: 0 0 0 3px rgba(59,130,246,0.2); }
+  &:focus { border-color: $blue-500; box-shadow: 0 0 0 3px rgba(217,119,6,0.25); }
 }
 
 // Footer

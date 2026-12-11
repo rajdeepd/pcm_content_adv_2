@@ -11,6 +11,73 @@
   }
 
   body { font-family: var(--font-primary); }
+  html,
+  body {
+    background: linear-gradient(165deg, #fffef8 0%, #fff6d4 52%, #ffeeb5 100%) !important;
+    background-attachment: fixed;
+  }
+  .main,
+  .main-content-wrap,
+  .main-content {
+    background: transparent !important;
+  }
+  .side-bar {
+    background-color: #fff3c4 !important;
+  }
+  .site-header {
+    background-color: #ffe08a !important;
+  }
+  .main-header {
+    background-color: #fff1c2 !important;
+  }
+  .main-content h1 {
+    color: #8a5a12 !important;
+    border-bottom-color: #ffe08a !important;
+  }
+  .main-content h2 {
+    color: #b45309 !important;
+  }
+  .side-bar .site-header {
+    height: auto !important;
+    max-height: none !important;
+    min-height: 3.75rem;
+    flex-wrap: wrap;
+    align-items: center;
+    overflow: hidden;
+  }
+  .side-bar .site-title {
+    flex: 1 1 100%;
+    height: auto !important;
+    min-width: 0;
+    color: #7a4e00 !important;
+    font-size: 1.15rem;
+    line-height: 1.25;
+    padding: 0.7rem 0.9rem 0.15rem !important;
+  }
+  .side-bar .pcm-nav-hide-btn {
+    margin: 0.2rem 0.7rem 0.55rem auto;
+    color: #7a4e00 !important;
+    border-color: rgba(122, 78, 0, 0.28) !important;
+    background: rgba(255, 255, 255, 0.55) !important;
+  }
+  .nav-list .nav-list-item .nav-list-link:hover,
+  .nav-list .nav-list-item .nav-list-link.active {
+    background-color: #ffe08a !important;
+    color: #7a4e00 !important;
+    box-shadow: inset 3px 0 0 #d4a017;
+  }
+  #pcmSidebarEdgeTab.pcm-sidebar-tab {
+    background: #ffe08a !important;
+    color: #7a4e00 !important;
+    border-color: #e6c15a !important;
+  }
+  ::selection {
+    background: #ffe08a;
+    color: #7a4e00;
+  }
+  ::highlight(pcm-claude-ask) {
+    background-color: #ffe08a;
+  }
   code, pre { font-family: var(--font-mono); }
 
   /* Breadcrumb "/" separators were wrapping onto a line under each label. */

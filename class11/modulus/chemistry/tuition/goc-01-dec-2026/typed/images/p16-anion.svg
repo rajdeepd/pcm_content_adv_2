@@ -8,15 +8,15 @@
   <text x="158" y="32.5" font-size="14" text-anchor="middle" fill="#b91c1c" font-weight="700">−</text>
   <text x="200" y="36" font-size="14" text-anchor="start" fill="#1a1a1a">C− is electron rich. Removing that density stabilises it.</text>
   <text x="30" y="100" font-size="18" text-anchor="middle" fill="#1e3a8a">R</text>
-  <line x1="52" y1="94" x2="100" y2="94" stroke="#b91c1c" stroke-width="2.2" stroke-linecap="round"/>
-  <path d="M70 94 L56 88 M56 94 L70 100" fill="none" stroke="#b91c1c" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="48" y1="94" x2="100" y2="94" stroke="#b91c1c" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M58 94 L71 86 M58 94 L71 102 M76 94 L89 86 M76 94 L89 102" fill="none" stroke="#b91c1c" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
   <text x="116" y="100" font-size="16" text-anchor="middle" fill="#1e3a8a">CH2</text>
   <circle cx="162" cy="92" r="11" fill="#fff" stroke="#b91c1c" stroke-width="1.6"/>
   <text x="162" y="96.5" font-size="14" text-anchor="middle" fill="#b91c1c" font-weight="700">−</text>
   <text x="200" y="100" font-size="15" text-anchor="start" fill="#b91c1c">R = −I, stable</text>
   <text x="30" y="156" font-size="18" text-anchor="middle" fill="#1e3a8a">R</text>
-  <line x1="52" y1="150" x2="100" y2="150" stroke="#b91c1c" stroke-width="2.2" stroke-linecap="round"/>
-  <path d="M82 150 L96 144 M96 150 L82 156" fill="none" stroke="#b91c1c" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="48" y1="150" x2="100" y2="150" stroke="#b91c1c" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M70 150 L57 142 M70 150 L57 158 M88 150 L75 142 M88 150 L75 158" fill="none" stroke="#b91c1c" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
   <text x="116" y="156" font-size="16" text-anchor="middle" fill="#1e3a8a">CH2</text>
   <circle cx="162" cy="148" r="11" fill="#fff" stroke="#b91c1c" stroke-width="1.6"/>
   <text x="162" y="152.5" font-size="14" text-anchor="middle" fill="#b91c1c" font-weight="700">−</text>

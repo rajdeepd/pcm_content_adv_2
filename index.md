@@ -1,11 +1,11 @@
 ---
 layout: home
-title: PCM Phase 3
+title: PCM 2 Learning Hub
 nav_order: 1
 description: "Modulus Phase 3 study materials for Class 11"
 ---
 
-# PCM Phase 3
+# PCM 2 Learning Hub
 
 <span class="badge badge-modulus">Modulus</span>
 

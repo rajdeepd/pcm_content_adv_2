@@ -610,7 +610,7 @@ a.pcm-claude-svg-dl {
 }
 .pcm-claude-askpin[hidden] { display: none !important; }
 ::highlight(pcm-claude-ask) {
-  background-color: #fde68a;
+  background-color: #ffe08a;
 }
 .pcm-claude-refbar {
   grid-column: 1 / -1;
