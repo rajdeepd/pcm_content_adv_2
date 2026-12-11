@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 340" role="img">
+  <title>Three chiral carbons and two achiral carbons</title>
+  <g fill="none" stroke="#1e40af" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M110.0 34.0 L110.0 126.0"/>
+    <path d="M74.0 80.0 L146.0 80.0"/>
+    <path d="M300.0 34.0 L300.0 126.0"/>
+    <path d="M264.0 80.0 L336.0 80.0"/>
+    <path d="M510.0 34.0 L510.0 126.0"/>
+    <path d="M474.0 80.0 L546.0 80.0"/>
+    <path d="M200.0 194.0 L200.0 286.0"/>
+    <path d="M164.0 240.0 L236.0 240.0"/>
+    <path d="M460.0 194.0 L460.0 286.0"/>
+    <path d="M424.0 240.0 L496.0 240.0"/>
+    
+  </g>
+  <g font-family="Georgia, 'Times New Roman', serif">
+    <text x="110.0" y="24.0" font-size="14" text-anchor="middle" fill="#1e3a8a">Cl</text>
+    <text x="68.0" y="85.0" font-size="14" text-anchor="end" fill="#1e3a8a">HO</text>
+    <text x="152.0" y="85.0" font-size="14" text-anchor="start" fill="#1e3a8a">H</text>
+    <text x="110.0" y="146.0" font-size="14" text-anchor="middle" fill="#1e3a8a">CH3</text>
+    <text x="120.0" y="70.0" font-size="16" text-anchor="start" fill="#b91c1c">*</text>
+    <text x="110.0" y="172.0" font-size="13" text-anchor="middle" fill="#b91c1c">chiral</text>
+    <text x="300.0" y="24.0" font-size="14" text-anchor="middle" fill="#1e3a8a">NH2</text>
+    <text x="258.0" y="85.0" font-size="14" text-anchor="end" fill="#1e3a8a">H</text>
+    <text x="342.0" y="85.0" font-size="14" text-anchor="start" fill="#1e3a8a">Cl</text>
+    <text x="300.0" y="146.0" font-size="14" text-anchor="middle" fill="#1e3a8a">C2H5</text>
+    <text x="310.0" y="70.0" font-size="16" text-anchor="start" fill="#b91c1c">*</text>
+    <text x="300.0" y="172.0" font-size="13" text-anchor="middle" fill="#b91c1c">chiral</text>
+    <text x="510.0" y="24.0" font-size="14" text-anchor="middle" fill="#1e3a8a">OH</text>
+    <text x="468.0" y="85.0" font-size="14" text-anchor="end" fill="#1e3a8a">H</text>
+    <text x="552.0" y="85.0" font-size="14" text-anchor="start" fill="#1e3a8a">CH3</text>
+    <text x="510.0" y="146.0" font-size="14" text-anchor="middle" fill="#1e3a8a">C2H5</text>
+    <text x="520.0" y="70.0" font-size="16" text-anchor="start" fill="#b91c1c">*</text>
+    <text x="510.0" y="172.0" font-size="13" text-anchor="middle" fill="#b91c1c">chiral</text>
+    <text x="200.0" y="184.0" font-size="14" text-anchor="middle" fill="#1e3a8a">CH3</text>
+    <text x="158.0" y="245.0" font-size="14" text-anchor="end" fill="#1e3a8a">H</text>
+    <text x="242.0" y="245.0" font-size="14" text-anchor="start" fill="#1e3a8a">Cl</text>
+    <text x="200.0" y="306.0" font-size="14" text-anchor="middle" fill="#1e3a8a">CH3</text>
+    <text x="200.0" y="332.0" font-size="13" text-anchor="middle" fill="#b91c1c">achiral</text>
+    <text x="460.0" y="184.0" font-size="14" text-anchor="middle" fill="#1e3a8a">CH3</text>
+    <text x="418.0" y="245.0" font-size="14" text-anchor="end" fill="#1e3a8a">C2H5</text>
+    <text x="502.0" y="245.0" font-size="14" text-anchor="start" fill="#1e3a8a">Et</text>
+    <text x="460.0" y="306.0" font-size="14" text-anchor="middle" fill="#1e3a8a">H</text>
+    <text x="460.0" y="332.0" font-size="13" text-anchor="middle" fill="#b91c1c">achiral</text>
+  </g>
+</svg>

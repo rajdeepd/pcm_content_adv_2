@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 200" role="img">
+  <title>2(Z)-2-pentene with the chain bent, and 2(E)-2-pentene stepped across</title>
+  <g fill="none" stroke="#1e40af" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M30.0 40.0 L80.0 90.0"/>
+    <path d="M80.0 92.6 L155.0 92.6"/>
+    <path d="M80.0 87.4 L155.0 87.4"/>
+    <path d="M155.0 90.0 L210.0 45.0"/>
+    <path d="M210.0 45.0 L260.0 45.0"/>
+    <path d="M330.0 40.0 L380.0 90.0"/>
+    <path d="M380.0 92.6 L455.0 92.6"/>
+    <path d="M380.0 87.4 L455.0 87.4"/>
+    <path d="M455.0 90.0 L510.0 135.0"/>
+    <path d="M510.0 135.0 L555.0 135.0"/>
+    <circle cx="155.0" cy="140.0" r="13.0" stroke="#b91c1c" fill="none"/>
+    <circle cx="455.0" cy="50.0" r="13.0" stroke="#b91c1c" fill="none"/>
+  </g>
+  <g font-family="Georgia, 'Times New Roman', serif">
+    <text x="22.0" y="36.0" font-size="12" text-anchor="middle" fill="#1e3a8a">1</text>
+    <text x="68.0" y="106.0" font-size="12" text-anchor="middle" fill="#1e3a8a">2</text>
+    <text x="163.0" y="106.0" font-size="12" text-anchor="middle" fill="#1e3a8a">3</text>
+    <text x="210.0" y="37.0" font-size="12" text-anchor="middle" fill="#1e3a8a">4</text>
+    <text x="270.0" y="49.0" font-size="12" text-anchor="middle" fill="#1e3a8a">5</text>
+    <text x="155.0" y="144.6" font-size="13" text-anchor="middle" fill="#b91c1c">Z</text>
+    <text x="145.0" y="175.0" font-size="14" text-anchor="middle" fill="#b91c1c">2(Z)-2-pentene</text>
+    <text x="322.0" y="36.0" font-size="12" text-anchor="middle" fill="#1e3a8a">1</text>
+    <text x="368.0" y="106.0" font-size="12" text-anchor="middle" fill="#1e3a8a">2</text>
+    <text x="463.0" y="84.0" font-size="12" text-anchor="middle" fill="#1e3a8a">3</text>
+    <text x="510.0" y="151.0" font-size="12" text-anchor="middle" fill="#1e3a8a">4</text>
+    <text x="563.0" y="139.0" font-size="12" text-anchor="middle" fill="#1e3a8a">5</text>
+    <text x="455.0" y="54.5" font-size="13" text-anchor="middle" fill="#b91c1c">E</text>
+    <text x="440.0" y="175.0" font-size="14" text-anchor="middle" fill="#b91c1c">2(E)-2-pentene</text>
+  </g>
+</svg>

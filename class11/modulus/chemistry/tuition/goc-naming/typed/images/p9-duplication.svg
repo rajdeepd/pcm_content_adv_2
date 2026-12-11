@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 300" role="img">
+  <title>E and Z isomers with chlorine, hydrogen, an aldehyde and CH2OH. The carbonyl is duplicated for priority.</title>
+  <g fill="none" stroke="#1e40af" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M120.0 82.6 L220.0 82.6"/>
+    <path d="M120.0 77.4 L220.0 77.4"/>
+    <path d="M120.0 80.0 L94.0 50.0"/>
+    <path d="M120.0 80.0 L94.0 110.0"/>
+    <path d="M220.0 80.0 L246.0 50.0"/>
+    <path d="M220.0 80.0 L246.0 110.0"/>
+    <path d="M120.0 242.6 L220.0 242.6"/>
+    <path d="M120.0 237.4 L220.0 237.4"/>
+    <path d="M120.0 240.0 L94.0 210.0"/>
+    <path d="M120.0 240.0 L94.0 270.0"/>
+    <path d="M220.0 240.0 L246.0 210.0"/>
+    <path d="M220.0 240.0 L246.0 270.0"/>
+    <path d="M470.0 92.6 L540.0 92.6"/>
+    <path d="M470.0 87.4 L540.0 87.4"/>
+    <path d="M540.0 90.0 L590.0 55.0"/>
+    <path d="M540.0 90.0 L590.0 125.0"/>
+    
+  </g>
+  <g font-family="Georgia, 'Times New Roman', serif">
+    <text x="88.0" y="44.0" font-size="14" text-anchor="end" fill="#1e3a8a">Cl</text>
+    <text x="88.0" y="124.0" font-size="14" text-anchor="end" fill="#1e3a8a">H</text>
+    <text x="252.0" y="44.0" font-size="14" text-anchor="start" fill="#1e3a8a">CH2OH</text>
+    <text x="252.0" y="124.0" font-size="14" text-anchor="start" fill="#1e3a8a">CHO</text>
+    <text x="40.0" y="28.0" font-size="13" text-anchor="middle" fill="#b91c1c">1</text>
+    <text x="40.0" y="130.0" font-size="13" text-anchor="middle" fill="#b91c1c">2</text>
+    <text x="300.0" y="28.0" font-size="13" text-anchor="middle" fill="#b91c1c">2</text>
+    <text x="300.0" y="145.0" font-size="13" text-anchor="middle" fill="#b91c1c">1</text>
+    <text x="170.0" y="155.0" font-size="14" text-anchor="middle" fill="#b91c1c">E</text>
+    <text x="88.0" y="204.0" font-size="14" text-anchor="end" fill="#1e3a8a">Cl</text>
+    <text x="88.0" y="284.0" font-size="14" text-anchor="end" fill="#1e3a8a">H</text>
+    <text x="252.0" y="204.0" font-size="14" text-anchor="start" fill="#1e3a8a">CHO</text>
+    <text x="252.0" y="284.0" font-size="14" text-anchor="start" fill="#1e3a8a">CH2OH</text>
+    <text x="40.0" y="188.0" font-size="13" text-anchor="middle" fill="#b91c1c">1</text>
+    <text x="40.0" y="292.0" font-size="13" text-anchor="middle" fill="#b91c1c">2</text>
+    <text x="310.0" y="188.0" font-size="13" text-anchor="middle" fill="#b91c1c">1</text>
+    <text x="330.0" y="292.0" font-size="13" text-anchor="middle" fill="#b91c1c">2</text>
+    <text x="170.0" y="292.0" font-size="14" text-anchor="middle" fill="#b91c1c">Z</text>
+    <text x="520.0" y="36.0" font-size="14" text-anchor="middle" fill="#b91c1c">duplication</text>
+    <text x="452.0" y="94.0" font-size="15" text-anchor="end" fill="#1e3a8a">C</text>
+    <text x="558.0" y="94.0" font-size="15" text-anchor="start" fill="#1e3a8a">C</text>
+    <text x="600.0" y="58.0" font-size="15" text-anchor="start" fill="#1e3a8a">O</text>
+    <text x="600.0" y="132.0" font-size="15" text-anchor="start" fill="#1e3a8a">O</text>
+    <text x="575.0" y="78.0" font-size="12" text-anchor="start" fill="#b91c1c">16</text>
+    <text x="575.0" y="150.0" font-size="12" text-anchor="start" fill="#b91c1c">16</text>
+  </g>
+</svg>

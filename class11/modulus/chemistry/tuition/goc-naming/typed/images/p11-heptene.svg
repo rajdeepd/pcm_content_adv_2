@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 210" role="img">
+  <title>3(Z)-3-heptene and 3(E)-3-heptene</title>
+  <g fill="none" stroke="#1e40af" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M16.0 36.0 L52.0 70.0"/>
+    <path d="M52.0 70.0 L100.0 104.0"/>
+    <path d="M100.0 106.6 L168.0 106.6"/>
+    <path d="M100.0 101.4 L168.0 101.4"/>
+    <path d="M168.0 104.0 L216.0 70.0"/>
+    <path d="M216.0 70.0 L252.0 36.0"/>
+    <path d="M252.0 36.0 L288.0 36.0"/>
+    <path d="M340.0 36.0 L376.0 70.0"/>
+    <path d="M376.0 70.0 L424.0 104.0"/>
+    <path d="M424.0 106.6 L492.0 106.6"/>
+    <path d="M424.0 101.4 L492.0 101.4"/>
+    <path d="M492.0 104.0 L540.0 138.0"/>
+    <path d="M540.0 138.0 L576.0 172.0"/>
+    <path d="M576.0 172.0 L612.0 172.0"/>
+    <circle cx="134.0" cy="150.0" r="13.0" stroke="#b91c1c" fill="none"/>
+    <circle cx="458.0" cy="60.0" r="13.0" stroke="#b91c1c" fill="none"/>
+  </g>
+  <g font-family="Georgia, 'Times New Roman', serif">
+    <text x="10.0" y="34.0" font-size="12" text-anchor="middle" fill="#1e3a8a">1</text>
+    <text x="42.0" y="74.0" font-size="12" text-anchor="middle" fill="#1e3a8a">2</text>
+    <text x="90.0" y="120.0" font-size="12" text-anchor="middle" fill="#1e3a8a">3</text>
+    <text x="176.0" y="120.0" font-size="12" text-anchor="middle" fill="#1e3a8a">4</text>
+    <text x="226.0" y="74.0" font-size="12" text-anchor="middle" fill="#1e3a8a">5</text>
+    <text x="256.0" y="30.0" font-size="12" text-anchor="middle" fill="#1e3a8a">6</text>
+    <text x="296.0" y="40.0" font-size="12" text-anchor="middle" fill="#1e3a8a">7</text>
+    <text x="134.0" y="154.6" font-size="13" text-anchor="middle" fill="#b91c1c">Z</text>
+    <text x="150.0" y="185.0" font-size="14" text-anchor="middle" fill="#b91c1c">3(Z)-3-heptene</text>
+    <text x="334.0" y="34.0" font-size="12" text-anchor="middle" fill="#1e3a8a">1</text>
+    <text x="366.0" y="74.0" font-size="12" text-anchor="middle" fill="#1e3a8a">2</text>
+    <text x="414.0" y="120.0" font-size="12" text-anchor="middle" fill="#1e3a8a">3</text>
+    <text x="502.0" y="98.0" font-size="12" text-anchor="middle" fill="#1e3a8a">4</text>
+    <text x="548.0" y="152.0" font-size="12" text-anchor="middle" fill="#1e3a8a">5</text>
+    <text x="580.0" y="188.0" font-size="12" text-anchor="middle" fill="#1e3a8a">6</text>
+    <text x="620.0" y="176.0" font-size="12" text-anchor="middle" fill="#1e3a8a">7</text>
+    <text x="458.0" y="64.5" font-size="13" text-anchor="middle" fill="#b91c1c">E</text>
+    <text x="480.0" y="200.0" font-size="14" text-anchor="middle" fill="#b91c1c">3(E)-3-heptene</text>
+  </g>
+</svg>

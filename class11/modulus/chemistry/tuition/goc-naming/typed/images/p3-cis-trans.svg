@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 200" role="img">
+  <title>Cis has both R groups on one side of the double bond. Trans has them on opposite sides.</title>
+  <g fill="none" stroke="#1e40af" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M95.0 80.6 L165.0 80.6"/>
+    <path d="M95.0 75.4 L165.0 75.4"/>
+    <path d="M95.0 78.0 L69.0 48.0"/>
+    <path d="M95.0 78.0 L69.0 108.0"/>
+    <path d="M165.0 78.0 L191.0 48.0"/>
+    <path d="M165.0 78.0 L191.0 108.0"/>
+    <path d="M365.0 80.6 L435.0 80.6"/>
+    <path d="M365.0 75.4 L435.0 75.4"/>
+    <path d="M365.0 78.0 L339.0 48.0"/>
+    <path d="M365.0 78.0 L339.0 108.0"/>
+    <path d="M435.0 78.0 L461.0 48.0"/>
+    <path d="M435.0 78.0 L461.0 108.0"/>
+    <circle cx="230.0" cy="155.0" r="16.0" stroke="#b91c1c" fill="none"/>
+    <circle cx="510.0" cy="155.0" r="20.0" stroke="#b91c1c" fill="none"/>
+  </g>
+  <g font-family="Georgia, 'Times New Roman', serif">
+    <text x="63.0" y="42.0" font-size="14" text-anchor="end" fill="#1e3a8a">R</text>
+    <text x="63.0" y="122.0" font-size="14" text-anchor="end" fill="#1e3a8a">H</text>
+    <text x="197.0" y="42.0" font-size="14" text-anchor="start" fill="#1e3a8a">R</text>
+    <text x="197.0" y="122.0" font-size="14" text-anchor="start" fill="#1e3a8a">H</text>
+    <text x="230.0" y="159.6" font-size="13" text-anchor="middle" fill="#b91c1c">cis</text>
+    <text x="333.0" y="42.0" font-size="14" text-anchor="end" fill="#1e3a8a">R</text>
+    <text x="333.0" y="122.0" font-size="14" text-anchor="end" fill="#1e3a8a">H</text>
+    <text x="467.0" y="42.0" font-size="14" text-anchor="start" fill="#1e3a8a">H</text>
+    <text x="467.0" y="122.0" font-size="14" text-anchor="start" fill="#1e3a8a">R</text>
+    <text x="510.0" y="159.2" font-size="12" text-anchor="middle" fill="#b91c1c">trans</text>
+  </g>
+</svg>

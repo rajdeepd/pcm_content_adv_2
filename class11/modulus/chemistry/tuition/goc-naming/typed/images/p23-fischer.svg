@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 230" role="img">
+  <title>Three Fischer crosses: two hydrogens is achiral; four different groups is chiral</title>
+  <g fill="none" stroke="#1e40af" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M100.0 44.0 L100.0 136.0"/>
+    <path d="M64.0 90.0 L136.0 90.0"/>
+    <path d="M310.0 44.0 L310.0 136.0"/>
+    <path d="M274.0 90.0 L346.0 90.0"/>
+    <path d="M520.0 44.0 L520.0 136.0"/>
+    <path d="M484.0 90.0 L556.0 90.0"/>
+    
+  </g>
+  <g font-family="Georgia, 'Times New Roman', serif">
+    <text x="100.0" y="34.0" font-size="14" text-anchor="middle" fill="#1e3a8a">COOH</text>
+    <text x="58.0" y="95.0" font-size="14" text-anchor="end" fill="#1e3a8a">H</text>
+    <text x="142.0" y="95.0" font-size="14" text-anchor="start" fill="#1e3a8a">H</text>
+    <text x="100.0" y="156.0" font-size="14" text-anchor="middle" fill="#1e3a8a">CH2OH</text>
+    <text x="100.0" y="200.0" font-size="14" text-anchor="middle" fill="#b91c1c">achiral</text>
+    <text x="310.0" y="34.0" font-size="14" text-anchor="middle" fill="#1e3a8a">COOH</text>
+    <text x="268.0" y="95.0" font-size="14" text-anchor="end" fill="#1e3a8a">H</text>
+    <text x="352.0" y="95.0" font-size="14" text-anchor="start" fill="#1e3a8a">CH3</text>
+    <text x="310.0" y="156.0" font-size="14" text-anchor="middle" fill="#1e3a8a">CH2OH</text>
+    <text x="320.0" y="80.0" font-size="16" text-anchor="start" fill="#b91c1c">*</text>
+    <text x="310.0" y="200.0" font-size="14" text-anchor="middle" fill="#b91c1c">chiral</text>
+    <text x="520.0" y="34.0" font-size="14" text-anchor="middle" fill="#1e3a8a">COOH</text>
+    <text x="478.0" y="95.0" font-size="14" text-anchor="end" fill="#1e3a8a">R</text>
+    <text x="562.0" y="95.0" font-size="14" text-anchor="start" fill="#1e3a8a">OH</text>
+    <text x="520.0" y="156.0" font-size="14" text-anchor="middle" fill="#1e3a8a">NH2</text>
+    <text x="530.0" y="80.0" font-size="16" text-anchor="start" fill="#b91c1c">*</text>
+    <text x="520.0" y="200.0" font-size="14" text-anchor="middle" fill="#b91c1c">chiral</text>
+  </g>
+</svg>

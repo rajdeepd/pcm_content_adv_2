@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320" role="img">
+  <title>Octa-2,4,6-triene twice. Left: all three double bonds Z, so the open chain curls into a C shape with C1 and C8 not joined. Right: 2E, 4Z, 6E, a U-shaped chain.</title>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#b91c1c"/>
+    </marker>
+  </defs>
+  <g fill="none" stroke="#1e40af" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M280 125 L280 75"/>
+    <path d="M280 72.4 L190 72.4 M280 77.6 L190 77.6"/>
+    <path d="M190 75 L140 110"/>
+    <path d="M137.4 110 L137.4 190 M142.6 110 L142.6 190"/>
+    <path d="M140 190 L185 225"/>
+    <path d="M185 222.4 L280 222.4 M185 227.6 L280 227.6"/>
+    <path d="M280 225 L280 175"/>
+
+    <path d="M400 80 L450 80"/>
+    <path d="M447.4 80 L447.4 150 M452.6 80 L452.6 150"/>
+    <path d="M450 150 L495 185"/>
+    <path d="M495 182.4 L575 182.4 M495 187.6 L575 187.6"/>
+    <path d="M575 185 L605 150"/>
+    <path d="M602.4 150 L602.4 80 M607.6 150 L607.6 80"/>
+    <path d="M605 80 L655 80"/>
+  </g>
+  <g fill="none" stroke="#b91c1c" stroke-width="1.6">
+    <path d="M392 118 L438 118" marker-end="url(#ah)"/>
+    <path d="M535 232 L535 196" marker-end="url(#ah)"/>
+    <path d="M668 118 L618 118" marker-end="url(#ah)"/>
+  </g>
+  <g font-family="Georgia, 'Times New Roman', serif" fill="#b91c1c">
+    <text x="292" y="128" font-size="13">1</text>
+    <text x="292" y="72" font-size="13">2</text>
+    <text x="186" y="62" font-size="13" text-anchor="middle">3</text>
+    <text x="124" y="108" font-size="13" text-anchor="end">4</text>
+    <text x="124" y="200" font-size="13" text-anchor="end">5</text>
+    <text x="172" y="242" font-size="13" text-anchor="end">6</text>
+    <text x="292" y="240" font-size="13">7</text>
+    <text x="292" y="180" font-size="13">8</text>
+    <text x="235" y="62" font-size="15" text-anchor="middle">Z</text>
+    <text x="110" y="156" font-size="15" text-anchor="end">Z</text>
+    <text x="232" y="250" font-size="15" text-anchor="middle">Z</text>
+    <text x="210" y="286" font-size="15" text-anchor="middle">2(Z), 4(Z), 6(Z)</text>
+
+    <text x="398" y="70" font-size="13" text-anchor="middle">1</text>
+    <text x="462" y="72" font-size="13">2</text>
+    <text x="436" y="164" font-size="13" text-anchor="end">3</text>
+    <text x="488" y="204" font-size="13" text-anchor="end">4</text>
+    <text x="586" y="204" font-size="13">5</text>
+    <text x="618" y="158" font-size="13">6</text>
+    <text x="594" y="72" font-size="13" text-anchor="end">7</text>
+    <text x="657" y="70" font-size="13" text-anchor="middle">8</text>
+    <text x="384" y="123" font-size="15" text-anchor="end">E</text>
+    <text x="535" y="252" font-size="15" text-anchor="middle">Z</text>
+    <text x="676" y="123" font-size="15">E</text>
+    <text x="530" y="286" font-size="15" text-anchor="middle">2(E), 4(Z), 6(E)</text>
+  </g>
+  <g font-family="Georgia, 'Times New Roman', serif" fill="#1e3a8a">
+    <text x="210" y="306" font-size="13" text-anchor="middle">octa-2,4,6-triene</text>
+    <text x="530" y="306" font-size="13" text-anchor="middle">octa-2,4,6-triene</text>
+  </g>
+</svg>

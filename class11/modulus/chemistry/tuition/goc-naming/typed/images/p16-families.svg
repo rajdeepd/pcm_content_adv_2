@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 280" role="img">
+  <title>Symmetrical alkenes named cis and trans, and unsymmetrical alkenes named Z and E</title>
+  <g fill="none" stroke="#1e40af" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M40.0 50.0 L85.0 95.0"/>
+    <path d="M85.0 97.6 L155.0 97.6"/>
+    <path d="M85.0 92.4 L155.0 92.4"/>
+    <path d="M155.0 95.0 L200.0 50.0"/>
+    <path d="M40.0 175.0 L85.0 220.0"/>
+    <path d="M85.0 222.6 L155.0 222.6"/>
+    <path d="M85.0 217.4 L155.0 217.4"/>
+    <path d="M155.0 220.0 L200.0 255.0"/>
+    <path d="M310.0 55.0 L355.0 100.0"/>
+    <path d="M355.0 102.6 L425.0 102.6"/>
+    <path d="M355.0 97.4 L425.0 97.4"/>
+    <path d="M425.0 100.0 L480.0 70.0"/>
+    <path d="M480.0 70.0 L530.0 70.0"/>
+    <path d="M310.0 175.0 L355.0 215.0"/>
+    <path d="M355.0 217.6 L425.0 217.6"/>
+    <path d="M355.0 212.4 L425.0 212.4"/>
+    <path d="M425.0 215.0 L480.0 250.0"/>
+    <path d="M480.0 250.0 L530.0 250.0"/>
+    
+  </g>
+  <g font-family="Georgia, 'Times New Roman', serif">
+    <text x="130.0" y="24.0" font-size="15" text-anchor="middle" fill="#b91c1c">symmetrical</text>
+    <text x="40.0" y="42.0" font-size="12" text-anchor="middle" fill="#1e3a8a">1</text>
+    <text x="85.0" y="113.0" font-size="12" text-anchor="middle" fill="#1e3a8a">2</text>
+    <text x="155.0" y="113.0" font-size="12" text-anchor="middle" fill="#1e3a8a">3</text>
+    <text x="200.0" y="42.0" font-size="12" text-anchor="middle" fill="#1e3a8a">4</text>
+    <text x="120.0" y="140.0" font-size="14" text-anchor="middle" fill="#b91c1c">cis</text>
+    <text x="40.0" y="167.0" font-size="12" text-anchor="middle" fill="#1e3a8a">1</text>
+    <text x="85.0" y="238.0" font-size="12" text-anchor="middle" fill="#1e3a8a">2</text>
+    <text x="155.0" y="200.0" font-size="12" text-anchor="middle" fill="#1e3a8a">3</text>
+    <text x="208.0" y="271.0" font-size="12" text-anchor="middle" fill="#1e3a8a">4</text>
+    <text x="120.0" y="275.0" font-size="14" text-anchor="middle" fill="#b91c1c">trans</text>
+    <text x="400.0" y="24.0" font-size="15" text-anchor="middle" fill="#b91c1c">unsymmetrical</text>
+    <text x="310.0" y="47.0" font-size="12" text-anchor="middle" fill="#1e3a8a">1</text>
+    <text x="355.0" y="118.0" font-size="12" text-anchor="middle" fill="#1e3a8a">2</text>
+    <text x="425.0" y="118.0" font-size="12" text-anchor="middle" fill="#1e3a8a">3</text>
+    <text x="480.0" y="60.0" font-size="12" text-anchor="middle" fill="#1e3a8a">4</text>
+    <text x="540.0" y="74.0" font-size="12" text-anchor="middle" fill="#1e3a8a">5</text>
+    <text x="410.0" y="145.0" font-size="14" text-anchor="middle" fill="#b91c1c">Z</text>
+    <text x="310.0" y="167.0" font-size="12" text-anchor="middle" fill="#1e3a8a">1</text>
+    <text x="355.0" y="231.0" font-size="12" text-anchor="middle" fill="#1e3a8a">2</text>
+    <text x="425.0" y="207.0" font-size="12" text-anchor="middle" fill="#1e3a8a">3</text>
+    <text x="480.0" y="266.0" font-size="12" text-anchor="middle" fill="#1e3a8a">4</text>
+    <text x="540.0" y="254.0" font-size="12" text-anchor="middle" fill="#1e3a8a">5</text>
+    <text x="410.0" y="275.0" font-size="14" text-anchor="middle" fill="#b91c1c">E</text>
+  </g>
+</svg>

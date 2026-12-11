@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 190" role="img">
+  <title>Syn and anti acetaldoxime, CH3 and OH on the same side or opposite sides</title>
+  <g fill="none" stroke="#1e40af" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M108.6 62.2 L168.6 102.2"/>
+    <path d="M111.4 57.8 L171.4 97.8"/>
+    <path d="M110.0 60.0 L75.0 32.0"/>
+    <path d="M110.0 60.0 L75.0 100.0"/>
+    <path d="M170.0 100.0 L210.0 72.0"/>
+    <path d="M358.6 62.2 L418.6 102.2"/>
+    <path d="M361.4 57.8 L421.4 97.8"/>
+    <path d="M360.0 60.0 L325.0 32.0"/>
+    <path d="M360.0 60.0 L325.0 100.0"/>
+    <path d="M420.0 100.0 L460.0 138.0"/>
+    <circle cx="145.0" cy="155.0" r="16.0" stroke="#b91c1c" fill="none"/>
+    <circle cx="400.0" cy="165.0" r="16.0" stroke="#b91c1c" fill="none"/>
+  </g>
+  <g font-family="Georgia, 'Times New Roman', serif">
+    <text x="60.0" y="30.0" font-size="14" text-anchor="end" fill="#1e3a8a">CH3</text>
+    <text x="60.0" y="114.0" font-size="14" text-anchor="end" fill="#1e3a8a">H</text>
+    <text x="216.0" y="70.0" font-size="14" text-anchor="start" fill="#1e3a8a">OH</text>
+    <text x="122.0" y="48.0" font-size="12" text-anchor="middle" fill="#1e3a8a">C</text>
+    <text x="178.0" y="118.0" font-size="12" text-anchor="middle" fill="#1e3a8a">N</text>
+    <text x="145.0" y="159.6" font-size="13" text-anchor="middle" fill="#b91c1c">syn</text>
+    <text x="308.0" y="30.0" font-size="14" text-anchor="end" fill="#1e3a8a">CH3</text>
+    <text x="308.0" y="114.0" font-size="14" text-anchor="end" fill="#1e3a8a">H</text>
+    <text x="468.0" y="146.0" font-size="14" text-anchor="start" fill="#1e3a8a">OH</text>
+    <text x="372.0" y="48.0" font-size="12" text-anchor="middle" fill="#1e3a8a">C</text>
+    <text x="432.0" y="118.0" font-size="12" text-anchor="middle" fill="#1e3a8a">N</text>
+    <text x="400.0" y="169.6" font-size="13" text-anchor="middle" fill="#b91c1c">anti</text>
+  </g>
+</svg>

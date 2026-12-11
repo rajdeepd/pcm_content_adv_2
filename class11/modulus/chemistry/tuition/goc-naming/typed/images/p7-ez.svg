@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 200" role="img">
+  <title>Z has the two priority-1 groups on the same side. E has them on opposite sides.</title>
+  <g fill="none" stroke="#1e40af" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M95.0 82.6 L165.0 82.6"/>
+    <path d="M95.0 77.4 L165.0 77.4"/>
+    <path d="M95.0 80.0 L69.0 50.0"/>
+    <path d="M95.0 80.0 L69.0 110.0"/>
+    <path d="M165.0 80.0 L191.0 50.0"/>
+    <path d="M165.0 80.0 L191.0 110.0"/>
+    <path d="M365.0 82.6 L435.0 82.6"/>
+    <path d="M365.0 77.4 L435.0 77.4"/>
+    <path d="M365.0 80.0 L339.0 50.0"/>
+    <path d="M365.0 80.0 L339.0 110.0"/>
+    <path d="M435.0 80.0 L461.0 50.0"/>
+    <path d="M435.0 80.0 L461.0 110.0"/>
+    <circle cx="230.0" cy="160.0" r="14.0" stroke="#b91c1c" fill="none"/>
+    <circle cx="500.0" cy="160.0" r="14.0" stroke="#b91c1c" fill="none"/>
+  </g>
+  <g font-family="Georgia, 'Times New Roman', serif">
+    <text x="63.0" y="44.0" font-size="14" text-anchor="end" fill="#1e3a8a">1</text>
+    <text x="63.0" y="124.0" font-size="14" text-anchor="end" fill="#1e3a8a">2</text>
+    <text x="197.0" y="44.0" font-size="14" text-anchor="start" fill="#1e3a8a">1</text>
+    <text x="197.0" y="124.0" font-size="14" text-anchor="start" fill="#1e3a8a">2</text>
+    <text x="230.0" y="164.6" font-size="13" text-anchor="middle" fill="#b91c1c">Z</text>
+    <text x="333.0" y="44.0" font-size="14" text-anchor="end" fill="#1e3a8a">1</text>
+    <text x="333.0" y="124.0" font-size="14" text-anchor="end" fill="#1e3a8a">2</text>
+    <text x="467.0" y="44.0" font-size="14" text-anchor="start" fill="#1e3a8a">2</text>
+    <text x="467.0" y="124.0" font-size="14" text-anchor="start" fill="#1e3a8a">1</text>
+    <text x="500.0" y="164.6" font-size="13" text-anchor="middle" fill="#b91c1c">E</text>
+  </g>
+</svg>

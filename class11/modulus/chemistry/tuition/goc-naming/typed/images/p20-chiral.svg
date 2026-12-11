@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 220" role="img">
+  <title>A carbon with four different groups a, b, c and d is chiral</title>
+  <g fill="none" stroke="#1e40af" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M130.0 54.0 L130.0 146.0"/>
+    <path d="M94.0 100.0 L166.0 100.0"/>
+    <circle cx="210.0" cy="170.0" r="22.0" stroke="#b91c1c" fill="none"/>
+  </g>
+  <g font-family="Georgia, 'Times New Roman', serif">
+    <text x="130.0" y="44.0" font-size="14" text-anchor="middle" fill="#1e3a8a">a</text>
+    <text x="88.0" y="105.0" font-size="14" text-anchor="end" fill="#1e3a8a">b</text>
+    <text x="172.0" y="105.0" font-size="14" text-anchor="start" fill="#1e3a8a">d</text>
+    <text x="130.0" y="166.0" font-size="14" text-anchor="middle" fill="#1e3a8a">c</text>
+    <text x="140.0" y="90.0" font-size="16" text-anchor="start" fill="#b91c1c">*</text>
+    <text x="210.0" y="174.2" font-size="12" text-anchor="middle" fill="#b91c1c">chiral</text>
+  </g>
+</svg>

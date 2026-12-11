@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 200" role="img">
+  <title>Syn oxime with R and OH on the same side of C=N, and the anti oxime</title>
+  <g fill="none" stroke="#1e40af" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M118.7 72.3 L188.7 112.3"/>
+    <path d="M121.3 67.7 L191.3 107.7"/>
+    <path d="M120.0 70.0 L80.0 40.0"/>
+    <path d="M120.0 70.0 L80.0 110.0"/>
+    <path d="M190.0 110.0 L230.0 80.0"/>
+    <path d="M398.7 72.3 L468.7 112.3"/>
+    <path d="M401.3 67.7 L471.3 107.7"/>
+    <path d="M400.0 70.0 L360.0 40.0"/>
+    <path d="M400.0 70.0 L360.0 110.0"/>
+    <path d="M470.0 110.0 L510.0 145.0"/>
+    <circle cx="160.0" cy="160.0" r="16.0" stroke="#b91c1c" fill="none"/>
+    <circle cx="450.0" cy="175.0" r="16.0" stroke="#b91c1c" fill="none"/>
+  </g>
+  <g font-family="Georgia, 'Times New Roman', serif">
+    <text x="68.0" y="38.0" font-size="15" text-anchor="end" fill="#1e3a8a">R</text>
+    <text x="68.0" y="124.0" font-size="15" text-anchor="end" fill="#1e3a8a">H</text>
+    <text x="238.0" y="78.0" font-size="15" text-anchor="start" fill="#1e3a8a">OH</text>
+    <text x="160.0" y="164.6" font-size="13" text-anchor="middle" fill="#b91c1c">syn</text>
+    <text x="348.0" y="38.0" font-size="15" text-anchor="end" fill="#1e3a8a">R</text>
+    <text x="348.0" y="124.0" font-size="15" text-anchor="end" fill="#1e3a8a">H</text>
+    <text x="518.0" y="152.0" font-size="15" text-anchor="start" fill="#1e3a8a">OH</text>
+    <text x="450.0" y="179.6" font-size="13" text-anchor="middle" fill="#b91c1c">anti</text>
+    <text x="132.0" y="58.0" font-size="13" text-anchor="middle" fill="#1e3a8a">C</text>
+    <text x="198.0" y="128.0" font-size="13" text-anchor="middle" fill="#1e3a8a">N</text>
+    <text x="412.0" y="58.0" font-size="13" text-anchor="middle" fill="#1e3a8a">C</text>
+    <text x="488.0" y="124.0" font-size="13" text-anchor="middle" fill="#1e3a8a">N</text>
+  </g>
+</svg>

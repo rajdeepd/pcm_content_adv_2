@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 230" role="img">
+  <title>A cis diene marked achiral, and a trans diene marked chiral</title>
+  <g fill="none" stroke="#1e40af" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M70.0 70.0 L110.0 100.0"/>
+    <path d="M70.0 130.0 L110.0 100.0"/>
+    <path d="M111.2 102.3 L171.2 72.3"/>
+    <path d="M108.8 97.7 L168.8 67.7"/>
+    <path d="M170.0 70.0 L220.0 70.0"/>
+    <path d="M170.0 132.6 L230.0 132.6"/>
+    <path d="M170.0 127.4 L230.0 127.4"/>
+    <path d="M170.0 70.0 L170.0 130.0"/>
+    <path d="M330.0 70.0 L370.0 100.0"/>
+    <path d="M330.0 140.0 L370.0 100.0"/>
+    <path d="M371.2 102.3 L431.2 72.3"/>
+    <path d="M368.8 97.7 L428.8 67.7"/>
+    <path d="M430.0 70.0 L480.0 50.0"/>
+    <path d="M428.8 132.3 L488.8 162.3"/>
+    <path d="M431.2 127.7 L491.2 157.7"/>
+    <path d="M430.0 70.0 L430.0 130.0"/>
+    
+  </g>
+  <g font-family="Georgia, 'Times New Roman', serif">
+    <text x="52.0" y="68.0" font-size="14" text-anchor="end" fill="#1e3a8a">Cl</text>
+    <text x="52.0" y="140.0" font-size="14" text-anchor="end" fill="#1e3a8a">H</text>
+    <text x="196.0" y="52.0" font-size="13" text-anchor="middle" fill="#b91c1c">cis</text>
+    <text x="200.0" y="158.0" font-size="13" text-anchor="middle" fill="#b91c1c">cis</text>
+    <text x="140.0" y="190.0" font-size="14" text-anchor="middle" fill="#b91c1c">achiral</text>
+    <text x="312.0" y="68.0" font-size="14" text-anchor="end" fill="#1e3a8a">Cl</text>
+    <text x="312.0" y="150.0" font-size="14" text-anchor="end" fill="#1e3a8a">H</text>
+    <text x="470.0" y="42.0" font-size="13" text-anchor="middle" fill="#b91c1c">trans</text>
+    <text x="420.0" y="200.0" font-size="14" text-anchor="middle" fill="#b91c1c">chiral</text>
+  </g>
+</svg>

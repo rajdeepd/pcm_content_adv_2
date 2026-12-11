@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 250" role="img">
+  <title>Maleic acid with both carboxylic acids on the same side, and fumaric acid with them opposite</title>
+  <g fill="none" stroke="#1e40af" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M147.4 36.0 L147.4 150.0"/>
+    <path d="M152.6 36.0 L152.6 150.0"/>
+    <path d="M150.0 36.0 L210.0 22.0"/>
+    <path d="M150.0 150.0 L210.0 164.0"/>
+    <path d="M467.4 36.0 L467.4 150.0"/>
+    <path d="M472.6 36.0 L472.6 150.0"/>
+    <path d="M470.0 36.0 L530.0 22.0"/>
+    <path d="M470.0 150.0 L410.0 164.0"/>
+    
+  </g>
+  <g font-family="Georgia, 'Times New Roman', serif">
+    <text x="216.0" y="28.0" font-size="16" text-anchor="start" fill="#1e3a8a">COOH</text>
+    <text x="216.0" y="170.0" font-size="16" text-anchor="start" fill="#1e3a8a">COOH</text>
+    <text x="128.0" y="40.0" font-size="12" text-anchor="middle" fill="#1e3a8a">2</text>
+    <text x="128.0" y="156.0" font-size="12" text-anchor="middle" fill="#1e3a8a">3</text>
+    <text x="188.0" y="16.0" font-size="12" text-anchor="middle" fill="#1e3a8a">1</text>
+    <text x="188.0" y="186.0" font-size="12" text-anchor="middle" fill="#1e3a8a">4</text>
+    <text x="180.0" y="220.0" font-size="14" text-anchor="middle" fill="#b91c1c">maleic acid</text>
+    <text x="180.0" y="238.0" font-size="13" text-anchor="middle" fill="#1e3a8a">cis-but-2-en-1,4-dioic acid</text>
+    <text x="536.0" y="28.0" font-size="16" text-anchor="start" fill="#1e3a8a">COOH</text>
+    <text x="404.0" y="170.0" font-size="16" text-anchor="end" fill="#1e3a8a">HOOC</text>
+    <text x="470.0" y="220.0" font-size="14" text-anchor="middle" fill="#b91c1c">fumaric acid</text>
+    <text x="470.0" y="238.0" font-size="13" text-anchor="middle" fill="#1e3a8a">trans-but-2-en-1,4-dioic acid</text>
+  </g>
+</svg>
