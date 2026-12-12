@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 270" width="560" height="270">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <polygon points="110.0,86.0 141.2,104.0 141.2,140.0 110.0,158.0 78.8,140.0 78.8,104.0" fill="none" stroke="#1a1a1a" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+  <line x1="114.0" y1="95.5" x2="131.0" y2="105.3" stroke="#1a1a1a" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="131.0" y1="138.7" x2="114.0" y2="148.5" stroke="#1a1a1a" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="85.1" y1="131.8" x2="85.1" y2="112.2" stroke="#1a1a1a" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="110.0" y1="86.0" x2="110.0" y2="62.0" stroke="#1a1a1a" stroke-width="1.6" stroke-linecap="round"/>
+  <circle cx="101.0" cy="44.0" r="6.5" fill="none" stroke="#1a1a1a" stroke-width="1.2"/>
+  <line x1="97.2" y1="44.0" x2="104.8" y2="44.0" stroke="#1a1a1a" stroke-width="1.2" stroke-linecap="round"/>
+  <text x="112.0" y="56.0" font-family="Times New Roman, Times, serif" font-size="20" fill="#1a1a1a" text-anchor="start"><tspan>CH</tspan><tspan dy="6.4" font-size="14.0">2</tspan></text>
+  <line x1="110.0" y1="158.0" x2="110.0" y2="176.0" stroke="#1a1a1a" stroke-width="1.6" stroke-linecap="round"/>
+  <text x="110.0" y="194.0" font-family="Times New Roman, Times, serif" font-size="20" fill="#1a1a1a" text-anchor="middle"><tspan>N</tspan></text>
+  <circle cx="123.0" cy="179.0" r="6" fill="none" stroke="#1a1a1a" stroke-width="1.2"/>
+  <line x1="119.5" y1="179.0" x2="126.5" y2="179.0" stroke="#1a1a1a" stroke-width="1.2" stroke-linecap="round"/>
+  <line x1="123.0" y1="175.5" x2="123.0" y2="182.5" stroke="#1a1a1a" stroke-width="1.2" stroke-linecap="round"/>
+  <line x1="100.2" y1="195.1" x2="86.2" y2="208.1" stroke="#1a1a1a" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="103.8" y1="198.9" x2="89.8" y2="211.9" stroke="#1a1a1a" stroke-width="1.5" stroke-linecap="round"/>
+  <text x="81.0" y="224.0" font-family="Times New Roman, Times, serif" font-size="20" fill="#1a1a1a" text-anchor="middle"><tspan>O</tspan></text>
+  <line x1="118.0" y1="197.0" x2="132.0" y2="210.0" stroke="#1a1a1a" stroke-width="1.6" stroke-linecap="round"/>
+  <text x="133.0" y="224.0" font-family="Times New Roman, Times, serif" font-size="20" fill="#1a1a1a" text-anchor="start"><tspan>O</tspan><tspan dy="-8.0" font-size="14.0">−</tspan></text>
+  <text x="178.0" y="200.0" font-family="Times New Roman, Times, serif" font-size="20" fill="#1a1a1a" text-anchor="start"><tspan font-style="italic">−M</tspan></text>
+  <text x="280.0" y="140.0" font-family="Times New Roman, Times, serif" font-size="32" fill="#1a1a1a" text-anchor="middle"><tspan>&gt;</tspan></text>
+  <polygon points="420.0,86.0 451.2,104.0 451.2,140.0 420.0,158.0 388.8,140.0 388.8,104.0" fill="none" stroke="#1a1a1a" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+  <line x1="424.0" y1="95.5" x2="441.0" y2="105.3" stroke="#1a1a1a" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="441.0" y1="138.7" x2="424.0" y2="148.5" stroke="#1a1a1a" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="395.1" y1="131.8" x2="395.1" y2="112.2" stroke="#1a1a1a" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="420.0" y1="86.0" x2="420.0" y2="62.0" stroke="#1a1a1a" stroke-width="1.6" stroke-linecap="round"/>
+  <circle cx="411.0" cy="44.0" r="6.5" fill="none" stroke="#1a1a1a" stroke-width="1.2"/>
+  <line x1="407.2" y1="44.0" x2="414.8" y2="44.0" stroke="#1a1a1a" stroke-width="1.2" stroke-linecap="round"/>
+  <text x="422.0" y="56.0" font-family="Times New Roman, Times, serif" font-size="20" fill="#1a1a1a" text-anchor="start"><tspan>CH</tspan><tspan dy="6.4" font-size="14.0">2</tspan></text>
+  <line x1="420.0" y1="158.0" x2="420.0" y2="176.0" stroke="#1a1a1a" stroke-width="1.6" stroke-linecap="round"/>
+  <text x="420.0" y="194.0" font-family="Times New Roman, Times, serif" font-size="20" fill="#1a1a1a" text-anchor="middle"><tspan>N</tspan></text>
+  <circle cx="406.0" cy="182.0" r="1.9" fill="#1a1a1a"/>
+  <circle cx="406.0" cy="190.0" r="1.9" fill="#1a1a1a"/>
+  <line x1="429.0" y1="189.8" x2="448.0" y2="189.8" stroke="#1a1a1a" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="429.0" y1="184.2" x2="448.0" y2="184.2" stroke="#1a1a1a" stroke-width="1.5" stroke-linecap="round"/>
+  <text x="458.0" y="194.0" font-family="Times New Roman, Times, serif" font-size="20" fill="#1a1a1a" text-anchor="middle"><tspan>O</tspan></text>
+  <path d="M416.0,72.0 Q366.0,68.0 384.6,105.5" fill="none" stroke="#1a1a1a" stroke-width="1.4" stroke-linecap="round"/>
+  <polygon points="386.8,110.0 380.0,104.4 386.5,101.2" fill="#1a1a1a"/>
+  <path d="M390.8,148.0 Q386.0,192.0 412.0,173.0" fill="none" stroke="#1a1a1a" stroke-width="1.4" stroke-linecap="round"/>
+  <polygon points="416.0,170.0 411.7,177.6 407.4,171.8" fill="#1a1a1a"/>
+  <path d="M464.0,178.0 Q466.0,150.0 443.3,176.2" fill="none" stroke="#1a1a1a" stroke-width="1.4" stroke-linecap="round"/>
+  <polygon points="440.0,180.0 442.5,171.6 448.0,176.3" fill="#1a1a1a"/>
+  <text x="420.0" y="228.0" font-family="Times New Roman, Times, serif" font-size="20" fill="#1a1a1a" text-anchor="middle"><tspan font-style="italic">+M</tspan></text>
+  <text x="420.0" y="252.0" font-family="Times New Roman, Times, serif" font-size="20" fill="#1a1a1a" text-anchor="middle"><tspan font-style="italic">−M</tspan></text>
+</svg>

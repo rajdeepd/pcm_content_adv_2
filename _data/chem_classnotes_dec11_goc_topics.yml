@@ -1,0 +1,139 @@
+# 11 Dec 2026 — 23 pages. GOC continued from Book 21 Nov p. 73: hyperconjugation, heat of hydrogenation/combustion, electromeric effect, aromaticity, types of reactions.
+- name: "Hyperconjugation"
+  start: 1
+  end: 1
+  section: "goc"
+  slug: "hyperconjugation"
+  typed: true
+- name: "Characteristics and conditions of hyperconjugation"
+  start: 2
+  end: 2
+  section: "goc"
+  slug: "hc-conditions"
+  typed: true
+- name: "Stability of carbocations by hyperconjugation"
+  start: 3
+  end: 3
+  section: "goc"
+  slug: "hc-carbocations"
+  typed: true
+- name: "+H effect"
+  start: 4
+  end: 4
+  section: "goc"
+  slug: "plus-h"
+  typed: true
+- name: "+H versus +I: CH3, CD3 and CT3"
+  start: 5
+  end: 5
+  section: "goc"
+  slug: "isotope-hc"
+  typed: true
+- name: "Stability of alkenes and free radicals"
+  start: 6
+  end: 6
+  section: "goc"
+  slug: "alkene-stability"
+  typed: true
+- name: "Free radicals; bond length by hyperconjugation"
+  start: 7
+  end: 7
+  section: "goc"
+  slug: "hc-bond-length"
+  typed: true
+- name: "Heat of hydrogenation"
+  start: 8
+  end: 8
+  section: "goc"
+  slug: "hoh"
+  typed: true
+- name: "Heat of hydrogenation examples; heat of combustion"
+  start: 9
+  end: 9
+  section: "goc"
+  slug: "hoc"
+  typed: true
+- name: "Heat of combustion of cycloalkanes; reverse hyperconjugation"
+  start: 10
+  end: 10
+  section: "goc"
+  slug: "reverse-hc"
+  typed: true
+- name: "−H effect on benzene"
+  start: 11
+  end: 11
+  section: "goc"
+  slug: "minus-h"
+  typed: true
+- name: "Electromeric effect"
+  start: 12
+  end: 12
+  section: "goc"
+  slug: "electromeric"
+  typed: true
+- name: "Aromaticity: Hückel's rule"
+  start: 13
+  end: 13
+  section: "goc"
+  slug: "aromaticity"
+  typed: true
+- name: "Non-aromatic compounds; classifying ions"
+  start: 14
+  end: 14
+  section: "goc"
+  slug: "non-aromatic"
+  typed: true
+- name: "Classification continued; heterocyclic aromatics"
+  start: 15
+  end: 15
+  section: "goc"
+  slug: "heterocyclic"
+  typed: true
+- name: "Furan, thiophene and heterocycle examples"
+  start: 16
+  end: 16
+  section: "goc"
+  slug: "heterocycle-examples"
+  typed: true
+- name: "Aromatic resonance examples; annulenes"
+  start: 17
+  end: 17
+  section: "goc"
+  slug: "annulenes"
+  typed: true
+- name: "[10]–[14] annulenes and fused aromatics"
+  start: 18
+  end: 18
+  section: "goc"
+  slug: "fused-aromatics"
+  typed: true
+- name: "Types of reactions; free-radical substitution"
+  start: 19
+  end: 19
+  section: "goc"
+  slug: "reaction-types"
+  typed: true
+- name: "Chain propagation and termination"
+  start: 20
+  end: 20
+  section: "goc"
+  slug: "chain-mechanism"
+  typed: true
+- name: "Electrophilic and nucleophilic substitution; addition"
+  start: 21
+  end: 21
+  section: "goc"
+  slug: "substitution-addition"
+  typed: true
+- name: "Elimination and rearrangement reactions"
+  start: 22
+  end: 22
+  section: "goc"
+  slug: "elimination-rearrangement"
+  typed: true
+- name: "Combustion and redox reactions"
+  start: 23
+  end: 23
+  section: "goc"
+  slug: "combustion-redox"
+  typed: true

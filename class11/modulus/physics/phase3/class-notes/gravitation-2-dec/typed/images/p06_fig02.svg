@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="338" height="306" viewBox="37.0 43.0 338 306" font-family="Georgia, 'Times New Roman', serif" role="img" aria-label="Equilateral triangle with masses m at A and B; field at apex P with E1, E2 at 60 degrees and resultant E downward">
+  <title>Equilateral triangle with masses m at A and B; field at apex P with E1, E2 at 60 degrees and resultant E downward</title><rect x="37.0" y="43.0" width="338" height="306" fill="white" /><defs>
+    <marker id="arr" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto-start-reverse">
+      <path d="M0,1.2 L9,5 L0,8.8 Z" fill="#334155" />
+    </marker>
+    <marker id="arrR" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto-start-reverse">
+      <path d="M0,1.2 L9,5 L0,8.8 Z" fill="#b91c1c" />
+    </marker>
+    <marker id="arrG" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto-start-reverse">
+      <path d="M0,1.2 L9,5 L0,8.8 Z" fill="#059669" />
+    </marker>
+    <style>.halo { stroke:#fff; stroke-width:5px; paint-order:stroke fill; stroke-linejoin:round; }</style>
+  <marker id="arrR_b91c1c" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto-start-reverse">
+      <path d="M0,1.2 L9,5 L0,8.8 Z" fill="#b91c1c" />
+    </marker><marker id="arrG_059669" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto-start-reverse">
+      <path d="M0,1.2 L9,5 L0,8.8 Z" fill="#059669" />
+    </marker></defs>
+  <circle cx="80" cy="300" r="10" fill="#dbeafe" stroke="#1e40af" stroke-width="1.8" />
+  <text class="halo" x="80" y="330" text-anchor="middle" font-size="19.5" font-style="italic" fill="#0f172a">A</text>
+  <text class="halo" x="55" y="290" font-size="19" font-style="italic" fill="#0f172a">m</text>
+  <circle cx="320" cy="300" r="10" fill="#dbeafe" stroke="#1e40af" stroke-width="1.8" />
+  <text class="halo" x="320" y="330" text-anchor="middle" font-size="19.5" font-style="italic" fill="#0f172a">B</text>
+  <text class="halo" x="340" y="290" font-size="19" font-style="italic" fill="#0f172a">m</text>
+  <circle cx="200" cy="90" r="6" fill="#0f172a" />
+  <text class="halo" x="200" y="75" text-anchor="middle" font-size="19.5" font-style="italic" fill="#0f172a">P</text>
+  <line x1="80" y1="300" x2="200" y2="90" stroke="#334155" stroke-width="1.6" stroke-dasharray="5 4" />
+  <line x1="320" y1="300" x2="200" y2="90" stroke="#334155" stroke-width="1.6" />
+  <line x1="80" y1="300" x2="320" y2="300" stroke="#334155" stroke-width="1.6" />
+  <text class="halo" x="190" y="320" font-size="19.5" font-style="italic" fill="#0f172a">a</text>
+  <text class="halo" x="115" y="200" font-size="19" font-style="italic" fill="#0f172a">a</text>
+  <text class="halo" x="270" y="200" font-size="19" font-style="italic" fill="#0f172a">a</text>
+  <line x1="200" y1="100" x2="130" y2="200" stroke="#b91c1c" stroke-width="2.2" marker-end="url(#arrR_b91c1c)" />
+  <line x1="200" y1="100" x2="270" y2="200" stroke="#b91c1c" stroke-width="2.2" marker-end="url(#arrR_b91c1c)" />
+  <text class="halo" x="135" y="155" font-size="19" font-style="italic" fill="#b91c1c">E<tspan baseline-shift="sub" font-size="13">1</tspan></text>
+  <text class="halo" x="255" y="155" font-size="19" font-style="italic" fill="#b91c1c">E<tspan baseline-shift="sub" font-size="13">2</tspan></text>
+  <line x1="200" y1="100" x2="200" y2="220" stroke="#059669" stroke-width="2.4" marker-end="url(#arrG_059669)" />
+  <text class="halo" x="215" y="180" font-size="19.5" font-style="italic" fill="#059669">E</text>
+  <path d="M175,120 A35,35 0 0,1 225,120" fill="none" stroke="#334155" stroke-width="1.3" />
+  <text class="halo" x="190" y="145" font-size="19" fill="#0f172a">60°</text>
+
+</svg>

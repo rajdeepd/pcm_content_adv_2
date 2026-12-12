@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="250" height="242" viewBox="110.0 5.0 250 242" font-family="Georgia, 'Times New Roman', serif" role="img" aria-label="Ring of mass M with field point P close to the centre along the axis, x much less than R">
+  <title>Ring of mass M with field point P close to the centre along the axis, x much less than R</title><rect x="110.0" y="5.0" width="250" height="242" fill="white" /><defs>
+    <marker id="arr" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto-start-reverse">
+      <path d="M0,1.2 L9,5 L0,8.8 Z" fill="#334155" />
+    </marker>
+    <marker id="arrB" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto-start-reverse">
+      <path d="M0,1.2 L9,5 L0,8.8 Z" fill="#1d4ed8" />
+    </marker>
+    <marker id="arrR" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto-start-reverse">
+      <path d="M0,1.2 L9,5 L0,8.8 Z" fill="#b91c1c" />
+    </marker>
+    <style>.halo { stroke:#fff; stroke-width:5px; paint-order:stroke fill; stroke-linejoin:round; }</style>
+  <marker id="arr_334155" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto-start-reverse">
+      <path d="M0,1.2 L9,5 L0,8.8 Z" fill="#334155" />
+    </marker></defs>
+  <ellipse cx="160" cy="120" rx="28" ry="78" fill="#bfdbfe" stroke="#1e40af" stroke-width="2.2" />
+  <ellipse cx="160" cy="120" rx="18" ry="62" fill="#ffffff" stroke="#1e40af" stroke-width="1.4" />
+  <circle cx="160" cy="120" r="3" fill="#0f172a" />
+  <line x1="160" y1="120" x2="182" y2="175" stroke="#334155" stroke-width="1.6" marker-end="url(#arr_334155)" />
+  <text class="halo" x="188" y="188" font-size="20.8" font-style="italic" fill="#0f172a">R</text>
+  <text class="halo" x="128" y="38" font-size="19" fill="#1e40af">Ring (mass M)</text>
+  <line x1="160" y1="120" x2="280" y2="120" stroke="#64748b" stroke-width="1.5" stroke-dasharray="6 4" />
+  <circle cx="230" cy="120" r="4.5" fill="#0f172a" />
+  <text class="halo" x="222" y="108" font-size="20.8" font-style="italic" fill="#0f172a">P</text>
+  <text class="halo" x="250" y="80" font-size="19" fill="#334155">Field point</text>
+  <line x1="280" y1="85" x2="236" y2="110" stroke="#64748b" stroke-width="1.2" />
+  <line x1="160" y1="205" x2="230" y2="205" stroke="#334155" stroke-width="1.4" marker-start="url(#arr_334155)" marker-end="url(#arr_334155)" />
+  <text class="halo" x="186" y="228" font-size="20.8" font-style="italic" fill="#0f172a">x</text>
+</svg>

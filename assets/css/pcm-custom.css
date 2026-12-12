@@ -2558,6 +2558,66 @@
   .pcm-uam-scan--compact .pcm-uam-scan-img {
     max-width: 900px;
   }
+  .pcm-scan-toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.4rem;
+    margin: 0 0 0.55rem;
+  }
+  .pcm-scan-toolbar .pcm-classnotes-visual-bar {
+    margin: 0;
+  }
+  .pcm-scan-toolbar--zoom-only {
+    justify-content: flex-end;
+  }
+  .pcm-scan-zoom {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.15rem;
+    padding: 0.2rem;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    background: #f1f5f9;
+  }
+  .pcm-scan-zoom-btn {
+    appearance: none;
+    border: 0;
+    background: transparent;
+    color: #475569;
+    font: inherit;
+    font-size: 0.9rem;
+    font-weight: 700;
+    min-width: 1.9rem;
+    padding: 0.2rem 0.5rem;
+    border-radius: 6px;
+    cursor: pointer;
+    line-height: 1.2;
+  }
+  .pcm-scan-zoom-btn--fit {
+    font-size: 0.8rem;
+    font-weight: 600;
+  }
+  .pcm-scan-zoom-btn:hover:not(:disabled) {
+    background: #e2e8f0;
+    color: #0f172a;
+  }
+  .pcm-scan-zoom-btn:disabled {
+    opacity: 0.4;
+    cursor: default;
+  }
+  .pcm-scan-zoom-level {
+    min-width: 3.1rem;
+    text-align: center;
+    font-size: 0.8rem;
+    font-variant-numeric: tabular-nums;
+    color: #334155;
+  }
+  .pcm-scan-zoomable.is-zoomed-in .pcm-uam-scan-figure {
+    overflow: auto;
+    max-height: 85vh;
+  }
   .pcm-uam-scan-foot {
     margin: 0;
     padding: 0.35rem 0.65rem 0.5rem;

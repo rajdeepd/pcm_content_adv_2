@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="347" height="373" viewBox="62.0 23.0 347 373" font-family="Georgia, 'Times New Roman', serif" role="img" aria-label="Earth rotating with angular velocity omega; at latitude theta, radius of parallel r equals R cos theta, with mg and centrifugal m omega squared r">
+  <title>Earth rotating with angular velocity omega; at latitude theta, radius of parallel r equals R cos theta, with mg and centrifugal m omega squared r</title><rect x="62.0" y="23.0" width="347" height="373" fill="white" /><defs>
+    <marker id="arr" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto-start-reverse">
+      <path d="M0,1.2 L9,5 L0,8.8 Z" fill="#334155" />
+    </marker>
+    <marker id="arrB" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto-start-reverse">
+      <path d="M0,1.2 L9,5 L0,8.8 Z" fill="#1d4ed8" />
+    </marker>
+    <marker id="arrG" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto-start-reverse">
+      <path d="M0,1.2 L9,5 L0,8.8 Z" fill="#059669" />
+    </marker>
+    <pattern id="hatch" patternUnits="userSpaceOnUse" width="6" height="6" patternTransform="rotate(40)">
+      <line x1="0" y1="0" x2="0" y2="6" stroke="#93c5fd" stroke-width="1.2" />
+    </pattern>
+    <style>.halo { stroke:#fff; stroke-width:5px; paint-order:stroke fill; stroke-linejoin:round; }</style>
+  <marker id="arrB_1d4ed8" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto-start-reverse">
+      <path d="M0,1.2 L9,5 L0,8.8 Z" fill="#1d4ed8" />
+    </marker><marker id="arr_334155" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto-start-reverse">
+      <path d="M0,1.2 L9,5 L0,8.8 Z" fill="#334155" />
+    </marker><marker id="arr_b91c1c" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto-start-reverse">
+      <path d="M0,1.2 L9,5 L0,8.8 Z" fill="#b91c1c" />
+    </marker></defs>
+  <circle cx="200" cy="220" r="120" fill="#dbeafe" stroke="#1e40af" stroke-width="2.3" />
+  
+  <line x1="200" y1="60" x2="200" y2="380" stroke="#64748b" stroke-width="1.6" stroke-dasharray="5 4" />
+  <text class="halo" x="208" y="55" font-size="19.5" fill="#0f172a">N</text>
+  <path d="M215,70 A18,12 0 0,1 215,95" fill="none" stroke="#1d4ed8" stroke-width="1.8" marker-end="url(#arrB_1d4ed8)" />
+  <text class="halo" x="238" y="88" font-size="19.5" font-style="italic" fill="#1d4ed8">ω</text>
+  <circle cx="200" cy="220" r="3.5" fill="#0f172a" />
+  <text class="halo" x="208" y="215" font-size="19" font-style="italic" fill="#0f172a">O</text>
+  
+  <line x1="200" y1="220" x2="320" y2="220" stroke="#334155" stroke-width="1.5" marker-end="url(#arr_334155)" />
+  <text class="halo" x="255" y="212" font-size="19" font-style="italic" fill="#0f172a">R</text>
+  
+  <circle cx="290" cy="140" r="5" fill="#0f172a" />
+  <line x1="200" y1="220" x2="290" y2="140" stroke="#334155" stroke-width="1.5" />
+  
+  <line x1="200" y1="140" x2="290" y2="140" stroke="#059669" stroke-width="1.6" />
+  <text class="halo" x="230" y="132" font-size="19" font-style="italic" fill="#059669">r</text>
+  <text class="halo" x="300" y="128" font-size="19" font-style="italic" fill="#0f172a">r = R cos θ</text>
+  
+  <path d="M260,220 A40,40 0 0,0 248,180" fill="none" stroke="#b91c1c" stroke-width="1.4" />
+  <text class="halo" x="268" y="198" font-size="19" font-style="italic" fill="#b91c1c">θ</text>
+  
+  <line x1="290" y1="140" x2="245" y2="180" stroke="#b91c1c" stroke-width="2" marker-end="url(#arr_b91c1c)" />
+  <text class="halo" x="220" y="175" font-size="19" font-style="italic" fill="#b91c1c">mg</text>
+  
+  <line x1="290" y1="140" x2="350" y2="140" stroke="#1d4ed8" stroke-width="2" marker-end="url(#arrB_1d4ed8)" />
+  <text class="halo" x="300" y="158" font-size="19" font-style="italic" fill="#1d4ed8">mω²r</text>
+  
+  <text class="halo" x="325" y="235" font-size="19" font-style="italic" fill="#1d4ed8">mω²R</text>
+</svg>

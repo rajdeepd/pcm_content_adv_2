@@ -1,13 +1,25 @@
 {% comment %}
-  Scan figure with an optional Raw image tab.
+  Scan figure with an optional Raw image tab and a zoom control.
   scan_img (required), alt (required), raw_img (optional), href (optional link around each image).
+  The zoom level is shared by every scan viewer (localStorage pcm-scan-zoom).
 {% endcomment %}
 {% assign scan_loading = include.loading | default: 'lazy' %}
+{% capture pcm_scan_zoom_ctl %}
+    <div class="pcm-scan-zoom" role="group" aria-label="Scan zoom">
+      <button type="button" class="pcm-scan-zoom-btn" data-zoom="out" aria-label="Zoom out" title="Zoom out (−)">−</button>
+      <span class="pcm-scan-zoom-level" aria-live="polite">100%</span>
+      <button type="button" class="pcm-scan-zoom-btn" data-zoom="in" aria-label="Zoom in" title="Zoom in (+)">+</button>
+      <button type="button" class="pcm-scan-zoom-btn pcm-scan-zoom-btn--fit" data-zoom="fit" title="Fit to width (0)">Fit</button>
+    </div>
+{% endcapture %}
 {% if include.raw_img != nil and include.raw_img != '' %}
-<div class="pcm-classnotes-visual" data-pcm-scan-source>
-  <div class="pcm-classnotes-visual-bar" role="tablist" aria-label="Scan source">
-    <button type="button" class="pcm-classnotes-visual-btn is-active" role="tab" data-mode="cleaned" aria-selected="true">Cleaned</button>
-    <button type="button" class="pcm-classnotes-visual-btn" role="tab" data-mode="raw" aria-selected="false">Raw image</button>
+<div class="pcm-classnotes-visual pcm-scan-zoomable" data-pcm-scan-source data-pcm-scan-zoom>
+  <div class="pcm-scan-toolbar">
+    <div class="pcm-classnotes-visual-bar" role="tablist" aria-label="Scan source">
+      <button type="button" class="pcm-classnotes-visual-btn is-active" role="tab" data-mode="cleaned" aria-selected="true">Cleaned</button>
+      <button type="button" class="pcm-classnotes-visual-btn" role="tab" data-mode="raw" aria-selected="false">Raw image</button>
+    </div>
+{{ pcm_scan_zoom_ctl }}
   </div>
   <figure class="pcm-uam-scan-figure pcm-classnotes-visual-panel" data-panel="cleaned">
     {% if include.cleaned_missing == true %}
@@ -58,9 +70,75 @@
 })();
 </script>
 {% else %}
-<figure class="pcm-uam-scan-figure">
-  {% if include.href %}<a href="{{ include.href }}">{% endif %}
-  <img class="pcm-uam-scan-img" src="{{ include.scan_img }}" alt="{{ include.alt }}" loading="{{ scan_loading }}" decoding="async" />
-  {% if include.href %}</a>{% endif %}
-</figure>
+<div class="pcm-scan-zoomable" data-pcm-scan-zoom>
+  <div class="pcm-scan-toolbar pcm-scan-toolbar--zoom-only">
+{{ pcm_scan_zoom_ctl }}
+  </div>
+  <figure class="pcm-uam-scan-figure">
+    {% if include.href %}<a href="{{ include.href }}">{% endif %}
+    <img class="pcm-uam-scan-img" src="{{ include.scan_img }}" alt="{{ include.alt }}" loading="{{ scan_loading }}" decoding="async" />
+    {% if include.href %}</a>{% endif %}
+  </figure>
+</div>
 {% endif %}
+<script>
+(function () {
+  var roots = document.querySelectorAll('[data-pcm-scan-zoom]:not([data-zoom-bound])');
+  if (!roots.length) return;
+  var KEY = 'pcm-scan-zoom';
+  var STEPS = [40, 50, 60, 70, 80, 90, 100, 125, 150, 175, 200];
+  function load() {
+    var z = 100;
+    try { z = parseInt(localStorage.getItem(KEY), 10) || 100; } catch (e) {}
+    return STEPS.indexOf(z) === -1 ? 100 : z;
+  }
+  function applyAll(z) {
+    document.querySelectorAll('[data-pcm-scan-zoom]').forEach(function (root) {
+      root.classList.toggle('is-zoomed-in', z > 100);
+      root.classList.toggle('is-zoomed', z !== 100);
+      root.querySelectorAll('.pcm-uam-scan-img').forEach(function (img) {
+        if (z === 100) {
+          img.style.removeProperty('width');
+          img.style.removeProperty('max-width');
+        } else {
+          img.style.setProperty('width', 'calc(min(100%, 1000px) * ' + (z / 100) + ')');
+          img.style.setProperty('max-width', 'none');
+        }
+      });
+      var lvl = root.querySelector('.pcm-scan-zoom-level');
+      if (lvl) lvl.textContent = z + '%';
+      var out = root.querySelector('[data-zoom="out"]');
+      var inn = root.querySelector('[data-zoom="in"]');
+      if (out) out.disabled = z <= STEPS[0];
+      if (inn) inn.disabled = z >= STEPS[STEPS.length - 1];
+    });
+  }
+  function step(dir) {
+    var i = STEPS.indexOf(load());
+    var z = dir === 'fit' ? 100 : STEPS[Math.max(0, Math.min(STEPS.length - 1, i + (dir === 'in' ? 1 : -1)))];
+    try { localStorage.setItem(KEY, String(z)); } catch (e) {}
+    applyAll(z);
+  }
+  roots.forEach(function (root) {
+    root.setAttribute('data-zoom-bound', '1');
+    root.querySelectorAll('.pcm-scan-zoom-btn').forEach(function (btn) {
+      btn.addEventListener('click', function () { step(btn.getAttribute('data-zoom')); });
+    });
+  });
+  applyAll(load());
+  if (!window.__pcmScanZoomKeys) {
+    window.__pcmScanZoomKeys = true;
+    document.addEventListener('keydown', function (e) {
+      if (e.metaKey || e.ctrlKey || e.altKey) return;
+      var t = e.target;
+      if (t && (t.isContentEditable || /^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName))) return;
+      if (!document.querySelector('[data-pcm-scan-zoom]')) return;
+      if (e.key === '+' || e.key === '=') step('in');
+      else if (e.key === '-' || e.key === '_') step('out');
+      else if (e.key === '0') step('fit');
+      else return;
+      e.preventDefault();
+    });
+  }
+})();
+</script>

@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="312" viewBox="24.0 14.0 512 312" font-family="Georgia, 'Times New Roman', serif" role="img" aria-label="Elliptical orbit with Sun at focus F1, planet P, and hatched area swept by the radius vector">
+  <title>Elliptical orbit with Sun at focus F1, planet P, and hatched area swept by the radius vector</title><rect x="24.0" y="14.0" width="512" height="312" fill="white" /><defs>
+    <marker id="arr31" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 Z" fill="#334155" />
+    </marker>
+    <pattern id="hatch31" patternUnits="userSpaceOnUse" width="6" height="6" patternTransform="rotate(40)">
+      <line x1="0" y1="0" x2="0" y2="6" stroke="#64748b" stroke-width="1.2" />
+    </pattern>
+  <marker id="arr31_94a3b8" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 Z" fill="#94a3b8" />
+    </marker><marker id="arr31_059669" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 Z" fill="#059669" />
+    </marker></defs>
+  <line x1="40" y1="170" x2="520" y2="170" stroke="#94a3b8" stroke-width="1.4" marker-end="url(#arr31_94a3b8)" />
+  <line x1="280" y1="310" x2="280" y2="30" stroke="#94a3b8" stroke-width="1.4" />
+  
+  <ellipse cx="280" cy="170" rx="200" ry="110" fill="none" stroke="#1e3a5f" stroke-width="2" />
+  
+  <circle cx="113" cy="170" r="5" fill="#0f172a" />
+  <text x="113" y="155" text-anchor="middle" font-size="19.5" font-style="italic" fill="#0f172a">S</text>
+  <text x="113" y="195" text-anchor="middle" font-size="19" font-style="italic" fill="#334155">F<tspan baseline-shift="sub" font-size="13">1</tspan></text>
+  
+  <circle cx="420" cy="95" r="4.5" fill="#0f172a" />
+  <text x="435" y="88" font-size="19.5" font-style="italic" fill="#0f172a">P</text>
+  
+  <path d="M113,170 L400,88 A200,110 0 0,1 440,115 Z" fill="url(#hatch31)" stroke="#1e3a5f" stroke-width="1.5" />
+  <line x1="113" y1="170" x2="420" y2="95" stroke="#1e3a5f" stroke-width="1.6" />
+  <line x1="113" y1="170" x2="450" y2="120" stroke="#1e3a5f" stroke-width="1.6" />
+  
+  <path d="M430,100 Q448,115 452,135" fill="none" stroke="#059669" stroke-width="2" marker-end="url(#arr31_059669)" />
+</svg>

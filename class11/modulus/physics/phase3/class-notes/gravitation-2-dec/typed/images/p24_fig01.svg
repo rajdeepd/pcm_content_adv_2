@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="234" viewBox="23.0 23.0 256 234" font-family="Georgia, 'Times New Roman', serif" role="img" aria-label="Spherical shell of radius R with Vi on the surface and Vf inside">
+  <title>Spherical shell of radius R with Vi on the surface and Vf inside</title><rect x="23.0" y="23.0" width="256" height="234" fill="white" /><defs>
+    <marker id="arr" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto-start-reverse">
+      <path d="M0,1.2 L9,5 L0,8.8 Z" fill="#334155" />
+    </marker>
+    <marker id="arrG" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto-start-reverse">
+      <path d="M0,1.2 L9,5 L0,8.8 Z" fill="#059669" />
+    </marker>
+    <style>.halo {{ stroke:#fff; stroke-width:5px; paint-order:stroke fill; stroke-linejoin:round; }}</style>
+  <marker id="arr_64748b" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto-start-reverse">
+      <path d="M0,1.2 L9,5 L0,8.8 Z" fill="#64748b" />
+    </marker></defs>
+
+  <circle cx="140" cy="140" r="100" fill="none" stroke="#334155" stroke-width="2" />
+  <circle cx="140" cy="140" r="3" fill="#334155" />
+  <text class="halo" x="118" y="155" font-size="19" font-style="italic" fill="#0f172a">x</text>
+  <line x1="140" y1="140" x2="240" y2="140" stroke="#334155" stroke-width="1.5" />
+  <circle cx="240" cy="140" r="3.5" fill="#0f172a" />
+  <text class="halo" x="246" y="132" font-size="19" font-style="italic" fill="#0f172a">V<tspan baseline-shift="sub" font-size="13.8">i</tspan></text>
+  <circle cx="195" cy="140" r="3.5" fill="#0f172a" />
+  <text class="halo" x="188" y="128" font-size="19" font-style="italic" fill="#0f172a">V<tspan baseline-shift="sub" font-size="13.8">f</tspan></text>
+  <line x1="140" y1="155" x2="240" y2="155" stroke="#64748b" stroke-width="1.2" marker-start="url(#arr_64748b)" marker-end="url(#arr_64748b)" />
+  <text class="halo" x="180" y="175" font-size="19.5" font-style="italic" fill="#0f172a">R</text>
+</svg>

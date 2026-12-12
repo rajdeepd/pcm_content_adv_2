@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="398" height="319" viewBox="22.0 6.0 398 319" font-family="Georgia, 'Times New Roman', serif" role="img" aria-label="Point mass m1 with forces toward m2, m3, m4 at distances r12, r13, r14">
+  <title>Point mass m1 with forces toward m2, m3, m4 at distances r12, r13, r14</title><rect x="22.0" y="6.0" width="398" height="319" fill="white" /><defs>
+    <marker id="arr" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto-start-reverse">
+      <path d="M0,1.2 L9,5 L0,8.8 Z" fill="#334155" />
+    </marker>
+    <marker id="arrB" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto-start-reverse">
+      <path d="M0,1.2 L9,5 L0,8.8 Z" fill="#1d4ed8" />
+    </marker>
+    <style>.halo { stroke:#fff; stroke-width:5px; paint-order:stroke fill; stroke-linejoin:round; }</style>
+  <marker id="arr_b91c1c" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto-start-reverse">
+      <path d="M0,1.2 L9,5 L0,8.8 Z" fill="#b91c1c" />
+    </marker></defs>
+  <rect x="70" y="40" width="22" height="22" fill="#dbeafe" stroke="#1e40af" stroke-width="1.8" />
+  <text class="halo" x="50" y="35" font-size="20.8" font-style="italic" fill="#0f172a">m<tspan baseline-shift="sub" font-size="15.0">1</tspan></text>
+  <circle cx="360" cy="51" r="12" fill="#dbeafe" stroke="#1e40af" stroke-width="1.8" />
+  <text class="halo" x="375" y="40" font-size="20.8" font-style="italic" fill="#0f172a">m<tspan baseline-shift="sub" font-size="15.0">2</tspan></text>
+  <circle cx="300" cy="240" r="12" fill="#dbeafe" stroke="#1e40af" stroke-width="1.8" />
+  <text class="halo" x="315" y="265" font-size="20.8" font-style="italic" fill="#0f172a">m<tspan baseline-shift="sub" font-size="15.0">3</tspan></text>
+  <circle cx="81" cy="280" r="12" fill="#dbeafe" stroke="#1e40af" stroke-width="1.8" />
+  <text class="halo" x="40" y="300" font-size="20.8" font-style="italic" fill="#0f172a">m<tspan baseline-shift="sub" font-size="15.0">4</tspan></text>
+  <line x1="92" y1="51" x2="348" y2="51" stroke="#334155" stroke-width="1.6" />
+  <line x1="81" y1="62" x2="81" y2="268" stroke="#334155" stroke-width="1.6" />
+  <line x1="92" y1="62" x2="290" y2="230" stroke="#334155" stroke-width="1.6" />
+  <path d="M92,51 L81,62 L92,62 Z" fill="none" stroke="#64748b" stroke-width="1.2" />
+  <line x1="110" y1="51" x2="200" y2="51" stroke="#b91c1c" stroke-width="2.2" marker-end="url(#arr_b91c1c)" />
+  <text class="halo" x="145" y="42" font-size="19.5" font-style="italic" fill="#b91c1c">F<tspan baseline-shift="sub" font-size="13.8">12</tspan></text>
+  <text class="halo" x="210" y="42" font-size="19" font-style="italic" fill="#0f172a">r<tspan baseline-shift="sub" font-size="13.8">12</tspan></text>
+  <text class="halo" x="50" y="180" font-size="19" font-style="italic" fill="#0f172a">r<tspan baseline-shift="sub" font-size="13.8">14</tspan></text>
+  <text class="halo" x="200" y="160" font-size="19" font-style="italic" fill="#0f172a">r<tspan baseline-shift="sub" font-size="13.8">13</tspan></text>
+
+</svg>

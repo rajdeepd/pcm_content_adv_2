@@ -1,0 +1,107 @@
+- name: "1. Newton's law and g"
+  book: "1–2"
+  start: 1
+  end: 2
+  sections:
+    - name: "Newton's law of gravitation"
+      book: "1"
+      start: 1
+      end: 1
+    - name: "g near Earth's surface"
+      book: "2"
+      start: 2
+      end: 2
+- name: "2. Point masses — force and field"
+  book: "3–6"
+  start: 3
+  end: 6
+  sections:
+    - name: "Force due to a group of point masses"
+      book: "3–4"
+      start: 3
+      end: 4
+    - name: "Gravitational field"
+      book: "5–6"
+      start: 5
+      end: 6
+- name: "3. Continuous distributions — rod and ring"
+  book: "7–11"
+  start: 7
+  end: 11
+  sections:
+    - name: "Field of a uniform rod"
+      book: "7–9"
+      start: 7
+      end: 9
+    - name: "Field of a ring on its axis"
+      book: "10–11"
+      start: 10
+      end: 11
+- name: "4. Shell, sphere and variation of g"
+  book: "12–17"
+  start: 12
+  end: 17
+  sections:
+    - name: "Ring, rod, shell and solid sphere"
+      book: "12–14"
+      start: 12
+      end: 14
+    - name: "g with height and depth"
+      book: "15–16"
+      start: 15
+      end: 16
+    - name: "Effect of Earth's rotation on g"
+      book: "17"
+      start: 17
+      end: 17
+- name: "5. Potential energy and potential"
+  book: "18–26"
+  start: 18
+  end: 26
+  sections:
+    - name: "Potential energy of point-mass systems"
+      book: "18–19"
+      start: 18
+      end: 19
+    - name: "Gravitational potential"
+      book: "20–22"
+      start: 20
+      end: 22
+    - name: "Field–potential relation; shell and sphere"
+      book: "23–26"
+      start: 23
+      end: 26
+- name: "6. Escape, orbit and Kepler"
+  book: "27–32"
+  start: 27
+  end: 32
+  sections:
+    - name: "Energy conservation and escape velocity"
+      book: "27–28"
+      start: 27
+      end: 28
+    - name: "Orbital velocity and satellite energy"
+      book: "29"
+      start: 29
+      end: 29
+    - name: "Kepler's laws"
+      book: "30–32"
+      start: 30
+      end: 32
+- name: "7. Trajectories, binary star and cavity"
+  book: "33–39"
+  start: 33
+  end: 39
+  sections:
+    - name: "Trajectory for different launch speeds"
+      book: "33–35"
+      start: 33
+      end: 35
+    - name: "Binary star system"
+      book: "36–37"
+      start: 36
+      end: 37
+    - name: "Field inside a spherical cavity"
+      book: "38–39"
+      start: 38
+      end: 39

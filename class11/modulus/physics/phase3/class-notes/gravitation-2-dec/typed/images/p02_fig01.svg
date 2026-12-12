@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="346" height="538" viewBox="7.0 -5.0 346 538" font-family="Georgia, 'Times New Roman', serif" role="img" aria-label="Ball of mass m at height h above Earth of mass M and radius R, with downward acceleration a">
+  <title>Ball of mass m at height h above Earth of mass M and radius R, with downward acceleration a</title><rect x="7.0" y="-5.0" width="346" height="538" fill="white" /><defs>
+    <marker id="arr" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto-start-reverse">
+      <path d="M0,1.2 L9,5 L0,8.8 Z" fill="#334155" />
+    </marker>
+    <marker id="arrB" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto-start-reverse">
+      <path d="M0,1.2 L9,5 L0,8.8 Z" fill="#1d4ed8" />
+    </marker>
+    <style>.halo { stroke:#fff; stroke-width:5px; paint-order:stroke fill; stroke-linejoin:round; }</style>
+  <marker id="arr_059669" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto-start-reverse">
+      <path d="M0,1.2 L9,5 L0,8.8 Z" fill="#059669" />
+    </marker><marker id="arr_334155" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto-start-reverse">
+      <path d="M0,1.2 L9,5 L0,8.8 Z" fill="#334155" />
+    </marker></defs>
+  <text class="halo" x="180" y="28" text-anchor="middle" font-size="19" fill="#334155">ball</text>
+  <circle cx="180" cy="70" r="22" fill="#bfdbfe" stroke="#1e40af" stroke-width="2" />
+  <text class="halo" x="180" y="76" text-anchor="middle" font-size="23.4" font-style="italic" fill="#0f172a">m</text>
+  <line x1="180" y1="95" x2="180" y2="150" stroke="#059669" stroke-width="2.4" marker-end="url(#arr_059669)" />
+  <text class="halo" x="198" y="130" font-size="22.1" font-style="italic" fill="#059669">a</text>
+  <line x1="250" y1="92" x2="250" y2="200" stroke="#334155" stroke-width="1.4" marker-start="url(#arr_334155)" marker-end="url(#arr_334155)" />
+  <text class="halo" x="268" y="155" font-size="23.4" font-style="italic" fill="#0f172a">h</text>
+  <circle cx="180" cy="360" r="155" fill="#bfdbfe" stroke="#1e40af" stroke-width="2.2" />
+  <circle cx="180" cy="360" r="3.5" fill="#0f172a" />
+  <line x1="180" y1="360" x2="180" y2="210" stroke="#334155" stroke-width="1.8" marker-end="url(#arr_334155)" />
+  <text class="halo" x="198" y="290" font-size="23.4" font-style="italic" fill="#0f172a">R</text>
+  <text class="halo" x="180" y="370" text-anchor="middle" font-size="28.6" font-style="italic" fill="#0f172a">M</text>
+  <text class="halo" x="180" y="495" text-anchor="middle" font-size="19.5" fill="#1e40af">Earth</text>
+
+</svg>

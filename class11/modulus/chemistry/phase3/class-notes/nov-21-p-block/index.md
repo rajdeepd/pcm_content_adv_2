@@ -15,7 +15,7 @@ has_children: true
 
 *Book 21 Nov 2026 chem notes · 21 Nov – 2 Dec 2026*
 
-Two topics in one book, plus the stereochemistry wrap after optical isomerism. **$p$-Block** (pp. 1–13) is groups 13 to 18 through boron. **Isomerism** (pp. 14–18) is D/L, erythro/threo and R/S — listed on the [Isomerism TOC]({{ '/class11/modulus/chemistry/phase3/class-notes/isomerism/' | relative_url }}). **GOC** (pp. 19–73) is bond fission, intermediates, the inductive effect, resonance, the mesomeric effect and acid–base strength. Typed pages 19–25 are done; pages 14–18 and 26–73 are still TODO. The scan is the cleaned sheet. **Raw image** opens the earlier photo.
+Two topics in one book, plus the stereochemistry wrap after optical isomerism. **$p$-Block** (pp. 1–13) is groups 13 to 18 through boron. **Isomerism** (pp. 14–18) is D/L, erythro/threo and R/S — listed on the [Isomerism TOC]({{ '/class11/modulus/chemistry/phase3/class-notes/isomerism/' | relative_url }}). **GOC** (pp. 19–73) is bond fission, intermediates, the inductive effect, resonance, the mesomeric effect and acid–base strength. GOC pages 19–73 are typed; pages 14–18 are still TODO. The scan is the cleaned sheet. **Raw image** opens the earlier photo.
 
 {% include pcm_chem_notes_scan.html page=1 total=73 title="p-Block and GOC" base="/class11/modulus/chemistry/phase3/class-notes/nov-21-p-block" topics="chem_classnotes_nov21_pblock_topics" cleaned=true %}
 
@@ -37,7 +37,7 @@ D/L, erythro/threo, prochiral, pseudo-chiral, R/S (pp. 14–18). Listed on the [
 
 ### GOC
 
-Bond fission, reaction intermediates, inductive effect, resonance, mesomeric effect, and acid–base strength (pp. 19–73). [GOC TOC →]({{ '/class11/modulus/chemistry/phase3/class-notes/goc/' | relative_url }}). Typed pages 19–25 are done; 26–73 are TODO.
+Bond fission, reaction intermediates, inductive effect, resonance, mesomeric effect, and acid–base strength (pp. 19–73). [GOC TOC →]({{ '/class11/modulus/chemistry/phase3/class-notes/goc/' | relative_url }}). All typed (pp. 19–73).
 
 {% include pcm_chem_classnotes_filtered_toc.html topics="chem_classnotes_nov21_pblock_topics" section="goc" base="/class11/modulus/chemistry/phase3/class-notes/nov-21-p-block" typed_todo=true %}
 

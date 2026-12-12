@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 240" width="540" height="240">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <polygon points="70.0,76.0 99.4,93.0 99.4,127.0 70.0,144.0 40.6,127.0 40.6,93.0" fill="none" stroke="#1a1a1a" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+  <line x1="73.8" y1="85.0" x2="89.8" y2="94.2" stroke="#1a1a1a" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="89.8" y1="125.8" x2="73.8" y2="135.0" stroke="#1a1a1a" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="46.4" y1="119.2" x2="46.4" y2="100.8" stroke="#1a1a1a" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="70.0" y1="76.0" x2="70.0" y2="56.0" stroke="#1a1a1a" stroke-width="1.6" stroke-linecap="round"/>
+  <text x="35.0" y="50.0" font-family="Times New Roman, Times, serif" font-size="19" fill="#1a1a1a" text-anchor="start"><tspan>O=C−OH</tspan></text>
+  <polygon points="270.0,76.0 299.4,93.0 299.4,127.0 270.0,144.0 240.6,127.0 240.6,93.0" fill="none" stroke="#1a1a1a" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+  <line x1="273.8" y1="85.0" x2="289.8" y2="94.2" stroke="#1a1a1a" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="289.8" y1="125.8" x2="273.8" y2="135.0" stroke="#1a1a1a" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="246.4" y1="119.2" x2="246.4" y2="100.8" stroke="#1a1a1a" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="270.0" y1="76.0" x2="270.0" y2="56.0" stroke="#1a1a1a" stroke-width="1.6" stroke-linecap="round"/>
+  <text x="235.0" y="50.0" font-family="Times New Roman, Times, serif" font-size="19" fill="#1a1a1a" text-anchor="start"><tspan>O=C−OH</tspan></text>
+  <polygon points="460.0,76.0 489.4,93.0 489.4,127.0 460.0,144.0 430.6,127.0 430.6,93.0" fill="none" stroke="#1a1a1a" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+  <line x1="463.8" y1="85.0" x2="479.8" y2="94.2" stroke="#1a1a1a" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="479.8" y1="125.8" x2="463.8" y2="135.0" stroke="#1a1a1a" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="436.4" y1="119.2" x2="436.4" y2="100.8" stroke="#1a1a1a" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="460.0" y1="76.0" x2="460.0" y2="56.0" stroke="#1a1a1a" stroke-width="1.6" stroke-linecap="round"/>
+  <text x="425.0" y="50.0" font-family="Times New Roman, Times, serif" font-size="19" fill="#1a1a1a" text-anchor="start"><tspan>O=C−OH</tspan></text>
+  <line x1="70.0" y1="144.0" x2="70.0" y2="166.0" stroke="#1a1a1a" stroke-width="1.6" stroke-linecap="round"/>
+  <text x="76.0" y="184.0" font-family="Times New Roman, Times, serif" font-size="20" fill="#1a1a1a" text-anchor="middle"><tspan>NO</tspan><tspan dy="6.4" font-size="14.0">2</tspan></text>
+  <path d="M46.0,194.0 Q70.0,218.0 94.0,194.0" fill="none" stroke="#1a1a1a" stroke-width="1.3" stroke-linecap="round"/>
+  <text x="70.0" y="230.0" font-family="Times New Roman, Times, serif" font-size="20" fill="#1a1a1a" text-anchor="middle"><tspan font-style="italic">−M, −I</tspan></text>
+  <text x="170.0" y="118.0" font-family="Times New Roman, Times, serif" font-size="28" fill="#1a1a1a" text-anchor="middle"><tspan>&gt;</tspan></text>
+  <text x="370.0" y="118.0" font-family="Times New Roman, Times, serif" font-size="28" fill="#1a1a1a" text-anchor="middle"><tspan>&gt;</tspan></text>
+  <line x1="460.0" y1="144.0" x2="460.0" y2="166.0" stroke="#1a1a1a" stroke-width="1.6" stroke-linecap="round"/>
+  <text x="453.0" y="184.0" font-family="Times New Roman, Times, serif" font-size="20" fill="#1a1a1a" text-anchor="start"><tspan>O−CH</tspan><tspan dy="6.4" font-size="14.0">3</tspan></text>
+  <circle cx="456.0" cy="191.0" r="1.8" fill="#1a1a1a"/>
+  <circle cx="464.0" cy="191.0" r="1.8" fill="#1a1a1a"/>
+  <path d="M438.0,194.0 Q461.0,218.0 484.0,194.0" fill="none" stroke="#1a1a1a" stroke-width="1.3" stroke-linecap="round"/>
+  <text x="470.0" y="230.0" font-family="Times New Roman, Times, serif" font-size="20" fill="#1a1a1a" text-anchor="middle"><tspan font-style="italic">+M, −I</tspan></text>
+</svg>

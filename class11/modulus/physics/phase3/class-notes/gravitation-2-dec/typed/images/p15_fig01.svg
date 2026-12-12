@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="319" viewBox="52.0 29.0 256 319" font-family="Georgia, 'Times New Roman', serif" role="img" aria-label="Earth of mass M and radius R with a test mass m at height h above the surface">
+  <title>Earth of mass M and radius R with a test mass m at height h above the surface</title><rect x="52.0" y="29.0" width="256" height="319" fill="white" /><defs>
+    <marker id="arr" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto-start-reverse">
+      <path d="M0,1.2 L9,5 L0,8.8 Z" fill="#334155" />
+    </marker>
+    <marker id="arrB" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto-start-reverse">
+      <path d="M0,1.2 L9,5 L0,8.8 Z" fill="#1d4ed8" />
+    </marker>
+    <marker id="arrG" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto-start-reverse">
+      <path d="M0,1.2 L9,5 L0,8.8 Z" fill="#059669" />
+    </marker>
+    <pattern id="hatch" patternUnits="userSpaceOnUse" width="6" height="6" patternTransform="rotate(40)">
+      <line x1="0" y1="0" x2="0" y2="6" stroke="#93c5fd" stroke-width="1.2" />
+    </pattern>
+    <style>.halo { stroke:#fff; stroke-width:5px; paint-order:stroke fill; stroke-linejoin:round; }</style>
+  <marker id="arr_334155" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto-start-reverse">
+      <path d="M0,1.2 L9,5 L0,8.8 Z" fill="#334155" />
+    </marker></defs>
+  <circle cx="180" cy="220" r="110" fill="#dbeafe" stroke="#1e40af" stroke-width="2.3" />
+  <circle cx="180" cy="220" r="3.5" fill="#0f172a" />
+  <text class="halo" x="200" y="180" font-size="20.8" font-style="italic" fill="#0f172a">M</text>
+  <text class="halo" x="155" y="290" font-size="19" fill="#334155">Earth</text>
+  <line x1="180" y1="220" x2="110" y2="300" stroke="#334155" stroke-width="1.6" marker-end="url(#arr_334155)" />
+  <text class="halo" x="95" y="320" font-size="20.8" font-style="italic" fill="#0f172a">R</text>
+  
+  <line x1="180" y1="110" x2="180" y2="55" stroke="#64748b" stroke-width="1.4" stroke-dasharray="4 3" />
+  <line x1="165" y1="55" x2="195" y2="55" stroke="#0f172a" stroke-width="2" />
+  <text class="halo" x="205" y="58" font-size="19.5" font-style="italic" fill="#0f172a">m</text>
+  <text class="halo" x="192" y="90" font-size="19.5" font-style="italic" fill="#0f172a">h</text>
+  <line x1="205" y1="55" x2="205" y2="110" stroke="#334155" stroke-width="1.2" marker-start="url(#arr_334155)" marker-end="url(#arr_334155)" />
+</svg>

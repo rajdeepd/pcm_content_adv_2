@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 870 225" width="870" height="225">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <text x="28.0" y="128.0" font-family="Times New Roman, Times, serif" font-size="26" fill="#1a1a1a" text-anchor="middle" xml:space="preserve"><tspan>X</tspan></text>
+  <line x1="48.0" y1="120.0" x2="92.0" y2="120.0" stroke="#1a1a1a" stroke-width="1.6" stroke-linecap="round"/>
+  <text x="110.0" y="128.0" font-family="Times New Roman, Times, serif" font-size="26" fill="#1a1a1a" text-anchor="middle" xml:space="preserve"><tspan>N</tspan></text>
+  <path d="M0,0 C-20.0,-25.2 -19.0,-72.0 0,-72.0 C19.0,-72.0 20.0,-25.2 0,0 Z" fill="none" stroke="#1a1a1a" stroke-width="1.5" stroke-linejoin="round" transform="translate(110.0 100.0) rotate(0)"/>
+  <path d="M0,0 C-20.0,-25.2 -19.0,-72.0 0,-72.0 C19.0,-72.0 20.0,-25.2 0,0 Z" fill="none" stroke="#1a1a1a" stroke-width="1.5" stroke-linejoin="round" transform="translate(110.0 142.0) rotate(180)"/>
+  <path d="M0,0 C-18.0,-27.3 -17.1,-78.0 0,-78.0 C17.1,-78.0 18.0,-27.3 0,0 Z" fill="none" stroke="#1a1a1a" stroke-width="1.5" stroke-linejoin="round" transform="translate(126.0 106.0) rotate(70)"/>
+  <text x="171.4" y="95.1" font-family="Times New Roman, Times, serif" font-size="16" fill="#1a1a1a" text-anchor="middle" xml:space="preserve" font-style="italic"><tspan>1↑</tspan></text>
+  <path d="M0,0 C-18.0,-27.3 -17.1,-78.0 0,-78.0 C17.1,-78.0 18.0,-27.3 0,0 Z" fill="none" stroke="#1a1a1a" stroke-width="1.5" stroke-linejoin="round" transform="translate(126.0 132.0) rotate(105)"/>
+  <text x="172.7" y="150.1" font-family="Times New Roman, Times, serif" font-size="16" fill="#1a1a1a" text-anchor="middle" xml:space="preserve" font-style="italic"><tspan>1↓</tspan></text>
+  <line x1="212.0" y1="72.0" x2="242.0" y2="72.0" stroke="#1a1a1a" stroke-width="1.6" stroke-linecap="round"/>
+  <polygon points="250.0,72.0 241.0,75.4 241.0,68.6" fill="#1a1a1a" stroke="#1a1a1a" stroke-width="0"/>
+  <text x="258.0" y="80.0" font-family="Times New Roman, Times, serif" font-size="24" fill="#1a1a1a" text-anchor="start" xml:space="preserve"><tspan>sp</tspan><tspan font-size="16.3" dy="-9.1">2</tspan><tspan dy="9.1">​</tspan></text>
+  <line x1="212.0" y1="140.0" x2="242.0" y2="140.0" stroke="#1a1a1a" stroke-width="1.6" stroke-linecap="round"/>
+  <polygon points="250.0,140.0 241.0,143.4 241.0,136.6" fill="#1a1a1a" stroke="#1a1a1a" stroke-width="0"/>
+  <text x="258.0" y="148.0" font-family="Times New Roman, Times, serif" font-size="24" fill="#1a1a1a" text-anchor="start" xml:space="preserve"><tspan>sp</tspan><tspan font-size="16.3" dy="-9.1">2</tspan><tspan dy="9.1">​</tspan></text>
+  <line x1="432.0" y1="0.0" x2="432.0" y2="225.0" stroke="#1a1a1a" stroke-width="1.6" stroke-linecap="round"/>
+  <text x="516.0" y="128.0" font-family="Times New Roman, Times, serif" font-size="26" fill="#1a1a1a" text-anchor="middle" xml:space="preserve"><tspan>X</tspan></text>
+  <line x1="536.0" y1="120.0" x2="580.0" y2="120.0" stroke="#1a1a1a" stroke-width="1.6" stroke-linecap="round"/>
+  <text x="600.0" y="128.0" font-family="Times New Roman, Times, serif" font-size="26" fill="#1a1a1a" text-anchor="middle" xml:space="preserve"><tspan>N</tspan></text>
+  <path d="M0,0 C-20.0,-25.2 -19.0,-72.0 0,-72.0 C19.0,-72.0 20.0,-25.2 0,0 Z" fill="none" stroke="#1a1a1a" stroke-width="1.5" stroke-linejoin="round" transform="translate(600.0 100.0) rotate(0)"/>
+  <text x="600.0" y="61.0" font-family="Times New Roman, Times, serif" font-size="16" fill="#1a1a1a" text-anchor="middle" xml:space="preserve" font-style="italic"><tspan>1</tspan></text>
+  <path d="M0,0 C-18.0,-25.2 -17.1,-72.0 0,-72.0 C17.1,-72.0 18.0,-25.2 0,0 Z" fill="none" stroke="#1a1a1a" stroke-width="1.5" stroke-linejoin="round" transform="translate(616.0 104.0) rotate(40)"/>
+  <text x="644.7" y="75.4" font-family="Times New Roman, Times, serif" font-size="16" fill="#1a1a1a" text-anchor="middle" xml:space="preserve" font-style="italic"><tspan>1</tspan></text>
+  <path d="M0,0 C-20.0,-26.2 -19.0,-75.0 0,-75.0 C19.0,-75.0 20.0,-26.2 0,0 Z" fill="none" stroke="#1a1a1a" stroke-width="1.5" stroke-linejoin="round" transform="translate(590.0 142.0) rotate(200)"/>
+  <path d="M0,0 C-20.0,-26.2 -19.0,-75.0 0,-75.0 C19.0,-75.0 20.0,-26.2 0,0 Z" fill="none" stroke="#1a1a1a" stroke-width="1.5" stroke-linejoin="round" transform="translate(612.0 142.0) rotate(168)"/>
+  <path d="M0,0 C-22.0,-31.5 -20.9,-90.0 0,-90.0 C20.9,-90.0 22.0,-31.5 0,0 Z" fill="none" stroke="#1a1a1a" stroke-width="1.5" stroke-linejoin="round" transform="translate(618.0 120.0) rotate(90)"/>
+  <text x="673.8" y="126.3" font-family="Times New Roman, Times, serif" font-size="18" fill="#1a1a1a" text-anchor="middle" xml:space="preserve"><tspan>↑↓</tspan></text>
+  <line x1="740.0" y1="120.0" x2="774.0" y2="120.0" stroke="#1a1a1a" stroke-width="1.6" stroke-linecap="round"/>
+  <polygon points="782.0,120.0 773.0,123.4 773.0,116.6" fill="#1a1a1a" stroke="#1a1a1a" stroke-width="0"/>
+  <text x="790.0" y="128.0" font-family="Times New Roman, Times, serif" font-size="24" fill="#1a1a1a" text-anchor="start" xml:space="preserve"><tspan>sp</tspan></text>
+</svg>

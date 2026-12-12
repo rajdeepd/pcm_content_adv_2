@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="318" height="245" viewBox="78.0 27.0 318 245" font-family="Georgia, 'Times New Roman', serif" role="img" aria-label="Ring of mass M and radius R; axial point at distance x; element dm at distance r from the point">
+  <title>Ring of mass M and radius R; axial point at distance x; element dm at distance r from the point</title><rect x="78.0" y="27.0" width="318" height="245" fill="white" /><defs>
+    <marker id="arr" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto-start-reverse">
+      <path d="M0,1.2 L9,5 L0,8.8 Z" fill="#334155" />
+    </marker>
+    <marker id="arrG" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto-start-reverse">
+      <path d="M0,1.2 L9,5 L0,8.8 Z" fill="#059669" />
+    </marker>
+    <style>.halo {{ stroke:#fff; stroke-width:5px; paint-order:stroke fill; stroke-linejoin:round; }}</style>
+  <marker id="arr_334155" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto-start-reverse">
+      <path d="M0,1.2 L9,5 L0,8.8 Z" fill="#334155" />
+    </marker></defs>
+
+  <ellipse cx="160" cy="160" rx="28" ry="95" fill="none" stroke="#334155" stroke-width="2" />
+  <text class="halo" x="95" y="90" font-size="19.5" font-style="italic" fill="#0f172a">M</text>
+  
+  <circle cx="160" cy="65" r="6" fill="#0f172a" />
+  <text class="halo" x="172" y="58" font-size="19" font-style="italic" fill="#0f172a">dm</text>
+  
+  <line x1="160" y1="160" x2="380" y2="160" stroke="#64748b" stroke-width="1.5" stroke-dasharray="4 3" />
+  <circle cx="320" cy="160" r="4" fill="#334155" />
+  
+  <line x1="160" y1="160" x2="160" y2="65" stroke="#334155" stroke-width="1.5" />
+  <text class="halo" x="130" y="120" font-size="19.5" font-style="italic" fill="#0f172a">R</text>
+  
+  <line x1="160" y1="175" x2="320" y2="175" stroke="#334155" stroke-width="1.2" marker-start="url(#arr_334155)" marker-end="url(#arr_334155)" />
+  <text class="halo" x="230" y="195" font-size="19.5" font-style="italic" fill="#0f172a">x</text>
+  
+  <line x1="160" y1="65" x2="320" y2="160" stroke="#059669" stroke-width="1.8" />
+  <text class="halo" x="250" y="100" font-size="19.5" font-style="italic" fill="#059669">r</text>
+</svg>

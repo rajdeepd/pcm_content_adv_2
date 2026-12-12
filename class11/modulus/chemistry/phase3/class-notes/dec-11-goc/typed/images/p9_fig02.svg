@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 823 187" width="823" height="187">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <polygon points="65.0,16.0 111.8,43.0 111.8,97.0 65.0,124.0 18.2,97.0 18.2,43.0" fill="none" stroke="#1a1a1a" stroke-width="1.6" stroke-linejoin="round"/>
+  <line x1="71.0" y1="30.3" x2="96.4" y2="44.9" stroke="#1a1a1a" stroke-width="1.5" stroke-linecap="round"/>
+  <circle cx="65.0" cy="158.0" r="15" fill="none" stroke="#1a1a1a" stroke-width="1.2"/>
+  <text x="65.0" y="165.3" font-family="Times New Roman, Times, serif" font-size="22" fill="#1a1a1a" text-anchor="middle" font-style="italic"><tspan>a</tspan></text>
+  <polygon points="300.0,16.0 346.8,43.0 346.8,97.0 300.0,124.0 253.2,97.0 253.2,43.0" fill="none" stroke="#1a1a1a" stroke-width="1.6" stroke-linejoin="round"/>
+  <line x1="306.0" y1="30.3" x2="331.4" y2="44.9" stroke="#1a1a1a" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="331.4" y1="95.1" x2="306.0" y2="109.7" stroke="#1a1a1a" stroke-width="1.5" stroke-linecap="round"/>
+  <circle cx="300.0" cy="158.0" r="15" fill="none" stroke="#1a1a1a" stroke-width="1.2"/>
+  <text x="300.0" y="165.3" font-family="Times New Roman, Times, serif" font-size="22" fill="#1a1a1a" text-anchor="middle" font-style="italic"><tspan>b</tspan></text>
+  <polygon points="520.0,16.0 566.8,43.0 566.8,97.0 520.0,124.0 473.2,97.0 473.2,43.0" fill="none" stroke="#1a1a1a" stroke-width="1.6" stroke-linejoin="round"/>
+  <line x1="526.0" y1="30.3" x2="551.4" y2="44.9" stroke="#1a1a1a" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="514.0" y1="109.7" x2="488.6" y2="95.1" stroke="#1a1a1a" stroke-width="1.5" stroke-linecap="round"/>
+  <circle cx="520.0" cy="158.0" r="15" fill="none" stroke="#1a1a1a" stroke-width="1.2"/>
+  <text x="520.0" y="165.3" font-family="Times New Roman, Times, serif" font-size="22" fill="#1a1a1a" text-anchor="middle" font-style="italic"><tspan>c</tspan></text>
+  <polygon points="735.0,16.0 781.8,43.0 781.8,97.0 735.0,124.0 688.2,97.0 688.2,43.0" fill="none" stroke="#1a1a1a" stroke-width="1.6" stroke-linejoin="round"/>
+  <line x1="741.0" y1="30.3" x2="766.4" y2="44.9" stroke="#1a1a1a" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="766.4" y1="95.1" x2="741.0" y2="109.7" stroke="#1a1a1a" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="697.6" y1="84.7" x2="697.6" y2="55.3" stroke="#1a1a1a" stroke-width="1.5" stroke-linecap="round"/>
+  <circle cx="735.0" cy="158.0" r="15" fill="none" stroke="#1a1a1a" stroke-width="1.2"/>
+  <text x="735.0" y="165.3" font-family="Times New Roman, Times, serif" font-size="22" fill="#1a1a1a" text-anchor="middle" font-style="italic"><tspan>d</tspan></text>
+</svg>

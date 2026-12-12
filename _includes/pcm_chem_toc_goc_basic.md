@@ -16,3 +16,10 @@
 - [Stability of intermediates by resonance]({{ '/class11/modulus/chemistry/phase3/class-notes/nov-21-p-block/scan/scan-page-66/' | relative_url }}) — benzylic carbocations, carbanions, free radicals
 - [Bond order and bond length]({{ '/class11/modulus/chemistry/phase3/class-notes/nov-21-p-block/scan/scan-page-70/' | relative_url }})
 - [Acidic strength of phenols and basic strength of amines]({{ '/class11/modulus/chemistry/phase3/class-notes/nov-21-p-block/scan/scan-page-71/' | relative_url }})
+- [Hyperconjugation]({{ '/class11/modulus/chemistry/phase3/class-notes/dec-11-goc/scan/scan-page-1/' | relative_url }}) — 11 Dec book: conditions, carbocation stability, +H effect, alkene and free-radical stability, bond length
+- [Heat of hydrogenation and heat of combustion]({{ '/class11/modulus/chemistry/phase3/class-notes/dec-11-goc/scan/scan-page-8/' | relative_url }})
+- [Reverse hyperconjugation (−H effect)]({{ '/class11/modulus/chemistry/phase3/class-notes/dec-11-goc/scan/scan-page-10/' | relative_url }})
+- [Electromeric effect]({{ '/class11/modulus/chemistry/phase3/class-notes/dec-11-goc/scan/scan-page-12/' | relative_url }})
+- [Aromaticity]({{ '/class11/modulus/chemistry/phase3/class-notes/dec-11-goc/scan/scan-page-13/' | relative_url }}) — Hückel's rule, aromatic, anti-aromatic and non-aromatic, heterocycles
+- [Annulenes and fused aromatics]({{ '/class11/modulus/chemistry/phase3/class-notes/dec-11-goc/scan/scan-page-17/' | relative_url }})
+- [Types of reactions]({{ '/class11/modulus/chemistry/phase3/class-notes/dec-11-goc/scan/scan-page-19/' | relative_url }}) — free-radical, electrophilic and nucleophilic substitution, addition, elimination, rearrangement, combustion, redox

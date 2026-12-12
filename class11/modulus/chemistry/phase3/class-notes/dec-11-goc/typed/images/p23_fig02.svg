@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 656 150" width="656" height="150">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <text font-family="Times New Roman, Times, serif" font-size="22" fill="#1a1a1a"><tspan x="12.0" y="84.0">CH</tspan><tspan x="42.6" y="90.2" font-size="15.0">3</tspan><tspan x="55.5" y="84.0">−</tspan></text>
+  <text font-family="Times New Roman, Times, serif" font-size="22" fill="#1a1a1a"><tspan x="77.9" y="84.0">CH</tspan><tspan x="108.5" y="90.2" font-size="15.0">2</tspan></text>
+  <ellipse cx="97.0" cy="78.0" rx="26.0" ry="19" fill="none" stroke="#1a1a1a" stroke-width="1.3"/>
+  <text font-family="Times New Roman, Times, serif" font-size="20" fill="#1a1a1a"><tspan x="79.7" y="126.0">(−1)</tspan></text>
+  <text font-family="Times New Roman, Times, serif" font-size="22" fill="#1a1a1a"><tspan x="126.0" y="84.0">− OH</tspan></text>
+  <line x1="189.7" y1="77.0" x2="307.7" y2="77.0" stroke="#1a1a1a" stroke-width="1.6" stroke-linecap="round"/>
+  <polygon points="315.7,77.0 306.7,80.6 306.7,73.4" fill="#1a1a1a"/>
+  <text font-family="Times New Roman, Times, serif" font-size="18" fill="#1a1a1a" font-style="italic"><tspan x="202.4" y="67.0">KMnO</tspan><tspan x="252.8" y="72.0" font-size="12.2">4</tspan><tspan x="259.0" y="67.0">/KOH</tspan></text>
+  <text font-family="Times New Roman, Times, serif" font-size="18" fill="#1a1a1a" font-style="italic"><tspan x="230.6" y="102.0">−2(H)</tspan></text>
+  <line x1="339.7" y1="56.0" x2="331.7" y2="56.0" stroke="#1a1a1a" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="331.7" y1="56.0" x2="331.7" y2="96.0" stroke="#1a1a1a" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="331.7" y1="96.0" x2="339.7" y2="96.0" stroke="#1a1a1a" stroke-width="1.5" stroke-linecap="round"/>
+  <text font-family="Times New Roman, Times, serif" font-size="22" fill="#1a1a1a"><tspan x="341.7" y="84.0">CH</tspan><tspan x="372.2" y="90.2" font-size="15.0">3</tspan><tspan x="385.2" y="84.0">−</tspan></text>
+  <text font-family="Times New Roman, Times, serif" font-size="22" fill="#1a1a1a"><tspan x="403.1" y="84.0">C</tspan></text>
+  <line x1="407.4" y1="62.0" x2="407.4" y2="46.0" stroke="#1a1a1a" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="413.4" y1="62.0" x2="413.4" y2="46.0" stroke="#1a1a1a" stroke-width="1.5" stroke-linecap="round"/>
+  <text font-family="Times New Roman, Times, serif" font-size="22" fill="#1a1a1a"><tspan x="402.5" y="40.0">O</tspan></text>
+  <text font-family="Times New Roman, Times, serif" font-size="22" fill="#1a1a1a"><tspan x="423.3" y="84.0">− H</tspan></text>
+  <text font-family="Times New Roman, Times, serif" font-size="20" fill="#1a1a1a"><tspan x="435.8" y="126.0">(+0)</tspan></text>
+  <line x1="463.1" y1="56.0" x2="471.1" y2="56.0" stroke="#1a1a1a" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="471.1" y1="56.0" x2="471.1" y2="96.0" stroke="#1a1a1a" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="471.1" y1="96.0" x2="463.1" y2="96.0" stroke="#1a1a1a" stroke-width="1.5" stroke-linecap="round"/>
+  <text font-family="Times New Roman, Times, serif" font-size="22" fill="#1a1a1a"><tspan x="479.1" y="84.0">→ CH</tspan><tspan x="537.1" y="90.2" font-size="15.0">3</tspan><tspan x="550.1" y="84.0">−</tspan></text>
+  <text font-family="Times New Roman, Times, serif" font-size="22" fill="#1a1a1a"><tspan x="568.0" y="84.0">C</tspan></text>
+  <line x1="572.4" y1="62.0" x2="572.4" y2="46.0" stroke="#1a1a1a" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="578.4" y1="62.0" x2="578.4" y2="46.0" stroke="#1a1a1a" stroke-width="1.5" stroke-linecap="round"/>
+  <text font-family="Times New Roman, Times, serif" font-size="22" fill="#1a1a1a"><tspan x="567.4" y="40.0">O</tspan></text>
+  <text font-family="Times New Roman, Times, serif" font-size="22" fill="#1a1a1a"><tspan x="588.2" y="84.0">− OH</tspan></text>
+</svg>

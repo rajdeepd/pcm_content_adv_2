@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 535 105" width="535" height="105">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <text x="20.0" y="52.0" font-family="Times New Roman, Times, serif" font-size="24" fill="#1a1a1a" text-anchor="start"><tspan>CH</tspan><tspan font-size="16.8" dy="7.2">2</tspan></text>
+  <line x1="66.0" y1="41.0" x2="94.0" y2="41.0" stroke="#1a1a1a" stroke-width="1.6" stroke-linecap="round"/>
+  <line x1="66.0" y1="47.0" x2="94.0" y2="47.0" stroke="#1a1a1a" stroke-width="1.6" stroke-linecap="round"/>
+  <text x="98.0" y="52.0" font-family="Times New Roman, Times, serif" font-size="24" fill="#1a1a1a" text-anchor="start"><tspan>CH</tspan></text>
+  <line x1="134.0" y1="44.0" x2="152.0" y2="44.0" stroke="#1a1a1a" stroke-width="1.6" stroke-linecap="round"/>
+  <text x="155.0" y="52.0" font-family="Times New Roman, Times, serif" font-size="24" fill="#1a1a1a" text-anchor="start"><tspan>Cl</tspan></text>
+  <path d="M168.0,24.0 Q160.0,6.0 143.0,36.0" fill="none" stroke="#1a1a1a" stroke-width="1.4" stroke-linecap="round"/>
+  <polygon points="143.0,36.0 144.0,27.4 149.9,30.7" fill="#1a1a1a" stroke="#1a1a1a" stroke-width="0"/>
+  <text x="205.0" y="52.0" font-family="Times New Roman, Times, serif" font-size="24" fill="#1a1a1a" text-anchor="start"><tspan>+ H</tspan></text>
+  <circle cx="250.0" cy="28.0" r="7" fill="#ffffff" stroke="#1a1a1a" stroke-width="1.2"/>
+  <line x1="246.1" y1="28.0" x2="253.9" y2="28.0" stroke="#1a1a1a" stroke-width="1.2" stroke-linecap="round"/>
+  <line x1="250.0" y1="24.1" x2="250.0" y2="31.9" stroke="#1a1a1a" stroke-width="1.2" stroke-linecap="round"/>
+  <line x1="270.0" y1="44.0" x2="322.0" y2="44.0" stroke="#1a1a1a" stroke-width="1.6" stroke-linecap="round"/>
+  <polygon points="330.0,44.0 321.0,47.6 321.0,40.4" fill="#1a1a1a" stroke="#1a1a1a" stroke-width="0"/>
+  <text x="345.0" y="52.0" font-family="Times New Roman, Times, serif" font-size="24" fill="#1a1a1a" text-anchor="start"><tspan>CH</tspan><tspan font-size="16.8" dy="7.2">3</tspan></text>
+  <line x1="391.0" y1="44.0" x2="413.0" y2="44.0" stroke="#1a1a1a" stroke-width="1.6" stroke-linecap="round"/>
+  <text x="416.0" y="52.0" font-family="Times New Roman, Times, serif" font-size="24" fill="#1a1a1a" text-anchor="start"><tspan>CH</tspan></text>
+  <line x1="452.0" y1="41.0" x2="476.0" y2="41.0" stroke="#1a1a1a" stroke-width="1.6" stroke-linecap="round"/>
+  <line x1="452.0" y1="47.0" x2="476.0" y2="47.0" stroke="#1a1a1a" stroke-width="1.6" stroke-linecap="round"/>
+  <text x="480.0" y="52.0" font-family="Times New Roman, Times, serif" font-size="24" fill="#1a1a1a" text-anchor="start"><tspan>Cl</tspan></text>
+  <circle cx="511.0" cy="28.0" r="7" fill="#ffffff" stroke="#1a1a1a" stroke-width="1.2"/>
+  <line x1="507.1" y1="28.0" x2="514.9" y2="28.0" stroke="#1a1a1a" stroke-width="1.2" stroke-linecap="round"/>
+  <line x1="511.0" y1="24.1" x2="511.0" y2="31.9" stroke="#1a1a1a" stroke-width="1.2" stroke-linecap="round"/>
+  <text x="168.0" y="92.0" font-family="Times New Roman, Times, serif" font-size="21" fill="#1a1a1a" text-anchor="middle" font-style="italic"><tspan>+E group</tspan></text>
+</svg>

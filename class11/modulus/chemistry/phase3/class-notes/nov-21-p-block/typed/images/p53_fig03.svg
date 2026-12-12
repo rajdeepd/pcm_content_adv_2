@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 150" width="700" height="150">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <line x1="82.0" y1="68.0" x2="54.0" y2="44.0" stroke="#1a1a1a" stroke-width="1.4" stroke-linecap="round"/>
+  <line x1="82.0" y1="84.0" x2="54.0" y2="108.0" stroke="#1a1a1a" stroke-width="1.4" stroke-linecap="round"/>
+  <text x="42.0" y="46.0" font-family="Times New Roman, Times, serif" font-size="20" fill="#1a1a1a" text-anchor="middle" font-style="italic"><tspan>H</tspan></text>
+  <text x="42.0" y="122.0" font-family="Times New Roman, Times, serif" font-size="20" fill="#1a1a1a" text-anchor="middle" font-style="italic"><tspan>H</tspan></text>
+  <line x1="242.0" y1="68.0" x2="270.0" y2="44.0" stroke="#1a1a1a" stroke-width="1.4" stroke-linecap="round"/>
+  <line x1="242.0" y1="84.0" x2="270.0" y2="108.0" stroke="#1a1a1a" stroke-width="1.4" stroke-linecap="round"/>
+  <text x="282.0" y="46.0" font-family="Times New Roman, Times, serif" font-size="20" fill="#1a1a1a" text-anchor="middle" font-style="italic"><tspan>H</tspan></text>
+  <text x="282.0" y="122.0" font-family="Times New Roman, Times, serif" font-size="20" fill="#1a1a1a" text-anchor="middle" font-style="italic"><tspan>H</tspan></text>
+  <path d="M92.0,63.0 C78.0,45.9 79.4,25.0 92.0,25.0 C104.6,25.0 106.0,45.9 92.0,63.0 Z" fill="#e4e4e4" stroke="#1a1a1a" stroke-width="1.4" stroke-linejoin="round" transform="rotate(0 92.0 63.0)"/>
+  <path d="M92.0,89.0 C78.0,71.9 79.4,51.0 92.0,51.0 C104.6,51.0 106.0,71.9 92.0,89.0 Z" fill="#e4e4e4" stroke="#1a1a1a" stroke-width="1.4" stroke-linejoin="round" transform="rotate(180 92.0 89.0)"/>
+  <path d="M162.0,63.0 C148.0,45.9 149.4,25.0 162.0,25.0 C174.6,25.0 176.0,45.9 162.0,63.0 Z" fill="#e4e4e4" stroke="#1a1a1a" stroke-width="1.4" stroke-linejoin="round" transform="rotate(0 162.0 63.0)"/>
+  <path d="M162.0,89.0 C148.0,71.9 149.4,51.0 162.0,51.0 C174.6,51.0 176.0,71.9 162.0,89.0 Z" fill="#e4e4e4" stroke="#1a1a1a" stroke-width="1.4" stroke-linejoin="round" transform="rotate(180 162.0 89.0)"/>
+  <path d="M232.0,63.0 C218.0,45.9 219.4,25.0 232.0,25.0 C244.6,25.0 246.0,45.9 232.0,63.0 Z" fill="#e4e4e4" stroke="#1a1a1a" stroke-width="1.4" stroke-linejoin="round" transform="rotate(0 232.0 63.0)"/>
+  <path d="M232.0,89.0 C218.0,71.9 219.4,51.0 232.0,51.0 C244.6,51.0 246.0,71.9 232.0,89.0 Z" fill="#e4e4e4" stroke="#1a1a1a" stroke-width="1.4" stroke-linejoin="round" transform="rotate(180 232.0 89.0)"/>
+  <line x1="102.0" y1="76.0" x2="152.0" y2="76.0" stroke="#1a1a1a" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="172.0" y1="76.0" x2="222.0" y2="76.0" stroke="#1a1a1a" stroke-width="1.5" stroke-linecap="round"/>
+  <text x="92.0" y="83.0" font-family="Times New Roman, Times, serif" font-size="20" fill="#1a1a1a" text-anchor="middle" font-style="italic"><tspan>C</tspan></text>
+  <text x="162.0" y="83.0" font-family="Times New Roman, Times, serif" font-size="20" fill="#1a1a1a" text-anchor="middle" font-style="italic"><tspan>C</tspan></text>
+  <text x="232.0" y="83.0" font-family="Times New Roman, Times, serif" font-size="20" fill="#1a1a1a" text-anchor="middle" font-style="italic"><tspan>C</tspan></text>
+  <line x1="320.0" y1="76.0" x2="370.0" y2="76.0" stroke="#1a1a1a" stroke-width="1.5" stroke-linecap="round"/>
+  <polygon points="318.0,76.0 328.0,72.0 328.0,80.0" fill="#1a1a1a"/>
+  <polygon points="372.0,76.0 362.0,80.0 362.0,72.0" fill="#1a1a1a"/>
+  <path d="M470.0,31.0 Q546.0,-1.0 622.0,31.0" fill="none" stroke="#1a1a1a" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M470.0,121.0 Q546.0,153.0 622.0,121.0" fill="none" stroke="#1a1a1a" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="456.0" y1="68.0" x2="428.0" y2="44.0" stroke="#1a1a1a" stroke-width="1.4" stroke-linecap="round"/>
+  <line x1="456.0" y1="84.0" x2="428.0" y2="108.0" stroke="#1a1a1a" stroke-width="1.4" stroke-linecap="round"/>
+  <text x="416.0" y="46.0" font-family="Times New Roman, Times, serif" font-size="20" fill="#1a1a1a" text-anchor="middle" font-style="italic"><tspan>H</tspan></text>
+  <text x="416.0" y="122.0" font-family="Times New Roman, Times, serif" font-size="20" fill="#1a1a1a" text-anchor="middle" font-style="italic"><tspan>H</tspan></text>
+  <line x1="636.0" y1="68.0" x2="664.0" y2="44.0" stroke="#1a1a1a" stroke-width="1.4" stroke-linecap="round"/>
+  <line x1="636.0" y1="84.0" x2="664.0" y2="108.0" stroke="#1a1a1a" stroke-width="1.4" stroke-linecap="round"/>
+  <text x="676.0" y="46.0" font-family="Times New Roman, Times, serif" font-size="20" fill="#1a1a1a" text-anchor="middle" font-style="italic"><tspan>H</tspan></text>
+  <text x="676.0" y="122.0" font-family="Times New Roman, Times, serif" font-size="20" fill="#1a1a1a" text-anchor="middle" font-style="italic"><tspan>H</tspan></text>
+  <path d="M466.0,63.0 C452.0,45.9 453.4,25.0 466.0,25.0 C478.6,25.0 480.0,45.9 466.0,63.0 Z" fill="#e4e4e4" stroke="#1a1a1a" stroke-width="1.4" stroke-linejoin="round" transform="rotate(0 466.0 63.0)"/>
+  <path d="M466.0,89.0 C452.0,71.9 453.4,51.0 466.0,51.0 C478.6,51.0 480.0,71.9 466.0,89.0 Z" fill="#e4e4e4" stroke="#1a1a1a" stroke-width="1.4" stroke-linejoin="round" transform="rotate(180 466.0 89.0)"/>
+  <path d="M546.0,63.0 C532.0,45.9 533.4,25.0 546.0,25.0 C558.6,25.0 560.0,45.9 546.0,63.0 Z" fill="#e4e4e4" stroke="#1a1a1a" stroke-width="1.4" stroke-linejoin="round" transform="rotate(0 546.0 63.0)"/>
+  <path d="M546.0,89.0 C532.0,71.9 533.4,51.0 546.0,51.0 C558.6,51.0 560.0,71.9 546.0,89.0 Z" fill="#e4e4e4" stroke="#1a1a1a" stroke-width="1.4" stroke-linejoin="round" transform="rotate(180 546.0 89.0)"/>
+  <path d="M626.0,63.0 C612.0,45.9 613.4,25.0 626.0,25.0 C638.6,25.0 640.0,45.9 626.0,63.0 Z" fill="#e4e4e4" stroke="#1a1a1a" stroke-width="1.4" stroke-linejoin="round" transform="rotate(0 626.0 63.0)"/>
+  <path d="M626.0,89.0 C612.0,71.9 613.4,51.0 626.0,51.0 C638.6,51.0 640.0,71.9 626.0,89.0 Z" fill="#e4e4e4" stroke="#1a1a1a" stroke-width="1.4" stroke-linejoin="round" transform="rotate(180 626.0 89.0)"/>
+  <line x1="476.0" y1="76.0" x2="536.0" y2="76.0" stroke="#1a1a1a" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="556.0" y1="76.0" x2="616.0" y2="76.0" stroke="#1a1a1a" stroke-width="1.5" stroke-linecap="round"/>
+  <text x="466.0" y="83.0" font-family="Times New Roman, Times, serif" font-size="20" fill="#1a1a1a" text-anchor="middle" font-style="italic"><tspan>C</tspan></text>
+  <text x="546.0" y="83.0" font-family="Times New Roman, Times, serif" font-size="20" fill="#1a1a1a" text-anchor="middle" font-style="italic"><tspan>C</tspan></text>
+  <text x="626.0" y="83.0" font-family="Times New Roman, Times, serif" font-size="20" fill="#1a1a1a" text-anchor="middle" font-style="italic"><tspan>C</tspan></text>
+</svg>

@@ -51,17 +51,23 @@ Groups 13–18 through the uses of boron. [Open as its own TOC →]({{ '/class11
 
 ## GOC
 
-*Book 21 Nov 2026 chem notes · pp. 19–47 · 21 Nov – 2 Dec 2026*
+*Book 21 Nov 2026 chem notes · pp. 19–73 · 21 Nov – 8 Dec 2026, then Book 11 Dec 2026 · pp. 1–23*
 
-Typed pages here are TODO. [Open as its own TOC →]({{ '/class11/modulus/chemistry/phase3/class-notes/goc/' | relative_url }}) · [Book hub]({{ '/class11/modulus/chemistry/phase3/class-notes/nov-21-p-block/' | relative_url }}) · [GOC comparison]({{ '/class11/modulus/chemistry/phase3/phase-book/goc-comparison/' | relative_url }})
+All 21 Nov GOC pages are typed; 11 Dec typed pages are done. [Open as its own TOC →]({{ '/class11/modulus/chemistry/phase3/class-notes/goc/' | relative_url }}) · [21 Nov hub]({{ '/class11/modulus/chemistry/phase3/class-notes/nov-21-p-block/' | relative_url }}) · [11 Dec hub]({{ '/class11/modulus/chemistry/phase3/class-notes/dec-11-goc/' | relative_url }}) · [GOC comparison]({{ '/class11/modulus/chemistry/phase3/phase-book/goc-comparison/' | relative_url }})
 
 {% include pcm_chem_toc_goc_basic.md %}
 
+### Book 21 Nov 2026 (pp. 19–73)
+
 {% include pcm_chem_classnotes_filtered_toc.html topics="chem_classnotes_nov21_pblock_topics" section="goc" base="/class11/modulus/chemistry/phase3/class-notes/nov-21-p-block" typed_todo=true %}
+
+### Book 11 Dec 2026 (pp. 1–23)
+
+{% include pcm_chem_classnotes_filtered_toc.html topics="chem_classnotes_dec11_goc_topics" section="goc" base="/class11/modulus/chemistry/phase3/class-notes/dec-11-goc" %}
 
 ---
 
-The scan viewer chains Basic Organic p.&nbsp;52 → 29 Oct → 31 Oct → 5 Nov missed class → 5 Nov conformations → 11 Nov isomerism → 19 Nov optical. The 21 Nov book is not on that arrow chain.
+The scan viewer chains Basic Organic p.&nbsp;52 → 29 Oct → 31 Oct → 5 Nov missed class → 5 Nov conformations → 11 Nov isomerism → 19 Nov optical. The 21 Nov book is not on that arrow chain, but its last page (p.&nbsp;73) continues into the 11 Dec book.
 
 Typed pages support **Kindle mode** (page-only reading): use the floating **Kindle** control (or press **K**), or open any typed page with `?kindle=1`.
 

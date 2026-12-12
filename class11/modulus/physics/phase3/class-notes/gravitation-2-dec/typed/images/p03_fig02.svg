@@ -1,0 +1,34 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="354" height="318" viewBox="37.0 1.0 354 318" font-family="Georgia, 'Times New Roman', serif" role="img" aria-label="Equilateral triangle ABC of side a with mass m at each vertex; forces F from A toward B and C at 60 degrees">
+  <title>Equilateral triangle ABC of side a with mass m at each vertex; forces F from A toward B and C at 60 degrees</title><rect x="37.0" y="1.0" width="354" height="318" fill="white" /><defs>
+    <marker id="arr" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto-start-reverse">
+      <path d="M0,1.2 L9,5 L0,8.8 Z" fill="#334155" />
+    </marker>
+    <marker id="arrB" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto-start-reverse">
+      <path d="M0,1.2 L9,5 L0,8.8 Z" fill="#1d4ed8" />
+    </marker>
+    <style>.halo { stroke:#fff; stroke-width:5px; paint-order:stroke fill; stroke-linejoin:round; }</style>
+  <marker id="arr_b91c1c" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto-start-reverse">
+      <path d="M0,1.2 L9,5 L0,8.8 Z" fill="#b91c1c" />
+    </marker></defs>
+  <circle cx="210" cy="50" r="10" fill="#dbeafe" stroke="#1e40af" stroke-width="1.8" />
+  <text class="halo" x="210" y="35" text-anchor="middle" font-size="20.8" font-style="italic" fill="#0f172a">A</text>
+  <text class="halo" x="235" y="55" font-size="19.5" font-style="italic" fill="#0f172a">m</text>
+  <circle cx="80" cy="280" r="10" fill="#dbeafe" stroke="#1e40af" stroke-width="1.8" />
+  <text class="halo" x="55" y="300" font-size="20.8" font-style="italic" fill="#0f172a">C</text>
+  <text class="halo" x="55" y="270" font-size="19.5" font-style="italic" fill="#0f172a">m</text>
+  <circle cx="340" cy="280" r="10" fill="#dbeafe" stroke="#1e40af" stroke-width="1.8" />
+  <text class="halo" x="355" y="300" font-size="20.8" font-style="italic" fill="#0f172a">B</text>
+  <text class="halo" x="355" y="270" font-size="19.5" font-style="italic" fill="#0f172a">m</text>
+  <line x1="210" y1="60" x2="80" y2="270" stroke="#334155" stroke-width="1.8" />
+  <line x1="210" y1="60" x2="340" y2="270" stroke="#334155" stroke-width="1.8" />
+  <line x1="80" y1="280" x2="340" y2="280" stroke="#64748b" stroke-width="1.5" stroke-dasharray="6 4" />
+  <line x1="210" y1="70" x2="140" y2="180" stroke="#b91c1c" stroke-width="2.2" marker-end="url(#arr_b91c1c)" />
+  <line x1="210" y1="70" x2="280" y2="180" stroke="#b91c1c" stroke-width="2.2" marker-end="url(#arr_b91c1c)" />
+  <text class="halo" x="145" y="130" font-size="20.8" font-style="italic" fill="#b91c1c">F</text>
+  <text class="halo" x="265" y="130" font-size="20.8" font-style="italic" fill="#b91c1c">F</text>
+  <path d="M185,95 A40,40 0 0,1 235,95" fill="none" stroke="#334155" stroke-width="1.4" />
+  <text class="halo" x="200" y="120" font-size="19" fill="#0f172a">60°</text>
+  <text class="halo" x="120" y="200" font-size="20.8" font-style="italic" fill="#0f172a">a</text>
+
+</svg>

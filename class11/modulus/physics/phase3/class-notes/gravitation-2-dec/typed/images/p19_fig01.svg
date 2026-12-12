@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="305" height="270" viewBox="30.0 27.0 305 270" font-family="Georgia, 'Times New Roman', serif" role="img" aria-label="Four point masses m1 to m4 at corners of a rectangle with all pairwise distances labeled">
+  <title>Four point masses m1 to m4 at corners of a rectangle with all pairwise distances labeled</title><rect x="30.0" y="27.0" width="305" height="270" fill="white" /><defs>
+    <marker id="arr" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto-start-reverse">
+      <path d="M0,1.2 L9,5 L0,8.8 Z" fill="#334155" />
+    </marker>
+    <marker id="arrB" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto-start-reverse">
+      <path d="M0,1.2 L9,5 L0,8.8 Z" fill="#1d4ed8" />
+    </marker>
+    <marker id="arrG" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto-start-reverse">
+      <path d="M0,1.2 L9,5 L0,8.8 Z" fill="#059669" />
+    </marker>
+    <pattern id="hatch" patternUnits="userSpaceOnUse" width="6" height="6" patternTransform="rotate(40)">
+      <line x1="0" y1="0" x2="0" y2="6" stroke="#93c5fd" stroke-width="1.2" />
+    </pattern>
+    <style>.halo { stroke:#fff; stroke-width:5px; paint-order:stroke fill; stroke-linejoin:round; }</style>
+  </defs>
+  <circle cx="80" cy="70" r="10" fill="#dbeafe" stroke="#1e40af" stroke-width="1.8" />
+  <circle cx="280" cy="70" r="10" fill="#dbeafe" stroke="#1e40af" stroke-width="1.8" />
+  <circle cx="80" cy="250" r="10" fill="#dbeafe" stroke="#1e40af" stroke-width="1.8" />
+  <circle cx="280" cy="250" r="10" fill="#dbeafe" stroke="#1e40af" stroke-width="1.8" />
+  <text class="halo" x="55" y="55" font-size="19" font-style="italic" fill="#0f172a">m₁</text>
+  <text class="halo" x="285" y="55" font-size="19" font-style="italic" fill="#0f172a">m₂</text>
+  <text class="halo" x="55" y="278" font-size="19" font-style="italic" fill="#0f172a">m₃</text>
+  <text class="halo" x="285" y="278" font-size="19" font-style="italic" fill="#0f172a">m₄</text>
+  <line x1="90" y1="70" x2="270" y2="70" stroke="#334155" stroke-width="1.6" />
+  <line x1="80" y1="80" x2="80" y2="240" stroke="#334155" stroke-width="1.6" />
+  <line x1="280" y1="80" x2="280" y2="240" stroke="#334155" stroke-width="1.6" />
+  <line x1="90" y1="250" x2="270" y2="250" stroke="#334155" stroke-width="1.6" />
+  <line x1="90" y1="78" x2="270" y2="242" stroke="#94a3b8" stroke-width="1.3" stroke-dasharray="4 3" />
+  <line x1="270" y1="78" x2="90" y2="242" stroke="#94a3b8" stroke-width="1.3" stroke-dasharray="4 3" />
+  <text class="halo" x="165" y="62" font-size="19" font-style="italic" fill="#0f172a">r₁₂</text>
+  <text class="halo" x="48" y="165" font-size="19" font-style="italic" fill="#0f172a">r₁₃</text>
+  <text class="halo" x="290" y="165" font-size="19" font-style="italic" fill="#0f172a">r₂₄</text>
+  <text class="halo" x="165" y="272" font-size="19" font-style="italic" fill="#0f172a">r₃₄</text>
+  <text class="halo" x="175" y="145" font-size="19" font-style="italic" fill="#0f172a">r₁₄</text>
+  <text class="halo" x="145" y="200" font-size="19" font-style="italic" fill="#0f172a">r₂₃</text>
+</svg>

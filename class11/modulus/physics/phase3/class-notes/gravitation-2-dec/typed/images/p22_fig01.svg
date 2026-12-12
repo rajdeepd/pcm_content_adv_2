@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="381" height="308" viewBox="2.0 14.0 381 308" font-family="Georgia, 'Times New Roman', serif" role="img" aria-label="Four point masses m1–m4 at distances r1–r4 from point P">
+  <title>Four point masses m1–m4 at distances r1–r4 from point P</title><rect x="2.0" y="14.0" width="381" height="308" fill="white" /><defs>
+    <marker id="arr" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto-start-reverse">
+      <path d="M0,1.2 L9,5 L0,8.8 Z" fill="#334155" />
+    </marker>
+    <marker id="arrG" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto-start-reverse">
+      <path d="M0,1.2 L9,5 L0,8.8 Z" fill="#059669" />
+    </marker>
+    <style>.halo {{ stroke:#fff; stroke-width:5px; paint-order:stroke fill; stroke-linejoin:round; }}</style>
+  </defs>
+
+  <circle cx="190" cy="160" r="4" fill="#334155" />
+  <text class="halo" x="198" y="155" font-size="19.5" font-style="italic" fill="#0f172a">P</text>
+  <line x1="190" y1="160" x2="190" y2="45" stroke="#334155" stroke-width="1.8" />
+  <circle cx="190" cy="40" r="5" fill="#0f172a" />
+  <text class="halo" x="204" y="40" font-size="19.5" font-style="italic" fill="#0f172a">m<tspan baseline-shift="sub" font-size="13.8">1</tspan></text>
+  <text class="halo" x="198" y="100" font-size="19" font-style="italic" fill="#0f172a">r<tspan baseline-shift="sub" font-size="13.8">1</tspan></text>
+  <line x1="190" y1="160" x2="330" y2="200" stroke="#334155" stroke-width="1.8" />
+  <circle cx="335" cy="202" r="5" fill="#0f172a" />
+  <text class="halo" x="342" y="198" font-size="19.5" font-style="italic" fill="#0f172a">m<tspan baseline-shift="sub" font-size="13.8">2</tspan></text>
+  <text class="halo" x="250" y="170" font-size="19" font-style="italic" fill="#0f172a">r<tspan baseline-shift="sub" font-size="13.8">2</tspan></text>
+  <line x1="190" y1="160" x2="140" y2="280" stroke="#334155" stroke-width="1.8" />
+  <circle cx="136" cy="288" r="5" fill="#0f172a" />
+  <text class="halo" x="145" y="300" font-size="19.5" font-style="italic" fill="#0f172a">m<tspan baseline-shift="sub" font-size="13.8">3</tspan></text>
+  <text class="halo" x="145" y="230" font-size="19" font-style="italic" fill="#0f172a">r<tspan baseline-shift="sub" font-size="13.8">3</tspan></text>
+  <line x1="190" y1="160" x2="55" y2="100" stroke="#334155" stroke-width="1.8" />
+  <circle cx="50" cy="97" r="5" fill="#0f172a" />
+  <text class="halo" x="18" y="90" font-size="19.5" font-style="italic" fill="#0f172a">m<tspan baseline-shift="sub" font-size="13.8">4</tspan></text>
+  <text class="halo" x="95" y="115" font-size="19" font-style="italic" fill="#0f172a">r<tspan baseline-shift="sub" font-size="13.8">4</tspan></text>
+</svg>

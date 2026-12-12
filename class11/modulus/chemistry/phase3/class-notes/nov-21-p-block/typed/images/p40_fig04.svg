@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 409 150" width="409" height="150">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <text x="14.0" y="80.0" font-family="Times New Roman, Times, serif" font-size="19" fill="#1a1a1a" text-anchor="start"><tspan>CH</tspan><tspan font-size="13.3" dy="5.3">3</tspan></text>
+  <line x1="51.0" y1="73.7" x2="71.0" y2="73.7" stroke="#1a1a1a" stroke-width="1.6" stroke-linecap="round"/>
+  <text x="75.0" y="80.0" font-family="Times New Roman, Times, serif" font-size="19" fill="#1a1a1a" text-anchor="start"><tspan>C</tspan></text>
+  <line x1="91.7" y1="73.7" x2="111.7" y2="73.7" stroke="#1a1a1a" stroke-width="1.6" stroke-linecap="round"/>
+  <text x="115.7" y="80.0" font-family="Times New Roman, Times, serif" font-size="19" fill="#1a1a1a" text-anchor="start"><tspan>CH</tspan><tspan font-size="13.3" dy="5.3">2</tspan></text>
+  <line x1="81.4" y1="63.2" x2="81.4" y2="45.2" stroke="#1a1a1a" stroke-width="1.6" stroke-linecap="round"/>
+  <text x="81.4" y="40.2" font-family="Times New Roman, Times, serif" font-size="19" fill="#1a1a1a" text-anchor="middle"><tspan>F</tspan></text>
+  <line x1="81.4" y1="86.0" x2="81.4" y2="106.0" stroke="#1a1a1a" stroke-width="1.6" stroke-linecap="round"/>
+  <text x="81.4" y="124.0" font-family="Times New Roman, Times, serif" font-size="19" fill="#1a1a1a" text-anchor="middle"><tspan>F</tspan></text>
+  <circle cx="124.1" cy="54.0" r="7" fill="none" stroke="#1a1a1a" stroke-width="1.2"/>
+  <line x1="120.1" y1="54.0" x2="128.0" y2="54.0" stroke="#1a1a1a" stroke-width="1.2" stroke-linecap="round"/>
+  <line x1="124.1" y1="50.1" x2="124.1" y2="57.9" stroke="#1a1a1a" stroke-width="1.2" stroke-linecap="round"/>
+  <text x="188.8" y="80.0" font-family="Times New Roman, Times, serif" font-size="24" fill="#1a1a1a" text-anchor="middle"><tspan>&lt;</tspan></text>
+  <text x="238.8" y="80.0" font-family="Times New Roman, Times, serif" font-size="19" fill="#1a1a1a" text-anchor="start"><tspan>CH</tspan><tspan font-size="13.3" dy="5.3">3</tspan></text>
+  <line x1="275.8" y1="73.7" x2="295.8" y2="73.7" stroke="#1a1a1a" stroke-width="1.6" stroke-linecap="round"/>
+  <text x="299.8" y="80.0" font-family="Times New Roman, Times, serif" font-size="19" fill="#1a1a1a" text-anchor="start"><tspan>CH</tspan></text>
+  <line x1="330.2" y1="73.7" x2="350.2" y2="73.7" stroke="#1a1a1a" stroke-width="1.6" stroke-linecap="round"/>
+  <text x="354.2" y="80.0" font-family="Times New Roman, Times, serif" font-size="19" fill="#1a1a1a" text-anchor="start"><tspan>CH</tspan><tspan font-size="13.3" dy="5.3">2</tspan></text>
+  <line x1="306.1" y1="86.0" x2="306.1" y2="106.0" stroke="#1a1a1a" stroke-width="1.6" stroke-linecap="round"/>
+  <text x="306.1" y="124.0" font-family="Times New Roman, Times, serif" font-size="19" fill="#1a1a1a" text-anchor="middle"><tspan>NO</tspan><tspan font-size="13.3" dy="5.3">2</tspan></text>
+  <circle cx="390.2" cy="56.0" r="7" fill="none" stroke="#1a1a1a" stroke-width="1.2"/>
+  <line x1="386.3" y1="56.0" x2="394.1" y2="56.0" stroke="#1a1a1a" stroke-width="1.2" stroke-linecap="round"/>
+  <line x1="390.2" y1="52.1" x2="390.2" y2="59.9" stroke="#1a1a1a" stroke-width="1.2" stroke-linecap="round"/>
+</svg>

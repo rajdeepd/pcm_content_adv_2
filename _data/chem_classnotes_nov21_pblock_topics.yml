@@ -136,238 +136,286 @@
   end: 26
   section: "goc"
   slug: "carbanion"
+  typed: true
 - name: "Unsaturated carbanions"
   start: 27
   end: 27
   section: "goc"
   slug: "unsat-carbanion"
+  typed: true
 - name: "Ethynyl carbanion and free radicals"
   start: 28
   end: 28
   section: "goc"
   slug: "ethynyl-fr"
+  typed: true
 - name: "Carbene"
   start: 29
   end: 29
   section: "goc"
   slug: "carbene"
+  typed: true
 - name: "Carbene stability and generation"
   start: 30
   end: 30
   section: "goc"
   slug: "carbene-gen"
+  typed: true
 - name: "Carbene generation and nitrene"
   start: 31
   end: 31
   section: "goc"
   slug: "nitrene"
+  typed: true
 - name: "Nitrene properties and generation"
   start: 32
   end: 32
   section: "goc"
   slug: "nitrene-gen"
+  typed: true
 - name: "Benzyne and electronic effects"
   start: 33
   end: 33
   section: "goc"
   slug: "benzyne"
+  typed: true
 - name: "Inductive effect"
   start: 34
   end: 34
   section: "goc"
   slug: "inductive"
+  typed: true
 - name: "−I effect"
   start: 35
   end: 35
   section: "goc"
   slug: "minus-i"
+  typed: true
 - name: "Relative strength of −I effect"
   start: 36
   end: 36
   section: "goc"
   slug: "minus-i-strength"
+  typed: true
 - name: "−I comparisons and +I effect"
   start: 37
   end: 37
   section: "goc"
   slug: "plus-i"
+  typed: true
 - name: "+I effect and its applications"
   start: 38
   end: 38
   section: "goc"
   slug: "plus-i-apps"
+  typed: true
 - name: "Stability of carbocations"
   start: 39
   end: 39
   section: "goc"
   slug: "cplus-stab"
+  typed: true
 - name: "Carbocation stability comparisons"
   start: 40
   end: 40
   section: "goc"
   slug: "cplus-compare"
+  typed: true
 - name: "Carbocation stability and Bredt's rule"
   start: 41
   end: 41
   section: "goc"
   slug: "bredt"
+  typed: true
 - name: "Carbanion stability"
   start: 42
   end: 42
   section: "goc"
   slug: "cminus-stab"
+  typed: true
 - name: "Stability of free radicals"
   start: 43
   end: 43
   section: "goc"
   slug: "fr-stab"
+  typed: true
 - name: "Inductive effect and acidic strength"
   start: 44
   end: 44
   section: "goc"
   slug: "acid-strength"
+  typed: true
 - name: "Acidic strength of carboxylic acids"
   start: 45
   end: 45
   section: "goc"
   slug: "carboxylic"
+  typed: true
 - name: "Acidic strength of alcohols"
   start: 46
   end: 46
   section: "goc"
   slug: "alcohol-acid"
+  typed: true
 - name: "Alcohol acidity and amine basicity"
   start: 47
   end: 47
   section: "goc"
   slug: "amine-base"
+  typed: true
 - name: "Amines in aqueous solution"
   start: 48
   end: 48
   section: "goc"
   slug: "amine-aq"
+  typed: true
 - name: "Basic strength of amines in water"
   start: 49
   end: 49
   section: "goc"
   slug: "amine-aq-order"
+  typed: true
 - name: "Resonance"
   start: 50
   end: 50
   section: "goc"
   slug: "resonance"
+  typed: true
 - name: "Conditions for resonance; conjugated double bonds"
   start: 51
   end: 51
   section: "goc"
   slug: "resonance-conditions"
+  typed: true
 - name: "Isolated and cumulated double bonds"
   start: 52
   end: 52
   section: "goc"
   slug: "isolated-cumulated"
+  typed: true
 - name: "Types of conjugation — I"
   start: 53
   end: 53
   section: "goc"
   slug: "conjugation-1"
+  typed: true
 - name: "Types of conjugation — II"
   start: 54
   end: 54
   section: "goc"
   slug: "conjugation-2"
+  typed: true
 - name: "Types of conjugation — III"
   start: 55
   end: 55
   section: "goc"
   slug: "conjugation-3"
+  typed: true
 - name: "Conjugation with vacant d orbitals"
   start: 56
   end: 56
   section: "goc"
   slug: "d-orbital-conjugation"
+  typed: true
 - name: "Resonating structures"
   start: 57
   end: 57
   section: "goc"
   slug: "resonating-structures"
+  typed: true
 - name: "Contribution and bond order"
   start: 58
   end: 58
   section: "goc"
   slug: "contribution-bo"
+  typed: true
 - name: "Rules for valid resonance structures"
   start: 59
   end: 59
   section: "goc"
   slug: "resonance-rules"
+  typed: true
 - name: "Stability of resonance contributors"
   start: 60
   end: 60
   section: "goc"
   slug: "contributor-stability"
+  typed: true
 - name: "Electronegativity and stability; extended vs cross conjugation"
   start: 61
   end: 61
   section: "goc"
   slug: "en-stability"
+  typed: true
 - name: "Resonance: stability practice"
   start: 62
   end: 62
   section: "goc"
   slug: "resonance-practice"
+  typed: true
 - name: "Mesomeric effect"
   start: 63
   end: 63
   section: "goc"
   slug: "mesomeric"
+  typed: true
 - name: "Mesomeric effect: groups and orders"
   start: 64
   end: 64
   section: "goc"
   slug: "mesomeric-groups"
+  typed: true
 - name: "Mesomeric effect on benzene"
   start: 65
   end: 65
   section: "goc"
   slug: "mesomeric-benzene"
+  typed: true
 - name: "Stability of benzylic carbocations"
   start: 66
   end: 66
   section: "goc"
   slug: "benzylic-cplus"
+  typed: true
 - name: "Stability of carbanions"
   start: 67
   end: 67
   section: "goc"
   slug: "cminus-resonance"
+  typed: true
 - name: "Stability of carbanions — continued"
   start: 68
   end: 68
   section: "goc"
   slug: "cminus-resonance-2"
+  typed: true
 - name: "Stability of free radicals (resonance)"
   start: 69
   end: 69
   section: "goc"
   slug: "fr-resonance"
+  typed: true
 - name: "Comparison of bond order and bond length"
   start: 70
   end: 70
   section: "goc"
   slug: "bo-bond-length"
+  typed: true
 - name: "Bond length and acidic strength"
   start: 71
   end: 71
   section: "goc"
   slug: "bl-acid"
+  typed: true
 - name: "Acidic strength of phenols"
   start: 72
   end: 72
   section: "goc"
   slug: "phenol-acid"
+  typed: true
 - name: "Phenols and basic strength of amines"
   start: 73
   end: 73
   section: "goc"
   slug: "amine-basicity"
+  typed: true

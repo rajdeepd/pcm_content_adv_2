@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="234" height="264" viewBox="23.0 13.0 234 264" font-family="Georgia, 'Times New Roman', serif" role="img" aria-label="Concept map relating Force F and Potential Energy U with vertical arrows both ways; rest of map cropped in source">
+  <title>Concept map relating Force F and Potential Energy U with vertical arrows both ways; rest of map cropped in source</title><rect x="23.0" y="13.0" width="234" height="264" fill="white" /><defs>
+    <marker id="arr" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto-start-reverse">
+      <path d="M0,1.2 L9,5 L0,8.8 Z" fill="#334155" />
+    </marker>
+    <marker id="arrB" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto-start-reverse">
+      <path d="M0,1.2 L9,5 L0,8.8 Z" fill="#1d4ed8" />
+    </marker>
+    <style>.halo { stroke:#fff; stroke-width:5px; paint-order:stroke fill; stroke-linejoin:round; }</style>
+  <marker id="arrB_1e3a8a" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto-start-reverse">
+      <path d="M0,1.2 L9,5 L0,8.8 Z" fill="#1e3a8a" />
+    </marker></defs>
+  <rect x="60" y="30" width="160" height="70" rx="4" fill="#fff" stroke="#1e3a8a" stroke-width="2" />
+  <text x="140" y="58" text-anchor="middle" font-size="20.8" font-style="italic" fill="#0f172a">Force</text>
+  <text x="140" y="82" text-anchor="middle" font-size="19.5" fill="#0f172a">(F)</text>
+  <line x1="115" y1="170" x2="115" y2="110" stroke="#1e3a8a" stroke-width="2" marker-end="url(#arrB_1e3a8a)" />
+  <line x1="165" y1="110" x2="165" y2="170" stroke="#1e3a8a" stroke-width="2" marker-end="url(#arrB_1e3a8a)" />
+  <rect x="40" y="180" width="200" height="80" rx="4" fill="#fff" stroke="#1e3a8a" stroke-width="2" />
+  <text x="140" y="212" text-anchor="middle" font-size="19.5" font-style="italic" fill="#0f172a">Potential Energy</text>
+  <text x="140" y="238" text-anchor="middle" font-size="19.5" fill="#0f172a">(U)</text>
+  </svg>

@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="350" height="152" viewBox="85.0 15.0 350 152" font-family="Georgia, 'Times New Roman', serif" role="img" aria-label="Two point masses m1 and m2 separated by distance r, with attractive force vectors F12 and F21">
+  <title>Two point masses m1 and m2 separated by distance r, with attractive force vectors F12 and F21</title><rect x="85.0" y="15.0" width="350" height="152" fill="white" /><defs>
+    <marker id="arr" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto-start-reverse">
+      <path d="M0,1.2 L9,5 L0,8.8 Z" fill="#334155" />
+    </marker>
+    <marker id="arrB" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto-start-reverse">
+      <path d="M0,1.2 L9,5 L0,8.8 Z" fill="#1d4ed8" />
+    </marker>
+    <style>.halo { stroke:#fff; stroke-width:5px; paint-order:stroke fill; stroke-linejoin:round; }</style>
+  <marker id="arr_334155" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto-start-reverse">
+      <path d="M0,1.2 L9,5 L0,8.8 Z" fill="#334155" />
+    </marker></defs>
+  <circle cx="120" cy="90" r="18" fill="#dbeafe" stroke="#1e40af" stroke-width="2" />
+  <circle cx="400" cy="90" r="18" fill="#dbeafe" stroke="#1e40af" stroke-width="2" />
+  <line x1="138" y1="90" x2="382" y2="90" stroke="#334155" stroke-width="1.6" />
+  <text class="halo" x="250" y="120" text-anchor="middle" font-size="23.4" font-style="italic" fill="#0f172a">r</text>
+  <text class="halo" x="120" y="145" text-anchor="middle" font-size="23.4" font-style="italic" fill="#0f172a">m<tspan baseline-shift="sub" font-size="16.2">1</tspan></text>
+  <text class="halo" x="400" y="145" text-anchor="middle" font-size="23.4" font-style="italic" fill="#0f172a">m<tspan baseline-shift="sub" font-size="16.2">2</tspan></text>
+  <line x1="150" y1="60" x2="250" y2="60" stroke="#334155" stroke-width="2.2" marker-end="url(#arr_334155)" />
+  <text class="halo" x="168" y="48" font-size="20.8" font-style="italic" fill="#0f172a">F<tspan baseline-shift="sub" font-size="15.0">12</tspan></text>
+  <line x1="370" y1="60" x2="270" y2="60" stroke="#334155" stroke-width="2.2" marker-end="url(#arr_334155)" />
+  <text class="halo" x="300" y="48" font-size="20.8" font-style="italic" fill="#0f172a">F<tspan baseline-shift="sub" font-size="15.0">21</tspan></text>
+  </svg>

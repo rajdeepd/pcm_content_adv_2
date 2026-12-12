@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="329" height="210" viewBox="47.0 47.0 329 210" font-family="Georgia, 'Times New Roman', serif" role="img" aria-label="Uniform solid sphere of mass M and radius R with an external point at distance r from the centre">
+  <title>Uniform solid sphere of mass M and radius R with an external point at distance r from the centre</title><rect x="47.0" y="47.0" width="329" height="210" fill="white" /><defs>
+    <marker id="arr" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto-start-reverse">
+      <path d="M0,1.2 L9,5 L0,8.8 Z" fill="#334155" />
+    </marker>
+    <marker id="arrB" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto-start-reverse">
+      <path d="M0,1.2 L9,5 L0,8.8 Z" fill="#1d4ed8" />
+    </marker>
+    <marker id="arrG" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto-start-reverse">
+      <path d="M0,1.2 L9,5 L0,8.8 Z" fill="#059669" />
+    </marker>
+    <pattern id="hatch" patternUnits="userSpaceOnUse" width="6" height="6" patternTransform="rotate(40)">
+      <line x1="0" y1="0" x2="0" y2="6" stroke="#93c5fd" stroke-width="1.2" />
+    </pattern>
+    <style>.halo { stroke:#fff; stroke-width:5px; paint-order:stroke fill; stroke-linejoin:round; }</style>
+  <marker id="arr_334155" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto-start-reverse">
+      <path d="M0,1.2 L9,5 L0,8.8 Z" fill="#334155" />
+    </marker></defs>
+  <circle cx="150" cy="150" r="85" fill="url(#hatch)" stroke="#1e40af" stroke-width="2.2" />
+  <circle cx="150" cy="150" r="3.5" fill="#0f172a" />
+  <text class="halo" x="105" y="95" font-size="20.8" font-style="italic" fill="#0f172a">M</text>
+  <line x1="150" y1="150" x2="205" y2="220" stroke="#334155" stroke-width="1.6" marker-end="url(#arr_334155)" />
+  <text class="halo" x="210" y="238" font-size="20.8" font-style="italic" fill="#0f172a">R</text>
+  <line x1="150" y1="150" x2="360" y2="150" stroke="#334155" stroke-width="1.6" />
+  <circle cx="345" cy="150" r="5" fill="#0f172a" />
+  <text class="halo" x="230" y="140" font-size="19.5" font-style="italic" fill="#0f172a">r</text>
+</svg>

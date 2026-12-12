@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="204" height="217" viewBox="28.0 20.0 204 217" font-family="Georgia, 'Times New Roman', serif" role="img" aria-label="Equivalent circular orbit of radius a about mass M with tangential speed v">
+  <title>Equivalent circular orbit of radius a about mass M with tangential speed v</title><rect x="28.0" y="20.0" width="204" height="217" fill="white" /><defs>
+    <marker id="arr" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto-start-reverse">
+      <path d="M0,1.2 L9,5 L0,8.8 Z" fill="#334155" />
+    </marker>
+    <marker id="arrG" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto-start-reverse">
+      <path d="M0,1.2 L9,5 L0,8.8 Z" fill="#059669" />
+    </marker>
+    <pattern id="shade" patternUnits="userSpaceOnUse" width="5" height="5" patternTransform="rotate(40)">
+      <line x1="0" y1="0" x2="0" y2="5" stroke="#94a3b8" stroke-width="1" />
+    </pattern>
+    <style>.halo { stroke:#fff; stroke-width:5px; paint-order:stroke fill; stroke-linejoin:round; }</style>
+  <marker id="arrG_059669" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto-start-reverse">
+      <path d="M0,1.2 L9,5 L0,8.8 Z" fill="#059669" />
+    </marker></defs>
+
+  <circle cx="130" cy="135" r="85" fill="none" stroke="#334155" stroke-width="2" />
+  <circle cx="130" cy="135" r="3.5" fill="#0f172a" />
+  <text class="halo" x="138" y="130" font-size="19" font-style="italic" fill="#0f172a">M</text>
+  <line x1="130" y1="135" x2="215" y2="135" stroke="#334155" stroke-width="1.4" />
+  <text class="halo" x="165" y="128" font-size="19" font-style="italic" fill="#0f172a">a</text>
+  <circle cx="130" cy="50" r="5" fill="none" stroke="#0f172a" stroke-width="1.6" />
+  <line x1="130" y1="135" x2="130" y2="50" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="3 3" />
+  <line x1="130" y1="50" x2="185" y2="50" stroke="#059669" stroke-width="2.2" marker-end="url(#arrG_059669)" />
+  <text class="halo" x="190" y="48" font-size="19" font-style="italic" fill="#0f172a">v</text>
+</svg>

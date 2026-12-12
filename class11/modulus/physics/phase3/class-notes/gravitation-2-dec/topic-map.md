@@ -24,7 +24,7 @@ nav_exclude: true
       <td>{{ forloop.index }}</td>
       <td>{{ t.name }}</td>
       <td>{% if t.end != t.start %}{{ t.start }}–{{ t.end }}{% else %}{{ t.start }}{% endif %}</td>
-      <td><a href="{{ '/class11/modulus/physics/phase3/class-notes/gravitation-2-dec/scan/scan-page-' | append: t.start | append: '/' | relative_url }}">Open →</a></td>
+      <td><a href="{{ '/class11/modulus/physics/phase3/class-notes/gravitation-2-dec/typed/typed-page-' | append: t.start | append: '/' | relative_url }}">Typed →</a> · <a href="{{ '/class11/modulus/physics/phase3/class-notes/gravitation-2-dec/scan/scan-page-' | append: t.start | append: '/' | relative_url }}">Scan →</a></td>
     </tr>
 {% endfor %}
   </tbody>
