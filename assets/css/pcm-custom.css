@@ -2224,6 +2224,15 @@
     margin-top: 0.45rem;
     margin-bottom: 0.75rem;
   }
+  .pcm-cpp-worksheet .pcm-ws-pbref {
+    margin: 0.1rem 0 0.55rem;
+    font-size: 0.75rem;
+    line-height: 1.45;
+    color: #64748b;
+  }
+  .pcm-cpp-worksheet .pcm-ws-pbref a {
+    font-weight: 600;
+  }
   .pcm-cpp-worksheet .pcm-qa-sheet mjx-container[display="true"] {
     overflow-x: auto;
     max-width: 100%;

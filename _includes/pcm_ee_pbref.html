@@ -1,0 +1,11 @@
+{% comment %}
+  Phase-book link line for the electronic-effects worksheet.
+  links: "scan|label,scan|label"  (scan is the phase-book scan number)
+{% endcomment %}
+<p class="pcm-ws-pbref">Phase book:
+{%- assign pcm_ee_bits = include.links | split: ',' -%}
+{%- for pcm_ee_bit in pcm_ee_bits -%}
+  {%- assign pcm_ee_pair = pcm_ee_bit | split: '|' -%}
+  <a href="{{ '/class11/modulus/chemistry/phase3/phase-book/typed/typed-page-' | append: pcm_ee_pair[0] | append: '/' | relative_url }}">{{ pcm_ee_pair[1] }}</a>{%- unless forloop.last %} ·{% endunless -%}
+{%- endfor -%}
+</p>

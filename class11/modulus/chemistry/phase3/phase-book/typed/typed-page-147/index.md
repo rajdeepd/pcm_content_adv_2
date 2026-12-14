@@ -19,6 +19,8 @@ status: todo
 
 </div>
 
+Electronic-effects questions on this page are solved in [Exercise 4]({{ '/class11/modulus/chemistry/phase3/worksheets/electronic-effects/exercise-4/typed/typed-page-3/' | relative_url }}#q60).
+
 ---
 
 [Scan p. 11.45]({{ '/class11/modulus/chemistry/phase3/phase-book/scan/scan-page-147/' | relative_url }}) · [All typed]({{ '/class11/modulus/chemistry/phase3/phase-book/typed/' | relative_url }}) · [Phase-book hub]({{ '/class11/modulus/chemistry/phase3/phase-book/' | relative_url }})

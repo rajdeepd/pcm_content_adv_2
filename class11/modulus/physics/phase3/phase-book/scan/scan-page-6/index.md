@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Scan 6"
-description: "Phys Ph-3 Phase Book — Contents, reverse (scan 6/50) — Front matter"
+description: "Phys Ph-3 Phase Book — Contents, reverse (scan 6/218) — Front matter"
 parent: Book scans
 grand_parent: Phase Book
 mathjax: false
@@ -10,9 +10,9 @@ nav_exclude: true
 
 # Contents, reverse
 
-<span class="badge badge-modulus">Modulus</span> <span class="tag tag-medium">Scan 6/50</span> <span class="tag tag-easy">Contents, reverse</span>
+<span class="badge badge-modulus">Modulus</span> <span class="tag tag-medium">Scan 6/218</span> <span class="tag tag-easy">Contents, reverse</span>
 
-{% include pcm_phyph3_scan.html page=6 total=50 %}
+{% include pcm_phyph3_scan.html page=6 total=218 %}
 
 ---
 

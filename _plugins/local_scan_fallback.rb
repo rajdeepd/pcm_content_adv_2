@@ -18,6 +18,7 @@ module PcmLocalScanFallback
     "chem-ph2-book" => ["phase2", "chem phase2 book"],
     "chem-ph3-book" => ["phase3", "chem phase 3 book"],
     "phy-ph3-book" => ["phase3", "physics phase 3 phasebook"],
+    "phy-ph3-book-2" => ["phase3", "phase 3 physics phase book complete/cleaned"],
     "phy-ph3-ex" => ["phase3", "phase 3 physics exercise book"],
     "math-ph3-book" => ["phase3", "maths-phase3-book"],
     "math-ph3-ex" => ["phase3", "maths phase 3 exercise book"],

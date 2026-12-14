@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Scan 3"
-description: "Phys Ph-3 Phase Book — Foreword (scan 3/50) — Front matter"
+description: "Phys Ph-3 Phase Book — Foreword (scan 3/218) — Front matter"
 parent: Book scans
 grand_parent: Phase Book
 mathjax: false
@@ -10,9 +10,9 @@ nav_exclude: true
 
 # Foreword
 
-<span class="badge badge-modulus">Modulus</span> <span class="tag tag-medium">Scan 3/50</span> <span class="tag tag-easy">Foreword</span>
+<span class="badge badge-modulus">Modulus</span> <span class="tag tag-medium">Scan 3/218</span> <span class="tag tag-easy">Foreword</span>
 
-{% include pcm_phyph3_scan.html page=3 total=50 %}
+{% include pcm_phyph3_scan.html page=3 total=218 %}
 
 ---
 

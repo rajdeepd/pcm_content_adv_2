@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Scan 36"
-description: "Phys Ph-3 Phase Book — 9.30 (scan 36/50) — Rotational Dynamics"
+description: "Phys Ph-3 Phase Book — 9.30 (scan 36/218) — Rotational Dynamics"
 parent: Book scans
 grand_parent: Phase Book
 mathjax: false
@@ -10,9 +10,9 @@ nav_exclude: true
 
 # Rotational Dynamics — 9.30
 
-<span class="badge badge-modulus">Modulus</span> <span class="tag tag-medium">Scan 36/50</span> <span class="tag tag-easy">Exercise-2</span>
+<span class="badge badge-modulus">Modulus</span> <span class="tag tag-medium">Scan 36/218</span> <span class="tag tag-easy">Exercise-2</span>
 
-{% include pcm_phyph3_scan.html page=36 total=50 %}
+{% include pcm_phyph3_scan.html page=36 total=218 %}
 
 ---
 

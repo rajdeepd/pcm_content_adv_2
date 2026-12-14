@@ -1,8 +1,8 @@
 {% comment %}
   Prev/next and scan embed for Physics Phase 3 phase-book typed pages.
-  Scans 7–50 are printed pages 9.1–9.44 (minor = scan − 6) and all have typed
-  stubs or finished pages, so arrows inside that range go to typed neighbours.
-  Outside 7–50 the arrow opens the scan (front matter / end of book).
+  Scans 7–216 have typed pages (printed 9.1–12.52). Arrows inside that range
+  open the typed neighbour. Outside it the arrow opens the scan.
+  Images: s3://pcm-content-adv-2/class11/physics/phase3/phase-book-2/page-NNN.png
   Usage: {% include pcm_phyph3_typed_nav.html scan=14 book_page="9.8" chapter="Rotational Dynamics · Theory" %}
   Optional overrides: prev_typed / next_typed force typed; prev_scan / next_scan force scan.
 {% endcomment %}
@@ -11,28 +11,28 @@
 {% assign chapter = include.chapter | default: 'Phase Book' %}
 {% assign typed_root = '/class11/modulus/physics/phase3/phase-book/typed/typed-page-' %}
 {% assign scan_root = '/class11/modulus/physics/phase3/phase-book/scan/scan-page-' %}
-{% assign img_root = 'https://pcm-content-adv-2.s3.us-east-1.amazonaws.com/class11/physics/phase3/phase-book/page-' %}
+{% assign img_root = 'https://pcm-content-adv-2.s3.us-east-1.amazonaws.com/class11/physics/phase3/phase-book-2/page-' %}
 {% assign prev_page = scan | minus: 1 %}
 {% assign next_page = scan | plus: 1 %}
 {% assign img_name = scan | prepend: '000' | slice: -3, 3 %}
-{% assign prev_label = '' %}
-{% assign next_label = '' %}
-{% if prev_page >= 7 %}
-  {% assign prev_minor = prev_page | minus: 6 %}
-  {% assign prev_label = '9.' | append: prev_minor %}
+{% capture prev_printed %}{% include pcm_phyph3_printed.html page=prev_page %}{% endcapture %}
+{% capture next_printed %}{% include pcm_phyph3_printed.html page=next_page %}{% endcapture %}
+{% assign prev_printed = prev_printed | strip %}
+{% assign next_printed = next_printed | strip %}
+{% if prev_printed != "" %}
+  {% assign prev_label = prev_printed %}
 {% else %}
   {% assign prev_label = prev_page %}
 {% endif %}
-{% if next_page >= 7 %}
-  {% assign next_minor = next_page | minus: 6 %}
-  {% assign next_label = '9.' | append: next_minor %}
+{% if next_printed != "" %}
+  {% assign next_label = next_printed %}
 {% else %}
   {% assign next_label = next_page %}
 {% endif %}
 {% assign prev_is_typed = false %}
 {% assign next_is_typed = false %}
-{% if prev_page >= 7 and prev_page <= 50 %}{% assign prev_is_typed = true %}{% endif %}
-{% if next_page >= 7 and next_page <= 50 %}{% assign next_is_typed = true %}{% endif %}
+{% if prev_page >= 7 and prev_page <= 216 %}{% assign prev_is_typed = true %}{% endif %}
+{% if next_page >= 7 and next_page <= 216 %}{% assign next_is_typed = true %}{% endif %}
 {% if include.prev_typed %}{% assign prev_is_typed = true %}{% endif %}
 {% if include.next_typed %}{% assign next_is_typed = true %}{% endif %}
 {% if include.prev_scan %}{% assign prev_is_typed = false %}{% endif %}
@@ -53,7 +53,7 @@
     <span class="pcm-uam-scan-nav-btn pcm-uam-scan-nav-btn--disabled" aria-hidden="true">←</span>
     {% endif %}
     <span class="pcm-uam-scan-nav-label">Typed {{ book_page }} <span class="pcm-uam-scan-meta">· {{ chapter }}</span></span>
-    {% if next_page <= 50 %}
+    {% if next_page <= 218 %}
       {% if next_is_typed %}
       <a class="pcm-uam-scan-nav-btn" href="{{ typed_root | append: next_page | append: '/' | relative_url }}" rel="next">{{ next_label }} →</a>
       {% else %}

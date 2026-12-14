@@ -13,7 +13,7 @@ mathjax: false
 
 <span class="badge badge-modulus">Modulus</span> <span class="tag tag-medium">Phase 3 · Phase Book</span>
 
-Physics Module 3. The scans on S3 run from the cover through Rotational Dynamics printed page **9.44** (50 scans). Printed pages 9.1–9.44 are scans 7–50 (printed minor = scan − 6).
+Physics Module 3, the cleaned complete book: 218 scans, cover through Mechanical Properties of Matter printed page **12.52**. Printed pages 9.1–9.66 are scans 7–72. Gravitation 10.1 starts at scan 73, Fluid Mechanics 11.1 at scan 123, and Mechanical Properties 12.1 at scan 165.
 
 [Open the scans →]({{ '/class11/modulus/physics/phase3/phase-book/scan/' | relative_url }})
 ·
@@ -25,7 +25,7 @@ Physics Module 3. The scans on S3 run from the cover through Rotational Dynamics
 ·
 [Class-notes map →]({{ '/class11/modulus/physics/phase3/phase-book/class-notes-map/' | relative_url }})
 
-Typed stubs exist for every Rotational Dynamics page (9.1–9.44). The theory pages **9.1–9.20** are typed, with crop figures from the scans; for the later pages see the status column on the Typed pages index. The [class-notes map]({{ '/class11/modulus/physics/phase3/phase-book/class-notes-map/' | relative_url }}) lines those eight theory sections up with the Oct and Nov tuition notebooks.
+Typed pages exist for every printed page (9.1–12.52, scans 7–216). The theory pages **9.1–9.20** and Gravitation theory **10.1–10.18** are typed, with crop figures from the scans; every other printed page is a stub linked to its scan. The [class-notes map]({{ '/class11/modulus/physics/phase3/phase-book/class-notes-map/' | relative_url }}) lines the eight Rotational Dynamics theory sections up with the Oct and Nov tuition notebooks.
 
 ### On the site now
 
@@ -38,11 +38,17 @@ Typed stubs exist for every Rotational Dynamics page (9.1–9.44). The theory pa
 | Exercise-3 | 9.34 | [40]({{ '/class11/modulus/physics/phase3/phase-book/scan/scan-page-40/' | relative_url }}) |
 | Exercise-4 | 9.35–9.42 | [41–48]({{ '/class11/modulus/physics/phase3/phase-book/scan/scan-page-41/' | relative_url }}) |
 | Previous Year (EAMCET) | 9.43 | [49]({{ '/class11/modulus/physics/phase3/phase-book/scan/scan-page-49/' | relative_url }}) |
-| Previous Year (JEE Main) | 9.44 | [50]({{ '/class11/modulus/physics/phase3/phase-book/scan/scan-page-50/' | relative_url }}) |
+| Previous Year (JEE Main) | 9.44–9.58 | [50–64]({{ '/class11/modulus/physics/phase3/phase-book/scan/scan-page-50/' | relative_url }}) |
+| Previous Year (JEE Advanced) | 9.59–9.64 | [65–70]({{ '/class11/modulus/physics/phase3/phase-book/scan/scan-page-65/' | relative_url }}) |
+| Answer Key | 9.65–9.66 | [71–72]({{ '/class11/modulus/physics/phase3/phase-book/scan/scan-page-71/' | relative_url }}) |
+| 10 · Gravitation | 10.1–10.50 | [73–122]({{ '/class11/modulus/physics/phase3/phase-book/scan/scan-page-73/' | relative_url }}) |
+| 11 · Fluid Mechanics | 11.1–11.42 | [123–164]({{ '/class11/modulus/physics/phase3/phase-book/scan/scan-page-123/' | relative_url }}) |
+| 12 · Mechanical Properties of Matter | 12.1–12.52 | [165–216]({{ '/class11/modulus/physics/phase3/phase-book/scan/scan-page-165/' | relative_url }}) |
+| Back cover | — | [218]({{ '/class11/modulus/physics/phase3/phase-book/scan/scan-page-218/' | relative_url }}) |
 
 ### Printed contents
 
-The contents page lists four chapters. Only the rows through 9.44 have a scan in the bucket.
+The contents page lists the same four chapters. Each row below is the printed start; the scan table above opens that page.
 
 | Chapter | Section | Printed |
 | ------- | ------- | ------- |

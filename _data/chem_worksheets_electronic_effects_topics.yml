@@ -1,0 +1,13 @@
+# Applications of Electronic Effects — sheet pages
+- name: "Section A · single correct, Q1–Q9"
+  start: 1
+  end: 1
+- name: "Section A Q10–Q15 · Section B Q16–Q20"
+  start: 2
+  end: 2
+- name: "Section B Q21–Q23 · Section C Q24–Q30"
+  start: 3
+  end: 3
+- name: "Answer key and hints"
+  start: 4
+  end: 5

@@ -1,22 +1,22 @@
 {% comment %}
   Physics Phase 3 phase-book scan with prev/next and the contents dock.
-  Images: s3://pcm-content-adv/class11/physics/phase3/phase-book/page-NNN.png
-  Scans 7–50 are printed pages 9.1–9.44 (printed minor = scan − 6).
-  Usage: {% include pcm_phyph3_scan.html page=7 total=50 title="Phase Book" %}
+  Images: s3://pcm-content-adv-2/class11/physics/phase3/phase-book-2/page-NNN.png
+  Scans 7–72 are printed 9.1–9.66, 73–122 are 10.1–10.50,
+  123–164 are 11.1–11.42, 165–216 are 12.1–12.52.
+  Typed pages exist for scans 7–216.
+  Usage: {% include pcm_phyph3_scan.html page=7 total=218 title="Phase Book" %}
 {% endcomment %}
 {% assign p = include.page | plus: 0 %}
 {% assign total = include.total | plus: 0 %}
 {% assign title = include.title | default: "Phase Book" %}
 {% assign base = '/class11/modulus/physics/phase3/phase-book' %}
 {% assign scan_root = base | append: '/scan/scan-page-' %}
-{% assign img_root = 'https://pcm-content-adv-2.s3.us-east-1.amazonaws.com/class11/physics/phase3/phase-book/page-' %}
+{% assign typed_root = base | append: '/typed/typed-page-' %}
+{% assign img_root = 'https://pcm-content-adv-2.s3.us-east-1.amazonaws.com/class11/physics/phase3/phase-book-2/page-' %}
 {% assign prev_page = p | minus: 1 %}
 {% assign next_page = p | plus: 1 %}
-{% assign printed = "" %}
-{% if p >= 7 %}
-  {% assign minor = p | minus: 6 %}
-  {% assign printed = "9." | append: minor %}
-{% endif %}
+{% capture printed %}{% include pcm_phyph3_printed.html page=p %}{% endcapture %}
+{% assign printed = printed | strip %}
 
 <div class="pcm-uam-scan-layout pcm-ipe-scan-layout">
 {% include pcm_notes_ipe_toc.html toc_key="phyph3_toc" page=p scan_root=scan_root book="phys-ph3" %}
@@ -28,6 +28,11 @@
     <span class="pcm-uam-scan-nav-btn pcm-uam-scan-nav-btn--disabled" aria-hidden="true">←</span>
     {% endif %}
     <span class="pcm-uam-scan-nav-label">{{ title }} <span class="pcm-uam-scan-meta">· scan&nbsp;{{ p }}/{{ total }}{% if printed != "" %} · {{ printed }}{% endif %}</span></span>
+    <form class="pcm-uam-page-jump" role="search" aria-label="Go to scan page" data-jump-prefix="{{ scan_root | relative_url }}" data-jump-suffix="/" data-jump-min="1" data-jump-max="{{ total }}">
+      <label class="pcm-uam-page-jump__label" for="pcm-ph3book-jump-{{ p }}">Go to scan</label>
+      <input class="pcm-uam-page-jump__input" id="pcm-ph3book-jump-{{ p }}" type="number" inputmode="numeric" min="1" max="{{ total }}" step="1" placeholder="{{ p }}" aria-label="Scan page number" />
+      <button class="pcm-uam-page-jump__go" type="submit">Go</button>
+    </form>
     {% if p < total %}
     <a class="pcm-uam-scan-nav-btn" href="{{ scan_root | append: next_page | append: '/' | relative_url }}" rel="next">scan&nbsp;{{ next_page }} →</a>
     {% else %}
@@ -39,14 +44,36 @@
       class="pcm-uam-scan-img"
       src="{{ img_root }}{{ p | prepend: '000' | slice: -3, 3 }}.png"
       alt="{{ title }} — scan {{ p }}{% if printed != "" %}, page {{ printed }}{% endif %}"
-      loading="lazy"
       decoding="async"
     />
   </figure>
   <p class="pcm-uam-scan-foot">
-    <a href="{{ base | append: '/scan/' | relative_url }}">All scans</a>
+    {% if p >= 7 and p <= 216 %}
+    <a href="{{ typed_root | append: p | append: '/' | relative_url }}">Typed page</a>
+    · {% endif %}<a href="{{ base | append: '/scan/' | relative_url }}">All scans</a>
     · <a href="{{ base | append: '/' | relative_url }}">Phase-book hub</a>
     · arrow keys ← → to turn pages
   </p>
 </div>
 </div>
+
+<script>
+(function () {
+  var form = document.querySelector('.pcm-uam-scan-nav .pcm-uam-page-jump');
+  if (!form || form.dataset.pcmScanJumpInit) return;
+  form.dataset.pcmScanJumpInit = '1';
+  var input = form.querySelector('.pcm-uam-page-jump__input');
+  var prefix = form.getAttribute('data-jump-prefix') || '';
+  var suffix = form.getAttribute('data-jump-suffix') || '/';
+  var min = parseInt(form.getAttribute('data-jump-min'), 10);
+  var max = parseInt(form.getAttribute('data-jump-max'), 10);
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var n = parseInt(input.value, 10);
+    if (isNaN(n)) return;
+    if (!isNaN(min) && n < min) n = min;
+    if (!isNaN(max) && n > max) n = max;
+    window.location.href = prefix + n + suffix;
+  });
+})();
+</script>

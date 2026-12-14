@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Exercise 4 — key differences</title>
+<script>
+MathJax = {
+  tex: {
+    inlineMath: [['$', '$'], ['\\(', '\\)']],
+    displayMath: [['$$', '$$'], ['\\[', '\\]']],
+    processEscapes: true,
+    packages: {'[+]': ['ams', 'newcommand', 'textmacros']}
+  },
+  loader: { load: ['[tex]/ams', '[tex]/newcommand', '[tex]/textmacros'] },
+  svg: { fontCache: 'local' },
+  startup: {
+    pageReady: function () {
+      return MathJax.startup.defaultPageReady().then(function () {
+        document.documentElement.setAttribute('data-math-ready', '1');
+      });
+    }
+  }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js" async></script>
+<style>
+  @page { size: A4; margin: 10mm 12mm; }
+  html, body { margin: 0; padding: 0; background: #fff; }
+  body {
+    font-family: "Iowan Old Style", Palatino, "Palatino Linotype", Georgia, serif;
+    font-size: 11pt;
+    line-height: 1.28;
+    color: #1c1917;
+  }
+  h1 { font-size: 15pt; line-height: 1.15; margin: 0 0 1.5mm; }
+  .lede { margin: 0 0 3mm; }
+  section { margin: 0 0 2.6mm; }
+  h2 { break-after: avoid; }
+  .keys { margin: 0.4mm 0 0; }
+  h2 {
+    font-size: 12.5pt;
+    margin: 0 0 1.5mm;
+    padding-top: 0;
+    border-bottom: 0.4pt solid #a8a29e;
+  }
+  p { margin: 0 0 1.4mm; }
+  ul { margin: 0 0 1.4mm; padding-left: 4.5mm; }
+  li { margin: 0 0 0.4mm; }
+  table { border-collapse: collapse; width: 100%; margin: 1.2mm 0 1.4mm; font-size: 11pt; }
+  td, th { border: 0.4pt solid #d6d3d1; padding: 0.7mm 1.6mm; text-align: left; vertical-align: top; }
+  th { width: 32mm; background: #fafaf9; font-weight: 700; }
+  .book { color: #1e3a8a; }
+  .mine { color: #9a3412; }
+  h3 { font-size: 11pt; margin: 1.2mm 0 0.6mm; }
+  mjx-container { break-inside: avoid; }
+  mjx-container svg { overflow: visible; }
+</style>
+</head>
+<body>
+
+<h1>Exercise 4 — where the keys differ</h1>
+<p class="lede">Questions where booklet 11.58 and this solution differ.</p>
+
+<section>
+<h2>Q1. Delocalisation of a positive charge</h2>
+<p>In which is delocalisation of positive charge possible?</p>
+<ul>
+<li><strong>(a)</strong> $\mathrm{PhNH_3^+}$</li>
+<li><strong>(b)</strong> protonated pyrrole, $\mathrm{N}$ carrying two hydrogens and the positive charge</li>
+<li><strong>(c)</strong> $\mathrm{PhOH_2^+}$</li>
+<li><strong>(d)</strong> a ring drawn with $\mathrm{O^-}$ and a positive charge in the ring</li>
+</ul>
+<p class="keys"><span class="book">Booklet (d)</span> · <span class="mine">This (c) and (d)</span></p>
+</section>
+
+<section>
+<h2>Q3. Stability of the resonating structures</h2>
+<ul>
+<li><strong>(I)</strong> $\mathrm{(H_2N^+)C(O^-)(S^-)}$ written as $\mathrm{C{=}NH}$ with $\mathrm{O^-}$ and $\mathrm{S^-}$</li>
+<li><strong>(II)</strong> $\mathrm{C{=}O}$ with $\mathrm{NH^-}$ and $\mathrm{S^-}$</li>
+<li><strong>(III)</strong> $\mathrm{C{=}S}$ with $\mathrm{NH^-}$ and $\mathrm{O^-}$</li>
+</ul>
+<ul>
+<li><strong>(a)</strong> $\mathrm{I \gt II \gt III}$</li>
+<li><strong>(b)</strong> $\mathrm{III \gt I \gt II}$</li>
+<li><strong>(c)</strong> $\mathrm{III \gt II \gt I}$</li>
+<li><strong>(d)</strong> $\mathrm{I \gt III \gt II}$</li>
+</ul>
+<p class="keys"><span class="book">Booklet (a) $\mathrm{I \gt II \gt III}$</span> · <span class="mine">This (b) $\mathrm{III \gt I \gt II}$</span></p>
+</section>
+
+<section>
+<h2>Q38. Bond-length orders</h2>
+<p>Which bond-length orders are correct?</p>
+<ul>
+<li><strong>(a)</strong> The $\mathrm{C{-}CH_3}$ bond in the non-aromatic structure is longer than the $\mathrm{C{-}CH_3}$ bond in toluene. $(a' \gt a)$</li>
+<li><strong>(b)</strong> The two $\mathrm{C{-}N}$ bonds of $\mathrm{CH_3{-}C(NH_2){=}NH_2^+}$ are equal.</li>
+<li><strong>(c)</strong> In sodium acetate the two $\mathrm{C{-}O}$ bonds are unequal. $(c \gt c')$</li>
+<li><strong>(d)</strong> The two ends of the zigzag, labelled $d$ and $d'$, with the claim $d \gt d'$.</li>
+</ul>
+<p class="keys"><span class="book">Booklet (a), (b), (d)</span> · <span class="mine">This (a), (b)</span></p>
+</section>
+
+<section>
+<h2>Q55. Count of $+I$ and $-I$ groups</h2>
+<p>$X$ is the number of groups that show $+I$. $Y$ is the number that show $-I$. Find $Y - X$.</p>
+<p>The groups are (a) $\mathrm{-Cl}$, (b) $\mathrm{-NH-}$ with one hydrogen, drawn neutral, (c) $\mathrm{-COOH}$, (d) $\mathrm{-NH_2}$, (e) $\mathrm{-NMe_2}$, (f) $\mathrm{-COO^-}$, (g) $\mathrm{-CCl_3}$, (h) $\mathrm{-N^+Ph_3}$, (i) $\mathrm{-OH}$.</p>
+<p class="keys"><span class="book">Booklet $5$</span> · <span class="mine">This $7$</span></p>
+</section>
+
+<section>
+<h2>Q58. Ions with an octet form</h2>
+<p>How many of the ions have at least one canonical structure in which every atom except hydrogen has a complete octet?</p>
+<p class="keys"><span class="book">Booklet $5$</span> · <span class="mine">This $6$</span></p>
+</section>
+
+<section>
+<h2>Q62. Most stable carbocation</h2>
+<ul>
+<li><strong>(a)</strong> a primary cation at the end of a chain</li>
+<li><strong>(b)</strong> a secondary cation with a methyl on the positive carbon and a $\mathrm{CH_2}$ on the other side</li>
+<li><strong>(c)</strong> a shorter secondary cation with a $\mathrm{CH_2}$ on each side</li>
+<li><strong>(d)</strong> a tertiary cation with a nitro group on the neighbouring carbon</li>
+</ul>
+<p class="keys"><span class="book">Booklet (c)</span> · <span class="mine">This (b)</span></p>
+</section>
+
+</body>
+</html>

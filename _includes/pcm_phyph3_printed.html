@@ -1,0 +1,21 @@
+{%- comment -%}
+  Printed page label for a Physics Phase 3 phase-book scan.
+  Scans 7–72 are 9.1–9.66, 73–122 are 10.1–10.50,
+  123–164 are 11.1–11.42, 165–216 are 12.1–12.52.
+  Front matter and the back cover print nothing.
+  Usage: {% capture printed %}{% include pcm_phyph3_printed.html page=7 %}{% endcapture %}
+{%- endcomment -%}
+{%- assign n = include.page | plus: 0 -%}
+{%- if n >= 7 and n <= 72 -%}
+{%- assign minor = n | minus: 6 -%}
+{{- "9." | append: minor -}}
+{%- elsif n >= 73 and n <= 122 -%}
+{%- assign minor = n | minus: 72 -%}
+{{- "10." | append: minor -}}
+{%- elsif n >= 123 and n <= 164 -%}
+{%- assign minor = n | minus: 122 -%}
+{{- "11." | append: minor -}}
+{%- elsif n >= 165 and n <= 216 -%}
+{%- assign minor = n | minus: 164 -%}
+{{- "12." | append: minor -}}
+{%- endif -%}
