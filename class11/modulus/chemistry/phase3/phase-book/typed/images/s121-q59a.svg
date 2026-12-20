@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="112" height="115" viewBox="0 0 112 115" role="img" aria-labelledby="title desc">
+<title id="title">Pyridine</title>
+<desc id="desc">Pyridine</desc>
+<defs><marker id="arrow" markerWidth="9" markerHeight="7" refX="8" refY="3.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L8 3.5 L0 7 L2 3.5 Z" fill="#161616"/></marker></defs>
+<line x1="56.00" y1="12.00" x2="90.00" y2="31.50" stroke="#161616" stroke-width="1.9" stroke-linecap="round" />
+<line x1="90.00" y1="31.50" x2="90.00" y2="70.50" stroke="#161616" stroke-width="1.9" stroke-linecap="round" />
+<line x1="90.00" y1="70.50" x2="68.00" y2="83.20" stroke="#161616" stroke-width="1.9" stroke-linecap="round" />
+<line x1="44.00" y1="83.20" x2="22.00" y2="70.50" stroke="#161616" stroke-width="1.9" stroke-linecap="round" />
+<line x1="22.00" y1="70.50" x2="22.00" y2="31.50" stroke="#161616" stroke-width="1.9" stroke-linecap="round" />
+<line x1="22.00" y1="31.50" x2="56.00" y2="12.00" stroke="#161616" stroke-width="1.9" stroke-linecap="round" />
+<circle cx="56" cy="51" r="21" stroke="#161616" fill="none" stroke-width="1.8"/>
+<text x="56" y="101" fill="#161616" font-family="Times New Roman, Times, serif" font-size="27" text-anchor="middle" >N</text>
+</svg>

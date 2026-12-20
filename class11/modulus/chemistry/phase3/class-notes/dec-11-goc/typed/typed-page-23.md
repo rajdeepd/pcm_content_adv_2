@@ -8,7 +8,7 @@ description: "Combustion and redox reactions — p. 23"
 mathjax: true
 nav_exclude: true
 ---
-{% include pcm_chem_classnotes_typed_nav.html page=23 total=23 title="GOC — 11 Dec 2026" base="/class11/modulus/chemistry/phase3/class-notes/dec-11-goc" topics="chem_classnotes_dec11_goc_topics" cleaned=true typed_start=1 typed_end=23 %}
+{% include pcm_chem_classnotes_typed_nav.html page=23 total=23 title="GOC — 11 Dec 2026" base="/class11/modulus/chemistry/phase3/class-notes/dec-11-goc" topics="chem_classnotes_dec11_goc_topics" cleaned=true typed_start=1 typed_end=23 next_href="/class11/modulus/chemistry/phase3/class-notes/dec-16-goc/typed/typed-page-1/" next_label="16 Dec p.&nbsp;1 →" %}
 
 <div class="pcm-classnotes-pad" markdown="1">
 <div class="manuscript-strip manuscript-strip--blue" markdown="1">

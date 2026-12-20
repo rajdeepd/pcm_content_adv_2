@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="255" viewBox="0 0 300 255" role="img">
+<title>Fluid mechanics diagram redrawn from the matching PNG reference</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#171775" stroke-width="1.5"/></marker><pattern id="dash" width="20" height="14" patternUnits="userSpaceOnUse"><path d="M2 4h9 M12 11h7" stroke="#171775" stroke-width=".65" opacity=".6"/></pattern><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><path d="M0 0V8" stroke="#171775" stroke-width="1"/></pattern></defs>
+<rect width="300" height="255" fill="white"/>
+<g stroke="#171775" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M72 45L217 45" fill="none" />
+<path d="M72 25V220H217V25" fill="none" />
+<path d="M72 92L217 92" fill="none" />
+<path d="M72 151L217 151" fill="none" />
+<path d="M40 220L248 220" fill="none" />
+<text x="142" y="30" fill="#171775" stroke="white" stroke-width="3" paint-order="stroke fill" font-family="Georgia, Times New Roman, serif" font-style="italic" font-size="19" text-anchor="middle">P<tspan baseline-shift="sub" font-size="70%">0</tspan></text>
+<text x="123" y="73" fill="#171775" stroke="white" stroke-width="3" paint-order="stroke fill" font-family="Georgia, Times New Roman, serif" font-style="italic" font-size="19" text-anchor="middle">ρ<tspan baseline-shift="sub" font-size="70%">1</tspan></text>
+<text x="123" y="125" fill="#171775" stroke="white" stroke-width="3" paint-order="stroke fill" font-family="Georgia, Times New Roman, serif" font-style="italic" font-size="19" text-anchor="middle">ρ<tspan baseline-shift="sub" font-size="70%">2</tspan></text>
+<text x="123" y="186" fill="#171775" stroke="white" stroke-width="3" paint-order="stroke fill" font-family="Georgia, Times New Roman, serif" font-style="italic" font-size="19" text-anchor="middle">ρ<tspan baseline-shift="sub" font-size="70%">3</tspan></text>
+<ellipse cx="170" cy="89" rx="2.2" ry="2.2" fill="#171775" />
+<text x="184" y="84" fill="#171775" stroke="white" stroke-width="3" paint-order="stroke fill" font-family="Georgia, Times New Roman, serif" font-style="italic" font-size="17" text-anchor="middle">A</text>
+<ellipse cx="170" cy="147" rx="2.2" ry="2.2" fill="#171775" />
+<text x="184" y="142" fill="#171775" stroke="white" stroke-width="3" paint-order="stroke fill" font-family="Georgia, Times New Roman, serif" font-style="italic" font-size="17" text-anchor="middle">B</text>
+<ellipse cx="170" cy="216" rx="2.2" ry="2.2" fill="#171775" />
+<text x="184" y="240" fill="#171775" stroke="white" stroke-width="3" paint-order="stroke fill" font-family="Georgia, Times New Roman, serif" font-style="italic" font-size="17" text-anchor="middle">C</text>
+<path d="M233 45L233 92" fill="none" marker-end="url(#a)" marker-start="url(#a)" />
+<text x="260" y="73.5" fill="#171775" stroke="white" stroke-width="3" paint-order="stroke fill" font-family="Georgia, Times New Roman, serif" font-style="italic" font-size="19" text-anchor="middle">h<tspan baseline-shift="sub" font-size="70%">1</tspan></text>
+<path d="M233 92L233 151" fill="none" marker-end="url(#a)" marker-start="url(#a)" />
+<text x="260" y="126.5" fill="#171775" stroke="white" stroke-width="3" paint-order="stroke fill" font-family="Georgia, Times New Roman, serif" font-style="italic" font-size="19" text-anchor="middle">h<tspan baseline-shift="sub" font-size="70%">2</tspan></text>
+<path d="M233 151L233 220" fill="none" marker-end="url(#a)" marker-start="url(#a)" />
+<text x="260" y="190.5" fill="#171775" stroke="white" stroke-width="3" paint-order="stroke fill" font-family="Georgia, Times New Roman, serif" font-style="italic" font-size="19" text-anchor="middle">h<tspan baseline-shift="sub" font-size="70%">3</tspan></text>
+</g>
+</svg>

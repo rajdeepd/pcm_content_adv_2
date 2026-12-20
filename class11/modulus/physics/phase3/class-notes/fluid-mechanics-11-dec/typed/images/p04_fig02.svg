@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="285" height="275" viewBox="0 0 285 275" role="img">
+<title>Fluid mechanics diagram redrawn from the matching PNG reference</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#171775" stroke-width="1.5"/></marker><pattern id="dash" width="20" height="14" patternUnits="userSpaceOnUse"><path d="M2 4h9 M12 11h7" stroke="#171775" stroke-width=".65" opacity=".6"/></pattern><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><path d="M0 0V8" stroke="#171775" stroke-width="1"/></pattern></defs>
+<rect width="285" height="275" fill="white"/>
+<g stroke="#171775" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<ellipse cx="167.5" cy="35" rx="47.5" ry="7" fill="white" />
+<path d="M120 35L120 241" fill="none" />
+<path d="M215 35L215 241" fill="none" />
+<ellipse cx="167.5" cy="241" rx="47.5" ry="7" fill="white" />
+<path d="M169 35L213 35" fill="none" marker-end="url(#a)" />
+<text x="187" y="25" fill="#171775" stroke="white" stroke-width="3" paint-order="stroke fill" font-family="Georgia, Times New Roman, serif" font-style="italic" font-size="19" text-anchor="middle">R</text>
+<ellipse cx="167.5" cy="111" rx="47.5" ry="10" fill="url(#hatch)" />
+<ellipse cx="167.5" cy="199" rx="47.5" ry="10" fill="url(#hatch)" />
+<path d="M120 132L215 132" fill="none" stroke-dasharray="6 5"/>
+<path d="M120 241Q167.5 221 215 241" fill="none" stroke-dasharray="5 4"/>
+<path d="M93 111L118 111" fill="none" stroke-dasharray="6 5"/>
+<path d="M93 132L118 132" fill="none" stroke-dasharray="6 5"/>
+<path d="M93 222L118 222" fill="none" stroke-dasharray="6 5"/>
+<path d="M103 111L103 132" fill="none" marker-end="url(#a)" marker-start="url(#a)" />
+<text x="80" y="129" fill="#171775" stroke="white" stroke-width="3" paint-order="stroke fill" font-family="Georgia, Times New Roman, serif" font-style="italic" font-size="19" text-anchor="middle">y</text>
+<path d="M103 132L103 222" fill="none" marker-end="url(#a)" marker-start="url(#a)" />
+<text x="80" y="183" fill="#171775" stroke="white" stroke-width="3" paint-order="stroke fill" font-family="Georgia, Times New Roman, serif" font-style="italic" font-size="19" text-anchor="middle">h</text>
+<path d="M212 199Q236 186 248 187" fill="none" marker-end="url(#a)"/>
+<text x="258" y="192" fill="#171775" stroke="white" stroke-width="3" paint-order="stroke fill" font-family="Georgia, Times New Roman, serif" font-style="italic" font-size="19" text-anchor="middle">R</text>
+</g>
+</svg>

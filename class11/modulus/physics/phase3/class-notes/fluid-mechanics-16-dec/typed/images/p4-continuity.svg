@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 430" role="img" aria-labelledby="p4title p4desc">
+  <title id="p4title">Volume V and velocity v on a tube</title>
+  <desc id="p4desc">Capital V, in orange, is volume. Lowercase v, in blue, is velocity.</desc>
+  <rect width="780" height="430" fill="#ffffff"/>
+
+  <rect x="16" y="12" width="364" height="108" rx="10" fill="#fff7ed" stroke="#c2410c" stroke-width="1.6"/>
+  <text x="40" y="86" font-family="Times New Roman, Times, serif" font-size="52" font-style="italic" fill="#c2410c">V</text>
+  <text x="108" y="56" font-family="Times New Roman, Times, serif" font-size="24" fill="#9a3412">volume</text>
+  <text x="108" y="88" font-family="Times New Roman, Times, serif" font-size="18" fill="#7c2d12">in &#916;V and in dV/dt</text>
+
+  <rect x="400" y="12" width="364" height="108" rx="10" fill="#eff6ff" stroke="#0369a1" stroke-width="1.6"/>
+  <text x="424" y="86" font-family="Times New Roman, Times, serif" font-size="52" font-style="italic" fill="#0369a1">v</text>
+  <text x="476" y="56" font-family="Times New Roman, Times, serif" font-size="24" fill="#075985">velocity</text>
+  <text x="476" y="88" font-family="Times New Roman, Times, serif" font-size="18" fill="#0c4a6e">in Av, v&#8321; and v&#8322;</text>
+
+  <path d="M92 188 C150 188 200 182 290 174 L400 166 C422 162 436 184 436 214 C436 244 422 266 400 262 L290 254 C200 246 150 240 92 240 C74 240 74 188 92 188 Z" fill="#f8fafc" stroke="#334155" stroke-width="1.8" stroke-linejoin="round"/>
+  <ellipse cx="86" cy="214" rx="18" ry="30" fill="#e2e8f0" stroke="#334155" stroke-width="1.8"/>
+  <ellipse cx="436" cy="214" rx="28" ry="50" fill="#e2e8f0" stroke="#334155" stroke-width="1.8"/>
+  <path d="M108 189 L172 184 L172 244 L108 239 Z" fill="#ffedd5" stroke="#c2410c" stroke-width="1.6"/>
+
+  <text x="108" y="170" font-family="Times New Roman, Times, serif" font-size="22" font-style="italic" fill="#c2410c">&#916;V</text>
+  <text x="152" y="170" font-family="Times New Roman, Times, serif" font-size="16" fill="#9a3412">volume</text>
+
+  <path d="M210 214 H330" fill="none" stroke="#0369a1" stroke-width="2.4"/>
+  <path d="M318 206 L340 214 L318 222 Z" fill="#0369a1"/>
+  <text x="214" y="286" font-family="Times New Roman, Times, serif" font-size="22" font-style="italic" fill="#0369a1">v</text>
+  <text x="234" y="286" font-family="Times New Roman, Times, serif" font-size="16" fill="#075985">velocity</text>
+
+  <text x="46" y="220" font-family="Times New Roman, Times, serif" font-size="20" font-style="italic" fill="#1e293b">A</text>
+  <text x="472" y="220" font-family="Times New Roman, Times, serif" font-size="20" font-style="italic" fill="#1e293b">A&#8322;</text>
+
+  <g fill="none" stroke="#334155" stroke-width="1.6">
+    <path d="M575 168 V308 H748"/>
+    <path d="M569 176 L575 160 L581 176"/>
+    <path d="M740 302 L756 308 L740 314"/>
+    <path d="M618 186 C668 198 700 252 724 278" stroke="#0369a1" stroke-width="2.2"/>
+    <path d="M618 186 V308" stroke="#64748b" stroke-dasharray="4 3"/>
+    <path d="M724 278 V308" stroke="#64748b"/>
+  </g>
+  <text x="590" y="150" font-family="Times New Roman, Times, serif" font-size="22" font-style="italic" fill="#0369a1">v</text>
+  <text x="612" y="150" font-family="Times New Roman, Times, serif" font-size="16" fill="#075985">velocity</text>
+  <text x="604" y="330" font-family="Times New Roman, Times, serif" font-size="18" font-style="italic" fill="#1e293b">A&#8321;</text>
+  <text x="710" y="330" font-family="Times New Roman, Times, serif" font-size="18" font-style="italic" fill="#1e293b">A&#8322;</text>
+  <text x="650" y="354" font-family="Times New Roman, Times, serif" font-size="16" fill="#334155">Area</text>
+
+  <text x="148" y="356" font-family="Times New Roman, Times, serif" font-size="15" fill="#9a3412">volume</text>
+  <text x="268" y="356" font-family="Times New Roman, Times, serif" font-size="15" fill="#075985">velocity</text>
+  <text x="70" y="400" font-family="Times New Roman, Times, serif" font-size="28" fill="#1e293b">R = d</text>
+  <text x="148" y="400" font-family="Times New Roman, Times, serif" font-size="28" font-style="italic" fill="#c2410c">V</text>
+  <text x="176" y="400" font-family="Times New Roman, Times, serif" font-size="28" fill="#1e293b">/dt = A</text>
+  <text x="278" y="400" font-family="Times New Roman, Times, serif" font-size="28" font-style="italic" fill="#0369a1">v</text>
+</svg>

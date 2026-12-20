@@ -106,6 +106,18 @@ A stronger acid displaces the weaker acid from weak acid metal salt. The weaker 
 <li><strong>(d)</strong> <img src="{{ img }}s124-q61d.png" alt="Zigzag chain ending in O–H, with F on the carbon bearing the O–H" class="booklet-struct--inline" style="width:72px;" /></li>
 </ul>
 
+<details class="pcm-intext-sol" markdown="1">
+<summary>Solution</summary>
+
+**Answer (d).** Fluorine sits on the carbon that carries the OH, so its minus-I effect reaches that O–H most strongly.
+
+**Phase book [11.20]({{ '/class11/modulus/chemistry/phase3/phase-book/typed/typed-page-122/' | relative_url }}).** An electron-withdrawing group increases acidity. In the group order, F withdraws more than I.
+
+- **(a)** and **(c)** also have F, but not on the OH carbon. The effect falls off with distance, and the fluorine in (c) is farther from the OH than the fluorine in (a).
+- **(b)** Iodine withdraws less than fluorine, and it is at the far end of the chain.
+
+</details>
+
 <span id="q-intext-62" style="scroll-margin-top:5rem"></span>**62.** Which of the following acid has the smallest dissociation constant ?
 
 <ul class="pcm-opts-stack">
@@ -114,6 +126,20 @@ A stronger acid displaces the weaker acid from weak acid metal salt. The weaker 
 <li><strong>(c)</strong> \(\mathrm{Cl{-}CH_2{-}CH_2{-}COOH}\)</li>
 <li><strong>(d)</strong> \(\mathrm{NC{-}CH_2{-}CH_2{-}COOH}\)</li>
 </ul>
+
+<details class="pcm-intext-sol" markdown="1">
+<summary>Solution</summary>
+
+**Answer (c).** The smallest $\mathrm{K_a}$ is the weakest acid.
+
+**Phase book [11.20]({{ '/class11/modulus/chemistry/phase3/phase-book/typed/typed-page-122/' | relative_url }}).** Groups increase acidity in the order $\mathrm{Cl \lt F \lt CN \lt NO\_2}$. A substituent on the carbon next to COOH withdraws more than the same substituent one carbon farther away. The printed list puts $\mathrm{NO\_2CH\_2COOH}$ above $\mathrm{NCCH\_2COOH}$ above $\mathrm{ClCH\_2COOH}$, and $\mathrm{ClCH\_2CH\_2COOH}$ lower still.
+
+- **(a)** $\mathrm{NO\_2}$ is on the carbon next to COOH, so this is the strongest.
+- **(b)** $\mathrm{NO\_2}$ is one carbon farther away. It is weaker than (a) and stronger than (d), because $\mathrm{NO\_2}$ withdraws more than CN.
+- **(d)** CN is on that farther carbon. CN withdraws more than Cl.
+- **(c)** Cl is on that farther carbon, and Cl is the weakest withdrawer of the three groups. This acid has the smallest $\mathrm{K_a}$.
+
+</details>
 
 <span id="q-intext-63" style="scroll-margin-top:5rem"></span>**63.** Find the strongest acid among the following compounds is:
 
@@ -124,6 +150,19 @@ A stronger acid displaces the weaker acid from weak acid metal salt. The weaker 
 <li><strong>(d)</strong> \(\mathrm{CH_3{-}(CH_2)_2{-}COOH}\)</li>
 </ul>
 
+<details class="pcm-intext-sol" markdown="1">
+<summary>Solution</summary>
+
+**Answer (b).** $\mathrm{H\_3N^{\oplus}}$ carries a full positive charge, so its minus-I effect is stronger than F, a second COOH, or an alkyl group.
+
+**Phase book [11.20]({{ '/class11/modulus/chemistry/phase3/phase-book/typed/typed-page-122/' | relative_url }}).** An electron-withdrawing group increases acidity. An electron-releasing group decreases it.
+
+- **(a)** The second COOH withdraws, but it is not charged.
+- **(c)** F withdraws, less than $\mathrm{H\_3N^{\oplus}}$.
+- **(d)** The propyl group is plus-I, so this is the weakest acid.
+
+</details>
+
 <span id="q-intext-64" style="scroll-margin-top:5rem"></span>**64.** Which of the following option shows the correct order of decreasing acidity :
 
 <ul class="pcm-opts-stack">
@@ -132,6 +171,18 @@ A stronger acid displaces the weaker acid from weak acid metal salt. The weaker 
 <li><strong>(c)</strong> \(\mathrm{PhCO_2H \gt PhOH \gt PhCH_2OH \gt PhSO_3H}\)</li>
 <li><strong>(d)</strong> \(\mathrm{PhSO_3H \gt PhCO_2H \gt PhOH \gt PhCH_2OH}\)</li>
 </ul>
+
+<details class="pcm-intext-sol" markdown="1">
+<summary>Solution</summary>
+
+**Answer (d).** $\mathrm{PhSO\_3H \gt PhCO\_2H \gt PhOH \gt PhCH\_2OH}$.
+
+**Phase book [11.20]({{ '/class11/modulus/chemistry/phase3/phase-book/typed/typed-page-122/' | relative_url }}).** A carboxylate ion is drawn as two equivalent structures, so a carboxylic acid is much stronger than a phenol. Phenol has $\mathrm{pK_a}$ 10 and ethanol has $\mathrm{pK_a}$ 15.9. A sulfonate ion spreads the charge over three oxygens, so a sulfonic acid is stronger than the carboxylic acid. Benzyl alcohol is an alcohol, not a phenol.
+
+- **(a)** puts the carboxylic acid above the sulfonic acid.
+- **(b)** and **(c)** put the sulfonic acid last.
+
+</details>
 
 </div>
 
@@ -148,6 +199,17 @@ A stronger acid displaces the weaker acid from weak acid metal salt. The weaker 
 <li><strong>(d)</strong> \(\mathrm{III \gt I \gt II}\)</li>
 </ul>
 
+<details class="pcm-intext-sol" markdown="1">
+<summary>Solution</summary>
+
+**Answer (c).** $\mathrm{I \gt III \gt II}$.
+
+**Phase book [11.21]({{ '/class11/modulus/chemistry/phase3/phase-book/typed/typed-page-123/' | relative_url }}).** The para series runs $p$-nitrobenzoic acid, then benzoic acid, then $p$-methoxybenzoic acid. A para electron-releasing group is less acidic than benzoic acid.
+
+$\mathrm{NO\_2}$ withdraws by minus-I and minus-M, so (I) is stronger than benzoic acid (III). The para methoxy group releases electrons by plus-M, so (II) is weaker than benzoic acid.
+
+</details>
+
 <span id="q-intext-66" style="scroll-margin-top:5rem"></span>**66.** $\mathrm{(CH_3)_3CCH_2COOH}$ is more acidic than $\mathrm{(CH_3)_3SiCH_2COOH}$ because
 
 <ul class="pcm-opts-stack">
@@ -156,6 +218,18 @@ A stronger acid displaces the weaker acid from weak acid metal salt. The weaker 
 <li><strong>(c)</strong> Silicon is more electropositive than carbon due to which \(\mathrm{(CH_3)_3SiCH_2COO^-}\) becomes less stable</li>
 <li><strong>(d)</strong> None of the above</li>
 </ul>
+
+<details class="pcm-intext-sol" markdown="1">
+<summary>Solution</summary>
+
+**Answer (c).** Silicon is more electropositive than carbon, so $\mathrm{(CH\_3)\_3Si}$ is a stronger plus-I group than $\mathrm{(CH\_3)\_3C}$.
+
+**Phase book [11.20]({{ '/class11/modulus/chemistry/phase3/phase-book/typed/typed-page-122/' | relative_url }}).** An electron-releasing group decreases acidity. The stronger plus-I effect leaves more negative charge on $\mathrm{(CH\_3)\_3SiCH\_2COO^-}$, so that anion is less stable and the silicon acid is weaker.
+
+- **(a)** The larger size of silicon is not what makes the anion less stable.
+- **(b)** Carbon is more electronegative than silicon, so this statement runs the wrong way.
+
+</details>
 
 <span id="q-intext-67" style="scroll-margin-top:5rem"></span>**67.** For the following acids
 
@@ -171,6 +245,17 @@ $\mathrm{pK_a}$ value will be in order
 <li><strong>(c)</strong> \(\mathrm{I \gt III \gt II}\)</li>
 <li><strong>(d)</strong> \(\mathrm{II \gt III \gt I}\)</li>
 </ul>
+
+<details class="pcm-intext-sol" markdown="1">
+<summary>Solution</summary>
+
+**Answer (a).** $\mathrm{pK_a}$ runs $\mathrm{I \gt II \gt III}$.
+
+**Phase book [11.20]({{ '/class11/modulus/chemistry/phase3/phase-book/typed/typed-page-122/' | relative_url }}).** $\mathrm{HCOOH \gt CH\_3COOH \gt CH\_3CH\_2COOH}$. More alkyl substitution is a stronger plus-I effect, so the acid is weaker and $\mathrm{pK_a}$ is larger.
+
+(I) has the most alkyl branching, (II) less, and (III) is acetic acid. Acetic acid is the strongest of the three, so it has the smallest $\mathrm{pK_a}$.
+
+</details>
 
 </div>
 

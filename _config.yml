@@ -129,6 +129,10 @@ exclude:
   - "class11/modulus/physics/phase3/Book 1 Oct 2026 Physics notes (1)"
   - "class11/modulus/physics/phase3/Book 11 Nov 2026 physics notes (1)"
   - "class11/modulus/physics/phase3/Book 2 Dec 2026 physics (1)"
+  - "class11/modulus/physics/phase3/Book 11 Dec 2026 Physics Fluid mechanics"
+  - "class11/modulus/maths/classnotes/Book 15 Dec 2026 maths class notes"
+  - "class11/modulus/chemistry/phase3/class-notes/Book 16 Dec 2026 chemistry"
+  - "class11/modulus/physics/phase3/Book 16 Dec 2026 physics fluid mechanics"
   - "class11/modulus/physics/phase3/phase-book/_scan_cache"
   - "class11/modulus/chemistry/phase3/class-notes/oct 29 missed class"
   # Debug overlays written by the figure-bbox editor

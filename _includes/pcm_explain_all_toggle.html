@@ -1,16 +1,19 @@
 {% comment %}
-  Page-level "Expand all / Collapse all" control for the
-  <details class="notebook-explain"> boxes on a page.
+  Page-level controls for the <details class="notebook-explain"> boxes.
 
-  Stays hidden unless the page actually has two or more of them, so it is safe
+  Expand all / Collapse all opens or closes every box. Hide all removes the
+  boxes from the page; Show all puts them back in the same open or closed state.
+
+  Stays hidden unless the page actually has two or more boxes, so it is safe
   to include anywhere. Individual boxes still open and close on their own.
 
-  Optional `note` renders a one-line provenance caption under the button.
+  Optional `note` renders a one-line provenance caption under the buttons.
 
   Usage: {% include pcm_explain_all_toggle.html label="JEE detail" note="…" %}
 {% endcomment %}
 <div class="pcm-explain-all" id="pcm-explain-all" data-label="{{ include.label | default: 'detail boxes' }}" hidden>
-  <button type="button" class="pcm-explain-all__btn" aria-expanded="false"></button>
+  <button type="button" class="pcm-explain-all__btn" data-action="expand" aria-expanded="false"></button>
+  <button type="button" class="pcm-explain-all__btn pcm-explain-all__btn--hide" data-action="hide" aria-pressed="false"></button>
   <span class="pcm-explain-all__meta"></span>
 </div>
 {% if include.note %}<p class="pcm-explain-all__note" id="pcm-explain-all-note" hidden>{{ include.note }}</p>{% endif %}
@@ -23,9 +26,11 @@
     if(boxes.length < 2) return;
 
     var label = bar.getAttribute('data-label') || 'detail boxes';
-    var btn = bar.querySelector('.pcm-explain-all__btn');
+    var btn = bar.querySelector('[data-action="expand"]');
+    var hideBtn = bar.querySelector('[data-action="hide"]');
     var meta = bar.querySelector('.pcm-explain-all__meta');
     var note = document.getElementById('pcm-explain-all-note');
+    var hidden = false;
     bar.hidden = false;
     if(note) note.hidden = false;
 
@@ -40,14 +45,26 @@
       var allOpen = open === boxes.length;
       btn.textContent = (allOpen ? 'Collapse all ' : 'Expand all ') + label;
       btn.setAttribute('aria-expanded', allOpen ? 'true' : 'false');
-      meta.textContent = open + ' of ' + boxes.length + ' open';
+      btn.disabled = hidden;
+      hideBtn.textContent = (hidden ? 'Show all ' : 'Hide all ') + label;
+      hideBtn.setAttribute('aria-pressed', hidden ? 'true' : 'false');
+      meta.textContent = hidden ? (boxes.length + ' hidden') : (open + ' of ' + boxes.length + ' open');
     }
 
     btn.addEventListener('click', function(){
+      if(hidden) return;
       var expand = openCount() < boxes.length;
       boxes.forEach(function(d){
         if(expand) d.setAttribute('open', '');
         else d.removeAttribute('open');
+      });
+      sync();
+    });
+
+    hideBtn.addEventListener('click', function(){
+      hidden = !hidden;
+      boxes.forEach(function(d){
+        d.classList.toggle('pcm-explain-hidden', hidden);
       });
       sync();
     });

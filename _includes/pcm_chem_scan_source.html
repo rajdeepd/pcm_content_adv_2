@@ -6,7 +6,7 @@
 {% assign scan_loading = include.loading | default: 'lazy' %}
 {% capture pcm_scan_zoom_ctl %}
     <div class="pcm-scan-zoom" role="group" aria-label="Scan zoom">
-      <button type="button" class="pcm-scan-zoom-btn" data-zoom="out" aria-label="Zoom out" title="Zoom out (−)">−</button>
+      <button type="button" class="pcm-scan-zoom-btn" data-zoom="out" aria-label="Reduce scan area" title="Reduce scan area (−)">−</button>
       <span class="pcm-scan-zoom-level" aria-live="polite">100%</span>
       <button type="button" class="pcm-scan-zoom-btn" data-zoom="in" aria-label="Zoom in" title="Zoom in (+)">+</button>
       <button type="button" class="pcm-scan-zoom-btn pcm-scan-zoom-btn--fit" data-zoom="fit" title="Fit to width (0)">Fit</button>
@@ -95,9 +95,12 @@
   function applyAll(z) {
     document.querySelectorAll('[data-pcm-scan-zoom]').forEach(function (root) {
       root.classList.toggle('is-zoomed-in', z > 100);
+      root.classList.toggle('is-zoomed-out', z < 100);
       root.classList.toggle('is-zoomed', z !== 100);
+      if (z < 100) root.style.setProperty('--pcm-scan-scale', z + '%');
+      else root.style.removeProperty('--pcm-scan-scale');
       root.querySelectorAll('.pcm-uam-scan-img').forEach(function (img) {
-        if (z === 100) {
+        if (z <= 100) {
           img.style.removeProperty('width');
           img.style.removeProperty('max-width');
         } else {

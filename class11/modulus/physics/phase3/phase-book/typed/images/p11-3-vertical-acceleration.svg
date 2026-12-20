@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="330" viewBox="0 0 540 330" role="img" aria-labelledby="title desc">
+<title id="title">Vertical acceleration: fluid element and force diagram</title>
+<desc id="desc">The y axis points upward. A cylindrical element has cross-sectional area A and vertical thickness dy. Pressure P acts at its bottom and P plus dP at its top. Its forces are PA upward, (P plus dP)A downward, and weight W downward. Its acceleration ay is upward.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#253448"/></marker></defs>
+<rect width="540" height="330" fill="white"/>
+<g stroke="#253448" stroke-width="2" fill="none" stroke-linejoin="round">
+<path d="M47 60 V255 Q47 270 62 270 H235 Q250 270 250 255 V60"/>
+<path d="M48 98 H249 V255 Q249 269 235 269 H62 Q48 269 48 255 Z" fill="#e5edf5" stroke="none"/>
+<path d="M47 98 H250"/>
+<path d="M30 280 V35 M30 280 H273" stroke-dasharray="6 5" marker-end="url(#arrow)"/>
+<path d="M30 280 V35" stroke-dasharray="6 5" marker-end="url(#arrow)"/>
+<path d="M115 136 V224 C115 236 165 236 165 224 V136" fill="#e5edf5"/>
+<ellipse cx="140" cy="136" rx="25" ry="8"/><ellipse cx="140" cy="224" rx="25" ry="8"/>
+<path d="M140 101 V125" marker-end="url(#arrow)"/><path d="M140 260 V235" marker-end="url(#arrow)"/>
+<path d="M176 136 H202 M176 224 H202" stroke="#9ba8b8"/>
+<path d="M195 139 V221" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+<path d="M360 136 V224 C360 236 410 236 410 224 V136" fill="#e5edf5"/>
+<ellipse cx="385" cy="136" rx="25" ry="8"/><ellipse cx="385" cy="224" rx="25" ry="8"/>
+<path d="M385 88 V125" marker-end="url(#arrow)"/><path d="M385 291 V235" marker-end="url(#arrow)"/><path d="M333 160 V240" marker-end="url(#arrow)"/><path d="M455 224 V142" marker-end="url(#arrow)"/>
+</g>
+<g fill="#253448" font-family="Georgia, Times New Roman, serif" font-size="23" text-anchor="middle">
+<text x="22" y="24" font-style="italic">y</text><text x="287" y="288" font-style="italic">x</text><text x="16" y="304">O</text>
+<text x="140" y="87">P + dP</text><text x="113" y="261">P</text><text x="140" y="187">A</text><text x="223" y="186" font-style="italic">dy</text>
+<text x="385" y="68">(P + dP)A</text><text x="385" y="187">A</text><text x="422" y="294">PA</text><text x="310" y="206">W</text>
+<text x="483" y="187">a<tspan baseline-shift="sub" font-size="17">y</tspan></text>
+</g>
+</svg>

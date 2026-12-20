@@ -1,0 +1,115 @@
+# Right-edge Contents for the 16 Dec fluid-mechanics scans.
+# book on a chapter is the class date. book on a section is the sheet number.
+- name: "1. Hydrodynamics"
+  book: "12 Dec"
+  start: 1
+  end: 7
+  sections:
+    - name: "Hydrodynamics and aerodynamic lift"
+      book: "1"
+      start: 1
+      end: 1
+    - name: "Ideal liquid and streamlined flow"
+      book: "2"
+      start: 2
+      end: 2
+    - name: "Incompressible, non-viscous, irrotational"
+      book: "3"
+      start: 3
+      end: 3
+    - name: "Equation of continuity"
+      book: "4"
+      start: 4
+      end: 4
+    - name: "Bernoulli's theorem"
+      book: "5"
+      start: 5
+      end: 5
+    - name: "Proof of Bernoulli's theorem"
+      book: "6"
+      start: 6
+      end: 6
+    - name: "How to apply Bernoulli's theorem"
+      book: "7"
+      start: 7
+      end: 7
+- name: "2. Bernoulli applications"
+  book: "12–16 Dec"
+  start: 8
+  end: 13
+  sections:
+    - name: "Speed of efflux"
+      book: "8"
+      start: 8
+      end: 8
+    - name: "Venturimeter"
+      book: "9"
+      start: 9
+      end: 9
+    - name: "Siphon"
+      book: "10"
+      start: 10
+      end: 10
+    - name: "Siphon speed and maximum range"
+      book: "11"
+      start: 11
+      end: 11
+    - name: "Time to empty a tank"
+      book: "12"
+      start: 12
+      end: 12
+    - name: "Vessel that topples"
+      book: "13"
+      start: 13
+      end: 13
+- name: "3. Surface tension"
+  book: "16–17 Dec"
+  start: 14
+  end: 17
+  sections:
+    - name: "Surface tension"
+      book: "14"
+      start: 14
+      end: 14
+    - name: "Force per unit length"
+      book: "15"
+      start: 15
+      end: 15
+    - name: "Surface energy"
+      book: "16"
+      start: 16
+      end: 16
+    - name: "Work to break a drop"
+      book: "17"
+      start: 17
+      end: 17
+- name: "4. Excess pressure"
+  book: "17 Dec"
+  start: 18
+  end: 20
+  sections:
+    - name: "Excess pressure in a drop"
+      book: "18"
+      start: 18
+      end: 18
+    - name: "Projection of a hemisphere"
+      book: "19"
+      start: 19
+      end: 19
+    - name: "Air bubble and soap bubble"
+      book: "20"
+      start: 20
+      end: 20
+- name: "5. Angle of contact"
+  book: "17 Dec"
+  start: 21
+  end: 22
+  sections:
+    - name: "Angle of contact"
+      book: "21"
+      start: 21
+      end: 21
+    - name: "Adhesion, cohesion and wetting"
+      book: "22"
+      start: 22
+      end: 22

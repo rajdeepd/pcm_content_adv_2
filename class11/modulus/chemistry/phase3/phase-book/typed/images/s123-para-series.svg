@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="95" viewBox="0 0 532 180" role="img" aria-labelledby="title"><title id="title">Acidic strength: para-nitrobenzoic acid greater than para-chlorobenzoic acid greater than benzoic acid greater than para-methylbenzoic acid greater than para-methoxybenzoic acid</title><g fill="none" stroke="#222" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<polygon points="40.00,52.00 71.18,70.00 71.18,106.00 40.00,124.00 8.82,106.00 8.82,70.00"/><circle cx="40" cy="88" r="18"/><path d="M40 52V29"/>
+<path d="M40 124V148"/>
+<polygon points="148.00,52.00 179.18,70.00 179.18,106.00 148.00,124.00 116.82,106.00 116.82,70.00"/><circle cx="148" cy="88" r="18"/><path d="M148 52V29"/>
+<path d="M148 124V148"/>
+<polygon points="256.00,52.00 287.18,70.00 287.18,106.00 256.00,124.00 224.82,106.00 224.82,70.00"/><circle cx="256" cy="88" r="18"/><path d="M256 52V29"/>
+<polygon points="364.00,52.00 395.18,70.00 395.18,106.00 364.00,124.00 332.82,106.00 332.82,70.00"/><circle cx="364" cy="88" r="18"/><path d="M364 52V29"/>
+<path d="M364 124V148"/>
+<polygon points="472.00,52.00 503.18,70.00 503.18,106.00 472.00,124.00 440.82,106.00 440.82,70.00"/><circle cx="472" cy="88" r="18"/><path d="M472 52V29"/>
+<path d="M472 124V148"/>
+</g><g fill="#222" font-family="Times New Roman, Times, serif" font-size="24" text-anchor="middle">
+<text x="56" y="23">COOH</text>
+<text x="40" y="173">NO₂</text>
+<text x="164" y="23">COOH</text>
+<text x="148" y="173">Cl</text>
+<text x="272" y="23">COOH</text>
+<text x="380" y="23">COOH</text>
+<text x="364" y="173">CH₃</text>
+<text x="488" y="23">COOH</text>
+<text x="472" y="173">OCH₃</text>
+<text x="94" y="96">&gt;</text>
+<text x="202" y="96">&gt;</text>
+<text x="310" y="96">&gt;</text>
+<text x="418" y="96">&gt;</text>
+</g></svg>

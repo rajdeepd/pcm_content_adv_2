@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="310" height="270" viewBox="0 0 310 270" role="img">
+<title>Fluid mechanics diagram redrawn from the matching PNG reference</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#171775" stroke-width="1.5"/></marker><pattern id="dash" width="20" height="14" patternUnits="userSpaceOnUse"><path d="M2 4h9 M12 11h7" stroke="#171775" stroke-width=".65" opacity=".6"/></pattern><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><path d="M0 0V8" stroke="#171775" stroke-width="1"/></pattern></defs>
+<rect width="310" height="270" fill="white"/>
+<g stroke="#171775" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M80 38L245 38" fill="none" />
+<path d="M80 22V239H245V22" fill="none" />
+<path d="M80 91L245 91" fill="none" stroke-dasharray="6 5"/>
+<path d="M80 146L245 146" fill="none" stroke-dasharray="6 5"/>
+<rect x="146" y="91" width="46" height="55" fill="url(#hatch)"/>
+<path d="M169 56L169 90" fill="none" marker-end="url(#a)" />
+<text x="195" y="65" fill="#171775" stroke="white" stroke-width="3" paint-order="stroke fill" font-family="Georgia, Times New Roman, serif" font-style="italic" font-size="17" text-anchor="middle">P<tspan baseline-shift="sub" font-size="70%">1</tspan>A</text>
+<path d="M169 183L169 147" fill="none" marker-end="url(#a)" />
+<text x="196" y="190" fill="#171775" stroke="white" stroke-width="3" paint-order="stroke fill" font-family="Georgia, Times New Roman, serif" font-style="italic" font-size="17" text-anchor="middle">P<tspan baseline-shift="sub" font-size="70%">2</tspan>A</text>
+<path d="M111 118L145 118" fill="none" marker-end="url(#a)" />
+<path d="M224 118L193 118" fill="none" marker-end="url(#a)" />
+<text x="111" y="105" fill="#171775" stroke="white" stroke-width="3" paint-order="stroke fill" font-family="Georgia, Times New Roman, serif" font-style="italic" font-size="16" text-anchor="middle">P<tspan baseline-shift="sub" font-size="70%">0</tspan>A</text>
+<text x="224" y="105" fill="#171775" stroke="white" stroke-width="3" paint-order="stroke fill" font-family="Georgia, Times New Roman, serif" font-style="italic" font-size="16" text-anchor="middle">P<tspan baseline-shift="sub" font-size="70%">0</tspan>A</text>
+<path d="M60 38L60 91" fill="none" marker-end="url(#a)" marker-start="url(#a)" />
+<text x="39" y="71" fill="#171775" stroke="white" stroke-width="3" paint-order="stroke fill" font-family="Georgia, Times New Roman, serif" font-style="italic" font-size="19" text-anchor="middle">h<tspan baseline-shift="sub" font-size="70%">1</tspan></text>
+<path d="M60 91L60 146" fill="none" marker-end="url(#a)" marker-start="url(#a)" />
+<text x="39" y="125" fill="#171775" stroke="white" stroke-width="3" paint-order="stroke fill" font-family="Georgia, Times New Roman, serif" font-style="italic" font-size="19" text-anchor="middle">h<tspan baseline-shift="sub" font-size="70%">2</tspan></text>
+</g>
+</svg>

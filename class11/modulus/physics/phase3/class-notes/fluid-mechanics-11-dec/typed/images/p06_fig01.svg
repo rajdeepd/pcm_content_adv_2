@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="450" height="225" viewBox="0 0 450 225" role="img">
+<title>Fluid mechanics diagram redrawn from the matching PNG reference</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#171775" stroke-width="1.5"/></marker><pattern id="dash" width="20" height="14" patternUnits="userSpaceOnUse"><path d="M2 4h9 M12 11h7" stroke="#171775" stroke-width=".65" opacity=".6"/></pattern><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><path d="M0 0V8" stroke="#171775" stroke-width="1"/></pattern></defs>
+<rect width="450" height="225" fill="white"/>
+<g stroke="#171775" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<ellipse cx="112" cy="112" rx="76" ry="76" fill="none" />
+<ellipse cx="112" cy="112" rx="48" ry="48" fill="none" />
+<ellipse cx="112" cy="112" rx="2.2" ry="2.2" fill="#171775" />
+<path d="M112 112L100 157" fill="none" marker-end="url(#a)" />
+<text x="100" y="141" fill="#171775" stroke="white" stroke-width="3" paint-order="stroke fill" font-family="Georgia, Times New Roman, serif" font-style="italic" font-size="19" text-anchor="middle">r</text>
+<path d="M112 112L174 148" fill="none" marker-end="url(#a)" />
+<text x="171" y="123" fill="#171775" stroke="white" stroke-width="3" paint-order="stroke fill" font-family="Georgia, Times New Roman, serif" font-style="italic" font-size="19" text-anchor="middle">R</text>
+<text x="92" y="117" fill="#171775" stroke="white" stroke-width="3" paint-order="stroke fill" font-family="Georgia, Times New Roman, serif" font-style="italic" font-size="18" text-anchor="middle">δ</text>
+<ellipse cx="335" cy="112" rx="48" ry="48" fill="url(#hatch)" />
+<path d="M335 112L376 96" fill="none" marker-end="url(#a)" />
+<text x="360" y="109" fill="#171775" stroke="white" stroke-width="3" paint-order="stroke fill" font-family="Georgia, Times New Roman, serif" font-style="italic" font-size="19" text-anchor="middle">r</text>
+<text x="335" y="143" fill="#171775" stroke="white" stroke-width="3" paint-order="stroke fill" font-family="Georgia, Times New Roman, serif" font-style="italic" font-size="19" text-anchor="middle">m</text>
+<text x="387" y="83" fill="#171775" stroke="white" stroke-width="3" paint-order="stroke fill" font-family="Georgia, Times New Roman, serif" font-style="italic" font-size="19" text-anchor="middle">M</text>
+</g>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 399 84" role="img" aria-labelledby="p25f1t">
+<title id="p25f1t">Boxed pKb equals minus log Kb, which equals log of 1 over Kb. Beside it, pKb equals 14 minus pKa.</title>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<rect x="10" y="12" width="237.0" height="62" fill="none" stroke="#1a1a1a" stroke-width="1.35"/>
+<g font-family="Times New Roman, Times, serif" fill="#1a1a1a">
+<text x="22.0" y="50.0" font-size="18" font-style="italic">p</text>
+<text x="33.0" y="50.0" font-size="18" font-style="italic">K</text>
+<text x="48.5" y="56.0" font-size="12" font-style="italic">b</text>
+<text x="56.5" y="50.0" font-size="18"> = </text>
+<text x="76.5" y="50.0" font-size="18">&#8722;</text>
+<text x="87.5" y="50.0" font-size="18">log</text>
+<text x="113.5" y="50.0" font-size="18" font-style="italic">K</text>
+<text x="129.0" y="56.0" font-size="12" font-style="italic">b</text>
+<text x="137.0" y="50.0" font-size="18"> = log</text>
+<text x="181.0" y="58.0" font-size="32">(</text>
+<text x="208.0" y="34.0" font-size="16" text-anchor="middle">1</text>
+<text x="198.5" y="58.0" font-size="16" font-style="italic">K</text>
+<text x="210.5" y="64.0" font-size="11" font-style="italic">b</text>
+<text x="224.0" y="58.0" font-size="32">)</text>
+<text x="263.0" y="50.0" font-size="18" font-style="italic">p</text>
+<text x="274.0" y="50.0" font-size="18" font-style="italic">K</text>
+<text x="289.5" y="56.0" font-size="12" font-style="italic">b</text>
+<text x="297.5" y="50.0" font-size="18"> = 14 </text>
+<text x="340.5" y="50.0" font-size="18">&#8722;</text>
+<text x="352.5" y="50.0" font-size="18" font-style="italic">p</text>
+<text x="363.5" y="50.0" font-size="18" font-style="italic">K</text>
+<text x="379.0" y="56.0" font-size="12" font-style="italic">a</text>
+</g>
+<line x1="195.0" y1="40" x2="221.0" y2="40" stroke="#1a1a1a" stroke-width="1.15"/>
+</svg>

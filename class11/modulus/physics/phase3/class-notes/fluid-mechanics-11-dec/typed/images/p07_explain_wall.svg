@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="268" viewBox="0 0 500 268" font-family="Georgia, 'Times New Roman', serif">
+<rect width="500" height="268" fill="#ffffff"/>
+<defs>
+  <marker id="arr" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+    <path d="M0,0.6 L7,4 L0,7.4 Z" fill="#334155"/>
+  </marker>
+  <marker id="arrB" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+    <path d="M0,0.6 L7,4 L0,7.4 Z" fill="#1d4ed8"/>
+  </marker>
+  <marker id="arrR" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+    <path d="M0,0.6 L7,4 L0,7.4 Z" fill="#b91c1c"/>
+  </marker>
+  <style>.h{stroke:#fff;stroke-width:3.5px;paint-order:stroke fill;}</style>
+</defs>
+
+<!-- liquid, open at the free surface -->
+<rect x="118" y="46" width="214" height="168" fill="#eff6ff"/>
+<path d="M118,46 V214 H332" fill="none" stroke="#334155" stroke-width="1.6"/>
+<line x1="118" y1="46" x2="332" y2="46" stroke="#1d4ed8" stroke-width="2" stroke-dasharray="6 4"/>
+<text class="h" x="225" y="30" text-anchor="middle" font-size="13" fill="#1d4ed8">surface</text>
+
+<!-- wall -->
+<rect x="332" y="32" width="18" height="196" fill="#e2e8f0" stroke="#334155" stroke-width="1.8"/>
+<text class="h" x="360" y="78" font-size="14" fill="#0f172a">wall</text>
+
+<!-- depth h, surface to bottom -->
+<line x1="28" y1="46" x2="34" y2="46" stroke="#334155" stroke-width="1.2"/>
+<line x1="28" y1="214" x2="34" y2="214" stroke="#334155" stroke-width="1.2"/>
+<line x1="31" y1="50" x2="31" y2="214" stroke="#334155" stroke-width="1.4" marker-end="url(#arr)"/>
+<text class="h" x="16" y="136" text-anchor="middle" font-size="16" font-style="italic" fill="#0f172a">h</text>
+
+<!-- depth y, surface to the strip -->
+<line x1="62" y1="46" x2="70" y2="46" stroke="#1d4ed8" stroke-width="1.2"/>
+<line x1="66" y1="50" x2="66" y2="112" stroke="#1d4ed8" stroke-width="1.4" marker-end="url(#arrB)"/>
+<text class="h" x="50" y="86" text-anchor="middle" font-size="16" font-style="italic" fill="#1d4ed8">y</text>
+
+<!-- strip of height dy across width L -->
+<rect x="120" y="118" width="212" height="32" fill="#bfdbfe" stroke="#1d4ed8" stroke-width="1.3"/>
+<line x1="168" y1="134" x2="331" y2="134" stroke="#b91c1c" stroke-width="1.8" marker-end="url(#arrR)"/>
+<text class="h" x="230" y="108" text-anchor="middle" font-size="15" font-style="italic" fill="#b91c1c">dF</text>
+
+<!-- dy measured on the strip itself, to the right of the wall -->
+<line x1="364" y1="118" x2="378" y2="118" stroke="#1d4ed8" stroke-width="1.2"/>
+<line x1="364" y1="150" x2="378" y2="150" stroke="#1d4ed8" stroke-width="1.2"/>
+<line x1="378" y1="122" x2="378" y2="146" stroke="#1d4ed8" stroke-width="1.4" marker-end="url(#arrB)"/>
+<text class="h" x="392" y="140" font-size="15" font-style="italic" fill="#1d4ed8">dy</text>
+
+<text class="h" x="225" y="246" text-anchor="middle" font-size="14" fill="#0f172a">strip: width <tspan font-style="italic">L</tspan>, height <tspan font-style="italic">dy</tspan></text>
+</svg>

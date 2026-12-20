@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 440" role="img" aria-labelledby="p10t p10d">
+  <title id="p10t">Siphon from an upper tank over a bend and down to an outlet</title>
+  <desc id="p10d">Point S is on the free surface, A is the inlet, C is the top of the bend, and B is the outlet. Heights h1, h2 and h3 are marked from the free surface, the inlet and the bend.</desc>
+  <rect width="760" height="440" fill="#ffffff"/>
+  <path d="M48 168 H268 V292 H48 Z" fill="#f8fafc" stroke="#334155" stroke-width="1.8"/>
+  <path d="M48 198 H268 V292 H48 Z" fill="#dbeafe"/>
+  <path d="M48 198 H268" stroke="#0284c7" stroke-width="1.6"/>
+  <path d="M48 168 H268 V292 H48 Z" fill="none" stroke="#334155" stroke-width="1.8"/>
+  <path d="M78 360 L158 292 L238 360" fill="none" stroke="#334155" stroke-width="1.7"/>
+  <path d="M198 230 V198 C198 120 198 62 268 62 H500 C548 62 572 88 572 136 V292" fill="none" stroke="#334155" stroke-width="9" stroke-linecap="round"/>
+  <path d="M198 230 V198 C198 120 198 62 268 62 H500 C548 62 572 88 572 136 V292" fill="none" stroke="#bfdbfe" stroke-width="4.5" stroke-linecap="round"/>
+  <path d="M500 300 H680 V400 H500 Z" fill="#f8fafc" stroke="#334155" stroke-width="1.8"/>
+  <path d="M500 338 H680 V400 H500 Z" fill="#dbeafe"/>
+  <path d="M500 338 H680" stroke="#0284c7" stroke-width="1.6"/>
+  <path d="M500 300 H680 V400 H500 Z" fill="none" stroke="#334155" stroke-width="1.8"/>
+  <circle cx="572" cy="300" r="9" fill="#ffffff" stroke="#334155" stroke-width="1.6"/>
+  <path d="M560 312 L548 338 M572 314 V342 M584 312 L598 338" stroke="#0284c7" stroke-width="1.4"/>
+  <circle cx="130" cy="198" r="6" fill="#1e293b"/>
+  <circle cx="130" cy="198" r="14" fill="none" stroke="#334155" stroke-width="1.3"/>
+  <circle cx="198" cy="230" r="6" fill="#1e293b"/>
+  <circle cx="384" cy="62" r="5" fill="#1e293b"/>
+  <path d="M268 198 H620" stroke="#94a3b8" stroke-dasharray="5 4"/>
+  <path d="M268 230 H300" stroke="#94a3b8" stroke-dasharray="5 4"/>
+  <path d="M292 198 V230" stroke="#64748b" stroke-width="1.4"/>
+  <path d="M284 198 H300 M284 230 H300" stroke="#64748b" stroke-width="1.4"/>
+  <path d="M430 62 V198" stroke="#64748b" stroke-width="1.4"/>
+  <path d="M422 62 H438 M422 198 H438" stroke="#64748b" stroke-width="1.4"/>
+  <path d="M448 230 V300" stroke="#64748b" stroke-width="1.4"/>
+  <path d="M440 230 H456 M440 300 H456" stroke="#64748b" stroke-width="1.4"/>
+  <path d="M268 230 H448" stroke="#94a3b8" stroke-dasharray="5 4"/>
+  <g font-family="Times New Roman, Times, serif" fill="#1e293b" font-size="22">
+    <text x="152" y="156">S</text>
+    <text x="228" y="262">A</text>
+    <text x="372" y="48">C</text>
+    <text x="606" y="278">B</text>
+    <text x="72" y="240" font-style="italic">P&#8321;</text>
+    <text x="512" y="262" font-style="italic">P&#8320;</text>
+    <text x="332" y="222" font-style="italic">h&#8321;</text>
+    <text x="464" y="136" font-style="italic">h&#8323;</text>
+    <text x="466" y="274" font-style="italic">h&#8322;</text>
+    <text x="78" y="392">Ref. line</text>
+  </g>
+</svg>

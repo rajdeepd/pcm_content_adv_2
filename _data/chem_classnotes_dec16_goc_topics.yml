@@ -1,0 +1,244 @@
+# 16 Dec 2026 — 40 pages. GOC continued from Book 11 Dec p. 23:
+# types of reagents, stability of carbocations, carbanions and free radicals,
+# then acidic strength (14 Dec), the ortho effect (16 Dec), and tautomerism (18 Dec).
+# Pages 1–40 are typed.
+- name: "Types of reagents; electrophiles"
+  start: 1
+  end: 1
+  section: "goc"
+  slug: "reagents-electrophiles"
+  typed: true
+- name: "Nucleophiles"
+  start: 2
+  end: 2
+  section: "goc"
+  slug: "nucleophiles"
+  typed: true
+- name: "Amphiphiles; stability of carbocations"
+  start: 3
+  end: 3
+  section: "goc"
+  slug: "amphiphiles-carbocations"
+  typed: true
+- name: "Carbocation stability: alkoxy, allyl and benzyl"
+  start: 4
+  end: 4
+  section: "goc"
+  slug: "carbocation-resonance"
+  typed: true
+- name: "Substituent effects on benzyl carbocations"
+  start: 5
+  end: 5
+  section: "goc"
+  slug: "benzyl-carbocations"
+  typed: true
+- name: "Stability of carbanions"
+  start: 6
+  end: 6
+  section: "goc"
+  slug: "carbanions"
+  typed: true
+- name: "Relative stability of carbanions"
+  start: 7
+  end: 7
+  section: "goc"
+  slug: "carbanion-order"
+  typed: true
+- name: "Stability of free radicals"
+  start: 8
+  end: 8
+  section: "goc"
+  slug: "free-radicals"
+  typed: true
+- name: "Strength of acids (14 Dec)"
+  start: 9
+  end: 9
+  section: "goc"
+  slug: "strength-of-acids"
+  typed: true
+- name: "Organic acids"
+  start: 10
+  end: 10
+  section: "goc"
+  slug: "organic-acids"
+  typed: true
+- name: "Brønsted–Lowry theory"
+  start: 11
+  end: 11
+  section: "goc"
+  slug: "bronsted-lowry"
+  typed: true
+- name: "Lewis theory"
+  start: 12
+  end: 12
+  section: "goc"
+  slug: "lewis"
+  typed: true
+- name: "Acidic strength down a group"
+  start: 13
+  end: 13
+  section: "goc"
+  slug: "acidic-strength-group"
+  typed: true
+- name: "Acidic strength comparisons"
+  start: 14
+  end: 14
+  section: "goc"
+  slug: "acidic-strength-comparisons"
+  typed: true
+- name: "Phenols versus alcohols"
+  start: 15
+  end: 15
+  section: "goc"
+  slug: "phenols-alcohols"
+  typed: true
+- name: "Electronic effects on aromatic acids and bases"
+  start: 16
+  end: 16
+  section: "goc"
+  slug: "aromatic-acid-base"
+  typed: true
+- name: "Ortho effect; steric inhibition of resonance"
+  start: 17
+  end: 17
+  section: "goc"
+  slug: "ortho-effect-sir"
+  typed: true
+- name: "Ortho effect due to hydrogen bonding (16 Dec)"
+  start: 18
+  end: 18
+  section: "goc"
+  slug: "ortho-h-bond"
+  typed: true
+- name: "Ortho-substituted benzoic acids"
+  start: 19
+  end: 19
+  section: "goc"
+  slug: "ortho-benzoic"
+  typed: true
+- name: "Acidic strength of phenols"
+  start: 20
+  end: 20
+  section: "goc"
+  slug: "phenol-acidity"
+  typed: true
+- name: "Phenol comparisons"
+  start: 21
+  end: 21
+  section: "goc"
+  slug: "phenol-comparisons"
+  typed: true
+- name: "Feasibility of a reaction"
+  start: 22
+  end: 22
+  section: "goc"
+  slug: "feasibility"
+  typed: true
+- name: "Basic strength"
+  start: 23
+  end: 23
+  section: "goc"
+  slug: "basic-strength"
+  typed: true
+- name: "Lewis bases; Kb and Kw"
+  start: 24
+  end: 24
+  section: "goc"
+  slug: "kb-kw"
+  typed: true
+- name: "pKa, pKb and halide ions"
+  start: 25
+  end: 25
+  section: "goc"
+  slug: "pka-pkb"
+  typed: true
+- name: "Organic nitrogenous bases"
+  start: 26
+  end: 26
+  section: "goc"
+  slug: "organic-bases"
+  typed: true
+- name: "Aliphatic amines"
+  start: 27
+  end: 27
+  section: "goc"
+  slug: "aliphatic-amines"
+  typed: true
+- name: "Cyclic amines, amidines and guanidines"
+  start: 28
+  end: 28
+  section: "goc"
+  slug: "amidines-guanidines"
+  typed: true
+- name: "Aromatic amines"
+  start: 29
+  end: 29
+  section: "goc"
+  slug: "aromatic-amines"
+  typed: true
+- name: "Toluidines; tautomerism (18 Dec)"
+  start: 30
+  end: 30
+  section: "goc"
+  slug: "toluidines-tautomerism"
+  typed: true
+- name: "Tautomerism"
+  start: 31
+  end: 31
+  section: "goc"
+  slug: "tautomerism"
+  typed: true
+- name: "Keto-enol tautomerism"
+  start: 32
+  end: 32
+  section: "goc"
+  slug: "keto-enol"
+  typed: true
+- name: "Base-catalysed tautomerisation"
+  start: 33
+  end: 33
+  section: "goc"
+  slug: "base-catalysed-tautomerisation"
+  typed: true
+- name: "Acid-catalysed tautomerisation; keto-enol stability"
+  start: 34
+  end: 34
+  section: "goc"
+  slug: "acid-catalysed-tautomerisation"
+  typed: true
+- name: "Enol content of carbonyl compounds"
+  start: 35
+  end: 35
+  section: "goc"
+  slug: "enol-content"
+  typed: true
+- name: "1,3-Dicarbonyl compounds"
+  start: 36
+  end: 36
+  section: "goc"
+  slug: "dicarbonyl-13"
+  typed: true
+- name: "Solvent effect on enol content"
+  start: 37
+  end: 37
+  section: "goc"
+  slug: "enol-solvent"
+  typed: true
+- name: "Relative enol content; other tautomers"
+  start: 38
+  end: 38
+  section: "goc"
+  slug: "other-tautomers"
+  typed: true
+- name: "Nitro, oxime, amide and lactam tautomers"
+  start: 39
+  end: 39
+  section: "goc"
+  slug: "nitro-amide-lactam"
+  typed: true
+- name: "Ring-chain and valence tautomerism"
+  start: 40
+  end: 40
+  section: "goc"
+  slug: "ring-chain-valence"
+  typed: true

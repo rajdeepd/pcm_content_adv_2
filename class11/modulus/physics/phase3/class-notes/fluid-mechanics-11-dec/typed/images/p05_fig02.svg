@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="285" viewBox="0 0 440 285" role="img">
+<title>Fluid mechanics diagram redrawn from the matching PNG reference</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#171775" stroke-width="1.5"/></marker><pattern id="dash" width="20" height="14" patternUnits="userSpaceOnUse"><path d="M2 4h9 M12 11h7" stroke="#171775" stroke-width=".65" opacity=".6"/></pattern><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><path d="M0 0V8" stroke="#171775" stroke-width="1"/></pattern></defs>
+<rect width="440" height="285" fill="white"/>
+<g stroke="#171775" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M28 162L263 162" fill="none" />
+<path d="M28 137V237H263V137" fill="none" />
+<path d="M128 196V48C128 7 164 7 164 48V196" fill="none" />
+<path d="M128 72C128 45 164 45 164 72" fill="none" />
+<path d="M28 162L128 162" fill="none" />
+<path d="M164 162L263 162" fill="none" />
+<ellipse cx="44" cy="180" rx="2.2" ry="2.2" fill="#171775" />
+<ellipse cx="63" cy="190" rx="2.2" ry="2.2" fill="#171775" />
+<ellipse cx="80" cy="177" rx="2.2" ry="2.2" fill="#171775" />
+<ellipse cx="103" cy="188" rx="2.2" ry="2.2" fill="#171775" />
+<ellipse cx="48" cy="214" rx="2.2" ry="2.2" fill="#171775" />
+<ellipse cx="91" cy="218" rx="2.2" ry="2.2" fill="#171775" />
+<ellipse cx="119" cy="225" rx="2.2" ry="2.2" fill="#171775" />
+<ellipse cx="173" cy="210" rx="2.2" ry="2.2" fill="#171775" />
+<ellipse cx="187" cy="182" rx="2.2" ry="2.2" fill="#171775" />
+<ellipse cx="207" cy="195" rx="2.2" ry="2.2" fill="#171775" />
+<ellipse cx="241" cy="177" rx="2.2" ry="2.2" fill="#171775" />
+<ellipse cx="224" cy="220" rx="2.2" ry="2.2" fill="#171775" />
+<ellipse cx="252" cy="210" rx="2.2" ry="2.2" fill="#171775" />
+<ellipse cx="141" cy="94" rx="2.2" ry="2.2" fill="#171775" />
+<ellipse cx="151" cy="119" rx="2.2" ry="2.2" fill="#171775" />
+<ellipse cx="139" cy="145" rx="2.2" ry="2.2" fill="#171775" />
+<ellipse cx="150" cy="170" rx="2.2" ry="2.2" fill="#171775" />
+<ellipse cx="139" cy="191" rx="2.2" ry="2.2" fill="#171775" />
+<text x="83" y="147" fill="#171775" stroke="white" stroke-width="3" paint-order="stroke fill" font-family="Georgia, Times New Roman, serif" font-style="italic" font-size="25" text-anchor="middle">P<tspan baseline-shift="sub" font-size="70%">0</tspan></text>
+<path d="M192 59L192 162" fill="none" marker-end="url(#a)" marker-start="url(#a)" />
+<text x="310" y="103" fill="#171775" stroke="white" stroke-width="3" paint-order="stroke fill" font-family="Georgia, Times New Roman, serif" font-style="italic" font-size="19" text-anchor="middle">h<tspan baseline-shift="sub" font-size="70%">0</tspan> = 76 cm of Hg</text>
+<path d="M175 223Q145 251 181 262" fill="none" marker-end="url(#a)"/>
+<text x="240" y="272" fill="#171775" stroke="white" stroke-width="3" paint-order="stroke fill" font-family="Georgia, Times New Roman, serif" font-style="italic" font-size="25" text-anchor="middle">Mercury</text>
+</g>
+</svg>

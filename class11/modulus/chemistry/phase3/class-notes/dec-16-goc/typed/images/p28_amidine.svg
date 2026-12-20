@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 150" role="img" aria-labelledby="p28amidineT">
+  <title id="p28amidineT">Amidine R-C(=NH)-NH2. Imine nitrogen (a) and amino nitrogen (b) each with a lone pair.</title>
+  <rect width="100%" height="100%" fill="#fff"/>
+  <g fill="none" stroke="#222" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M28,88 L52,88"/>
+    <path d="M66,78 L66,46"/>
+    <path d="M74,78 L74,46"/>
+    <path d="M88,88 L112,88"/>
+  </g>
+  <g fill="#222" font-family="Times New Roman, Times, serif">
+    <text x="16" y="94" font-size="20" font-style="italic" text-anchor="middle">R</text>
+    <text x="70" y="94" font-size="20" text-anchor="middle">C</text>
+    <text x="70" y="38" font-size="20" text-anchor="middle">NH</text>
+    <text x="38" y="34" font-size="16" font-style="italic">(a)</text>
+    <text x="118" y="94" font-size="20">NH<tspan baseline-shift="sub" font-size="13">2</tspan></text>
+    <text x="138" y="124" font-size="16" font-style="italic" text-anchor="middle">(b)</text>
+  </g>
+  <!-- lone pair on imine N -->
+  <circle cx="92" cy="28" r="2.1" fill="#222"/>
+  <circle cx="100" cy="28" r="2.1" fill="#222"/>
+  <!-- lone pair on amino N -->
+  <circle cx="134" cy="106" r="2.1" fill="#222"/>
+  <circle cx="144" cy="106" r="2.1" fill="#222"/>
+</svg>

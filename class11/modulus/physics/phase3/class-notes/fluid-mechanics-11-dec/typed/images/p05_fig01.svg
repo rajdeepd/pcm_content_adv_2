@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="470" height="320" viewBox="0 0 470 320" role="img">
+<title>Fluid mechanics diagram redrawn from the matching PNG reference</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#171775" stroke-width="1.5"/></marker><pattern id="dash" width="20" height="14" patternUnits="userSpaceOnUse"><path d="M2 4h9 M12 11h7" stroke="#171775" stroke-width=".65" opacity=".6"/></pattern><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><path d="M0 0V8" stroke="#171775" stroke-width="1"/></pattern></defs>
+<rect width="470" height="320" fill="white"/>
+<g stroke="#171775" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M22 24H185V104H282V233 C282 292 376 292 376 233V100" fill="none" />
+<path d="M185 118V275H22V24" fill="none" />
+<path d="M185 118H263V233 C263 314 394 314 394 233V100" fill="none" />
+<ellipse cx="46" cy="90" rx="2.2" ry="2.2" fill="#171775" />
+<ellipse cx="70" cy="50" rx="2.2" ry="2.2" fill="#171775" />
+<ellipse cx="95" cy="100" rx="2.2" ry="2.2" fill="#171775" />
+<ellipse cx="140" cy="48" rx="2.2" ry="2.2" fill="#171775" />
+<ellipse cx="151" cy="94" rx="2.2" ry="2.2" fill="#171775" />
+<ellipse cx="52" cy="146" rx="2.2" ry="2.2" fill="#171775" />
+<ellipse cx="91" cy="156" rx="2.2" ry="2.2" fill="#171775" />
+<ellipse cx="139" cy="173" rx="2.2" ry="2.2" fill="#171775" />
+<ellipse cx="48" cy="220" rx="2.2" ry="2.2" fill="#171775" />
+<ellipse cx="167" cy="232" rx="2.2" ry="2.2" fill="#171775" />
+<ellipse cx="123" cy="134" rx="2.2" ry="2.2" fill="#171775" />
+<text x="93" y="252" fill="#171775" stroke="white" stroke-width="3" paint-order="stroke fill" font-family="Georgia, Times New Roman, serif" font-style="italic" font-size="28" text-anchor="middle">O<tspan baseline-shift="sub" font-size="70%">2</tspan></text>
+<path d="M231 205L280 205" fill="none" stroke-dasharray="6 5"/>
+<path d="M376 132L435 132" fill="none" stroke-dasharray="6 5"/>
+<path d="M376 205L435 205" fill="none" stroke-dasharray="6 5"/>
+<text x="238" y="182" fill="#171775" stroke="white" stroke-width="3" paint-order="stroke fill" font-family="Georgia, Times New Roman, serif" font-style="italic" font-size="23" text-anchor="middle">P</text>
+<text x="416" y="110" fill="#171775" stroke="white" stroke-width="3" paint-order="stroke fill" font-family="Georgia, Times New Roman, serif" font-style="italic" font-size="23" text-anchor="middle">P<tspan baseline-shift="sub" font-size="70%">0</tspan></text>
+<path d="M427 132L427 205" fill="none" marker-end="url(#a)" marker-start="url(#a)" />
+<text x="451" y="177" fill="#171775" stroke="white" stroke-width="3" paint-order="stroke fill" font-family="Georgia, Times New Roman, serif" font-style="italic" font-size="19" text-anchor="middle">Δh</text>
+<path d="M330 75L330 248" fill="none" />
+<path d="M324 80L336 80" fill="none" />
+<path d="M324 92L336 92" fill="none" />
+<path d="M324 104L336 104" fill="none" />
+<path d="M324 116L336 116" fill="none" />
+<path d="M324 128L336 128" fill="none" />
+<path d="M324 140L336 140" fill="none" />
+<path d="M324 152L336 152" fill="none" />
+<path d="M324 164L336 164" fill="none" />
+<path d="M324 176L336 176" fill="none" />
+<path d="M324 188L336 188" fill="none" />
+<path d="M324 200L336 200" fill="none" />
+<path d="M324 212L336 212" fill="none" />
+<path d="M324 224L336 224" fill="none" />
+<path d="M324 236L336 236" fill="none" />
+<path d="M324 248L336 248" fill="none" />
+<path d="M266 217L277 217" fill="none" />
+<path d="M380 217L390 217" fill="none" />
+<path d="M266 229L277 229" fill="none" />
+<path d="M380 229L390 229" fill="none" />
+<path d="M266 241L277 241" fill="none" />
+<path d="M380 241L390 241" fill="none" />
+<path d="M285 253L300 253" fill="none" />
+<path d="M354 253L369 253" fill="none" />
+<path d="M285 265L300 265" fill="none" />
+<path d="M354 265L369 265" fill="none" />
+<path d="M285 277L300 277" fill="none" />
+<path d="M354 277L369 277" fill="none" />
+<path d="M366 294Q378 311 405 299" fill="none" />
+<text x="420" y="310" fill="#171775" stroke="white" stroke-width="3" paint-order="stroke fill" font-family="Georgia, Times New Roman, serif" font-style="italic" font-size="23" text-anchor="middle">ρ<tspan baseline-shift="sub" font-size="70%">m</tspan></text>
+</g>
+</svg>

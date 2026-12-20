@@ -1,0 +1,109 @@
+- name: "1. Vectors — 9 Dec"
+  book: "1–12"
+  start: 1
+  end: 12
+  sections:
+    - name: "What a vector is"
+      book: "1"
+      start: 1
+      end: 1
+    - name: "Magnitude, equal, parallel and like vectors"
+      book: "2–3"
+      start: 2
+      end: 3
+    - name: "Zero vector and unit vector"
+      book: "4"
+      start: 4
+      end: 4
+    - name: "Coplanar and coinitial vectors"
+      book: "5"
+      start: 5
+      end: 5
+    - name: "Scalar multiple of a vector"
+      book: "6"
+      start: 6
+      end: 6
+    - name: "Position vectors"
+      book: "7"
+      start: 7
+      end: 7
+    - name: "Polygon and parallelogram laws"
+      book: "8"
+      start: 8
+      end: 8
+    - name: "Linear combination; line representation"
+      book: "9"
+      start: 9
+      end: 9
+    - name: "Plane representation theorem"
+      book: "10–11"
+      start: 10
+      end: 11
+    - name: "Space representation theorem"
+      book: "12"
+      start: 12
+      end: 12
+- name: "2. Section formula — 10 Dec"
+  book: "13–16"
+  start: 13
+  end: 16
+  sections:
+    - name: "Magnitude in components; midpoint"
+      book: "13"
+      start: 13
+      end: 13
+    - name: "Centroid of a triangle"
+      book: "14"
+      start: 14
+      end: 14
+    - name: "Orthocentre, circumcentre and collinear points"
+      book: "15–16"
+      start: 15
+      end: 16
+- name: "3. Coplanar vectors — 11 Dec"
+  book: "17–23"
+  start: 17
+  end: 23
+  sections:
+    - name: "Four coplanar points"
+      book: "17–18"
+      start: 17
+      end: 18
+    - name: "Linearly dependent vectors"
+      book: "19–23"
+      start: 19
+      end: 23
+- name: "4. Triangle centres — 12 Dec"
+  book: "24–29"
+  start: 24
+  end: 29
+  sections:
+    - name: "Circumcentre, orthocentre and centroid"
+      book: "24–26"
+      start: 24
+      end: 26
+    - name: "Ceva's theorem"
+      book: "27–29"
+      start: 27
+      end: 29
+- name: "5. Direction — 14 Dec"
+  book: "30–33"
+  start: 30
+  end: 33
+  sections:
+    - name: "Vector along an angle bisector"
+      book: "30"
+      start: 30
+      end: 30
+    - name: "Medians of a tetrahedron"
+      book: "31"
+      start: 31
+      end: 31
+    - name: "A determinant condition"
+      book: "32"
+      start: 32
+      end: 32
+    - name: "Direction ratios of a line"
+      book: "33"
+      start: 33
+      end: 33

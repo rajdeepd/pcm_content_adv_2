@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="330" viewBox="0 0 780 330" role="img">
+<title>Fluid mechanics diagram redrawn from the matching PNG reference</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#171775" stroke-width="1.5"/></marker><pattern id="dash" width="20" height="14" patternUnits="userSpaceOnUse"><path d="M2 4h9 M12 11h7" stroke="#171775" stroke-width=".65" opacity=".6"/></pattern><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><path d="M0 0V8" stroke="#171775" stroke-width="1"/></pattern></defs>
+<rect width="780" height="330" fill="white"/>
+<g stroke="#171775" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<g transform="translate(10 16)">
+<path d="M30 125H180L245 32V203L180 273H42" fill="none" />
+<path d="M180 125V273M180 184L245 94M42 171H180" fill="none" />
+<path d="M35 111L76 111" fill="none" marker-end="url(#a)" />
+<path d="M100 286 C68 210 102 82 115 104 C127 124 103 248 108 270" fill="none" />
+<path d="M125 286 C93 210 127 58 140 80 C152 100 128 248 133 270" fill="none" />
+<path d="M150 286 C118 210 152 35 165 57 C177 77 153 248 158 270" fill="none" />
+<path d="M174 286 C142 210 176 10 189 32 C201 52 177 248 182 270" fill="none" />
+<path d="M199 286 C167 210 201 -6 214 16 C226 36 202 248 207 270" fill="none" />
+<path d="M465 162H579L683 78V172L579 266H465Z" fill="none" />
+<path d="M579 266V74L683 0V172M465 162L505 119H579M579 74L579 162" fill="none" />
+<path d="M579 162L683 78V98L579 182Z" fill="url(#hatch)" />
+<path d="M490 176L541 176" fill="none" marker-end="url(#a)" />
+<text x="530" y="155" fill="#171775" stroke="white" stroke-width="3" paint-order="stroke fill" font-family="Georgia, Times New Roman, serif" font-style="italic" font-size="19" text-anchor="middle">dF</text>
+<text x="526" y="216" fill="#171775" stroke="white" stroke-width="3" paint-order="stroke fill" font-family="Georgia, Times New Roman, serif" font-style="italic" font-size="22" text-anchor="middle">(h − y)</text>
+<text x="662" y="51" fill="#171775" stroke="white" stroke-width="3" paint-order="stroke fill" font-family="Georgia, Times New Roman, serif" font-style="italic" font-size="19" text-anchor="middle">ℓg</text>
+<text x="575" y="62" fill="#171775" stroke="white" stroke-width="3" paint-order="stroke fill" font-family="Georgia, Times New Roman, serif" font-style="italic" font-size="19" text-anchor="middle">D</text>
+<text x="681" y="199" fill="#171775" stroke="white" stroke-width="3" paint-order="stroke fill" font-family="Georgia, Times New Roman, serif" font-style="italic" font-size="19" text-anchor="middle">B</text>
+<text x="642" y="18" fill="#171775" stroke="white" stroke-width="3" paint-order="stroke fill" font-family="Georgia, Times New Roman, serif" font-style="italic" font-size="19" text-anchor="middle">V</text>
+<path d="M683 97L715 97" fill="none" marker-end="url(#a)" />
+<text x="734" y="103" fill="#171775" stroke="white" stroke-width="3" paint-order="stroke fill" font-family="Georgia, Times New Roman, serif" font-style="italic" font-size="19" text-anchor="middle">dy</text>
+<path d="M320 74L575 74" fill="none" stroke-dasharray="6 5"/>
+<path d="M320 119L504 119" fill="none" stroke-dasharray="6 5"/>
+<path d="M320 266L464 266" fill="none" stroke-dasharray="6 5"/>
+<path d="M333 74L333 119" fill="none" marker-end="url(#a)" marker-start="url(#a)" />
+<text x="352" y="104" fill="#171775" stroke="white" stroke-width="3" paint-order="stroke fill" font-family="Georgia, Times New Roman, serif" font-style="italic" font-size="19" text-anchor="middle">ℓ</text>
+<path d="M333 119L333 266" fill="none" marker-end="url(#a)" marker-start="url(#a)" />
+<text x="352" y="199" fill="#171775" stroke="white" stroke-width="3" paint-order="stroke fill" font-family="Georgia, Times New Roman, serif" font-style="italic" font-size="19" text-anchor="middle">H</text>
+</g>
+</g>
+</svg>

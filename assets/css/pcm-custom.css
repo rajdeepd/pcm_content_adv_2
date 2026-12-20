@@ -558,6 +558,53 @@
   .pcm-classnotes-pad .notebook-yellow-box h4 {
     font-family: var(--font-primary);
   }
+  /* Phase-book question (blue) and printed solution (grey) on a class-notes page */
+  .notebook-blue-box,
+  .notebook-grey-box {
+    display: block;
+    width: fit-content;
+    max-width: min(100%, 40rem);
+    margin: 0.75rem auto;
+    box-sizing: border-box;
+    border-radius: 6px;
+    padding: 0.65rem 1rem;
+    box-shadow: none;
+    text-align: left;
+  }
+  .notebook-blue-box {
+    background: #eff6ff;
+    border: 1px solid #60a5fa;
+  }
+  .notebook-grey-box {
+    background: #f1f5f9;
+    border: 1px solid #cbd5e1;
+  }
+  .pcm-classnotes-pad .notebook-blue-box,
+  .pcm-classnotes-pad .notebook-grey-box {
+    display: block;
+    width: auto;
+    max-width: none;
+    margin: 0.55rem 0;
+    border-radius: 6px;
+    padding: 0.55rem 0.85rem;
+    font-family: var(--font-primary);
+    font-size: 1rem;
+    font-weight: 400;
+    line-height: 1.55;
+    color: #334155;
+  }
+  .pcm-classnotes-pad .notebook-blue-box {
+    background: #eff6ff;
+    border: 1px solid #60a5fa;
+  }
+  .pcm-classnotes-pad .notebook-grey-box {
+    background: #f1f5f9;
+    border: 1px solid #cbd5e1;
+  }
+  .pcm-classnotes-pad .notebook-blue-box > :first-child,
+  .pcm-classnotes-pad .notebook-grey-box > :first-child { margin-top: 0; }
+  .pcm-classnotes-pad .notebook-blue-box > :last-child,
+  .pcm-classnotes-pad .notebook-grey-box > :last-child { margin-bottom: 0; }
   /* Extra inserts (Intext / exercises) — not in handwritten notes; mint vs yellow */
   .notebook-delta-box {
     display: block;
@@ -689,6 +736,7 @@
   /* Page-level "Expand all / Collapse all" bar for the .notebook-explain boxes */
   .pcm-explain-all {
     display: flex;
+    flex-wrap: wrap;
     align-items: center;
     gap: 0.6rem;
     max-width: 720px;
@@ -707,6 +755,25 @@
     padding: 0.25rem 0.85rem;
   }
   .pcm-explain-all__btn:hover { background: #fef08a; }
+  .pcm-explain-all__btn:disabled {
+    opacity: 0.45;
+    cursor: default;
+  }
+  .pcm-explain-all__btn--hide {
+    color: #475569;
+    background: #f8fafc;
+    border-color: #cbd5e1;
+  }
+  .pcm-explain-all__btn--hide:hover { background: #e2e8f0; }
+  .pcm-explain-all__btn--hide[aria-pressed="true"] {
+    color: #854d0e;
+    background: #fef9c3;
+    border-color: #f0d066;
+  }
+  .notebook-explain.pcm-explain-hidden,
+  .pcm-fg-row .notebook-explain.pcm-explain-hidden {
+    display: none;
+  }
   .pcm-explain-all__meta {
     font-size: 0.8rem;
     color: #94a3b8;
@@ -2627,6 +2694,17 @@
     overflow: auto;
     max-height: 85vh;
   }
+  /* Below 100% the whole scan block shrinks and stays centred. */
+  .pcm-scan-zoomable.is-zoomed-out {
+    width: var(--pcm-scan-scale, 100%);
+    max-width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+  }
+  .pcm-scan-zoomable.is-zoomed-out .pcm-uam-scan-img {
+    width: 100%;
+    max-width: 100%;
+  }
   .pcm-uam-scan-foot {
     margin: 0;
     padding: 0.35rem 0.65rem 0.5rem;
@@ -3641,37 +3719,62 @@
   html.pcm-kindle-mode .main,
   html.pcm-kindle-mode .main-content-wrap,
   html.pcm-kindle-mode .main-content {
-    max-width: 1480px !important;
+    max-width: 1040px !important;
     margin: 0 auto !important;
     padding: 0.85rem 0.75rem 4.5rem !important;
+    float: none !important;
+    width: auto !important;
   }
-  /* Kindle: two pages by default; 1-up via bar toggle for larger scan. */
+  /* The scan contents dock sets a large left margin on .main. Kindle hides the
+     sidebar, so that margin would leave the pages sitting on the right. */
+  html.pcm-kindle-mode body:has(.pcm-ipe-scan-layout) .main,
+  html.pcm-kindle-mode body:has(.pcm-ipe-scan-layout) .side-bar + .main,
+  html.pcm-kindle-mode body.sidebar-collapsed:has(.pcm-ipe-scan-layout) .main,
+  html.pcm-kindle-mode.pcm-sidebar-start-collapsed:has(.pcm-ipe-scan-layout) .main,
+  html.pcm-kindle-mode body:has(#pcm-ipe-toc[open]) .main,
+  html.pcm-kindle-mode body.sidebar-collapsed:has(#pcm-ipe-toc[open]) .main {
+    margin-left: auto !important;
+    margin-right: auto !important;
+  }
+  /* Kindle: two pages by default; 1-up via bar toggle. Both sit in the centre. */
   html.pcm-kindle-mode .pcm-kindle-spread {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
     gap: 0.85rem;
-    align-items: start;
-  }
-  html.pcm-kindle-mode.pcm-kindle-one-up .pcm-kindle-spread {
-    grid-template-columns: 1fr;
+    width: fit-content;
+    max-width: 100%;
+    margin-left: auto;
+    margin-right: auto;
   }
   @media (max-width: 900px) {
-    html.pcm-kindle-mode .pcm-kindle-spread {
-      grid-template-columns: 1fr;
+    html.pcm-kindle-mode:not(.pcm-kindle-one-up) .pcm-kindle-spread {
+      flex-direction: column;
+      align-items: center;
     }
+  }
+  html.pcm-kindle-mode.pcm-kindle-one-up .pcm-kindle-page {
+    max-width: min(72vw, 560px);
+  }
+  html.pcm-kindle-mode.pcm-kindle-one-up .pcm-kindle-scan[open] .pcm-uam-scan-img {
+    max-width: min(72vw, 540px);
+    max-height: 70vh;
   }
   html.pcm-kindle-mode.pcm-kindle-one-up .main,
   html.pcm-kindle-mode.pcm-kindle-one-up .main-content-wrap,
   html.pcm-kindle-mode.pcm-kindle-one-up .main-content {
-    max-width: 1180px !important;
+    max-width: 640px !important;
   }
   html.pcm-kindle-mode:not(.pcm-kindle-one-up) .main,
   html.pcm-kindle-mode:not(.pcm-kindle-one-up) .main-content-wrap,
   html.pcm-kindle-mode:not(.pcm-kindle-one-up) .main-content {
-    max-width: 1480px !important;
+    max-width: 1040px !important;
   }
   html.pcm-kindle-mode .pcm-kindle-page {
     min-width: 0;
+    flex: 0 1 auto;
+    width: auto;
+    max-width: min(46vw, 460px);
     background: #fffef8;
     border-radius: 8px;
     box-shadow: 0 8px 28px rgba(28, 25, 23, 0.1);
@@ -3771,9 +3874,9 @@
     margin: 0 auto !important;
   }
   html.pcm-kindle-mode .pcm-kindle-scan[open] .pcm-uam-scan-img {
-    max-height: none;
-    width: 100%;
-    max-width: 100%;
+    width: auto !important;
+    max-width: min(46vw, 440px);
+    max-height: 64vh;
     height: auto;
     margin: 0 auto;
     display: block !important;

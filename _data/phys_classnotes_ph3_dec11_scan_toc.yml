@@ -1,0 +1,107 @@
+- name: "1. Pressure in a liquid"
+  book: "1–5"
+  start: 1
+  end: 5
+  sections:
+    - name: "Pressure, density and the outline"
+      book: "1"
+      start: 1
+      end: 1
+    - name: "Pressure at a point"
+      book: "2–3"
+      start: 2
+      end: 3
+    - name: "Immiscible liquids; base and wall"
+      book: "4"
+      start: 4
+      end: 4
+    - name: "Measuring devices"
+      book: "5"
+      start: 5
+      end: 5
+- name: "2. Self-energy of a solid sphere"
+  book: "6"
+  start: 6
+  end: 6
+  sections:
+    - name: "Self-energy of a solid sphere"
+      book: "6"
+      start: 6
+      end: 6
+- name: "3. Force on a surface"
+  book: "7–8"
+  start: 7
+  end: 8
+  sections:
+    - name: "Force and torque on a vertical wall"
+      book: "7"
+      start: 7
+      end: 7
+    - name: "Resultant force on the base"
+      book: "8"
+      start: 8
+      end: 8
+- name: "4. Accelerating and rotating vessels"
+  book: "9–11"
+  start: 9
+  end: 11
+  sections:
+    - name: "Horizontally accelerating vessel"
+      book: "9"
+      start: 9
+      end: 9
+    - name: "Rotating vessel"
+      book: "10"
+      start: 10
+      end: 10
+    - name: "Accelerating vessel — numerical"
+      book: "11"
+      start: 11
+      end: 11
+- name: "5. Pascal's law"
+  book: "12–13"
+  start: 12
+  end: 13
+  sections:
+    - name: "Pascal's law"
+      book: "12"
+      start: 12
+      end: 12
+    - name: "Hydraulic lift"
+      book: "13"
+      start: 13
+      end: 13
+- name: "6. Archimedes and flotation"
+  book: "14–17"
+  start: 14
+  end: 17
+  sections:
+    - name: "Communicating vessels; Archimedes' principle"
+      book: "14"
+      start: 14
+      end: 14
+    - name: "Buoyancy from Newton's second law"
+      book: "15"
+      start: 15
+      end: 15
+    - name: "Law of flotation"
+      book: "16"
+      start: 16
+      end: 16
+    - name: "Floating in two liquids"
+      book: "17"
+      start: 17
+      end: 17
+- name: "7. Centre of buoyancy and the metacentre"
+  book: "18–19"
+  start: 18
+  end: 19
+  sections:
+    - name: "Centre of buoyancy"
+      book: "18"
+      start: 18
+      end: 18
+    - name: "Metacentre"
+      book: "19"
+      start: 19
+      end: 19

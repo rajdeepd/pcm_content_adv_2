@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="405" height="300" viewBox="0 0 405 300" role="img">
+<title>Fluid mechanics diagram redrawn from the matching PNG reference</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#171775" stroke-width="1.5"/></marker><pattern id="dash" width="20" height="14" patternUnits="userSpaceOnUse"><path d="M2 4h9 M12 11h7" stroke="#171775" stroke-width=".65" opacity=".6"/></pattern><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><path d="M0 0V8" stroke="#171775" stroke-width="1"/></pattern></defs>
+<rect width="405" height="300" fill="white"/>
+<g stroke="#171775" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M65 47H79V247H320V91M65 47V247H320" fill="none" />
+<path d="M79 137L320 137" fill="none" />
+<path d="M72 245L245 79L254 90L81 247Z" fill="white" />
+<path d="M151 170L151 97" fill="none" marker-end="url(#a)" />
+<text x="159" y="86" fill="#171775" stroke="white" stroke-width="3" paint-order="stroke fill" font-family="Georgia, Times New Roman, serif" font-style="italic" font-size="19" text-anchor="middle">B</text>
+<path d="M182 159L182 208" fill="none" marker-end="url(#a)" />
+<text x="204" y="209" fill="#171775" stroke="white" stroke-width="3" paint-order="stroke fill" font-family="Georgia, Times New Roman, serif" font-style="italic" font-size="19" text-anchor="middle">W</text>
+<text x="258" y="60" fill="#171775" stroke="white" stroke-width="3" paint-order="stroke fill" font-family="Georgia, Times New Roman, serif" font-style="italic" font-size="19" text-anchor="middle">ℓ = 1 m</text>
+<text x="78" y="33" fill="#171775" stroke="white" stroke-width="3" paint-order="stroke fill" font-family="Georgia, Times New Roman, serif" font-style="italic" font-size="19" text-anchor="middle">B</text>
+<text x="56" y="272" fill="#171775" stroke="white" stroke-width="3" paint-order="stroke fill" font-family="Georgia, Times New Roman, serif" font-style="italic" font-size="19" text-anchor="middle">A</text>
+<path d="M349 137L349 247" fill="none" marker-end="url(#a)" marker-start="url(#a)" />
+<text x="375" y="201" fill="#171775" stroke="white" stroke-width="3" paint-order="stroke fill" font-family="Georgia, Times New Roman, serif" font-style="italic" font-size="19" text-anchor="middle">0.5 m</text>
+<path d="M117 247A44 44 0 0 0 105 216" fill="none" />
+<text x="126" y="232" fill="#171775" stroke="white" stroke-width="3" paint-order="stroke fill" font-family="Georgia, Times New Roman, serif" font-style="italic" font-size="19" text-anchor="middle">θ</text>
+<path d="M79 201A43 43 0 0 1 106 214" fill="none" />
+<text x="95" y="190" fill="#171775" stroke="white" stroke-width="3" paint-order="stroke fill" font-family="Georgia, Times New Roman, serif" font-style="italic" font-size="19" text-anchor="middle">θ</text>
+</g>
+</svg>

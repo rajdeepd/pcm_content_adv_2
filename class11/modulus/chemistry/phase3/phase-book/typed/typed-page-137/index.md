@@ -158,12 +158,7 @@ N2 and N3 are equivalent, and neither is the site that is protonated. The answer
 <span id="q60"></span>
 **60.** Which of the following is a strong base?
 
-<ul class="pcm-opts-stack">
-<li><strong>(a)</strong> $\mathrm{NH_2{-}C({=}NH){-}NH_2}$</li>
-<li><strong>(b)</strong> $\mathrm{NH_2{-}C({=}O){-}NH_2}$</li>
-<li><strong>(c)</strong> $\mathrm{CH_3{-}C({=}NH){-}NH_2}$</li>
-<li><strong>(d)</strong> $\mathrm{NH_2{-}C({=}NH){-}OH}$</li>
-</ul>
+<img src="/pcm_content_adv_2/class11/modulus/chemistry/phase3/phase-book/typed/images/s137-q60-options.svg" alt="Q60 structures from the scan: (a) NH2–C(=NH)–NH2; (b) NH2–C(=O)–NH2; (c) NH=C(CH3)2; (d) NH2–C(=NH)–OH." style="width:300px;max-width:100%;height:auto;display:block;margin:0.6rem auto;" />
 
 <details class="pcm-intext-sol" markdown="1">
 <summary>Solution</summary>

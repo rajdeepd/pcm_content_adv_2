@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="230" viewBox="0 0 460 230" role="img">
+<title>Fluid mechanics diagram redrawn from the matching PNG reference</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#171775" stroke-width="1.5"/></marker><pattern id="dash" width="20" height="14" patternUnits="userSpaceOnUse"><path d="M2 4h9 M12 11h7" stroke="#171775" stroke-width=".65" opacity=".6"/></pattern><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><path d="M0 0V8" stroke="#171775" stroke-width="1"/></pattern></defs>
+<rect width="460" height="230" fill="white"/>
+<g stroke="#171775" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M25 45L165 45" fill="none" />
+<path d="M25 25V200H165V25" fill="none" />
+<path d="M26 53L164 53" fill="none" />
+<path d="M26 64L164 64" fill="none" />
+<path d="M26 75L164 75" fill="none" />
+<path d="M26 86L164 86" fill="none" />
+<path d="M26 97L164 97" fill="none" />
+<path d="M26 108L164 108" fill="none" />
+<path d="M26 119L164 119" fill="none" />
+<path d="M26 130L164 130" fill="none" />
+<path d="M26 141L164 141" fill="none" />
+<path d="M26 152L164 152" fill="none" />
+<path d="M26 163L164 163" fill="none" />
+<path d="M26 174L164 174" fill="none" />
+<path d="M26 185L164 185" fill="none" />
+<path d="M26 196L164 196" fill="none" />
+<rect x="75" y="103" width="44" height="30" fill="url(#hatch)"/>
+<path d="M132 103L132 133" fill="none" marker-end="url(#a)" marker-start="url(#a)" />
+<text x="145" y="125" fill="#171775" stroke="white" stroke-width="3" paint-order="stroke fill" font-family="Georgia, Times New Roman, serif" font-style="italic" font-size="19" text-anchor="middle">ℓ</text>
+<path d="M170 112 Q205 108 234 134" fill="none" marker-end="url(#a)"/>
+<ellipse cx="298.5" cy="103" rx="32.5" ry="7" fill="white" />
+<path d="M266 103L266 161" fill="none" />
+<path d="M331 103L331 161" fill="none" />
+<ellipse cx="298.5" cy="161" rx="32.5" ry="7" fill="white" />
+<path d="M298 66L298 99" fill="none" marker-end="url(#a)" />
+<text x="323" y="65" fill="#171775" stroke="white" stroke-width="3" paint-order="stroke fill" font-family="Georgia, Times New Roman, serif" font-style="italic" font-size="19" text-anchor="middle">P<tspan baseline-shift="sub" font-size="70%">1</tspan>A</text>
+<path d="M298 198L298 169" fill="none" marker-end="url(#a)" />
+<text x="327" y="207" fill="#171775" stroke="white" stroke-width="3" paint-order="stroke fill" font-family="Georgia, Times New Roman, serif" font-style="italic" font-size="19" text-anchor="middle">P<tspan baseline-shift="sub" font-size="70%">2</tspan>A</text>
+<path d="M292 121L292 143" fill="none" marker-end="url(#a)" />
+<text x="310" y="146" fill="#171775" stroke="white" stroke-width="3" paint-order="stroke fill" font-family="Georgia, Times New Roman, serif" font-style="italic" font-size="16" text-anchor="middle">W</text>
+<path d="M354 103L354 161" fill="none" marker-end="url(#a)" marker-start="url(#a)" />
+<text x="370" y="139" fill="#171775" stroke="white" stroke-width="3" paint-order="stroke fill" font-family="Georgia, Times New Roman, serif" font-style="italic" font-size="19" text-anchor="middle">ℓ</text>
+</g>
+</svg>

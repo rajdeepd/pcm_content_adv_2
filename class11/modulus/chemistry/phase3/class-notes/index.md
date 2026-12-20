@@ -51,9 +51,9 @@ Groups 13–18 through the uses of boron. [Open as its own TOC →]({{ '/class11
 
 ## GOC
 
-*Book 21 Nov 2026 chem notes · pp. 19–73 · 21 Nov – 8 Dec 2026, then Book 11 Dec 2026 · pp. 1–23*
+*Book 21 Nov 2026 chem notes · pp. 19–73 · 21 Nov – 8 Dec 2026, then Book 11 Dec 2026 · pp. 1–23, then Book 16 Dec 2026 · pp. 1–40*
 
-All 21 Nov GOC pages are typed; 11 Dec typed pages are done. [Open as its own TOC →]({{ '/class11/modulus/chemistry/phase3/class-notes/goc/' | relative_url }}) · [21 Nov hub]({{ '/class11/modulus/chemistry/phase3/class-notes/nov-21-p-block/' | relative_url }}) · [11 Dec hub]({{ '/class11/modulus/chemistry/phase3/class-notes/dec-11-goc/' | relative_url }}) · [GOC comparison]({{ '/class11/modulus/chemistry/phase3/phase-book/goc-comparison/' | relative_url }})
+The 21 Nov, 11 Dec and 16 Dec GOC pages are typed. [Open as its own TOC →]({{ '/class11/modulus/chemistry/phase3/class-notes/goc/' | relative_url }}) · [21 Nov hub]({{ '/class11/modulus/chemistry/phase3/class-notes/nov-21-p-block/' | relative_url }}) · [11 Dec hub]({{ '/class11/modulus/chemistry/phase3/class-notes/dec-11-goc/' | relative_url }}) · [16 Dec hub]({{ '/class11/modulus/chemistry/phase3/class-notes/dec-16-goc/' | relative_url }}) · [GOC comparison]({{ '/class11/modulus/chemistry/phase3/phase-book/goc-comparison/' | relative_url }})
 
 {% include pcm_chem_toc_goc_basic.md %}
 
@@ -64,6 +64,10 @@ All 21 Nov GOC pages are typed; 11 Dec typed pages are done. [Open as its own TO
 ### Book 11 Dec 2026 (pp. 1–23)
 
 {% include pcm_chem_classnotes_filtered_toc.html topics="chem_classnotes_dec11_goc_topics" section="goc" base="/class11/modulus/chemistry/phase3/class-notes/dec-11-goc" %}
+
+### Book 16 Dec 2026 (pp. 1–40)
+
+{% include pcm_chem_classnotes_filtered_toc.html topics="chem_classnotes_dec16_goc_topics" section="goc" base="/class11/modulus/chemistry/phase3/class-notes/dec-16-goc" typed_todo=true %}
 
 ---
 

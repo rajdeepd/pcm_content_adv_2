@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 210" role="img" aria-labelledby="title"><title id="title">Phenol I, para-nitrophenol II, meta-nitrophenol III, ortho-nitrophenol IV</title><rect width="100%" height="100%" fill="white"/>
+<polygon points="55.00,56.00 82.71,72.00 82.71,104.00 55.00,120.00 27.29,104.00 27.29,72.00" fill="none" stroke="#222" stroke-width="1.6"/>
+<circle cx="55" cy="88" r="16.0" fill="none" stroke="#222" stroke-width="1.3"/>
+<path d="M55,56 L55,34" fill="none" stroke="#222" stroke-width="1.6"/>
+<text x="55" y="27" text-anchor="middle" fill="#222" font-family="Times New Roman, Times, serif" font-size="22">OH</text>
+<text x="55" y="194" text-anchor="middle" fill="#222" font-family="Times New Roman, Times, serif" font-size="22">I</text>
+<polygon points="205.00,56.00 232.71,72.00 232.71,104.00 205.00,120.00 177.29,104.00 177.29,72.00" fill="none" stroke="#222" stroke-width="1.6"/>
+<circle cx="205" cy="88" r="16.0" fill="none" stroke="#222" stroke-width="1.3"/>
+<path d="M205,56 L205,34" fill="none" stroke="#222" stroke-width="1.6"/>
+<text x="205" y="27" text-anchor="middle" fill="#222" font-family="Times New Roman, Times, serif" font-size="22">OH</text>
+<path d="M205.0,120.0 L205.0,143.0" fill="none" stroke="#222" stroke-width="1.6"/>
+<text x="205.0" y="168.0" text-anchor="middle" fill="#222" font-family="Times New Roman, Times, serif" font-size="22">NO₂</text>
+<text x="205" y="194" text-anchor="middle" fill="#222" font-family="Times New Roman, Times, serif" font-size="22">II</text>
+<polygon points="355.00,56.00 382.71,72.00 382.71,104.00 355.00,120.00 327.29,104.00 327.29,72.00" fill="none" stroke="#222" stroke-width="1.6"/>
+<circle cx="355" cy="88" r="16.0" fill="none" stroke="#222" stroke-width="1.3"/>
+<path d="M355,56 L355,34" fill="none" stroke="#222" stroke-width="1.6"/>
+<text x="355" y="27" text-anchor="middle" fill="#222" font-family="Times New Roman, Times, serif" font-size="22">OH</text>
+<path d="M382.71281292110206,104.0 L402.63139720814416,115.5" fill="none" stroke="#222" stroke-width="1.6"/>
+<text x="407.8275496308508" y="125.5" text-anchor="start" fill="#222" font-family="Times New Roman, Times, serif" font-size="22">NO₂</text>
+<text x="355" y="194" text-anchor="middle" fill="#222" font-family="Times New Roman, Times, serif" font-size="22">III</text>
+<polygon points="505.00,56.00 532.71,72.00 532.71,104.00 505.00,120.00 477.29,104.00 477.29,72.00" fill="none" stroke="#222" stroke-width="1.6"/>
+<circle cx="505" cy="88" r="16.0" fill="none" stroke="#222" stroke-width="1.3"/>
+<path d="M505,56 L505,34" fill="none" stroke="#222" stroke-width="1.6"/>
+<text x="505" y="27" text-anchor="middle" fill="#222" font-family="Times New Roman, Times, serif" font-size="22">OH</text>
+<path d="M532.712812921102,72.0 L552.6313972081441,60.5" fill="none" stroke="#222" stroke-width="1.6"/>
+<text x="557.8275496308507" y="64.5" text-anchor="start" fill="#222" font-family="Times New Roman, Times, serif" font-size="22">NO₂</text>
+<text x="505" y="194" text-anchor="middle" fill="#222" font-family="Times New Roman, Times, serif" font-size="22">IV</text>
+</svg>

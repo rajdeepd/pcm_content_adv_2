@@ -1,0 +1,89 @@
+# Fluid Mechanics class notes, 12 / 16 / 17 Dec 2026.
+- name: "Hydrodynamics and aerodynamic lift"
+  start: 1
+  end: 1
+  slug: hydrodynamics-and-aerodynamic-lift
+- name: "Ideal liquid and streamlined flow"
+  start: 2
+  end: 2
+  slug: ideal-liquid-and-streamlined-flow
+- name: "Incompressible, non-viscous, irrotational"
+  start: 3
+  end: 3
+  slug: incompressible-non-viscous-irrotational
+- name: "Equation of continuity"
+  start: 4
+  end: 4
+  slug: equation-of-continuity
+- name: "Bernoulli's theorem"
+  start: 5
+  end: 5
+  slug: bernoullis-theorem
+- name: "Proof of Bernoulli's theorem"
+  start: 6
+  end: 6
+  slug: proof-of-bernoullis-theorem
+- name: "How to apply Bernoulli's theorem"
+  start: 7
+  end: 7
+  slug: how-to-apply-bernoullis-theorem
+- name: "Speed of efflux"
+  start: 8
+  end: 8
+  slug: speed-of-efflux
+- name: "Venturimeter"
+  start: 9
+  end: 9
+  slug: venturimeter
+- name: "Siphon"
+  start: 10
+  end: 10
+  slug: siphon
+- name: "Siphon speed and maximum range"
+  start: 11
+  end: 11
+  slug: siphon-speed-and-maximum-range
+- name: "Time to empty a tank"
+  start: 12
+  end: 12
+  slug: time-to-empty-a-tank
+- name: "Vessel that topples"
+  start: 13
+  end: 13
+  slug: vessel-that-topples
+- name: "Surface tension"
+  start: 14
+  end: 14
+  slug: surface-tension
+- name: "Force per unit length"
+  start: 15
+  end: 15
+  slug: force-per-unit-length
+- name: "Surface energy"
+  start: 16
+  end: 16
+  slug: surface-energy
+- name: "Work to break a drop"
+  start: 17
+  end: 17
+  slug: work-to-break-a-drop
+- name: "Excess pressure in a drop"
+  start: 18
+  end: 18
+  slug: excess-pressure-in-a-drop
+- name: "Projection of a hemisphere"
+  start: 19
+  end: 19
+  slug: projection-of-a-hemisphere
+- name: "Air bubble and soap bubble"
+  start: 20
+  end: 20
+  slug: air-bubble-and-soap-bubble
+- name: "Angle of contact"
+  start: 21
+  end: 21
+  slug: angle-of-contact
+- name: "Adhesion, cohesion and wetting"
+  start: 22
+  end: 22
+  slug: adhesion-cohesion-and-wetting

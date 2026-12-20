@@ -43,7 +43,7 @@ Formic acid is more acidic than benzoic acid while phenyl acetic acid is more ac
 {: .booklet-prose}
 Electron withdrawing group attached to benzene ring will increase the acidic strength while electron releasing group decreases acidic strength.
 
-<img src="{{ img }}s123-para-series.png" alt="p-nitrobenzoic acid greater than p-chlorobenzoic acid greater than benzoic acid greater than p-toluic acid greater than p-methoxybenzoic acid" class="booklet-struct" style="width:100%;max-width:340px;" />
+<img src="{{ img }}s123-para-series.svg" alt="p-nitrobenzoic acid greater than p-chlorobenzoic acid greater than benzoic acid greater than p-toluic acid greater than p-methoxybenzoic acid" class="booklet-struct" style="width:100%;max-width:280px;" />
 
 {: .booklet-prose}
 If electron donating group present at para position than it is always less acidic than benzoic acid.

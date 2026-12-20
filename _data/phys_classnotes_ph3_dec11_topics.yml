@@ -1,0 +1,68 @@
+- name: "Pressure, density and the hydrostatics outline"
+  start: 1
+  end: 1
+  slug: "outline"
+- name: "Pressure at a point in a liquid"
+  start: 2
+  end: 3
+  slug: "pressure-at-a-point"
+- name: "Immiscible liquids; force on the base and the wall"
+  start: 4
+  end: 4
+  slug: "immiscible-liquids"
+- name: "Measuring devices"
+  start: 5
+  end: 5
+  slug: "measuring-devices"
+- name: "Self-energy of a solid sphere"
+  start: 6
+  end: 6
+  slug: "self-energy"
+- name: "Force and torque on a wall; force on the base"
+  start: 7
+  end: 8
+  slug: "force-on-a-surface"
+- name: "Horizontally accelerating vessel"
+  start: 9
+  end: 9
+  slug: "accelerating-vessel"
+- name: "Rotating vessel — paraboloid free surface"
+  start: 10
+  end: 10
+  slug: "rotating-vessel"
+- name: "Accelerating vessel — numerical"
+  start: 11
+  end: 11
+  slug: "accelerating-numerical"
+- name: "Pascal's law"
+  start: 12
+  end: 12
+  slug: "pascals-law"
+- name: "Hydraulic lift"
+  start: 13
+  end: 13
+  slug: "hydraulic-lift"
+- name: "Communicating vessels and Archimedes' principle"
+  start: 14
+  end: 14
+  slug: "archimedes"
+- name: "Buoyancy from Newton's second law"
+  start: 15
+  end: 15
+  slug: "buoyancy-proof"
+- name: "Law of flotation"
+  start: 16
+  end: 16
+  slug: "flotation"
+- name: "Floating in two liquids"
+  start: 17
+  end: 17
+  slug: "two-liquids"
+- name: "Centre of buoyancy"
+  start: 18
+  end: 18
+  slug: "centre-of-buoyancy"
+- name: "Metacentre"
+  start: 19
+  end: 19
+  slug: "metacentre"

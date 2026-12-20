@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 180" role="img" aria-labelledby="title"><title id="title">Acidic strength: ortho &gt; meta &gt; para chlorobenzoic acid &gt; benzoic acid</title><rect width="100%" height="100%" fill="white"/>
+<polygon points="55.00,56.00 82.71,72.00 82.71,104.00 55.00,120.00 27.29,104.00 27.29,72.00" fill="none" stroke="#222" stroke-width="1.6"/>
+<circle cx="55" cy="88" r="16.0" fill="none" stroke="#222" stroke-width="1.3"/>
+<path d="M55,56 L55,34" fill="none" stroke="#222" stroke-width="1.6"/>
+<text x="55" y="27" text-anchor="middle" fill="#222" font-family="Times New Roman, Times, serif" font-size="22">COOH</text>
+<path d="M82.71281292110203,72.0 L102.63139720814411,60.5" fill="none" stroke="#222" stroke-width="1.6"/>
+<text x="107.82754963085074" y="64.5" text-anchor="start" fill="#222" font-family="Times New Roman, Times, serif" font-size="22">Cl</text>
+<text x="137" y="96" text-anchor="middle" fill="#222" font-family="Times New Roman, Times, serif" font-size="26">&gt;</text>
+<polygon points="205.00,56.00 232.71,72.00 232.71,104.00 205.00,120.00 177.29,104.00 177.29,72.00" fill="none" stroke="#222" stroke-width="1.6"/>
+<circle cx="205" cy="88" r="16.0" fill="none" stroke="#222" stroke-width="1.3"/>
+<path d="M205,56 L205,34" fill="none" stroke="#222" stroke-width="1.6"/>
+<text x="205" y="27" text-anchor="middle" fill="#222" font-family="Times New Roman, Times, serif" font-size="22">COOH</text>
+<path d="M232.71281292110203,104.0 L252.6313972081441,115.5" fill="none" stroke="#222" stroke-width="1.6"/>
+<text x="257.82754963085074" y="125.5" text-anchor="start" fill="#222" font-family="Times New Roman, Times, serif" font-size="22">Cl</text>
+<text x="287" y="96" text-anchor="middle" fill="#222" font-family="Times New Roman, Times, serif" font-size="26">&gt;</text>
+<polygon points="355.00,56.00 382.71,72.00 382.71,104.00 355.00,120.00 327.29,104.00 327.29,72.00" fill="none" stroke="#222" stroke-width="1.6"/>
+<circle cx="355" cy="88" r="16.0" fill="none" stroke="#222" stroke-width="1.3"/>
+<path d="M355,56 L355,34" fill="none" stroke="#222" stroke-width="1.6"/>
+<text x="355" y="27" text-anchor="middle" fill="#222" font-family="Times New Roman, Times, serif" font-size="22">COOH</text>
+<path d="M355.0,120.0 L355.0,143.0" fill="none" stroke="#222" stroke-width="1.6"/>
+<text x="355.0" y="168.0" text-anchor="middle" fill="#222" font-family="Times New Roman, Times, serif" font-size="22">Cl</text>
+<text x="437" y="96" text-anchor="middle" fill="#222" font-family="Times New Roman, Times, serif" font-size="26">&gt;</text>
+<polygon points="505.00,56.00 532.71,72.00 532.71,104.00 505.00,120.00 477.29,104.00 477.29,72.00" fill="none" stroke="#222" stroke-width="1.6"/>
+<circle cx="505" cy="88" r="16.0" fill="none" stroke="#222" stroke-width="1.3"/>
+<path d="M505,56 L505,34" fill="none" stroke="#222" stroke-width="1.6"/>
+<text x="505" y="27" text-anchor="middle" fill="#222" font-family="Times New Roman, Times, serif" font-size="22">COOH</text>
+</svg>

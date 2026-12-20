@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="370" height="265" viewBox="0 0 370 265" role="img">
+<title>Fluid mechanics diagram redrawn from the matching PNG reference</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#171775" stroke-width="1.5"/></marker><pattern id="dash" width="20" height="14" patternUnits="userSpaceOnUse"><path d="M2 4h9 M12 11h7" stroke="#171775" stroke-width=".65" opacity=".6"/></pattern><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><path d="M0 0V8" stroke="#171775" stroke-width="1"/></pattern></defs>
+<rect width="370" height="265" fill="white"/>
+<g stroke="#171775" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M70 30V205H288V30" fill="none" />
+<path d="M70 34L288 137" fill="none" />
+<path d="M70 80L288 80" fill="none" />
+<path d="M80 97L94 97" fill="none" />
+<path d="M123 97L137 97" fill="none" />
+<path d="M166 97L180 97" fill="none" />
+<path d="M209 97L223 97" fill="none" />
+<path d="M252 97L266 97" fill="none" />
+<path d="M80 114L94 114" fill="none" />
+<path d="M123 114L137 114" fill="none" />
+<path d="M166 114L180 114" fill="none" />
+<path d="M209 114L223 114" fill="none" />
+<path d="M252 114L266 114" fill="none" />
+<path d="M80 131L94 131" fill="none" />
+<path d="M123 131L137 131" fill="none" />
+<path d="M166 131L180 131" fill="none" />
+<path d="M209 131L223 131" fill="none" />
+<path d="M252 131L266 131" fill="none" />
+<path d="M80 148L94 148" fill="none" />
+<path d="M123 148L137 148" fill="none" />
+<path d="M166 148L180 148" fill="none" />
+<path d="M209 148L223 148" fill="none" />
+<path d="M252 148L266 148" fill="none" />
+<path d="M80 165L94 165" fill="none" />
+<path d="M123 165L137 165" fill="none" />
+<path d="M166 165L180 165" fill="none" />
+<path d="M209 165L223 165" fill="none" />
+<path d="M252 165L266 165" fill="none" />
+<path d="M80 182L94 182" fill="none" />
+<path d="M123 182L137 182" fill="none" />
+<path d="M166 182L180 182" fill="none" />
+<path d="M209 182L223 182" fill="none" />
+<path d="M252 182L266 182" fill="none" />
+<path d="M80 199L94 199" fill="none" />
+<path d="M123 199L137 199" fill="none" />
+<path d="M166 199L180 199" fill="none" />
+<path d="M209 199L223 199" fill="none" />
+<path d="M252 199L266 199" fill="none" />
+<path d="M48 34L48 205" fill="none" marker-end="url(#a)" marker-start="url(#a)" />
+<text x="22" y="124" fill="#171775" stroke="white" stroke-width="3" paint-order="stroke fill" font-family="Georgia, Times New Roman, serif" font-style="italic" font-size="19" text-anchor="middle">3 m</text>
+<path d="M307 80L307 137" fill="none" marker-end="url(#a)" marker-start="url(#a)" />
+<text x="336" y="115" fill="#171775" stroke="white" stroke-width="3" paint-order="stroke fill" font-family="Georgia, Times New Roman, serif" font-style="italic" font-size="19" text-anchor="middle">2 m</text>
+<path d="M70 224L288 224" fill="none" marker-end="url(#a)" marker-start="url(#a)" />
+<text x="180" y="249" fill="#171775" stroke="white" stroke-width="3" paint-order="stroke fill" font-family="Georgia, Times New Roman, serif" font-style="italic" font-size="19" text-anchor="middle">5 m</text>
+<path d="M100 57L160 57" fill="none" marker-end="url(#a)" />
+<text x="166" y="51" fill="#171775" stroke="white" stroke-width="3" paint-order="stroke fill" font-family="Georgia, Times New Roman, serif" font-style="italic" font-size="19" text-anchor="middle">a<tspan baseline-shift="sub" font-size="70%">0</tspan></text>
+<path d="M104 50Q113 63 111 79" fill="none" />
+<text x="99" y="75" fill="#171775" stroke="white" stroke-width="3" paint-order="stroke fill" font-family="Georgia, Times New Roman, serif" font-style="italic" font-size="17" text-anchor="middle">θ</text>
+</g>
+</svg>

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 400" role="img" aria-labelledby="p5t p5d">
+  <title id="p5t">Ideal liquid rising through a pipe, from section 1 to section 2</title>
+  <desc id="p5d">A pipe rises from the lower left to the upper right. Mass delta m enters at A1 with speed v1 and leaves at A2 with speed v2. Heights h1 and h2 are measured from the reference line.</desc>
+  <defs>
+    <pattern id="p5hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(35)">
+      <path d="M0 0 V7" stroke="#1d4ed8" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="780" height="400" fill="#ffffff"/>
+  <path d="M78 248 C150 248 188 236 230 196 C278 150 318 108 390 92 C450 80 520 78 620 78 L620 138 C530 138 470 142 420 156 C360 172 318 214 268 258 C220 300 160 308 78 308 Z" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+  <path d="M96 262 C160 262 196 248 236 210 C282 166 324 126 392 112 C450 100 516 98 600 98" fill="none" stroke="#94a3b8" stroke-width="1.2"/>
+  <path d="M96 278 C158 278 198 266 240 228 C286 184 328 142 396 126 C454 114 520 112 600 112" fill="none" stroke="#94a3b8" stroke-width="1.2"/>
+  <path d="M96 294 C156 294 200 284 244 246 C290 202 332 158 400 140 C458 128 524 126 600 126" fill="none" stroke="#94a3b8" stroke-width="1.2"/>
+  <path d="M128 252 L176 246 L182 302 L134 308 Z" fill="url(#p5hatch)" stroke="#1d4ed8" stroke-width="1.5"/>
+  <path d="M548 82 L596 82 L596 134 L548 134 Z" fill="url(#p5hatch)" stroke="#1d4ed8" stroke-width="1.5"/>
+  <path d="M36 278 H128" stroke="#334155" stroke-width="1.8"/>
+  <path d="M116 271 L132 278 L116 285" fill="#334155"/>
+  <path d="M188 286 H228" stroke="#0284c7" stroke-width="2.2"/>
+  <path d="M216 279 L232 286 L216 293" fill="#0284c7"/>
+  <path d="M500 108 H548" stroke="#0284c7" stroke-width="2.2"/>
+  <path d="M536 101 L552 108 L536 115" fill="#0284c7"/>
+  <path d="M604 108 H668" stroke="#0284c7" stroke-width="2.2"/>
+  <path d="M656 101 L672 108 L656 115" fill="#0284c7"/>
+  <path d="M40 356 H740" stroke="#334155" stroke-width="1.6"/>
+  <path d="M156 308 V356" stroke="#64748b" stroke-width="1.3"/>
+  <path d="M148 308 H164 M148 356 H164" stroke="#64748b" stroke-width="1.3"/>
+  <path d="M572 138 V356" stroke="#64748b" stroke-width="1.3"/>
+  <path d="M564 138 H580 M564 356 H580" stroke="#64748b" stroke-width="1.3"/>
+  <circle cx="168" cy="380" r="11" fill="none" stroke="#334155" stroke-width="1.3"/>
+  <circle cx="572" cy="380" r="11" fill="none" stroke="#334155" stroke-width="1.3"/>
+  <g font-family="Times New Roman, Times, serif" fill="#1e293b" font-size="22">
+    <text x="22" y="270" font-style="italic">P&#8321;</text>
+    <text x="100" y="214" font-style="italic">&#916;m</text>
+    <text x="148" y="210" font-style="italic">A&#8321;</text>
+    <text x="240" y="262" font-style="italic">v&#8321;</text>
+    <text x="96" y="340" font-style="italic">h&#8321;</text>
+    <text x="170" y="340" font-style="italic">x&#8321;</text>
+    <text x="162" y="386" text-anchor="middle">1</text>
+    <text x="546" y="58" font-style="italic">&#916;m</text>
+    <text x="590" y="58" font-style="italic">A&#8322;</text>
+    <text x="684" y="114" font-style="italic">v&#8322;</text>
+    <text x="608" y="168" font-style="italic">x&#8322;</text>
+    <text x="590" y="240" font-style="italic">h&#8322;</text>
+    <text x="572" y="386" text-anchor="middle">2</text>
+    <text x="640" y="344">ref. line</text>
+  </g>
+</svg>

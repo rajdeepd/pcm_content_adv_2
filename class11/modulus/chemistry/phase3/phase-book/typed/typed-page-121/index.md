@@ -23,7 +23,7 @@ status: typed
 
 <span id="q-intext-55" style="scroll-margin-top:5rem"></span>**55.** Arrange the following in increasing order of $\mathrm{pK_a}$ value?
 
-<img src="{{ img }}s121-q55-structs.png" alt="(I) aniline C6H5NH2, (II) C6H5NHC6H5 drawn as a benzene ring bearing NHC6H5, (III) cyclohexylamine" class="booklet-struct" style="width:100%;max-width:300px;" />
+<img src="{{ img }}s121-q55-structs.svg" alt="(I) aniline C6H5NH2, (II) C6H5NHC6H5 drawn as a benzene ring bearing NHC6H5, (III) cyclohexylamine" class="booklet-struct" style="width:100%;max-width:300px;" />
 
 <ul class="pcm-opts">
 <li><strong>(a)</strong> II &lt; I &lt; III</li>
@@ -45,7 +45,7 @@ status: typed
 
 <span id="q-intext-57" style="scroll-margin-top:5rem"></span>**57.** Which nitrogen in LSD (Lysergic acid diethylamide) is most basic:
 
-<img src="{{ img }}s121-lsd.png" alt="LSD structure: indole N–H labelled I, ring N–CH3 labelled II, amide N(C2H5)2 labelled III" class="booklet-struct" style="width:100%;max-width:320px;" />
+<img src="{{ img }}s121-lsd.svg" alt="LSD structure: indole N–H labelled I, ring N–CH3 labelled II, amide N(C2H5)2 labelled III" class="booklet-struct" style="width:100%;max-width:320px;" />
 
 </div>
 
@@ -61,19 +61,19 @@ status: typed
 <span id="q-intext-58" style="scroll-margin-top:5rem"></span>**58.** Which of the following is strongest base?
 
 <ul class="pcm-opts">
-<li><strong>(a)</strong> <img src="{{ img }}s121-q58a.png" alt="p-Toluidine" class="booklet-struct--inline" style="width:100%;max-width:50px;height:auto;" /></li>
-<li><strong>(b)</strong> <img src="{{ img }}s121-q58b.png" alt="m-Toluidine" class="booklet-struct--inline" style="width:100%;max-width:90px;height:auto;" /></li>
-<li><strong>(c)</strong> <img src="{{ img }}s121-q58c.png" alt="o-Toluidine" class="booklet-struct--inline" style="width:100%;max-width:88px;height:auto;" /></li>
-<li><strong>(d)</strong> <img src="{{ img }}s121-q58d.png" alt="Benzylamine C6H5CH2–NH2" class="booklet-struct--inline" style="width:100%;max-width:98px;height:auto;" /></li>
+<li><strong>(a)</strong> <img src="{{ img }}s121-q58a.svg" alt="p-Toluidine" class="booklet-struct--inline" style="width:100%;max-width:65px;height:auto;" /></li>
+<li><strong>(b)</strong> <img src="{{ img }}s121-q58b.svg" alt="m-Toluidine" class="booklet-struct--inline" style="width:100%;max-width:105px;height:auto;" /></li>
+<li><strong>(c)</strong> <img src="{{ img }}s121-q58c.svg" alt="o-Toluidine" class="booklet-struct--inline" style="width:100%;max-width:105px;height:auto;" /></li>
+<li><strong>(d)</strong> <img src="{{ img }}s121-q58d.svg" alt="Benzylamine C6H5CH2–NH2" class="booklet-struct--inline" style="width:100%;max-width:117px;height:auto;" /></li>
 </ul>
 
 <span id="q-intext-59" style="scroll-margin-top:5rem"></span>**59.** Which of the following is weakest base?
 
 <ul class="pcm-opts">
-<li><strong>(a)</strong> <img src="{{ img }}s121-q59a.png" alt="Pyridine" class="booklet-struct--inline" style="width:100%;max-width:50px;height:auto;" /></li>
-<li><strong>(b)</strong> <img src="{{ img }}s121-q59b.png" alt="Pyrrole" class="booklet-struct--inline" style="width:100%;max-width:50px;height:auto;" /></li>
-<li><strong>(c)</strong> <img src="{{ img }}s121-q59c.png" alt="Morpholine" class="booklet-struct--inline" style="width:100%;max-width:50px;height:auto;" /></li>
-<li><strong>(d)</strong> <img src="{{ img }}s121-q59d.png" alt="Aniline" class="booklet-struct--inline" style="width:100%;max-width:53px;height:auto;" /></li>
+<li><strong>(a)</strong> <img src="{{ img }}s121-q59a.svg" alt="Pyridine" class="booklet-struct--inline" style="width:100%;max-width:70px;height:auto;" /></li>
+<li><strong>(b)</strong> <img src="{{ img }}s121-q59b.svg" alt="Pyrrole" class="booklet-struct--inline" style="width:100%;max-width:70px;height:auto;" /></li>
+<li><strong>(c)</strong> <img src="{{ img }}s121-q59c.svg" alt="Morpholine" class="booklet-struct--inline" style="width:100%;max-width:70px;height:auto;" /></li>
+<li><strong>(d)</strong> <img src="{{ img }}s121-q59d.svg" alt="Aniline" class="booklet-struct--inline" style="width:100%;max-width:70px;height:auto;" /></li>
 </ul>
 
 <span id="q-intext-60" style="scroll-margin-top:5rem"></span>**60.** Which one among the following is the least basic?
@@ -86,6 +86,8 @@ status: typed
 </ul>
 
 </div>
+
+<p class="booklet-intext-rule booklet-intext-rule--span booklet-intext-rule--bare"></p>
 
 </div>
 
@@ -108,7 +110,7 @@ An acid is a substance that can donate (or loose) a proton, and a base is a subs
 {: .booklet-prose}
 Let us consider, an example of this concept, the reaction that occurs when gaseous hydrogen chloride dissolves in water:
 
-<img src="{{ img }}s121-hcl-water.png" alt="H2O (base, proton acceptor) + HCl (acid, proton donor) gives H3O plus (conjugate acid of H2O) + Cl minus (conjugate base of HCl)" class="booklet-struct" style="width:100%;max-width:380px;" />
+<img src="{{ img }}s121-hcl-water.svg" alt="H2O (base, proton acceptor) + HCl (acid, proton donor) gives H3O plus (conjugate acid of H2O) + Cl minus (conjugate base of HCl)" class="booklet-struct" style="width:100%;max-width:380px;" />
 
 {: .booklet-prose}
 Hydrogen chloride, a very strong acid, transfers its proton to water. Water acts as a base and accepts the proton. The products that result from this reaction are a hydronium ion $\mathrm{(H_3O^+)}$ and a chloride ion $\mathrm{(Cl^-)}$.
@@ -125,7 +127,7 @@ The molecule or ion that forms when an acid loses its proton is called the conju
 {: .booklet-prose}
 Lewis proposed that acids are electron pair acceptors and bases are electron pair donors.
 
-<img src="{{ img }}s121-lewis-alcl3.png" alt="AlCl3 (Lewis acid, electron pair acceptor) + :NH3 (Lewis base, electron pair donor) gives Cl3Al minus–N plus H3, with a curved arrow from the N lone pair to Al" class="booklet-struct" style="width:100%;max-width:340px;" />
+<img src="{{ img }}s121-lewis-alcl3.svg" alt="AlCl3 (Lewis acid, electron pair acceptor) + :NH3 (Lewis base, electron pair donor) gives Cl3Al minus–N plus H3, with a curved arrow from the N lone pair to Al" class="booklet-struct" style="width:100%;max-width:340px;" />
 
 <p class="booklet-subhead">17.4 Acid Dissociation Constant (K<sub>a</sub>)</p>
 

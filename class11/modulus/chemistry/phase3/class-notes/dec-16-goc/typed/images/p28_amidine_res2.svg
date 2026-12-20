@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 140" role="img" aria-labelledby="p28res2T">
+  <title id="p28res2T">Amidinium ion: R-C(NH2)=NH2+, second resonance form.</title>
+  <rect width="100%" height="100%" fill="#fff"/>
+  <g fill="none" stroke="#222" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M28,88 L52,88"/>
+    <path d="M70,78 L70,50"/>
+    <path d="M88,84 L108,72"/>
+    <path d="M88,92 L108,80"/>
+  </g>
+  <g fill="#222" font-family="Times New Roman, Times, serif">
+    <text x="16" y="94" font-size="20" font-style="italic" text-anchor="middle">R</text>
+    <text x="70" y="94" font-size="20" text-anchor="middle">C</text>
+    <text x="70" y="42" font-size="20" text-anchor="middle">NH<tspan baseline-shift="sub" font-size="13">2</tspan></text>
+    <text x="114" y="80" font-size="20">NH<tspan baseline-shift="sub" font-size="13">2</tspan></text>
+  </g>
+  <circle cx="168" cy="62" r="8" fill="none" stroke="#222" stroke-width="1.5"/>
+  <text x="168" y="67" text-anchor="middle" font-family="Times New Roman, Times, serif" font-size="16" fill="#222">+</text>
+</svg>

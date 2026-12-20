@@ -13,13 +13,13 @@ has_children: true
 
 <span class="badge badge-modulus">Modulus</span> <span class="tag tag-medium">Rotational Dynamics</span>
 
-Printed pages **9.1–12.52** (scans **7–216**). Theory **9.1–9.20** and Gravitation theory **10.1–10.18** are typed in the printed two-column layout; figures are temporary scan crops (to be redrawn later). The rest of Rotational Dynamics, and the Gravitation exercises, Fluid Mechanics, and Mechanical Properties of Matter, are TODO stubs wired to the cleaned scans.
+Printed pages **9.1–12.52** (scans **7–216**). Theory **9.1–9.20** and Gravitation theory **10.1–10.18** are typed in the printed two-column layout; figures are temporary scan crops (to be redrawn later). Fluid Mechanics theory **11.1–11.7** is also typed; pages **11.5–11.6** include editable SVG diagrams and collapsible worked solutions to Intext Exercise 1 (questions 1–10). Fluid Mechanics Exercise-1 **11.17** is typed with detailed solutions for **questions 1–5**. The remaining Rotational Dynamics pages, Gravitation exercises, Fluid Mechanics pages, and Mechanical Properties of Matter are TODO stubs wired to the cleaned scans.
 
 [Ready reckoner]({{ '/class11/modulus/physics/phase3/phase-book/ready-reckoner/' | relative_url }}) — short Ch 9 formulas with class-notes boxes · [Class-notes map]({{ '/class11/modulus/physics/phase3/phase-book/class-notes-map/' | relative_url }}).
 
 Printed page for chapter 9 is scan − 6. Later chapters continue in order: scan 73 is 10.1, scan 123 is 11.1, scan 165 is 12.1.
 
-**Typed:** 40 · **TODO:** 170 · **Total:** 210
+**Typed:** 47 · **TODO:** 163 · **Total:** 210
 
 ## Theory
 
@@ -231,14 +231,14 @@ Printed page for chapter 9 is scan − 6. Later chapters continue in order: scan
 
 | Scan | Printed | Typed | Scan | Status |
 | ---- | ------- | ----- | ---- | ------ |
-| 123 | 11.1 | [Typed]({{ '/class11/modulus/physics/phase3/phase-book/typed/typed-page-123/' | relative_url }}) | [Scan]({{ '/class11/modulus/physics/phase3/phase-book/scan/scan-page-123/' | relative_url }}) | TODO |
-| 124 | 11.2 | [Typed]({{ '/class11/modulus/physics/phase3/phase-book/typed/typed-page-124/' | relative_url }}) | [Scan]({{ '/class11/modulus/physics/phase3/phase-book/scan/scan-page-124/' | relative_url }}) | TODO |
-| 125 | 11.3 | [Typed]({{ '/class11/modulus/physics/phase3/phase-book/typed/typed-page-125/' | relative_url }}) | [Scan]({{ '/class11/modulus/physics/phase3/phase-book/scan/scan-page-125/' | relative_url }}) | TODO |
-| 126 | 11.4 | [Typed]({{ '/class11/modulus/physics/phase3/phase-book/typed/typed-page-126/' | relative_url }}) | [Scan]({{ '/class11/modulus/physics/phase3/phase-book/scan/scan-page-126/' | relative_url }}) | TODO |
-| 127 | 11.5 | [Typed]({{ '/class11/modulus/physics/phase3/phase-book/typed/typed-page-127/' | relative_url }}) | [Scan]({{ '/class11/modulus/physics/phase3/phase-book/scan/scan-page-127/' | relative_url }}) | TODO |
-| 128 | 11.6 | [Typed]({{ '/class11/modulus/physics/phase3/phase-book/typed/typed-page-128/' | relative_url }}) | [Scan]({{ '/class11/modulus/physics/phase3/phase-book/scan/scan-page-128/' | relative_url }}) | TODO |
-| 129 | 11.7 | [Typed]({{ '/class11/modulus/physics/phase3/phase-book/typed/typed-page-129/' | relative_url }}) | [Scan]({{ '/class11/modulus/physics/phase3/phase-book/scan/scan-page-129/' | relative_url }}) | TODO |
-| 130 | 11.8 | [Typed]({{ '/class11/modulus/physics/phase3/phase-book/typed/typed-page-130/' | relative_url }}) | [Scan]({{ '/class11/modulus/physics/phase3/phase-book/scan/scan-page-130/' | relative_url }}) | TODO |
+| 123 | 11.1 | [Typed]({{ '/class11/modulus/physics/phase3/phase-book/typed/typed-page-123/' | relative_url }}) | [Scan]({{ '/class11/modulus/physics/phase3/phase-book/scan/scan-page-123/' | relative_url }}) | Typed |
+| 124 | 11.2 | [Typed]({{ '/class11/modulus/physics/phase3/phase-book/typed/typed-page-124/' | relative_url }}) | [Scan]({{ '/class11/modulus/physics/phase3/phase-book/scan/scan-page-124/' | relative_url }}) | Typed |
+| 125 | 11.3 | [Typed]({{ '/class11/modulus/physics/phase3/phase-book/typed/typed-page-125/' | relative_url }}) | [Scan]({{ '/class11/modulus/physics/phase3/phase-book/scan/scan-page-125/' | relative_url }}) | Typed |
+| 126 | 11.4 | [Typed]({{ '/class11/modulus/physics/phase3/phase-book/typed/typed-page-126/' | relative_url }}) | [Scan]({{ '/class11/modulus/physics/phase3/phase-book/scan/scan-page-126/' | relative_url }}) | Typed |
+| 127 | 11.5 | [Typed]({{ '/class11/modulus/physics/phase3/phase-book/typed/typed-page-127/' | relative_url }}) | [Scan]({{ '/class11/modulus/physics/phase3/phase-book/scan/scan-page-127/' | relative_url }}) | Typed |
+| 128 | 11.6 | [Typed]({{ '/class11/modulus/physics/phase3/phase-book/typed/typed-page-128/' | relative_url }}) | [Scan]({{ '/class11/modulus/physics/phase3/phase-book/scan/scan-page-128/' | relative_url }}) | Typed |
+| 129 | 11.7 | [Typed]({{ '/class11/modulus/physics/phase3/phase-book/typed/typed-page-129/' | relative_url }}) | [Scan]({{ '/class11/modulus/physics/phase3/phase-book/scan/scan-page-129/' | relative_url }}) | Typed |
+| 130 | 11.8 | [Typed]({{ '/class11/modulus/physics/phase3/phase-book/typed/typed-page-130/' | relative_url }}) | [Scan]({{ '/class11/modulus/physics/phase3/phase-book/scan/scan-page-130/' | relative_url }}) | Typed |
 | 131 | 11.9 | [Typed]({{ '/class11/modulus/physics/phase3/phase-book/typed/typed-page-131/' | relative_url }}) | [Scan]({{ '/class11/modulus/physics/phase3/phase-book/scan/scan-page-131/' | relative_url }}) | TODO |
 | 132 | 11.10 | [Typed]({{ '/class11/modulus/physics/phase3/phase-book/typed/typed-page-132/' | relative_url }}) | [Scan]({{ '/class11/modulus/physics/phase3/phase-book/scan/scan-page-132/' | relative_url }}) | TODO |
 | 133 | 11.11 | [Typed]({{ '/class11/modulus/physics/phase3/phase-book/typed/typed-page-133/' | relative_url }}) | [Scan]({{ '/class11/modulus/physics/phase3/phase-book/scan/scan-page-133/' | relative_url }}) | TODO |
@@ -252,7 +252,7 @@ Printed page for chapter 9 is scan − 6. Later chapters continue in order: scan
 
 | Scan | Printed | Typed | Scan | Status |
 | ---- | ------- | ----- | ---- | ------ |
-| 139 | 11.17 | [Typed]({{ '/class11/modulus/physics/phase3/phase-book/typed/typed-page-139/' | relative_url }}) | [Scan]({{ '/class11/modulus/physics/phase3/phase-book/scan/scan-page-139/' | relative_url }}) | TODO |
+| 139 | 11.17 | [Typed]({{ '/class11/modulus/physics/phase3/phase-book/typed/typed-page-139/' | relative_url }}) | [Scan]({{ '/class11/modulus/physics/phase3/phase-book/scan/scan-page-139/' | relative_url }}) | Typed |
 | 140 | 11.18 | [Typed]({{ '/class11/modulus/physics/phase3/phase-book/typed/typed-page-140/' | relative_url }}) | [Scan]({{ '/class11/modulus/physics/phase3/phase-book/scan/scan-page-140/' | relative_url }}) | TODO |
 | 141 | 11.19 | [Typed]({{ '/class11/modulus/physics/phase3/phase-book/typed/typed-page-141/' | relative_url }}) | [Scan]({{ '/class11/modulus/physics/phase3/phase-book/scan/scan-page-141/' | relative_url }}) | TODO |
 | 142 | 11.20 | [Typed]({{ '/class11/modulus/physics/phase3/phase-book/typed/typed-page-142/' | relative_url }}) | [Scan]({{ '/class11/modulus/physics/phase3/phase-book/scan/scan-page-142/' | relative_url }}) | TODO |

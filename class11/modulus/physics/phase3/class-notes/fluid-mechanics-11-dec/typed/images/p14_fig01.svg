@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="235" viewBox="0 0 440 235" role="img">
+<title>Fluid mechanics diagram redrawn from the matching PNG reference</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#171775" stroke-width="1.5"/></marker><pattern id="dash" width="20" height="14" patternUnits="userSpaceOnUse"><path d="M2 4h9 M12 11h7" stroke="#171775" stroke-width=".65" opacity=".6"/></pattern><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><path d="M0 0V8" stroke="#171775" stroke-width="1"/></pattern></defs>
+<rect width="440" height="235" fill="white"/>
+<g stroke="#171775" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M86 51V177H318V51M105 51V156H224V51" fill="none" />
+<rect x="86" y="59" width="19" height="8" fill="url(#hatch)"/>
+<rect x="224" y="82" width="94" height="10" fill="url(#hatch)"/>
+<rect x="238" y="38" width="66" height="43" fill="white"/>
+<text x="271" y="64" fill="#171775" stroke="white" stroke-width="3" paint-order="stroke fill" font-family="Georgia, Times New Roman, serif" font-style="italic" font-size="17" text-anchor="middle">12 kg</text>
+<path d="M55 92L336 92" fill="none" stroke-dasharray="6 5"/>
+<path d="M62 67L62 92" fill="none" marker-end="url(#a)" marker-start="url(#a)" />
+<text x="41" y="86" fill="#171775" stroke="white" stroke-width="3" paint-order="stroke fill" font-family="Georgia, Times New Roman, serif" font-style="italic" font-size="19" text-anchor="middle">h</text>
+<text x="375" y="98" fill="#171775" stroke="white" stroke-width="3" paint-order="stroke fill" font-family="Georgia, Times New Roman, serif" font-style="italic" font-size="17" text-anchor="middle">A = 800 cm²</text>
+<text x="185" y="215" fill="#171775" stroke="white" stroke-width="3" paint-order="stroke fill" font-family="Georgia, Times New Roman, serif" font-style="italic" font-size="19" text-anchor="middle">water</text>
+<path d="M185 200L185 179" fill="none" marker-end="url(#a)"/>
+</g>
+</svg>

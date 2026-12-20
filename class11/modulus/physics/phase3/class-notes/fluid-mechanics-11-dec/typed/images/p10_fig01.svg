@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="290" height="285" viewBox="0 0 290 285" role="img">
+<title>Fluid mechanics diagram redrawn from the matching PNG reference</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#171775" stroke-width="1.5"/></marker><pattern id="dash" width="20" height="14" patternUnits="userSpaceOnUse"><path d="M2 4h9 M12 11h7" stroke="#171775" stroke-width=".65" opacity=".6"/></pattern><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><path d="M0 0V8" stroke="#171775" stroke-width="1"/></pattern></defs>
+<rect width="290" height="285" fill="white"/>
+<g stroke="#171775" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<ellipse cx="135" cy="62" rx="60" ry="17" fill="none" />
+<path d="M75 62V246H195V62" fill="none" />
+<path d="M75 122Q135 246 195 122" fill="none" />
+<path d="M135 29L135 244" fill="none" stroke-dasharray="6 5"/>
+<path d="M135 144L192 144" fill="none" marker-end="url(#a)" />
+<text x="159" y="134" fill="#171775" stroke="white" stroke-width="3" paint-order="stroke fill" font-family="Georgia, Times New Roman, serif" font-style="italic" font-size="19" text-anchor="middle">R</text>
+<path d="M220 122L220 205" fill="none" marker-end="url(#a)" marker-start="url(#a)" />
+<text x="241" y="173" fill="#171775" stroke="white" stroke-width="3" paint-order="stroke fill" font-family="Georgia, Times New Roman, serif" font-style="italic" font-size="19" text-anchor="middle">h</text>
+<path d="M114 27C95 7 164 6 149 27" fill="none" marker-end="url(#a)"/>
+<text x="135" y="9" fill="#171775" stroke="white" stroke-width="3" paint-order="stroke fill" font-family="Georgia, Times New Roman, serif" font-style="italic" font-size="19" text-anchor="middle">ω</text>
+</g>
+</svg>

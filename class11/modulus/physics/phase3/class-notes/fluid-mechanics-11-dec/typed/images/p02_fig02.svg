@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="270" height="245" viewBox="0 0 270 245" role="img">
+<title>Fluid mechanics diagram redrawn from the matching PNG reference</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#171775" stroke-width="1.5"/></marker><pattern id="dash" width="20" height="14" patternUnits="userSpaceOnUse"><path d="M2 4h9 M12 11h7" stroke="#171775" stroke-width=".65" opacity=".6"/></pattern><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><path d="M0 0V8" stroke="#171775" stroke-width="1"/></pattern></defs>
+<rect width="270" height="245" fill="white"/>
+<g stroke="#171775" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<ellipse cx="135.0" cy="65" rx="35.0" ry="7" fill="white" />
+<path d="M100 65L100 165" fill="none" />
+<path d="M170 65L170 165" fill="none" />
+<ellipse cx="135.0" cy="165" rx="35.0" ry="7" fill="white" />
+<path d="M135 26L135 62" fill="none" marker-end="url(#a)" />
+<text x="162" y="24" fill="#171775" stroke="white" stroke-width="3" paint-order="stroke fill" font-family="Georgia, Times New Roman, serif" font-style="italic" font-size="19" text-anchor="middle">P<tspan baseline-shift="sub" font-size="70%">1</tspan>A</text>
+<path d="M135 211L135 174" fill="none" marker-end="url(#a)" />
+<text x="164" y="229" fill="#171775" stroke="white" stroke-width="3" paint-order="stroke fill" font-family="Georgia, Times New Roman, serif" font-style="italic" font-size="19" text-anchor="middle">P<tspan baseline-shift="sub" font-size="70%">2</tspan>A</text>
+<text x="135" y="126" fill="#171775" stroke="white" stroke-width="3" paint-order="stroke fill" font-family="Georgia, Times New Roman, serif" font-style="italic" font-size="19" text-anchor="middle">W</text>
+<path d="M63 91L99 91" fill="none" marker-end="url(#a)" />
+<path d="M208 91L171 91" fill="none" marker-end="url(#a)" />
+<path d="M63 114L99 114" fill="none" marker-end="url(#a)" />
+<path d="M208 114L171 114" fill="none" marker-end="url(#a)" />
+<path d="M63 138L99 138" fill="none" marker-end="url(#a)" />
+<path d="M208 138L171 138" fill="none" marker-end="url(#a)" />
+</g>
+</svg>
