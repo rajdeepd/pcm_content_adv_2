@@ -1,0 +1,88 @@
+total: 686
+host: https://pcm-content-adv-2.s3.us-east-1.amazonaws.com
+book_prefix_encoded: "arihant-dcpandey/Arihant%20Understanding%20Physics%20Mechanics%20Volume%202"
+ranges:
+  - start: 1
+    end: 10
+    encoded: "00%20Front%20Matter"
+    chapter: "Front Matter"
+    kind: front
+    printed: "—"
+  - start: 11
+    end: 100
+    encoded: "11%20Centre%20of%20Mass%2C%20Linear%20Momentum%20and%20Collision/theory"
+    chapter: "11. Centre of Mass, Linear Momentum and Collision"
+    kind: theory
+    printed: "1–89"
+  - start: 101
+    end: 218
+    encoded: "12%20Rotational%20Mechanics/theory"
+    chapter: "12. Rotational Mechanics"
+    kind: theory
+    printed: "91–208"
+  - start: 219
+    end: 294
+    encoded: "13%20Gravitation/theory"
+    chapter: "13. Gravitation"
+    kind: theory
+    printed: "209–283"
+  - start: 295
+    end: 382
+    encoded: "14%20Simple%20Harmonic%20Motion/theory"
+    chapter: "14. Simple Harmonic Motion"
+    kind: theory
+    printed: "285–371"
+  - start: 383
+    end: 412
+    encoded: "15%20Elasticity/theory"
+    chapter: "15. Elasticity"
+    kind: theory
+    printed: "373–402"
+  - start: 413
+    end: 528
+    encoded: "16%20Fluid%20Mechanics/theory"
+    chapter: "16. Fluid Mechanics"
+    kind: theory
+    printed: "403–517"
+  - start: 529
+    end: 555
+    encoded: "11%20Centre%20of%20Mass%2C%20Linear%20Momentum%20and%20Collision/solutions"
+    chapter: "11. Centre of Mass — Hints & Solutions"
+    kind: solutions
+    printed: "519–545"
+  - start: 556
+    end: 591
+    encoded: "12%20Rotational%20Mechanics/solutions"
+    chapter: "12. Rotational Mechanics — Hints & Solutions"
+    kind: solutions
+    printed: "546–581"
+  - start: 592
+    end: 606
+    encoded: "13%20Gravitation/solutions"
+    chapter: "13. Gravitation — Hints & Solutions"
+    kind: solutions
+    printed: "582–596"
+  - start: 607
+    end: 627
+    encoded: "14%20Simple%20Harmonic%20Motion/solutions"
+    chapter: "14. Simple Harmonic Motion — Hints & Solutions"
+    kind: solutions
+    printed: "597–617"
+  - start: 628
+    end: 636
+    encoded: "15%20Elasticity/solutions"
+    chapter: "15. Elasticity — Hints & Solutions"
+    kind: solutions
+    printed: "618–626"
+  - start: 637
+    end: 658
+    encoded: "16%20Fluid%20Mechanics/solutions"
+    chapter: "16. Fluid Mechanics — Hints & Solutions"
+    kind: solutions
+    printed: "627–648"
+  - start: 659
+    end: 686
+    encoded: "17%20JEE%20Previous%20Years%20Questions"
+    chapter: "JEE Main & Advanced Previous Years' Questions"
+    kind: pyq
+    printed: "1–28"

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 160" role="img" aria-labelledby="t d">
+<title id="t">Ammonia plus water gives ammonium ion plus hydroxide ion</title>
+<desc id="d">NH3 plus H2O gives tetrahedral NH4+ plus OH−.</desc>
+<defs>
+<marker id="mk-s118-nh3" markerWidth="9" markerHeight="7" refX="8" refY="3.5" orient="auto" markerUnits="userSpaceOnUse">
+<path d="M0 0 L8 3.5 L0 7 L2 3.5 Z" fill="#161616"/>
+</marker>
+</defs>
+<g fill="#161616" font-family="Times New Roman, Times, serif">
+<circle cx="18" cy="64" r="1.9"/>
+<circle cx="18" cy="72" r="1.9"/>
+<text x="52" y="78" font-size="32" text-anchor="middle">NH<tspan baseline-shift="sub" font-size="68%">3</tspan></text>
+<text x="118" y="78" font-size="32" text-anchor="middle">+</text>
+<text x="176" y="78" font-size="32" text-anchor="middle">H<tspan baseline-shift="sub" font-size="68%">2</tspan>O</text>
+<line x1="224" y1="68" x2="292" y2="68" stroke="#161616" stroke-width="2.1" stroke-linecap="round" marker-end="url(#mk-s118-nh3)"/>
+<text x="380" y="28" font-size="28" text-anchor="middle">H</text>
+<line x1="380" y1="36" x2="380" y2="56" stroke="#161616" stroke-width="1.9" stroke-linecap="round"/>
+<text x="328" y="78" font-size="28" text-anchor="middle">H</text>
+<line x1="344" y1="68" x2="364" y2="68" stroke="#161616" stroke-width="1.9" stroke-linecap="round"/>
+<text x="380" y="82" font-size="32" text-anchor="middle">N</text>
+<text x="398" y="56" font-size="20" text-anchor="middle">+</text>
+<line x1="396" y1="68" x2="416" y2="68" stroke="#161616" stroke-width="1.9" stroke-linecap="round"/>
+<text x="432" y="78" font-size="28" text-anchor="middle">H</text>
+<line x1="380" y1="90" x2="380" y2="110" stroke="#161616" stroke-width="1.9" stroke-linecap="round"/>
+<text x="380" y="132" font-size="28" text-anchor="middle">H</text>
+<text x="478" y="78" font-size="32" text-anchor="middle">+</text>
+<text x="548" y="78" font-size="32" text-anchor="middle">OH<tspan baseline-shift="super" font-size="68%">−</tspan></text>
+</g>
+</svg>

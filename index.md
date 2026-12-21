@@ -10,3 +10,4 @@ description: "Modulus Phase 3 study materials for Class 11"
 <span class="badge badge-modulus">Modulus</span>
 
 - [Chem Ph-3 Complete]({{ '/class11/modulus/chemistry/phase3/' | relative_url }})
+- [Arihant Mechanics Vol 2]({{ '/physics/arihant-mechanics-vol2/' | relative_url }})

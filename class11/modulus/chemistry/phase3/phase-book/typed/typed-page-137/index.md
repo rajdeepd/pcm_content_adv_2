@@ -5,7 +5,7 @@ book_page: "11.35"
 scan: 137
 parent: Typed pages
 grand_parent: Chem Ph-3 Phase Book
-description: "General Organic Chemistry — Exercise 2 Q58 and Q59 with solutions; Q56 and Q60 typed, solutions TODO — booklet p. 11.35"
+description: "General Organic Chemistry — Exercise 2 Q50–Q60 with scan structures; Q58 and Q59 solutions kept, other solutions TODO — booklet p. 11.35"
 mathjax: true
 nav_exclude: true
 status: partial
@@ -13,22 +13,9 @@ status: partial
 
 {% include pcm_chemph3_typed_nav.html scan=137 book_page="11.35" chapter="Ch 11: General Organic Chemistry" prev_scan=136 next_scan=138 %}
 
+{% assign img = '/pcm_content_adv_2/class11/modulus/chemistry/phase3/phase-book/typed/images/' %}
+
 <style>
-  .pb-todo-blank {
-    min-height: 8rem;
-    margin: 0.4rem 0 0.8rem;
-    border: 1px dashed #e7e5e4;
-    background: repeating-linear-gradient(-45deg, #fafaf9, #fafaf9 8px, #fff 8px, #fff 16px);
-  }
-  .pb-todo-blank--tall { min-height: 16rem; }
-  .pb-todo-blank::before {
-    content: "TODO";
-    display: block;
-    padding: 0.35rem 0.5rem;
-    font-size: 0.72rem;
-    letter-spacing: 0.06em;
-    color: #a8a29e;
-  }
   .pcm-qa-sheet details.pcm-intext-sol blockquote.pb-theory {
     margin: 0.35rem 0 0.5rem;
     padding: 0.28rem 0.45rem;
@@ -50,24 +37,122 @@ status: partial
 
 <div class="booklet-col" markdown="1">
 
-<div class="pb-todo-blank pb-todo-blank--tall"></div>
+<div class="pcm-qa-sheet" markdown="1">
+
+<span id="q50" style="scroll-margin-top:5rem"></span>
+<img src="{{ img }}s137-q50b.svg" alt="Q50 (b): Ph–C+(OH)–CH(CH3)–CH(Ph)–Ph" class="booklet-struct" style="width:100%;max-width:420px;" />
+
+<img src="{{ img }}s137-q50c.svg" alt="Q50 (c): Ph–C+(OH)–CH2–CH(Ph)–Ph" class="booklet-struct" style="width:100%;max-width:420px;" />
+
+<img src="{{ img }}s137-q50d.svg" alt="Q50 (d): Ph–C(OH)(CH3)–CH(Ph)–CH+–Ph" class="booklet-struct" style="width:100%;max-width:420px;" />
+
+<details class="pcm-intext-sol" markdown="1">
+<summary>Solution</summary>
+
+**TODO.**
+
+</details>
+
+<span id="q51" style="scroll-margin-top:5rem"></span>
+**51.** Which of the following is most stable?
+
+<img src="{{ img }}s137-q51.svg" alt="(a) CH3 with a circled minus above carbon, (b) (CH3)3C with a circled minus above the central carbon, (c) F3C with a circled minus above carbon, (d) Cl3C with a circled minus above carbon" class="booklet-struct" style="width:100%;max-width:400px;" />
+
+<details class="pcm-intext-sol" markdown="1">
+<summary>Solution</summary>
+
+**TODO.**
+
+</details>
+
+<span id="q52" style="scroll-margin-top:5rem"></span>
+**52.** Unshared pair of electron is contained by
+
+<ul class="pcm-opts">
+<li><strong>(a)</strong> Carbanion</li>
+<li><strong>(b)</strong> Singlet carbene</li>
+<li><strong>(c)</strong> Triplet carbene</li>
+<li><strong>(d)</strong> Both a and b</li>
+</ul>
+
+<details class="pcm-intext-sol" markdown="1">
+<summary>Solution</summary>
+
+**TODO.**
+
+</details>
+
+<span id="q53" style="scroll-margin-top:5rem"></span>
+**53.** Which among the following statements is incorrect?
+
+<ul class="pcm-opts-stack">
+<li><strong>(a)</strong> $\ddot{\mathrm{C}}\mathrm{F_2}$ is more stable than $\ddot{\mathrm{C}}\mathrm{Cl_2}$</li>
+<li><strong>(b)</strong> $\ddot{\mathrm{C}}\mathrm{Cl_2}$ is more stable than $\ddot{\mathrm{C}}\mathrm{Br_2}$</li>
+<li><strong>(c)</strong> Singlet $\ddot{\mathrm{C}}\mathrm{H_2}$ is more stable than triplet $\ddot{\mathrm{C}}\mathrm{H_2}$</li>
+<li><strong>(d)</strong> Singlet $\ddot{\mathrm{C}}\mathrm{H_2}$ has planar geometry</li>
+</ul>
+
+<details class="pcm-intext-sol" markdown="1">
+<summary>Solution</summary>
+
+**TODO.**
+
+</details>
+
+<p class="booklet-subhead">Acidic Strength of Alcohol Derivatives and Carboxylic Acid Derivatives</p>
+
+<span id="q54" style="scroll-margin-top:5rem"></span>
+**54.** The correct order of increasing dissociation constant of the following compound is :–
+
+<img src="{{ img }}s137-q54.svg" alt="I 2,4-dinitrophenol, II p-nitrophenol, III 2,4,6-trinitrophenol, IV m-nitrophenol" class="booklet-struct" style="width:100%;max-width:340px;" />
+
+<ul class="pcm-opts">
+<li><strong>(a)</strong> II &lt; IV &lt; I &lt; III</li>
+<li><strong>(b)</strong> IV &lt; III &lt; I &lt; II</li>
+<li><strong>(c)</strong> IV &lt; II &lt; I &lt; III</li>
+<li><strong>(d)</strong> IV &lt; I &lt; II &lt; III</li>
+</ul>
+
+<details class="pcm-intext-sol" markdown="1">
+<summary>Solution</summary>
+
+**TODO.**
+
+</details>
+
+<span id="q55" style="scroll-margin-top:5rem"></span>
+**55.** Give the correct order of increasing acidity of the following compounds–
+
+<img src="{{ img }}s137-q55-i-ii.svg" alt="(I) o-cresol, a flat-top benzene ring with CH3 on the upper-right vertex and OH on the right vertex; (II) cyclohexanol" class="booklet-struct" style="width:100%;max-width:380px;" />
+
+</div>
 
 </div>
 
 <div class="booklet-col" markdown="1">
 
-<div class="pb-todo-blank"></div>
-
 <div class="pcm-qa-sheet" markdown="1">
 
-<span id="q56"></span>
+<img src="{{ img }}s137-q55-iii-iv.svg" alt="(III) phenol; (IV) cyclohexylacetylene, cyclohexane–C≡CH" class="booklet-struct" style="width:100%;max-width:400px;" />
+
+<ul class="pcm-opts">
+<li><strong>(a)</strong> II &lt; I &lt; III &lt; IV</li>
+<li><strong>(b)</strong> IV &lt; II &lt; I &lt; III</li>
+<li><strong>(c)</strong> I &lt; II &lt; IV &lt; III</li>
+<li><strong>(d)</strong> IV &lt; I &lt; II &lt; III</li>
+</ul>
+
+<details class="pcm-intext-sol" markdown="1">
+<summary>Solution</summary>
+
+**TODO.**
+
+</details>
+
+<span id="q56" style="scroll-margin-top:5rem"></span>
 **56.** Set the following in increasing order of their $\mathrm{p}K_a$ values.
 
-<ul class="pcm-opts-stack">
-<li><strong>(x)</strong> $\mathrm{CH_3SO_3H}$</li>
-<li><strong>(y)</strong> $\mathrm{CH_3COOH}$</li>
-<li><strong>(z)</strong> $\mathrm{CH_3OH}$</li>
-</ul>
+<img src="{{ img }}s137-q56.svg" alt="(x) CH3–S(=O)(=O)–O–H, (y) CH3–C(=O)–O–H, (z) CH3–OH" class="booklet-struct" style="width:100%;max-width:420px;" />
 
 <ul class="pcm-opts">
 <li><strong>(a)</strong> $\mathrm{y \gt x \gt z}$</li>
@@ -83,17 +168,33 @@ status: partial
 
 </details>
 
-<span id="q58"></span>
-**58.** Arrange in increasing order of acidic strength.
+<span id="q57" style="scroll-margin-top:5rem"></span>
+**57.**
 
-<ul class="pcm-opts-stack">
-<li><strong>(I)</strong> $p$-fluorobenzoic acid</li>
-<li><strong>(II)</strong> $p$-methylbenzoic acid</li>
-<li><strong>(III)</strong> $p$-chlorobenzoic acid</li>
-<li><strong>(IV)</strong> phenol</li>
+<img src="{{ img }}s137-q57.svg" alt="I m-nitrophenol, II o-nitrophenol, III p-nitrophenol" class="booklet-struct" style="width:100%;max-width:348px;" />
+
+Arrange above phenol in increasing order of $\mathrm{p}K_a$ value:
+
+<ul class="pcm-opts">
+<li><strong>(a)</strong> I &lt; II &lt; III</li>
+<li><strong>(b)</strong> III &lt; I &lt; II</li>
+<li><strong>(c)</strong> III &lt; II &lt; I</li>
+<li><strong>(d)</strong> I &lt; III &lt; II</li>
 </ul>
 
-<ul class="pcm-opts-stack">
+<details class="pcm-intext-sol" markdown="1">
+<summary>Solution</summary>
+
+**TODO.**
+
+</details>
+
+<span id="q58" style="scroll-margin-top:5rem"></span>
+**58.** Arrange the following compounds in increasing order of their acidic strength.
+
+<img src="{{ img }}s137-q58.svg" alt="I p-fluorobenzoic acid, II p-methylbenzoic acid, III p-chlorobenzoic acid, IV phenol" class="booklet-struct" style="width:100%;max-width:340px;" />
+
+<ul class="pcm-opts">
 <li><strong>(a)</strong> $\mathrm{IV \lt II \lt I \lt III}$</li>
 <li><strong>(b)</strong> $\mathrm{I \lt II \lt III \lt IV}$</li>
 <li><strong>(c)</strong> $\mathrm{II \lt IV \lt I \lt III}$</li>
@@ -125,14 +226,16 @@ Increasing acid strength: phenol, then $p$-methylbenzoic acid, then $p$-fluorobe
 
 <p class="booklet-subhead">Basic Strength of Amines and other Compounds</p>
 
-<span id="q59"></span>
-**59.** Which nitrogen is protonated readily in guanidine, $\mathrm{HN_1{=}C(NH_2)_2}$, with the imine nitrogen labelled 1 and the two $\mathrm{NH_2}$ nitrogens labelled 2 and 3?
+<span id="q59" style="scroll-margin-top:5rem"></span>
+**59.** Which nitrogen is protonated readily in the guanidine?
+
+<img src="{{ img }}s137-q59.svg" alt="Guanidine NH=C(NH2)2 with the imine nitrogen labelled 1, the upper amino nitrogen labelled 2 and the lower amino nitrogen labelled 3" class="booklet-struct" style="width:100%;max-width:240px;" />
 
 <ul class="pcm-opts">
 <li><strong>(a)</strong> 1</li>
 <li><strong>(b)</strong> 2</li>
 <li><strong>(c)</strong> 3</li>
-<li><strong>(d)</strong> none of these</li>
+<li><strong>(d)</strong> None of these</li>
 </ul>
 
 <details class="pcm-intext-sol" markdown="1">
@@ -155,10 +258,10 @@ N2 and N3 are equivalent, and neither is the site that is protonated. The answer
 
 </details>
 
-<span id="q60"></span>
-**60.** Which of the following is a strong base?
+<span id="q60" style="scroll-margin-top:5rem"></span>
+**60.** Which of the following is strong base?
 
-<img src="/pcm_content_adv_2/class11/modulus/chemistry/phase3/phase-book/typed/images/s137-q60-options.svg" alt="Q60 structures from the scan: (a) NH2–C(=NH)–NH2; (b) NH2–C(=O)–NH2; (c) NH=C(CH3)2; (d) NH2–C(=NH)–OH." style="width:300px;max-width:100%;height:auto;display:block;margin:0.6rem auto;" />
+<img src="{{ img }}s137-q60-options.svg" alt="(a) NH2–C(=NH)–NH2; (b) NH2–C(=O)–NH2; (c) NH=C(CH3)2; (d) NH2–C(=NH)–OH" class="booklet-struct" style="width:100%;max-width:280px;" />
 
 <details class="pcm-intext-sol" markdown="1">
 <summary>Solution</summary>

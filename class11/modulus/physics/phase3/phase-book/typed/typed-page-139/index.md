@@ -5,7 +5,7 @@ book_page: "11.17"
 scan: 139
 parent: Typed pages
 grand_parent: Phase Book
-description: "Fluid Mechanics Exercise-1, questions 1–11; detailed solutions to questions 1–5"
+description: "Fluid Mechanics Exercise-1, questions 1–11; detailed solutions to questions 1–11"
 mathjax: true
 nav_exclude: true
 status: typed
@@ -214,6 +214,22 @@ $$m=1500\frac{A_s}{A_L}=\frac{1500}{400}=\boxed{3.75\,\mathrm{kg}}.$$
 
 </div>
 
+<details class="notebook-explain" markdown="1">
+<summary>Detailed solution — Question 6</summary>
+<div class="notebook-explain-body" markdown="1">
+
+At the base of either vessel, the gauge pressure is $p=\rho gh$. Both vessels contain the same liquid, have the same liquid height and have the same base area $A_0$. Therefore
+
+$$F_A=F_B=\rho ghA_0.$$
+
+Vessel $A$ widens upwards, so its water volume exceeds that in vessel $B$. Since $W=\rho Vg$, $W_A>W_B$.
+
+**Answer: (b), $F_A=F_B$ and $W_A>W_B$.** The inclined walls support part of the water's weight in vessel $A$, so equal base forces do not require equal water weights.
+
+</div>
+</details>
+
+
 </div>
 <div class="ex-col" markdown="1">
 
@@ -233,6 +249,28 @@ $$m=1500\frac{A_s}{A_L}=\frac{1500}{400}=\boxed{3.75\,\mathrm{kg}}.$$
 
 </div>
 
+<details class="notebook-explain" markdown="1">
+<summary>Detailed solution — Question 7</summary>
+<div class="notebook-explain-body" markdown="1">
+
+Both free surfaces are exposed to atmospheric pressure. At the water–mercury interface in the left arm,
+
+$$p=p_{\mathrm{atm}}+\rho_wgh.$$
+
+At the same horizontal level in the connected mercury on the right, the depth below its free surface is $2\,\mathrm{cm}$:
+
+$$p=p_{\mathrm{atm}}+\rho_{\mathrm{Hg}}g(2\,\mathrm{cm}).$$
+
+Equating pressures and using $\rho_{\mathrm{Hg}}/\rho_w=13.6$,
+
+$$h=13.6\times2=\boxed{27.2\,\mathrm{cm}}.$$
+
+**Answer: (c).** Equal-level pressures are equated within the connected mercury, not between arbitrary points in different liquids.
+
+</div>
+</details>
+
+
 ## Variation of Pressure in a Fluid in an Accelerated Container
 
 **8.** A closed rectangular tank is completely filled with water and is accelerated horizontally with an acceleration horizontally with an acceleration $a$ towards right. Pressure is maximum at (i) and minimum at (ii)
@@ -251,6 +289,22 @@ $$m=1500\frac{A_s}{A_L}=\frac{1500}{400}=\boxed{3.75\,\mathrm{kg}}.$$
 
 </div>
 
+<details class="notebook-explain" markdown="1">
+<summary>Detailed solution — Question 8</summary>
+<div class="notebook-explain-body" markdown="1">
+
+In the frame accelerating with the tank, the water is at rest and experiences a pseudo-force opposite the tank's acceleration. With $x$ measured rightwards and $y$ upwards,
+
+$$\frac{\partial p}{\partial x}=-\rho a,\qquad \frac{\partial p}{\partial y}=-\rho g.$$
+
+Pressure increases towards the **left** and **downwards**. Thus the bottom-left corner $B$ has the maximum pressure, and the top-right corner $D$ has the minimum pressure.
+
+**Answer: (a), maximum at $B$, minimum at $D$.** The higher pressure on the left supplies the rightward force needed to accelerate the water.
+
+</div>
+</details>
+
+
 **9.** The cubical container $ABCDEFGH$ which is completely filled with an ideal (non-viscous and incompressible) fluid moves in a gravity free space with an acceleration of $\vec a=a_0(\hat i-\hat j+\hat k)$ where $a_0$ is a positive constant. Then the only point in the container shown in the figure where pressure is maximum, is
 
 <img class="ex-fig" src="{{ '/class11/modulus/physics/phase3/phase-book/typed/images/p11-17-q9.svg' | relative_url }}" alt="Cube labelled A to H, with positive X rightward, Y upward and Z diagonally down-left.">
@@ -267,6 +321,26 @@ $$m=1500\frac{A_s}{A_L}=\frac{1500}{400}=\boxed{3.75\,\mathrm{kg}}.$$
 
 </div>
 
+<details class="notebook-explain" markdown="1">
+<summary>Detailed solution — Question 9</summary>
+<div class="notebook-explain-body" markdown="1">
+
+There is no gravity. In the container's accelerating frame, equilibrium gives
+
+$$\nabla p=-\rho\vec a=-\rho a_0(\hat i-\hat j+\hat k).$$
+
+Hence
+
+$$p=C-\rho a_0x+\rho a_0y-\rho a_0z.$$
+
+Pressure is greatest where $x$ is smallest, $y$ is largest and $z$ is smallest. Taking $F$ as the origin, the cube edges $FG$, $FB$ and $FE$ point along positive $x$, $y$ and $z$, respectively. The required corner is therefore $B$.
+
+**Answer: (a), $B$.** Pressure increases opposite the container's acceleration.
+
+</div>
+</details>
+
+
 **10.** In previous question pressure will be minimum at point
 
 <div class="ex-options" markdown="1">
@@ -281,6 +355,22 @@ $$m=1500\frac{A_s}{A_L}=\frac{1500}{400}=\boxed{3.75\,\mathrm{kg}}.$$
 
 </div>
 
+<details class="notebook-explain" markdown="1">
+<summary>Detailed solution — Question 10</summary>
+<div class="notebook-explain-body" markdown="1">
+
+From Question 9,
+
+$$p=C-\rho a_0x+\rho a_0y-\rho a_0z.$$
+
+Minimum pressure requires the largest $x$, smallest $y$ and largest $z$. With $F$ as the origin and cube side $s$, this is the corner $H=(s,0,s)$, opposite the maximum-pressure corner $B=(0,s,0)$.
+
+**Answer: (c), $H$.** Moving in the acceleration direction $\hat i-\hat j+\hat k$ lowers the pressure.
+
+</div>
+</details>
+
+
 **11.** A liquid is kept in a cylindrical vessel which is rotated about its axis. The liquid rises at the sides. If the radius of the vessel is 0.05 m and the speed of rotation is 2 rev/s, The difference in the height of the liquid at the centre of the vessel and its sides will be $(\pi^2=10)$:
 
 <div class="ex-options" markdown="1">
@@ -294,6 +384,28 @@ $$m=1500\frac{A_s}{A_L}=\frac{1500}{400}=\boxed{3.75\,\mathrm{kg}}.$$
 (d) $2/3$ cm
 
 </div>
+
+<details class="notebook-explain" markdown="1">
+<summary>Detailed solution — Question 11</summary>
+<div class="notebook-explain-body" markdown="1">
+
+For liquid in steady rotation, radial and vertical pressure gradients are
+
+$$\frac{\partial p}{\partial r}=\rho\omega^2r,\qquad \frac{\partial p}{\partial z}=-\rho g.$$
+
+Along the free surface, pressure is constant, so $g\,dz=\omega^2r\,dr$. Integrating from the centre to radius $R$,
+
+$$\Delta h=\frac{\omega^2R^2}{2g}.$$
+
+Here $\omega=2\pi f=4\pi\,\mathrm{rad\,s^{-1}}$ and $R=0.05\,\mathrm m$. Using $g=10\,\mathrm{m\,s^{-2}}$ and the given $\pi^2=10$,
+
+$$\Delta h=\frac{(4\pi)^2(0.05)^2}{2(10)}=0.02\,\mathrm m=\boxed{2\,\mathrm{cm}}.$$
+
+**Answer: (b).** This is the difference between the side and centre heights, not the rise of the side above the original level.
+
+</div>
+</details>
+
 
 </div>
 </div>
@@ -311,13 +423,18 @@ $$m=1500\frac{A_s}{A_L}=\frac{1500}{400}=\boxed{3.75\,\mathrm{kg}}.$$
 .ex139 .ex-options { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:0 .6em; margin:.3em 0 1em; }
 .ex139 .ex-options p { margin:.12em 0!important; }
 .ex139 .ex-fig { display:block; width:85%; height:auto; margin:.5em auto; }
-.ex139 .notebook-explain { border:1px solid #b4c7d9; background:#f5f9fc; padding:.45em .65em; margin:.5em 0 1.2em; font-size:1.9cqw; }
-.ex139 summary { cursor:pointer; color:#19476b; font-weight:bold; }
-.ex139 .notebook-explain-body { padding-top:.4em; }
+.pcm-phyph3-sheet.ex139 .notebook-explain { border:0; border-left:2px solid #cbdce8; border-radius:0; background:transparent; padding:0; margin:.5em 0 1.2em; font-size:1.9cqw; box-shadow:none; overflow:hidden; }
+.pcm-phyph3-sheet.ex139 .notebook-explain > summary { cursor:pointer; color:#315b78; background:transparent; font-size:.8rem; font-weight:600; line-height:1.35; padding:.35rem .6rem; gap:.4rem; transition:background .15s ease; }
+.pcm-phyph3-sheet.ex139 .notebook-explain > summary::before { font-size:.7rem; color:#64859c; }
+.pcm-phyph3-sheet.ex139 .notebook-explain > summary:hover { background:#f0f5f8; }
+.pcm-phyph3-sheet.ex139 .notebook-explain > summary:focus-visible { outline:2px solid #46799c; outline-offset:-2px; }
+.pcm-phyph3-sheet.ex139 .notebook-explain[open] { border-left-color:#648fae; background:#f7fafc; }
+.pcm-phyph3-sheet.ex139 .notebook-explain-body { padding:.15rem .65rem .5rem; }
 .ex139 mjx-container { font-size:100%!important; }
 .ex139 mjx-container[display="true"] { overflow-x:auto; overflow-y:hidden; max-width:100%; padding:.15em 0; }
-.ex139 .ex-foot { text-align:center; border-top:4px double #444; padding-top:.4em; font-style:italic; margin-top:1em; }
-.ex139 .ex-foot strong { display:block; font-style:normal; }
+.pcm-phyph3-sheet.ex139 .ex-foot { text-align:center; border-top:4px double #444; padding-top:.4rem; margin-top:1rem; font-size:.8rem!important; line-height:1.35; font-style:italic; }
+.pcm-phyph3-sheet.ex139 .ex-foot span { font-size:inherit!important; }
+.pcm-phyph3-sheet.ex139 .ex-foot strong { display:block; margin-top:.15rem; font-size:.75rem!important; line-height:1.35; font-style:normal; }
 @media(max-width:600px) {
  .pcm-phyph3-sheet.ex139 { font-size:3.7cqw; }
  .ex139 .ex-cols { grid-template-columns:minmax(0,1fr); }

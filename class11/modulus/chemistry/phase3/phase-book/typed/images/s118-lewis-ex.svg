@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 440" role="img" aria-labelledby="t d">
+<title id="t">Ammonia donates its lone pair to HCl and to AlCl3</title>
+<desc id="d">Top: HCl, the Lewis acid, accepts the nitrogen lone pair of ammonia, the Lewis base, giving chloride and ammonium. Bottom: AlCl3 accepts the same lone pair, giving the Cl3Al–NH3 adduct.</desc>
+<defs>
+<marker id="mk-s118-lewis" markerWidth="9" markerHeight="7" refX="8" refY="3.5" orient="auto" markerUnits="userSpaceOnUse">
+<path d="M0 0 L8 3.5 L0 7 L2 3.5 Z" fill="#161616"/>
+</marker>
+</defs>
+<g fill="#161616" font-family="Times New Roman, Times, serif">
+<!-- HCl + NH3 -->
+<text x="28" y="28" font-size="18">δ<tspan baseline-shift="super" font-size="68%">−</tspan></text>
+<text x="126" y="28" font-size="18">δ<tspan baseline-shift="super" font-size="68%">+</tspan></text>
+<text x="48" y="72" font-size="32" text-anchor="middle">Cl</text>
+<line x1="70" y1="62" x2="108" y2="62" stroke="#161616" stroke-width="1.9" stroke-linecap="round"/>
+<text x="126" y="72" font-size="32" text-anchor="middle">H</text>
+<path d="M 42 36 C 70 4, 122 4, 118 48" fill="none" stroke="#161616" stroke-width="2" stroke-linecap="round" marker-end="url(#mk-s118-lewis)"/>
+<text x="176" y="72" font-size="32" text-anchor="middle">+</text>
+<circle cx="210" cy="62" r="1.9"/>
+<circle cx="210" cy="70" r="1.9"/>
+<text x="256" y="72" font-size="32" text-anchor="middle">NH<tspan baseline-shift="sub" font-size="68%">3</tspan></text>
+<path d="M 214 50 C 176 8, 140 12, 132 50" fill="none" stroke="#161616" stroke-width="2" stroke-linecap="round" marker-end="url(#mk-s118-lewis)"/>
+<line x1="314" y1="62" x2="376" y2="62" stroke="#161616" stroke-width="2.1" stroke-linecap="round" marker-end="url(#mk-s118-lewis)"/>
+<text x="430" y="72" font-size="32" text-anchor="middle">Cl<tspan baseline-shift="super" font-size="68%">−</tspan></text>
+<text x="498" y="72" font-size="32" text-anchor="middle">+</text>
+<text x="548" y="72" font-size="32" text-anchor="middle">H</text>
+<line x1="566" y1="62" x2="600" y2="62" stroke="#161616" stroke-width="1.9" stroke-linecap="round"/>
+<text x="640" y="72" font-size="32" text-anchor="middle">NH<tspan baseline-shift="sub" font-size="68%">3</tspan></text>
+<text x="612" y="48" font-size="20">+</text>
+<text x="88" y="108" font-size="22" text-anchor="middle">Lewis acid</text>
+<text x="88" y="128" font-size="18" text-anchor="middle">(electron pair</text>
+<text x="88" y="146" font-size="18" text-anchor="middle">acceptor)</text>
+<text x="256" y="108" font-size="22" text-anchor="middle">Lewis base</text>
+<text x="256" y="128" font-size="18" text-anchor="middle">(electron pair</text>
+<text x="256" y="146" font-size="18" text-anchor="middle">donor)</text>
+
+<!-- AlCl3 + NH3, layout from s121-lewis-alcl3 shifted down by 160 -->
+<text x="114" y="271" font-size="33" text-anchor="middle">Al</text>
+<text x="41" y="271" font-size="31" text-anchor="middle">Cl</text>
+<line x1="61" y1="261" x2="92" y2="261" stroke="#161616" stroke-width="1.9" stroke-linecap="round"/>
+<text x="151" y="203" font-size="31" text-anchor="middle">Cl</text>
+<text x="151" y="335" font-size="31" text-anchor="middle">Cl</text>
+<line x1="125" y1="243" x2="139" y2="213" stroke="#161616" stroke-width="1.9" stroke-linecap="round"/>
+<line x1="125" y1="280" x2="139" y2="307" stroke="#161616" stroke-width="1.9" stroke-linecap="round"/>
+<text x="18" y="243" font-size="17">δ<tspan baseline-shift="super" font-size="68%">−</tspan></text>
+<text x="120" y="184" font-size="17">δ<tspan baseline-shift="super" font-size="68%">−</tspan></text>
+<text x="120" y="312" font-size="17">δ<tspan baseline-shift="super" font-size="68%">−</tspan></text>
+<text x="114" y="239" font-size="17" text-anchor="middle">δ<tspan baseline-shift="super" font-size="68%">+</tspan></text>
+<text x="229" y="271" font-size="33" text-anchor="middle">+</text>
+<text x="339" y="271" font-size="33" text-anchor="middle">NH<tspan baseline-shift="sub" font-size="68%">3</tspan></text>
+<circle cx="298" cy="256.5" r="1.8"/>
+<circle cx="298" cy="263.5" r="1.8"/>
+<path d="M 294 247 C 260 186, 173 179, 133 236" fill="none" stroke="#161616" stroke-width="2.0" stroke-linecap="round" marker-end="url(#mk-s118-lewis)"/>
+<line x1="397" y1="261" x2="462" y2="261" stroke="#161616" stroke-width="2.1" stroke-linecap="round" marker-end="url(#mk-s118-lewis)"/>
+<text x="550" y="271" font-size="33" text-anchor="middle">Al</text>
+<text x="478" y="271" font-size="31" text-anchor="middle">Cl</text>
+<line x1="500" y1="261" x2="528" y2="261" stroke="#161616" stroke-width="1.9" stroke-linecap="round"/>
+<text x="550" y="203" font-size="31" text-anchor="middle">Cl</text>
+<line x1="550" y1="215" x2="550" y2="241" stroke="#161616" stroke-width="1.9" stroke-linecap="round"/>
+<text x="550" y="335" font-size="31" text-anchor="middle">Cl</text>
+<line x1="550" y1="283" x2="550" y2="305" stroke="#161616" stroke-width="1.9" stroke-linecap="round"/>
+<text x="576" y="246" font-size="22" text-anchor="middle">−</text>
+<line x1="580" y1="261" x2="625" y2="261" stroke="#161616" stroke-width="1.9" stroke-linecap="round"/>
+<text x="678" y="271" font-size="33" text-anchor="middle">NH<tspan baseline-shift="sub" font-size="68%">3</tspan></text>
+<text x="651" y="240" font-size="22" text-anchor="middle">+</text>
+<text x="120" y="370" font-size="22" text-anchor="middle">Lewis acid</text>
+<text x="120" y="394" font-size="20" text-anchor="middle">(electron pair acceptor)</text>
+<text x="335" y="370" font-size="22" text-anchor="middle">Lewis base</text>
+<text x="335" y="394" font-size="20" text-anchor="middle">(electron pair donor)</text>
+</g>
+</svg>

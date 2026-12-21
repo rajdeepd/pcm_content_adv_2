@@ -1,0 +1,95 @@
+{% comment %}
+  Arihant Understanding Physics — Mechanics Volume 2 scan viewer.
+  Images stay on S3:
+    s3://pcm-content-adv-2/arihant-dcpandey/Arihant Understanding Physics Mechanics Volume 2/
+  Usage: {% include pcm_arihant_mech_vol2_scan.html page=11 %}
+{% endcomment %}
+{% assign p = include.page | plus: 0 %}
+{% assign total = site.data.arihant_mech_vol2.total %}
+{% assign host = site.data.arihant_mech_vol2.host %}
+{% assign book_prefix = site.data.arihant_mech_vol2.book_prefix_encoded %}
+{% assign scan_root = '/physics/arihant-mechanics-vol2/scan/scan-page-' %}
+{% assign hub = '/physics/arihant-mechanics-vol2' %}
+{% assign prev_page = p | minus: 1 %}
+{% assign next_page = p | plus: 1 %}
+{% assign img_path = '' %}
+{% assign chapter = '' %}
+{% assign kind = '' %}
+{% assign printed_range = '' %}
+{% for r in site.data.arihant_mech_vol2.ranges %}
+  {% assign rs = r.start | plus: 0 %}
+  {% assign re = r.end | plus: 0 %}
+  {% if p >= rs and p <= re %}
+    {% assign img_path = r.encoded %}
+    {% assign chapter = r.chapter %}
+    {% assign kind = r.kind %}
+    {% assign printed_range = r.printed %}
+  {% endif %}
+{% endfor %}
+{% if kind == 'front' %}
+  {% assign printed = '' %}
+{% elsif kind == 'pyq' %}
+  {% assign printed = p | minus: 658 %}
+{% else %}
+  {% assign printed = p | minus: 10 %}
+{% endif %}
+{% assign img_file = p | prepend: '000' | slice: -3, 3 | append: '.png' %}
+{% assign img_src = host | append: '/' | append: book_prefix | append: '/' | append: img_path | append: '/page-' | append: img_file %}
+
+<div class="pcm-uam-scan-layout pcm-ipe-scan-layout">
+{% include pcm_notes_ipe_toc.html toc_key="arihant_mech_vol2_toc" page=p scan_root=scan_root book="arihant-mech-vol2" %}
+<div class="pcm-uam-scan pcm-cpp-scan pcm-ipe-scan" data-book-page="{{ p }}" data-pdf-page="{{ p }}"{% if printed != "" %} data-printed-page="{{ printed }}"{% endif %}>
+  <nav class="pcm-uam-scan-nav" aria-label="Scan page navigation">
+    {% if p > 1 %}
+    <a class="pcm-uam-scan-nav-btn" href="{{ scan_root | append: prev_page | append: '/' | relative_url }}" rel="prev">← scan&nbsp;{{ prev_page }}</a>
+    {% else %}
+    <span class="pcm-uam-scan-nav-btn pcm-uam-scan-nav-btn--disabled" aria-hidden="true">←</span>
+    {% endif %}
+    <span class="pcm-uam-scan-nav-label">{{ chapter }} <span class="pcm-uam-scan-meta">· scan&nbsp;{{ p }}/{{ total }}{% if printed != "" %} · p.&nbsp;{{ printed }}{% endif %}</span></span>
+    <form class="pcm-uam-page-jump" role="search" aria-label="Go to scan page" data-jump-prefix="{{ scan_root | relative_url }}" data-jump-suffix="/" data-jump-min="1" data-jump-max="{{ total }}">
+      <label class="pcm-uam-page-jump__label" for="pcm-arihant-mech2-jump-{{ p }}">Go to scan</label>
+      <input class="pcm-uam-page-jump__input" id="pcm-arihant-mech2-jump-{{ p }}" type="number" inputmode="numeric" min="1" max="{{ total }}" step="1" placeholder="{{ p }}" aria-label="Scan page number" />
+      <button class="pcm-uam-page-jump__go" type="submit">Go</button>
+    </form>
+    {% if p < total %}
+    <a class="pcm-uam-scan-nav-btn" href="{{ scan_root | append: next_page | append: '/' | relative_url }}" rel="next">scan&nbsp;{{ next_page }} →</a>
+    {% else %}
+    <span class="pcm-uam-scan-nav-btn pcm-uam-scan-nav-btn--disabled" aria-hidden="true">→</span>
+    {% endif %}
+  </nav>
+  <figure class="pcm-uam-scan-figure">
+    <img
+      class="pcm-uam-scan-img"
+      src="{{ img_src }}"
+      alt="{{ chapter }} — scan {{ p }}{% if printed != "" %}, page {{ printed }}{% endif %}"
+      decoding="async"
+    />
+  </figure>
+  <p class="pcm-uam-scan-foot">
+    <a href="{{ hub | append: '/scan/' | relative_url }}">All scans</a>
+    · <a href="{{ hub | append: '/' | relative_url }}">Book hub</a>
+    · arrow keys ← → to turn pages
+  </p>
+</div>
+</div>
+
+<script>
+(function () {
+  var form = document.querySelector('.pcm-uam-scan-nav .pcm-uam-page-jump');
+  if (!form || form.dataset.pcmScanJumpInit) return;
+  form.dataset.pcmScanJumpInit = '1';
+  var input = form.querySelector('.pcm-uam-page-jump__input');
+  var prefix = form.getAttribute('data-jump-prefix') || '';
+  var suffix = form.getAttribute('data-jump-suffix') || '/';
+  var min = parseInt(form.getAttribute('data-jump-min'), 10);
+  var max = parseInt(form.getAttribute('data-jump-max'), 10);
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var n = parseInt(input.value, 10);
+    if (isNaN(n)) return;
+    if (!isNaN(min) && n < min) n = min;
+    if (!isNaN(max) && n > max) n = max;
+    window.location.href = prefix + n + suffix;
+  });
+})();
+</script>
