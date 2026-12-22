@@ -1,9 +1,48 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 710 186" role="img">
-<title>Intramolecular hydrogen bond in the enol of acetoacetic ester</title>
-<defs><marker id="arr" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0.6 L8,4 L0,7.4 Z" fill="#1a1a1a"/></marker></defs>
-<rect width="710" height="186" fill="#ffffff"/>
-<g fill="none" stroke="#1a1a1a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-<line x1="12.0" y1="24.0" x2="12.0" y2="168.0"/><line x1="12.0" y1="24.0" x2="24.0" y2="24.0"/><line x1="12.0" y1="168.0" x2="24.0" y2="168.0"/><line x1="688.0" y1="24.0" x2="688.0" y2="168.0"/><line x1="688.0" y1="24.0" x2="676.0" y2="24.0"/><line x1="688.0" y1="168.0" x2="676.0" y2="168.0"/><text x="30.0" y="114.0" font-size="14" text-anchor="start" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none">H<tspan font-size="9" dy="4">3</tspan></text><text x="48.0" y="114.0" font-size="15" text-anchor="start" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none">C</text><line x1="60.0" y1="108.0" x2="66.0" y2="108.0"/><text x="78.0" y="114.0" font-size="16" text-anchor="middle" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none">C</text><line x1="78.0" y1="100.0" x2="78.0" y2="78.0"/><text x="78.0" y="68.0" font-size="14" text-anchor="middle" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none">OH</text><line x1="90.0" y1="106.3" x2="124.0" y2="106.3"/><line x1="90.0" y1="109.7" x2="124.0" y2="109.7"/><text x="138.0" y="114.0" font-size="15" text-anchor="middle" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none">CH</text><line x1="154.0" y1="108.0" x2="186.0" y2="108.0"/><text x="198.0" y="114.0" font-size="16" text-anchor="middle" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none">C</text><line x1="196.3" y1="98.0" x2="196.3" y2="74.0"/><line x1="199.7" y1="98.0" x2="199.7" y2="74.0"/><text x="198.0" y="64.0" font-size="15" text-anchor="middle" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none">O</text><line x1="210.0" y1="108.0" x2="226.0" y2="108.0"/><text x="228.0" y="114.0" font-size="14" text-anchor="start" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none">OC<tspan font-size="9" dy="4">2</tspan></text><text x="254.0" y="114.0" font-size="14" text-anchor="start" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none">H<tspan font-size="9" dy="4">5</tspan></text><line x1="114.0" y1="46.0" x2="118.8" y2="46.7"/><line x1="125.4" y1="47.7" x2="130.2" y2="48.4"/><line x1="136.9" y1="49.4" x2="141.7" y2="50.1"/><line x1="148.3" y1="51.1" x2="153.1" y2="51.9"/><line x1="159.7" y1="52.9" x2="164.5" y2="53.6"/><line x1="171.1" y1="54.6" x2="175.9" y2="55.3"/><line x1="182.6" y1="56.3" x2="187.4" y2="57.0"/><text x="250.0" y="40.0" font-size="12" text-anchor="middle" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none">IMHB</text><line x1="300" y1="100" x2="360" y2="100" marker-end="url(#arr)"/><line x1="360" y1="114" x2="300" y2="114" marker-end="url(#arr)"/><text x="390.0" y="114.0" font-size="14" text-anchor="start" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none">H<tspan font-size="9" dy="4">3</tspan></text><text x="408.0" y="114.0" font-size="15" text-anchor="start" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none">C</text><line x1="420.0" y1="108.0" x2="426.0" y2="108.0"/><text x="438.0" y="114.0" font-size="16" text-anchor="middle" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none">C</text><line x1="436.3" y1="98.0" x2="436.3" y2="74.0"/><line x1="439.7" y1="98.0" x2="439.7" y2="74.0"/><text x="438.0" y="64.0" font-size="15" text-anchor="middle" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none">O</text><text x="452.0" y="56.0" font-size="12" text-anchor="middle" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none">+</text><line x1="446.0" y1="58.0" x2="466.0" y2="48.0"/><text x="476.0" y="52.0" font-size="14" text-anchor="middle" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none">H</text><line x1="450.0" y1="108.0" x2="488.0" y2="108.0"/><text x="498.0" y="114.0" font-size="15" text-anchor="middle" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none">CH</text><line x1="514.0" y1="106.3" x2="546.0" y2="106.3"/><line x1="514.0" y1="109.7" x2="546.0" y2="109.7"/><text x="558.0" y="114.0" font-size="16" text-anchor="middle" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none">C</text><line x1="556.3" y1="98.0" x2="556.3" y2="74.0"/><line x1="559.7" y1="98.0" x2="559.7" y2="74.0"/><text x="558.0" y="62.0" font-size="15" text-anchor="middle" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none">O</text><text x="572.0" y="54.0" font-size="13" text-anchor="middle" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none">&#8722;</text><line x1="570.0" y1="108.0" x2="586.0" y2="108.0"/><text x="588.0" y="114.0" font-size="14" text-anchor="start" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none">OC<tspan font-size="9" dy="4">2</tspan></text><text x="614.0" y="114.0" font-size="14" text-anchor="start" font-family="Times New Roman, Times, serif" fill="#1a1a1a" stroke="none">H<tspan font-size="9" dy="4">5</tspan></text><line x1="472.0" y1="46.0" x2="476.9" y2="46.7"/><line x1="483.7" y1="47.7" x2="488.6" y2="48.4"/><line x1="495.4" y1="49.4" x2="500.3" y2="50.1"/><line x1="507.1" y1="51.1" x2="512.1" y2="51.9"/><line x1="518.9" y1="52.9" x2="523.8" y2="53.6"/><line x1="530.6" y1="54.6" x2="535.5" y2="55.3"/><line x1="542.3" y1="56.3" x2="547.2" y2="57.0"/>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="280" viewBox="0 0 1000 280" role="img" aria-labelledby="title desc">
+<title id="title">Intramolecular hydrogen bonding and resonance in the enol of acetoacetic ester</title>
+<desc id="desc">Two resonance contributors of CH3–C(OH)=CH–C(=O)–OC2H5. An explicit O–H bond and a dashed H···O hydrogen bond form a six-membered chelated arrangement. In the charge-separated contributor, the hydroxyl oxygen is positive and the other oxygen is negative; the hydrogen remains attached to the same oxygen. A single double-headed arrow denotes resonance.</desc>
+<defs><marker id="res-head" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#171717" stroke-width="1.5"/></marker></defs>
+<rect width="1000" height="280" fill="white"/>
+<style>text{font-family:'Times New Roman',Times,'Liberation Serif',serif;font-size:27px;fill:#171717;text-anchor:middle}.charge{font-size:22px}.label{font-size:20px}.bond{fill:none;stroke:#171717;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}.hb{stroke-dasharray:4 6}</style>
+<text x="110" y="170" class="">C</text>
+<text x="200" y="216" class="">CH</text>
+<text x="290" y="170" class="">C</text>
+<text x="110" y="104" class="">O</text>
+<text x="200" y="67" class="">H</text>
+<text x="290" y="104" class="">O</text>
+<text x="47" y="209" class="">H<tspan baseline-shift="sub" font-size="18">3</tspan><tspan baseline-shift="baseline">C</tspan></text>
+<text x="368" y="209" class="">OC<tspan baseline-shift="sub" font-size="18">2</tspan><tspan baseline-shift="baseline">H</tspan><tspan baseline-shift="sub" font-size="18">5</tspan></text>
+<path class="bond " d="M69 191 L96 173"/>
+<path class="bond " d="M303 174 L326 190"/>
+<path class="bond " d="M110 142 L110 113"/>
+<path class="bond " d="M292.6 142.0 L292.6 113.0"/>
+<path class="bond " d="M287.4 142.0 L287.4 113.0"/>
+<path class="bond " d="M123.82042409425839 174.31702410056388 L178.82042409425839 202.31702410056388"/>
+<path class="bond " d="M126.17957590574161 169.68297589943612 L181.17957590574161 197.68297589943612"/>
+<path class="bond " d="M222 199 L276 172"/>
+<path class="bond " d="M125 90 L184 66"/>
+<path class="bond hb" d="M216 66 L275 90"/>
+<text x="610" y="170" class="">C</text>
+<text x="700" y="216" class="">CH</text>
+<text x="790" y="170" class="">C</text>
+<text x="610" y="104" class="">O</text>
+<text x="700" y="67" class="">H</text>
+<text x="790" y="104" class="">O</text>
+<text x="547" y="209" class="">H<tspan baseline-shift="sub" font-size="18">3</tspan><tspan baseline-shift="baseline">C</tspan></text>
+<text x="868" y="209" class="">OC<tspan baseline-shift="sub" font-size="18">2</tspan><tspan baseline-shift="baseline">H</tspan><tspan baseline-shift="sub" font-size="18">5</tspan></text>
+<path class="bond " d="M569 191 L596 173"/>
+<path class="bond " d="M803 174 L826 190"/>
+<path class="bond " d="M612.6 142.0 L612.6 113.0"/>
+<path class="bond " d="M607.4 142.0 L607.4 113.0"/>
+<path class="bond " d="M790 142 L790 113"/>
+<path class="bond " d="M625 172 L680 200"/>
+<path class="bond " d="M723.1627553482999 201.3255106965998 L777.1627553482999 174.3255106965998"/>
+<path class="bond " d="M720.8372446517001 196.6744893034002 L774.8372446517001 169.6744893034002"/>
+<text x="588" y="85" class="charge">+</text>
+<text x="812" y="85" class="charge">−</text>
+<path class="bond " d="M625 90 L684 66"/>
+<path class="bond hb" d="M716 66 L775 90"/>
+<text x="251" y="38" class="label">IMHB</text>
+<path class="bond" d="M447 155 L524 155" marker-start="url(#res-head)" marker-end="url(#res-head)"/>
+<path class="bond" d="M33 38 H20 V247 H33 M967 38 H980 V247 H967"/>
 </svg>

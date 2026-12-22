@@ -4,7 +4,7 @@ title: Book scans
 nav_order: 1
 description: "Scanned pages — Gravitation — 2 Dec (39 pages)"
 parent: "Gravitation — 2 Dec"
-grand_parent: Phase 3
+grand_parent: Physics Class Notes — Phase 3
 mathjax: false
 nav_exclude: true
 ---

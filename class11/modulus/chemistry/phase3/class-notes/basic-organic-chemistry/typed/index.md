@@ -4,7 +4,7 @@ title: Typed pages
 nav_order: 3
 description: "Typed class notes — Basic Organic Chemistry (pages 1–52 and 57–63)"
 parent: Basic Organic Chemistry Class Notes
-grand_parent: Chem Ph-3 Complete
+grand_parent: Chemistry Class Notes — Phase 3
 mathjax: true
 has_children: true
 nav_exclude: true

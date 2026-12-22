@@ -4,7 +4,7 @@ title: Book scans
 nav_order: 1
 description: "Scanned pages — p-Block and GOC (73 pages)"
 parent: p-Block and GOC
-grand_parent: Chem Ph-3 Complete
+grand_parent: Chemistry Class Notes — Phase 3
 mathjax: false
 nav_exclude: true
 ---

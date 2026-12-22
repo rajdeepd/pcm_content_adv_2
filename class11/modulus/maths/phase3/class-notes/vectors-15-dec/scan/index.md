@@ -4,7 +4,7 @@ title: Book scans
 nav_order: 1
 description: "Scanned pages — Vectors — 15 Dec (33 pages)"
 parent: "Vectors — 15 Dec"
-grand_parent: "Maths — Phase 3"
+grand_parent: "Maths Class Notes"
 mathjax: false
 nav_exclude: true
 ---

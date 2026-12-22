@@ -4,7 +4,7 @@ title: Topic map
 nav_order: 2
 description: "Topic map — Basic Organic Chemistry class notes (63 pages)"
 parent: Basic Organic Chemistry Class Notes
-grand_parent: Chem Ph-3 Complete
+grand_parent: Chemistry Class Notes — Phase 3
 mathjax: true
 nav_exclude: true
 ---

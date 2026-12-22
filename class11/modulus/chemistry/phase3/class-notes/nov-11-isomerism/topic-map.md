@@ -4,7 +4,7 @@ title: Topic map
 nav_order: 2
 description: "Topic map — 11 Nov 2026 — Isomerism (33 pages)"
 parent: 11 Nov 2026 — Isomerism
-grand_parent: Chem Ph-3 Complete
+grand_parent: Chemistry Class Notes — Phase 3
 mathjax: false
 nav_exclude: true
 ---

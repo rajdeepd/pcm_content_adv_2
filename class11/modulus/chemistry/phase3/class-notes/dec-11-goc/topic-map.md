@@ -4,7 +4,7 @@ title: Topic map
 nav_order: 2
 description: "Topic map — GOC, Book 11 Dec 2026 (23 pages)"
 parent: GOC — 11 Dec 2026
-grand_parent: Chem Ph-3 Complete
+grand_parent: Chemistry Class Notes — Phase 3
 mathjax: false
 nav_exclude: true
 ---

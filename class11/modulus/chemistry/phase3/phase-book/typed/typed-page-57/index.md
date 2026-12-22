@@ -16,6 +16,8 @@ status: typed
 {% assign img = '/pcm_content_adv_2/class11/modulus/chemistry/phase3/phase-book/typed/images/' %}
 
 <style>
+  .booklet-page--chemph4 .booklet-figure-zoom-btn--p105-inline { display:inline-block; width:auto; vertical-align:middle; margin:0; }
+  .booklet-page--chemph4 .booklet-figure-zoom-btn--p105-inline img { display:inline-block; margin:0; }
   .pcm-pair {
     display: flex;
     justify-content: space-around;
@@ -46,14 +48,14 @@ status: typed
 {: .booklet-prose}
 Protonation of the carbanion by water on the α-carbon gives back the carbonyl compound. Protonation on oxygen gives the enol. Notice that the enolate ion is the conjugate base of both the carbonyl compound and the enol.
 
-<img src="{{ img }}p105-base.svg" alt="Base-catalysed enolisation: hydroxide takes the alpha hydrogen, the carbanion and the enolate are resonance forms, and protonation on oxygen gives the enol" class="booklet-struct" />
+<button type="button" class="booklet-figure-zoom-btn" aria-label="Enlarge diagram: Base-catalysed enolisation: hydroxide takes the alpha hydrogen, the carbanion and the enolate are resonance forms, and protonation on oxygen gives the enol" title="Click to enlarge"><img src="{{ img }}p105-base.svg" alt="Base-catalysed enolisation: hydroxide takes the alpha hydrogen, the carbanion and the enolate are resonance forms, and protonation on oxygen gives the enol" class="booklet-struct" /></button>
 
 <p class="booklet-subhead">(ii) Acid–catalyzed enolization</p>
 
 {: .booklet-prose}
 Involves the conjugate acid of the carbonyl compound. Recall that this ion has carbocation characteristics. Loss of the proton from oxygen gives back the starting carbonyl compound; loss of the proton from the α-carbon gives the enol. Notice that an enol and its carbonyl isomer have the same conjugate acid.
 
-<img src="{{ img }}p105-acid.svg" alt="Acid-catalysed enolisation: the protonated carbonyl, its carbocation resonance form, and loss of the alpha hydrogen to give the enol" class="booklet-struct" />
+<button type="button" class="booklet-figure-zoom-btn" aria-label="Enlarge acid-catalysed enolisation diagram" title="Click to enlarge"><img src="{{ img }}p105-acid.svg" alt="Acid-catalysed enolisation: the protonated carbonyl, its carbocation resonance form, and loss of the alpha hydrogen to give the enol" class="booklet-struct" /></button>
 
 <p class="booklet-section" id="enol-content">(d) % Enol Content in the Carbonyl Compounds</p>
 
@@ -61,14 +63,14 @@ Involves the conjugate acid of the carbonyl compound. Recall that this ion has c
 
 **(ii)** Enol content increases with increase in the stability of enol by resonance, hyperconjugation, hydrogen bonding etc.
 
-<img src="{{ img }}p105-enols.svg" alt="Keto–enol pairs: (1) propanal, (2) 2-methylpropanal, (3) 3-methylbutan-2-one" class="booklet-struct" />
+<button type="button" class="booklet-figure-zoom-btn" aria-label="Enlarge diagram: Keto–enol pairs: (1) propanal, (2) 2-methylpropanal, (3) 3-methylbutan-2-one" title="Click to enlarge"><img src="{{ img }}p105-enols.svg" alt="Keto–enol pairs: (1) propanal, (2) 2-methylpropanal, (3) 3-methylbutan-2-one" class="booklet-struct" /></button>
 
 {: .booklet-prose}
 Decreasing order of enol content for above carbonyl compounds is : 1 &gt; 2 &gt; 3
 
-<img src="{{ img }}p105-aee.svg" alt="Acetoacetic ester in equilibrium with its enol. The arrow marks the active methylene" class="booklet-struct" />
+<button type="button" class="booklet-figure-zoom-btn" aria-label="Enlarge diagram: Acetoacetic ester in equilibrium with its enol. The arrow marks the active methylene" title="Click to enlarge"><img src="{{ img }}p105-aee.svg" alt="Acetoacetic ester in equilibrium with its enol. The arrow marks the active methylene" class="booklet-struct" /></button>
 
-<img src="{{ img }}p105-imhb.svg" alt="The enol of acetoacetic ester is stabilised by an intramolecular hydrogen bond and by resonance" class="booklet-struct" />
+<button type="button" class="booklet-figure-zoom-btn" aria-label="Enlarge diagram: The enol of acetoacetic ester is stabilised by an intramolecular hydrogen bond and by resonance" title="Click to enlarge"><img src="{{ img }}p105-imhb.svg" alt="The enol of acetoacetic ester is stabilised by an intramolecular hydrogen bond and by resonance" class="booklet-struct" /></button>
 
 {: .booklet-prose}
 enolic form has intramolecular H-bonding [IMHB] and also it will be stabilised by resonance.
@@ -79,7 +81,7 @@ enolic form has intramolecular H-bonding [IMHB] and also it will be stabilised b
 **(iv)** If active methylene group is more acidic then enol content will be more.
 
 {: .booklet-prose}
-For example in acetyl acetone (<img src="{{ img }}p105-acac.svg" alt="Acetylacetone" class="booklet-struct booklet-struct--inline" style="height:2.5em;width:auto;" />) enolic content is 75–76% while it is 7–8% in acetoacetic ester because ester group shows less electron withdrawing nature than keto group.
+For example in acetyl acetone (<button type="button" class="booklet-figure-zoom-btn booklet-figure-zoom-btn--p105-inline" aria-label="Enlarge diagram: Acetylacetone" title="Click to enlarge"><img src="{{ img }}p105-acac.svg" alt="Acetylacetone" class="booklet-struct booklet-struct--inline" style="height:2.5em;width:auto;" /></button>) enolic content is 75–76% while it is 7–8% in acetoacetic ester because ester group shows less electron withdrawing nature than keto group.
 
 **(v)** Percentage of enol content is more in non-polar medium while % of keto form is more in polar medium.
 
@@ -90,24 +92,30 @@ Exchange of α-hydrogen from deuterium as well as racemization at the α-carbon 
 
 **1.**
 
-<img src="{{ img }}p105-dex.svg" alt="Cyclohexanone in D3O+ / D2O exchanges all four alpha hydrogens" class="booklet-struct" />
+<button type="button" class="booklet-figure-zoom-btn" aria-label="Enlarge diagram: Cyclohexanone in D3O+ / D2O exchanges all four alpha hydrogens" title="Click to enlarge"><img src="{{ img }}p105-dex.svg" alt="Cyclohexanone in D3O+ / D2O exchanges all four alpha hydrogens" class="booklet-struct" /></button>
 
-<img src="{{ img }}p105-rac.svg" alt="A chiral benzyl ketone is racemised in aqueous sulfuric acid" class="booklet-struct" />
+<button type="button" class="booklet-figure-zoom-btn" aria-label="Enlarge diagram: A chiral benzyl ketone is racemised in aqueous sulfuric acid" title="Click to enlarge"><img src="{{ img }}p105-rac.svg" alt="A chiral benzyl ketone is racemised in aqueous sulfuric acid" class="booklet-struct" /></button>
 
-<img src="{{ img }}p105-opt.svg" alt="3-Methylpentan-2-one enolises in water. The enol is optically inactive and returns as a racemic mixture" class="booklet-struct" />
+<button type="button" class="booklet-figure-zoom-btn" aria-label="Enlarge diagram: 3-Methylpentan-2-one enolises in water. The enol is optically inactive and returns as a racemic mixture" title="Click to enlarge"><img src="{{ img }}p105-opt.svg" alt="3-Methylpentan-2-one enolises in water. The enol is optically inactive and returns as a racemic mixture" class="booklet-struct" /></button>
 
 <p class="booklet-section" id="other-tautomers">(F) Other Examples of Tautomers</p>
 
 <p class="booklet-subhead">(i) Imine–Enamine System</p>
 
 <div class="pcm-pair" markdown="1">
-<div markdown="span">
+<div markdown="1">
+
 $\mathrm{R_2CH{-}CR{=}NR}$
-<div class="pcm-fig-cap">Imine</div>
+
+<p class="pcm-fig-cap">Imine</p>
+
 </div>
-<div markdown="span">
+<div markdown="1">
+
 $\mathrm{R_2C{=}CR{-}NH{-}R}$
-<div class="pcm-fig-cap">Enamine</div>
+
+<p class="pcm-fig-cap">Enamine</p>
+
 </div>
 </div>
 

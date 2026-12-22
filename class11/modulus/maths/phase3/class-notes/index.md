@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Maths Class Notes
-nav_order: 1
+nav_order: 2
 description: "Tuition class notes — Maths Phase 3 (vectors, Dec 2026)"
 parent: "Maths — Phase 3"
 has_children: true

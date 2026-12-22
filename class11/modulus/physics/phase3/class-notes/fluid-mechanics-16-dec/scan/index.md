@@ -2,7 +2,7 @@
 layout: default
 title: Book scans
 parent: "Fluid Mechanics — 16 Dec"
-grand_parent: Phase 3
+grand_parent: Physics Class Notes — Phase 3
 nav_order: 1
 mathjax: false
 ---

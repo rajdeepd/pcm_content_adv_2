@@ -4,7 +4,7 @@ title: Typed pages
 nav_order: 3
 description: "Typed class notes — Fluid Mechanics — 11 Dec (pages 1–19)"
 parent: "Fluid Mechanics — 11 Dec"
-grand_parent: Phase 3
+grand_parent: Physics Class Notes — Phase 3
 mathjax: true
 nav_exclude: true
 has_children: true

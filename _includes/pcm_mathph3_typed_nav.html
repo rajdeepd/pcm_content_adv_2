@@ -1,0 +1,117 @@
+{% comment %}
+  Prev/next + scan embed + page jump for Maths Ph-3 phase-book typed pages.
+  Only scans that have a typed page open as typed; every other jump opens the scan.
+  Images: s3://pcm-content-adv-2/class11/maths/phase3/phase-book/page-NNN.png
+  Usage: {% include pcm_mathph3_typed_nav.html scan=112 book_page="12.26" chapter="Vectors · Exercise-1" %}
+{% endcomment %}
+{% assign scan = include.scan | plus: 0 %}
+{% assign book_page = include.book_page | append: '' %}
+{% assign chapter = include.chapter | default: 'Maths Ph-3 Phase Book' %}
+{% assign typed_root = '/class11/modulus/maths/phase3/phase-book/typed/typed-page-' %}
+{% assign scan_root = '/class11/modulus/maths/phase3/phase-book/scan/scan-page-' %}
+{% assign img_root = 'https://pcm-content-adv-2.s3.us-east-1.amazonaws.com/class11/maths/phase3/phase-book/' %}
+{% assign prev_page = scan | minus: 1 %}
+{% assign next_page = scan | plus: 1 %}
+{% assign rec = nil %}
+{% assign prev_book = nil %}
+{% assign next_book = nil %}
+{% for p in site.data.mathph3_phasebook_scans %}
+  {% if p.scan == scan %}{% assign rec = p %}{% endif %}
+  {% if p.scan == prev_page %}{% assign prev_book = p.book_page %}{% endif %}
+  {% if p.scan == next_page %}{% assign next_book = p.book_page %}{% endif %}
+{% endfor %}
+{% assign img_file = rec.file %}
+{% assign typed_scans = '112,113' | split: ',' %}
+{% assign prev_is_typed = false %}
+{% assign next_is_typed = false %}
+{% assign prev_s = prev_page | append: '' %}
+{% assign next_s = next_page | append: '' %}
+{% if typed_scans contains prev_s %}{% assign prev_is_typed = true %}{% endif %}
+{% if typed_scans contains next_s %}{% assign next_is_typed = true %}{% endif %}
+{% assign prev_label = prev_book | default: prev_page %}
+{% assign next_label = next_book | default: next_page %}
+
+<div class="pcm-uam-typed-nav" data-scan="{{ scan }}" data-book-page="{{ book_page }}">
+  <nav class="pcm-uam-scan-nav" aria-label="Typed page navigation">
+    {% if prev_page > 0 %}
+      {% if prev_is_typed %}
+      <a class="pcm-uam-scan-nav-btn" href="{{ typed_root | append: prev_page | append: '/' | relative_url }}" rel="prev">← {{ prev_label }}</a>
+      {% else %}
+      <a class="pcm-uam-scan-nav-btn" href="{{ scan_root | append: prev_page | append: '/' | relative_url }}" rel="prev">← {{ prev_label }}</a>
+      {% endif %}
+    {% else %}
+    <span class="pcm-uam-scan-nav-btn pcm-uam-scan-nav-btn--disabled" aria-hidden="true">←</span>
+    {% endif %}
+    <span class="pcm-uam-scan-nav-label">Typed {{ book_page }} <span class="pcm-uam-scan-meta">· {{ chapter }}</span></span>
+    <form class="pcm-uam-page-jump" role="search" aria-label="Go to typed or scan page">
+      <label class="pcm-uam-page-jump__label" for="pcm-page-jump-input">Go to</label>
+      <input class="pcm-uam-page-jump__input pcm-uam-page-jump__input--book" id="pcm-page-jump-input" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" placeholder="12.26" title="Book page (12.26) or scan number" aria-label="Book page such as 12.26, or scan number" />
+      <button class="pcm-uam-page-jump__go" type="submit">Go</button>
+    </form>
+    {% if next_page <= 222 %}
+      {% if next_is_typed %}
+      <a class="pcm-uam-scan-nav-btn" href="{{ typed_root | append: next_page | append: '/' | relative_url }}" rel="next">{{ next_label }} →</a>
+      {% else %}
+      <a class="pcm-uam-scan-nav-btn" href="{{ scan_root | append: next_page | append: '/' | relative_url }}" rel="next">{{ next_label }} →</a>
+      {% endif %}
+    {% else %}
+    <span class="pcm-uam-scan-nav-btn pcm-uam-scan-nav-btn--disabled" aria-hidden="true">→</span>
+    {% endif %}
+  </nav>
+  <p class="pcm-uam-typed-toggle">
+    <a href="{{ scan_root | append: scan | append: '/' | relative_url }}">Open scan p.&nbsp;{{ book_page }}</a>
+    · <a href="{{ '/class11/modulus/maths/phase3/phase-book/typed/' | relative_url }}">All typed pages</a>
+    · <a href="{{ '/class11/modulus/maths/phase3/phase-book/' | relative_url }}">Phase-book hub</a>
+  </p>
+</div>
+
+<details class="pcm-classnotes-scan-embed" id="pcm-scan-embed">
+  <summary>Original scan — p.&nbsp;{{ book_page }} (scan {{ scan }})</summary>
+  <figure class="pcm-uam-scan-figure">
+    <a href="{{ scan_root | append: scan | append: '/' | relative_url }}">
+      <img
+        class="pcm-uam-scan-img"
+        src="{{ img_root }}{{ img_file }}"
+        alt="Maths Ph-3 Phase Book — {{ book_page }} (scan {{ scan }})"
+        loading="lazy"
+        decoding="async"
+      />
+    </a>
+  </figure>
+</details>
+<script src="{{ '/assets/js/pcm-mathph3-pages.js' | relative_url }}"></script>
+{% include pcm_mathph3_page_jump.html %}
+<script>
+(function(){
+  var K='pcm-scan-embed-open', el=document.getElementById('pcm-scan-embed');
+  if(el){
+    var stored=localStorage.getItem(K);
+    if(stored==='1') el.setAttribute('open','');
+    else el.removeAttribute('open');
+    el.addEventListener('toggle',function(){
+      localStorage.setItem(K, el.open?'1':'0');
+    });
+  }
+  var typed = {112:1,113:1};
+  var typedRoot = {{ typed_root | relative_url | jsonify }};
+  var scanRoot = {{ scan_root | relative_url | jsonify }};
+  var jumpForm=document.querySelector('.pcm-uam-typed-nav .pcm-uam-page-jump');
+  if(jumpForm){
+    var input=jumpForm.querySelector('.pcm-uam-page-jump__input');
+    input.addEventListener('input', function(){ input.setCustomValidity(''); });
+    jumpForm.addEventListener('submit', function(e){
+      e.preventDefault();
+      var resolve = (window.pcmMathPh3Pages && window.pcmMathPh3Pages.resolve) || window.pcmMathPh3ResolvePage;
+      var n = resolve ? resolve(input.value) : null;
+      if(n===null){
+        input.setCustomValidity('No such page. Try a book page like 12.26 or a scan number.');
+        input.reportValidity();
+        return;
+      }
+      if(n<1) n=1;
+      if(n>222) n=222;
+      window.location.href = (typed[n] ? typedRoot : scanRoot) + n + '/';
+    });
+  }
+})();
+</script>

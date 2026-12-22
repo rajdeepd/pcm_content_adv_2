@@ -4,7 +4,7 @@ title: Book scans
 nav_order: 1
 description: "Scanned pages — COM, Collisions & Rotation — Class Notes (61 pages)"
 parent: "COM, Collisions & Rotation — Class Notes"
-grand_parent: Phase 3
+grand_parent: Physics Class Notes — Phase 3
 mathjax: false
 nav_exclude: true
 ---

@@ -4,7 +4,7 @@ title: Topic map
 nav_order: 2
 description: "Topic map — 19 Nov 2026 — Optical isomerism (13 pages)"
 parent: 19 Nov 2026 — Optical isomerism
-grand_parent: Chem Ph-3 Complete
+grand_parent: Chemistry Class Notes — Phase 3
 mathjax: false
 nav_exclude: true
 ---

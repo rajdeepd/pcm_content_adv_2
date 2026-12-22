@@ -4,7 +4,7 @@ title: Rotation — class-notes ready reckoner
 nav_order: 3
 description: "A4 ready reckoner from Phys Ph-3 Oct/Nov class notes only (rotation block)"
 parent: Physics Class Notes — Phase 3
-grand_parent: Physics
+grand_parent: Phase 3
 mathjax: true
 ---
 

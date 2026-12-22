@@ -1,0 +1,147 @@
+# Maths Ph-3 phase-book topic dock — scan ranges
+- start: 1
+  end: 6
+  name: "Front matter"
+- start: 7
+  end: 20
+  name: "Matrices · theory"
+  kind: "Theory"
+- start: 21
+  end: 23
+  name: "Matrices · Exercise-1"
+  kind: "Exercise"
+- start: 24
+  end: 27
+  name: "Matrices · Exercise-2"
+  kind: "Exercise"
+- start: 28
+  end: 28
+  name: "Matrices · Exercise-3"
+  kind: "Exercise"
+- start: 29
+  end: 33
+  name: "Matrices · Exercise-4"
+  kind: "Exercise"
+- start: 34
+  end: 34
+  name: "Matrices · EAMCET"
+  kind: "PYQ"
+- start: 35
+  end: 44
+  name: "Matrices · JEE Main"
+  kind: "PYQ"
+- start: 45
+  end: 48
+  name: "Matrices · JEE Advanced"
+  kind: "PYQ"
+- start: 49
+  end: 50
+  name: "Matrices · answer key"
+  kind: "Answer key"
+- start: 51
+  end: 63
+  name: "Determinants · theory"
+  kind: "Theory"
+- start: 64
+  end: 66
+  name: "Determinants · Exercise-1"
+  kind: "Exercise"
+- start: 67
+  end: 70
+  name: "Determinants · Exercise-2"
+  kind: "Exercise"
+- start: 71
+  end: 75
+  name: "Determinants · Exercise-3 & 4"
+  kind: "Exercise"
+- start: 76
+  end: 76
+  name: "Determinants · EAMCET"
+  kind: "PYQ"
+- start: 77
+  end: 83
+  name: "Determinants · JEE Main"
+  kind: "PYQ"
+- start: 84
+  end: 84
+  name: "Determinants · JEE Advanced"
+  kind: "PYQ"
+- start: 85
+  end: 86
+  name: "Determinants · answer key"
+  kind: "Answer key"
+- start: 87
+  end: 111
+  name: "Vectors · theory"
+  kind: "Theory"
+- start: 112
+  end: 117
+  name: "Vectors · Exercise-1"
+  kind: "Exercise"
+- start: 118
+  end: 121
+  name: "Vectors · Exercise-2"
+  kind: "Exercise"
+- start: 122
+  end: 122
+  name: "Vectors · Exercise-3"
+  kind: "Exercise"
+- start: 123
+  end: 126
+  name: "Vectors · Exercise-4"
+  kind: "Exercise"
+- start: 127
+  end: 130
+  name: "Vectors · EAMCET"
+  kind: "PYQ"
+- start: 131
+  end: 144
+  name: "Vectors · JEE Main"
+  kind: "PYQ"
+- start: 145
+  end: 147
+  name: "Vectors · JEE Advanced"
+  kind: "PYQ"
+- start: 148
+  end: 150
+  name: "Vectors · answer key"
+  kind: "Answer key"
+- start: 151
+  end: 176
+  name: "3D Geometry · theory"
+  kind: "Theory"
+- start: 177
+  end: 180
+  name: "3D Geometry · Exercise-1"
+  kind: "Exercise"
+- start: 181
+  end: 184
+  name: "3D Geometry · Exercise-2"
+  kind: "Exercise"
+- start: 185
+  end: 185
+  name: "3D Geometry · Exercise-3"
+  kind: "Exercise"
+- start: 186
+  end: 191
+  name: "3D Geometry · Exercise-4"
+  kind: "Exercise"
+- start: 192
+  end: 196
+  name: "3D Geometry · EAMCET"
+  kind: "PYQ"
+- start: 197
+  end: 213
+  name: "3D Geometry · JEE Main"
+  kind: "PYQ"
+- start: 214
+  end: 218
+  name: "3D Geometry · JEE Advanced"
+  kind: "PYQ"
+- start: 219
+  end: 220
+  name: "3D Geometry · answer key"
+  kind: "Answer key"
+- start: 221
+  end: 222
+  name: "Back matter"

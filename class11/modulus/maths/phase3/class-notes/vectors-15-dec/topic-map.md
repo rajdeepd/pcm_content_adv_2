@@ -4,7 +4,7 @@ title: Topic map
 nav_order: 2
 description: "Topic map — Vectors — 15 Dec class notes (33 pages)"
 parent: "Vectors — 15 Dec"
-grand_parent: "Maths — Phase 3"
+grand_parent: "Maths Class Notes"
 mathjax: true
 nav_exclude: true
 ---

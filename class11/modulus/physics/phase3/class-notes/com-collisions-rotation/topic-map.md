@@ -4,7 +4,7 @@ title: Topic map
 nav_order: 2
 description: "Topic map — COM, Collisions & Rotation class notes (61 pages)"
 parent: COM, Collisions & Rotation — Class Notes
-grand_parent: Phase 3
+grand_parent: Physics Class Notes — Phase 3
 mathjax: true
 nav_exclude: true
 ---

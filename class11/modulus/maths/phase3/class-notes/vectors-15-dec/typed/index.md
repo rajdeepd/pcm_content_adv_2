@@ -4,7 +4,7 @@ title: Typed pages
 nav_order: 3
 description: "Typed class notes — Vectors — 15 Dec (pages 1–33)"
 parent: "Vectors — 15 Dec"
-grand_parent: "Maths — Phase 3"
+grand_parent: "Maths Class Notes"
 mathjax: true
 nav_exclude: true
 has_children: true

@@ -4,7 +4,7 @@ title: Typed pages
 nav_order: 4
 description: "Typed class notes — 11 Nov 2026 — Isomerism (33 pages)"
 parent: 11 Nov 2026 — Isomerism
-grand_parent: Chem Ph-3 Complete
+grand_parent: Chemistry Class Notes — Phase 3
 mathjax: true
 has_children: true
 nav_exclude: true

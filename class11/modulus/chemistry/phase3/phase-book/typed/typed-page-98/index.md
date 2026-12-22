@@ -3,8 +3,8 @@ layout: default
 title: "Typed p. 10.48"
 book_page: "10.48"
 nav_order: 98
-parent: Phase Book Typed
-grand_parent: Modulus Phase Book
+parent: Typed pages
+grand_parent: Chem Ph-3 Phase Book
 description: "Isomerism — JEE Main 2026 Q51–Q53 and JEE Advanced 2021 Q1, 2020 Q2–Q3, with solutions — booklet p. 10.48 (scan 98)"
 mathjax: true
 status: typed

@@ -4,7 +4,7 @@ title: Topic map
 nav_order: 2
 description: "Topic map — 29 Oct 2026 missed class (4 pages)"
 parent: 29 Oct 2026 — Missed Class
-grand_parent: Chem Ph-3 Complete
+grand_parent: Chemistry Class Notes — Phase 3
 mathjax: false
 nav_exclude: true
 ---

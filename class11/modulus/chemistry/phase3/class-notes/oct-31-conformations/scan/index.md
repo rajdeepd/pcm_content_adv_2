@@ -4,7 +4,7 @@ title: Book scans
 nav_order: 1
 description: "Scanned pages — 31 Oct 2026 conformations (3 pages)"
 parent: 31 Oct 2026 — Conformations
-grand_parent: Chem Ph-3 Complete
+grand_parent: Chemistry Class Notes — Phase 3
 mathjax: false
 nav_exclude: true
 ---

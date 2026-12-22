@@ -4,7 +4,7 @@ title: "COM & Collisions — Typed problems"
 nav_order: 1
 description: "Problems only — COM, collisions, variable mass (4 pages)"
 parent: "COM & Collisions — Problems"
-grand_parent: Phase 3
+grand_parent: "COM, Collisions & Rotation — Class Notes"
 mathjax: true
 nav_exclude: true
 has_children: true

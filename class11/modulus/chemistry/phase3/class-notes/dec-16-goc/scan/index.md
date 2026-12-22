@@ -4,7 +4,7 @@ title: Book scans
 nav_order: 1
 description: "Scanned pages — GOC — 16 Dec 2026 (40 pages)"
 parent: GOC — 16 Dec 2026
-grand_parent: Chem Ph-3 Complete
+grand_parent: Chemistry Class Notes — Phase 3
 mathjax: false
 nav_exclude: true
 ---

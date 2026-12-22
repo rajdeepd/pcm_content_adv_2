@@ -4,7 +4,7 @@ title: Typed pages
 nav_order: 4
 description: "Typed class notes — GOC — 16 Dec 2026 (40 pages)"
 parent: GOC — 16 Dec 2026
-grand_parent: Chem Ph-3 Complete
+grand_parent: Chemistry Class Notes — Phase 3
 mathjax: true
 has_children: true
 nav_exclude: true

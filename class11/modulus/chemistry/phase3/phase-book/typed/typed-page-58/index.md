@@ -80,7 +80,7 @@ The stability of the nitro form is more as compared to the acinitro form because
 <p class="booklet-intext-rule booklet-intext-rule--span">INTEXT EXERCISE: 2</p>
 <div class="booklet-col" markdown="1">
 
-**11.** Tautomerization is that isomerization which involves
+<span id="q-intext-11" style="scroll-margin-top:5rem"></span>**11.** Tautomerization is that isomerization which involves
 
 <ul class="pcm-opts-stack">
 <li><strong>(a)</strong> Change in the position of a H–atom only</li>
@@ -89,7 +89,20 @@ The stability of the nitro form is more as compared to the acinitro form because
 <li><strong>(d)</strong> No change in the position of either a π–bond or a H–atom</li>
 </ul>
 
-**12.** Tautomers are
+<details class="pcm-intext-sol" markdown="1">
+<summary>Solution</summary>
+
+**Answer (c).** Hydrogen moves and the $\pi$ bond moves with it.
+
+**Phase book [10.4]({{ '/class11/modulus/chemistry/phase3/phase-book/typed/typed-page-56/#tautomerism' | relative_url }}).** The $\alpha$-hydrogen shifts from atom 1 to atom 3, and the double bond moves from atoms 2–3 to atoms 1–2. Both changes happen together.
+
+- **(a)** A hydrogen shift alone would not give the new functional group.
+- **(b)** A $\pi$-bond shift alone is resonance, not tautomerism.
+- **(d)** Tautomers differ in atom positions, so both the H and the $\pi$ bond change place.
+
+</details>
+
+<span id="q-intext-12" style="scroll-margin-top:5rem"></span>**12.** Tautomers are
 
 <ul class="pcm-opts-stack">
 <li><strong>(a)</strong> Readily interconvertible but a catalyst is required</li>
@@ -98,7 +111,20 @@ The stability of the nitro form is more as compared to the acinitro form because
 <li><strong>(d)</strong> In same cases interconvertible and in some other cases not interconvertible</li>
 </ul>
 
-**13.** Tautomers have
+<details class="pcm-intext-sol" markdown="1">
+<summary>Solution</summary>
+
+**Answer (a).** Tautomers interconvert readily, and the path is catalysed.
+
+**Phase book [10.4]({{ '/class11/modulus/chemistry/phase3/phase-book/typed/typed-page-56/#tautomerism' | relative_url }})** defines tautomerism as readily interconvertible structures in dynamic equilibrium. **[10.5]({{ '/class11/modulus/chemistry/phase3/phase-book/typed/typed-page-57/#keto-enol' | relative_url }})** writes both the acid-catalysed and the base-catalysed keto–enol paths. Traces of acid or base are enough.
+
+- **(b)** The printed mechanism uses a catalyst.
+- **(c)** Interconversion is the defining property.
+- **(d)** A pair that cannot interconvert is not a tautomer pair.
+
+</details>
+
+<span id="q-intext-13" style="scroll-margin-top:5rem"></span>**13.** Tautomers have
 
 <ul class="pcm-opts-stack">
 <li><strong>(a)</strong> Same physical properties but different chemical properties</li>
@@ -107,7 +133,18 @@ The stability of the nitro form is more as compared to the acinitro form because
 <li><strong>(d)</strong> Same physical and chemical properties</li>
 </ul>
 
-**14.** Keto–enol tautomerism is observed in
+<details class="pcm-intext-sol" markdown="1">
+<summary>Solution</summary>
+
+**Answer (c).** Tautomers are different compounds, so both physical and chemical properties differ.
+
+**Phase book [10.4]({{ '/class11/modulus/chemistry/phase3/phase-book/typed/typed-page-56/#tautomerism' | relative_url }}).** The two isomers can be isolated and they give different laboratory tests. Resonance contributors of one molecule do not.
+
+- **(a), (b), (d)** would treat the two forms as the same substance in one respect or both.
+
+</details>
+
+<span id="q-intext-14" style="scroll-margin-top:5rem"></span>**14.** Keto–enol tautomerism is observed in
 
 <ul class="pcm-opts pcm-opts--figs">
 <li><strong>(a)</strong> <img src="{{ img }}p58-q14a.svg" alt="H–CO–H" style="width:59px;" /></li>
@@ -116,7 +153,20 @@ The stability of the nitro form is more as compared to the acinitro form because
 <li><strong>(d)</strong> None of these</li>
 </ul>
 
-**15.**
+<details class="pcm-intext-sol" markdown="1">
+<summary>Solution</summary>
+
+**Answer (b).** Acetone has $\alpha$-hydrogen, so it enolises to $\mathrm{CH\_2{=}C(OH){-}CH\_3}$.
+
+**Phase book [10.4]({{ '/class11/modulus/chemistry/phase3/phase-book/typed/typed-page-56/#tautomerism' | relative_url }}).** The carbonyl must sit on an $\mathrm{sp^3}$ carbon that still has at least one hydrogen.
+
+- **(a)** Methanal, $\mathrm{HCHO}$, has no $\alpha$-carbon.
+- **(c)** Hexachloroacetone, $\mathrm{CCl\_3COCCl\_3}$, has no $\alpha$-hydrogen.
+- **(d)** fails because (b) does show keto–enol tautomerism.
+
+</details>
+
+<span id="q-intext-15" style="scroll-margin-top:5rem"></span>**15.**
 
 <div class="pcm-struct-list">
 <div><strong>I.</strong> <img src="{{ img }}p58-q14b.svg" alt="CH3–CO–CH3" style="width:86px;" /></div>
@@ -133,19 +183,43 @@ Which among these are tautomers?
 <li><strong>(d)</strong> All of these</li>
 </ul>
 
+<details class="pcm-intext-sol" markdown="1">
+<summary>Solution</summary>
+
+**Answer (b).** I is acetone and III is its enol, prop-1-en-2-ol. They interconvert by the 1,3-hydrogen shift.
+
+**Phase book [10.4]({{ '/class11/modulus/chemistry/phase3/phase-book/typed/typed-page-56/#tautomerism' | relative_url }}).** Ex. 15(a) is this same acetone–enol pair.
+
+- **II** is allyl alcohol, $\mathrm{CH\_2{=}CH{-}CH\_2OH}$. The OH is not on the alkene carbon, so II is a functional isomer of I, not a tautomer of I or of III.
+
+</details>
+
 </div>
 <div class="booklet-col" markdown="1">
 
-**16.** Maximum enolisation takes place in
+<span id="q-intext-16" style="scroll-margin-top:5rem"></span>**16.** Maximum enolisation takes place in
 
 <ul class="pcm-opts pcm-opts--figs">
 <li><strong>(a)</strong> $\mathrm{CH_3COCH_3}$</li>
-<li><strong>(b)</strong> $\mathrm{CH_2COCH_2CHO}$</li>
+<li><strong>(b)</strong> $\mathrm{CH_3COCH_2CHO}$</li>
 <li><strong>(c)</strong> $\mathrm{CH_3COCH_2COCH_3}$</li>
 <li><strong>(d)</strong> <img src="{{ img }}p58-q16d.svg" alt="Cyclohexa-2,4-dien-1-one" style="width:64px;" /></li>
 </ul>
 
-**17.** Tautomerism is not exhibited by
+<details class="pcm-intext-sol" markdown="1">
+<summary>Solution</summary>
+
+**Answer (d).** Cyclohexa-2,4-dien-1-one is the keto tautomer of phenol. The aromatic enol is overwhelmingly favoured, so enolisation is essentially complete.
+
+**Phase book [10.4]({{ '/class11/modulus/chemistry/phase3/phase-book/typed/typed-page-56/#tautomerism' | relative_url }})** Ex. 15(b) shows a cyclohexadienone in equilibrium with phenol, with phenol favoured. **[10.5]({{ '/class11/modulus/chemistry/phase3/phase-book/typed/typed-page-57/#enol-content' | relative_url }})** says enol content rises when the enol is stabilised by resonance and hydrogen bonding. Acetylacetone is about 75–76% enol.
+
+- **(a)** Acetone is a monocarbonyl; enol content is very small.
+- **(b)** $\mathrm{CH\_3COCH\_2CHO}$ is a $\beta$-ketoaldehyde. The active methylene raises the enol content above acetone, still well below phenol.
+- **(c)** Acetylacetone has a chelated, resonance-stabilised enol, but that fraction is still far below the phenol tautomer of (d).
+
+</details>
+
+<span id="q-intext-17" style="scroll-margin-top:5rem"></span>**17.** Tautomerism is not exhibited by
 
 <ul class="pcm-opts pcm-opts--figs">
 <li><strong>(a)</strong> <img src="{{ img }}p58-q17a.svg" alt="p-Benzoquinone" style="width:96px;" /></li>
@@ -154,7 +228,20 @@ Which among these are tautomers?
 <li><strong>(d)</strong> <img src="{{ img }}p58-q17d.svg" alt="Cyclohexanone" style="width:64px;" /></li>
 </ul>
 
-**18.** Keto–enol tautomerism is observed in
+<details class="pcm-intext-sol" markdown="1">
+<summary>Solution</summary>
+
+**Answer (a).** In $p$-benzoquinone the carbons next to each $\mathrm{C{=}O}$ are $\mathrm{sp^2}$ and already carry a double bond. There is no $\mathrm{sp^3}$ $\alpha$-hydrogen to shift.
+
+**Phase book [10.4]({{ '/class11/modulus/chemistry/phase3/phase-book/typed/typed-page-56/#tautomerism' | relative_url }}).** Tautomerism needs the unsaturated group attached to an $\mathrm{sp^3}$ carbon with at least one hydrogen.
+
+- **(b)** Benzaldehyde oxime, $\mathrm{C\_6H\_5CH{=}NOH}$, tautomerises with the nitroso form $\mathrm{C\_6H\_5CH\_2NO}$. **[10.5]({{ '/class11/modulus/chemistry/phase3/phase-book/typed/typed-page-57/#other-tautomers' | relative_url }})** and this page give the nitroso–oxime system.
+- **(c)** Cyclohexane-1,3,5-trione has $\mathrm{CH\_2}$ groups between carbonyls and tautomerises to phloroglucinol.
+- **(d)** Cyclohexanone has $\alpha$-hydrogens and shows keto–enol tautomerism.
+
+</details>
+
+<span id="q-intext-18" style="scroll-margin-top:5rem"></span>**18.** Keto–enol tautomerism is observed in
 
 <ul class="pcm-opts pcm-opts--figs">
 <li><strong>(a)</strong> <img src="{{ img }}p58-q18a.svg" alt="C6H5–CO–H" style="width:77px;" /></li>
@@ -163,7 +250,18 @@ Which among these are tautomers?
 <li><strong>(d)</strong> <img src="{{ img }}p58-q18d.svg" alt="C6H5–CO–C(CH3)2–C6H5" style="width:116px;" /></li>
 </ul>
 
-**19.** Tautomerism will be exhibited by
+<details class="pcm-intext-sol" markdown="1">
+<summary>Solution</summary>
+
+**Answer (b).** Acetophenone, $\mathrm{C\_6H\_5COCH\_3}$, has three $\alpha$-hydrogens on the methyl group, so it enolises to $\mathrm{C\_6H\_5C(OH){=}CH\_2}$.
+
+- **(a)** Benzaldehyde has no $\alpha$-hydrogen.
+- **(c)** Benzophenone has no $\alpha$-hydrogen.
+- **(d)** The carbon next to $\mathrm{C{=}O}$ is $\mathrm{C(CH\_3)\_2}$, which has no hydrogen.
+
+</details>
+
+<span id="q-intext-19" style="scroll-margin-top:5rem"></span>**19.** Tautomerism will be exhibited by
 
 <ul class="pcm-opts">
 <li><strong>(a)</strong> $\mathrm{(CH_3)_2NH}$</li>
@@ -172,7 +270,20 @@ Which among these are tautomers?
 <li><strong>(d)</strong> $\mathrm{RCH_2NO_2}$</li>
 </ul>
 
-**20.** Among the following how many of them will show tautomerism?
+<details class="pcm-intext-sol" markdown="1">
+<summary>Solution</summary>
+
+**Answer (d).** A primary nitro compound, $\mathrm{RCH\_2NO\_2}$, has $\alpha$-hydrogen and tautomerises to the acinitro form $\mathrm{RCH{=}N(O)OH}$.
+
+**Phase book 10.6.** Primary and secondary nitro compounds exist as the nitro form and the less stable acinitro form.
+
+- **(a)** Dimethylamine has no $\mathrm{C{=}O}$, $\mathrm{C{=}N}$, $\mathrm{N{=}O}$ or $\mathrm{NO\_2}$ group of the kind required on [10.4]({{ '/class11/modulus/chemistry/phase3/phase-book/typed/typed-page-56/#tautomerism' | relative_url }}).
+- **(b)** $\mathrm{(CH\_3)\_3CNO}$ is a tertiary nitroso compound: no $\alpha$-hydrogen. **[10.5]({{ '/class11/modulus/chemistry/phase3/phase-book/typed/typed-page-57/#other-tautomers' | relative_url }})** limits nitroso–oxime tautomerism to primary and secondary nitroso compounds.
+- **(c)** $\mathrm{R\_3CNO\_2}$ is a tertiary nitro compound: no $\alpha$-hydrogen.
+
+</details>
+
+<span id="q-intext-20" style="scroll-margin-top:5rem"></span>**20.** Among the following how many of them will show tautomerism?
 
 <ul class="pcm-opts pcm-opts--figs">
 <li><strong>(A)</strong> <img src="{{ img }}p58-q20a.svg" alt="Benzaldehyde" style="width:76px;" /></li>
@@ -191,6 +302,24 @@ Which among these are tautomers?
 <li><strong>(c)</strong> 5</li>
 <li><strong>(d)</strong> 4</li>
 </ul>
+
+<details class="pcm-intext-sol" markdown="1">
+<summary>Solution</summary>
+
+**Answer (c).** Five compounds show tautomerism: **B, C, D, F** and **G**.
+
+Each needs an $\mathrm{sp^3}$ $\alpha$-carbon with hydrogen, as on [10.4]({{ '/class11/modulus/chemistry/phase3/phase-book/typed/typed-page-56/#tautomerism' | relative_url }}).
+
+- **(A)** Benzaldehyde: no $\alpha$-hydrogen.
+- **(B)** Ethanal, $\mathrm{CH\_3CHO}$: yes.
+- **(C)** Acetophenone: yes.
+- **(D)** Acetone: yes.
+- **(E)** Benzophenone: no $\alpha$-hydrogen.
+- **(F)** Propanal, $\mathrm{CH\_3CH\_2CHO}$: yes.
+- **(G)** Cyclohex-2-ene-1,4-dione: the two $\mathrm{CH\_2}$ groups are $\alpha$ to a carbonyl, so it enolises.
+- **(H)** $p$-Benzoquinone: the carbons next to $\mathrm{C{=}O}$ are $\mathrm{sp^2}$, as in Q17(a).
+
+</details>
 
 </div>
 </div>

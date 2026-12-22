@@ -4,7 +4,7 @@ title: Typed pages
 nav_order: 4
 description: "Typed class notes — p-Block and GOC (73 pages; 14–18 TODO)"
 parent: p-Block and GOC
-grand_parent: Chem Ph-3 Complete
+grand_parent: Chemistry Class Notes — Phase 3
 mathjax: true
 has_children: true
 nav_exclude: true

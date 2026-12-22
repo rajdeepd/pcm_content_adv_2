@@ -4,7 +4,7 @@ title: COM & Collisions — Problems
 nav_order: 4
 description: "Problems only — centre of mass, collisions, and variable-mass chains (from Ph-3 class notes)"
 parent: "COM, Collisions & Rotation — Class Notes"
-grand_parent: Phase 3
+grand_parent: Physics Class Notes — Phase 3
 mathjax: true
 has_children: true
 ---

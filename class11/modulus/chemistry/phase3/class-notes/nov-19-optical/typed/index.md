@@ -4,7 +4,7 @@ title: Typed pages
 nav_order: 4
 description: "Typed class notes — 19 Nov 2026 — Optical isomerism (13 pages, all TODO)"
 parent: 19 Nov 2026 — Optical isomerism
-grand_parent: Chem Ph-3 Complete
+grand_parent: Chemistry Class Notes — Phase 3
 mathjax: true
 has_children: true
 nav_exclude: true

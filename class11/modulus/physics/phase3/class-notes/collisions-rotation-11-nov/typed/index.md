@@ -4,7 +4,7 @@ title: Typed pages
 nav_order: 3
 description: "Typed class notes — Collisions & Rotation — 11 Nov (pages 1–29 and 37–46)"
 parent: "Collisions & Rotation — 11 Nov"
-grand_parent: Phase 3
+grand_parent: Physics Class Notes — Phase 3
 mathjax: true
 nav_exclude: true
 has_children: true

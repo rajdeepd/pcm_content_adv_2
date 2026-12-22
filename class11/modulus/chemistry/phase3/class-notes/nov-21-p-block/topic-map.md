@@ -4,7 +4,7 @@ title: Topic map
 nav_order: 2
 description: "Topic map — p-Block, stereochemistry, and GOC (73 pages)"
 parent: p-Block and GOC
-grand_parent: Chem Ph-3 Complete
+grand_parent: Chemistry Class Notes — Phase 3
 mathjax: false
 nav_exclude: true
 ---
